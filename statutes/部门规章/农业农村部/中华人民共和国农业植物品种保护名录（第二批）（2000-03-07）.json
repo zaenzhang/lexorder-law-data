@@ -1,0 +1,34 @@
+{
+ "schemaVersion": 2,
+ "id": "lawrefbook-e4c7bab9f92892f3a9a76264",
+ "title": "中华人民共和国农业植物品种保护名录（第二批）",
+ "shortName": "农业植物品种保护名录（第二批）",
+ "citationTitle": "《中华人民共和国农业植物品种保护名录（第二批）》",
+ "level": "部门规章",
+ "issuer": "农业农村部",
+ "publishedOn": "2000-03-07",
+ "effectiveFrom": "2000-03-07",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "status": "community",
+ "sourcePath": "部门规章/农业农村部/农业植物品种保护名录（第二批）(2000-03-07).md",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%A4%8D%E7%89%A9%E5%93%81%E7%A7%8D%E4%BF%9D%E6%8A%A4%E5%90%8D%E5%BD%95%EF%BC%88%E7%AC%AC%E4%BA%8C%E6%89%B9%EF%BC%89%282000-03-07%29.md",
+ "header": [
+  "2000年3月7日 农业部令2000年第27号发布",
+  "2000年3月7日 施行"
+ ],
+ "paragraphs": [
+  "属或者种名 学名",
+  "1.普通小麦 Triticum aestivum L.",
+  "2.大豆 Glycine max （L.） Merrill",
+  "3.甘蓝型油菜 Brassica napus L.",
+  "4.花生 Arachis hypogaea L.",
+  "5.普通番茄 Lycopersicon esculentum Mill.",
+  "6.黄瓜 Cucumis sativus L.",
+  "7.辣椒属 Capsicum L.",
+  "8.梨属 Pyrus L.",
+  "9.酸模属 Rumex L."
+ ]
+}

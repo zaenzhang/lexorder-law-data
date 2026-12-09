@@ -1,0 +1,37 @@
+{
+ "schemaVersion": 2,
+ "id": "lawrefbook-6862d0eae3abb32394f1f63e",
+ "title": "中华人民共和国农业植物品种保护名录（第七批）",
+ "shortName": "农业植物品种保护名录（第七批）",
+ "citationTitle": "《中华人民共和国农业植物品种保护名录（第七批）》",
+ "level": "部门规章",
+ "issuer": "农业农村部",
+ "publishedOn": "2008-04-21",
+ "effectiveFrom": "2008-04-21",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "status": "community",
+ "sourcePath": "部门规章/农业农村部/农业植物品种保护名录（第七批）(2008-04-21).md",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%A4%8D%E7%89%A9%E5%93%81%E7%A7%8D%E4%BF%9D%E6%8A%A4%E5%90%8D%E5%BD%95%EF%BC%88%E7%AC%AC%E4%B8%83%E6%89%B9%EF%BC%89%282008-04-21%29.md",
+ "header": [
+  "2008年4月21日 农业部令第14号发布",
+  "2008年6月1日 施行"
+ ],
+ "paragraphs": [
+  "属或组或种名 学 名",
+  "1.橡胶树 Hevea brasiliensis（Willd. ex A. de Juss.）Muell. Arg.",
+  "2.茶组 Camellia L. Section Thea （L.） Dyer",
+  "3.芝麻 Sesamum indicum L.",
+  "4.木薯 Manihot esculenta Crantz",
+  "5.甘蔗属 Saccharum L.",
+  "6.小豆 Vigna angularis （Willd.） Ohwi et Ohashi",
+  "7.大蒜 Allium sativum L.",
+  "8.不结球白菜 Brassica campestris ssp. chinensis",
+  "9.花烛属 Anthurium Schott",
+  "10.果子蔓属 Guzmania Ruiz. & Pav.",
+  "11.龙眼 Dimocarpus longan Lour.",
+  "12.人参 Panax ginseng C. A. Mey."
+ ]
+}

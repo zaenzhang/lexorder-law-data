@@ -1,0 +1,64 @@
+{
+ "id": "097ae4b49ae6902d",
+ "title": "最高人民法院关于发布第44批指导性案例的通知",
+ "kind": "公报案例",
+ "isGuiding": false,
+ "refNo": "《最高人民法院公报》2025年05期",
+ "entryDate": "2025-03-12",
+ "category": "公报案例",
+ "subCategory": "2025",
+ "keywords": [
+  "刑事",
+  "组织卖淫",
+  "最高人民法院",
+  "自然人",
+  "刑法",
+  "组织卖淫罪的认定",
+  "统一裁判标准"
+ ],
+ "holding": "",
+ "sourceId": "laws-data",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/1edf6ff2e368e4cd12510774625cf5.html",
+ "sourceUrl": "https://github.com/13098806890/laws-data/blob/a11f7406a5b273de9e93091519205a1ef87433b5/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%AC%E6%8A%A5/%E6%8C%87%E5%AF%BC%E6%A1%88%E4%BE%8B/202505_%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%8F%91%E5%B8%83%E7%AC%AC44%E6%89%B9%E6%8C%87%E5%AF%BC%E6%80%A7%E6%A1%88%E4%BE%8B%E7%9A%84%E9%80%9A%E7%9F%A5.json",
+ "paragraphs": [
+  {
+   "kind": "body",
+   "number": 1,
+   "text": "最高人民法院"
+  },
+  {
+   "kind": "body",
+   "number": 2,
+   "text": "关于发布第44批指导性案例的通知"
+  },
+  {
+   "kind": "body",
+   "number": 3,
+   "text": "法〔2025〕31号"
+  },
+  {
+   "kind": "body",
+   "number": 4,
+   "text": "各省、自治区、直辖市高级人民法院，解放军军事法院，新疆维吾尔自治区高级人民法院生产建设兵团分院："
+  },
+  {
+   "kind": "body",
+   "number": 5,
+   "text": "经最高人民法院审判委员会讨论决定，现将金某等组织卖淫案等三个案例（指导性案例248-250号），作为第44批指导性案例发布，供审判类似案件时参照。"
+  },
+  {
+   "kind": "body",
+   "number": 6,
+   "text": "2025年3月12日"
+  }
+ ],
+ "schemaVersion": 1,
+ "court": "",
+ "caseNo": "",
+ "cause": "",
+ "region": "",
+ "instance": "",
+ "judgeDate": null,
+ "relatedStatutes": [],
+ "charCount": 163
+}

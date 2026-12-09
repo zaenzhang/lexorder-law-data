@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 2,
+ "id": "lawsdata-gongbao-4a3cbd9ddd94a2c92088",
+ "title": "最高人民法院关于本院民事审判第三庭对外称“知识产权审判庭”的通知",
+ "shortName": "最高人民法院关于本院民事审判第三庭对外称“知识产权审判庭”的通知",
+ "citationTitle": "《最高人民法院关于本院民事审判第三庭对外称“知识产权审判庭”的通知》",
+ "level": "司法文件",
+ "office": "最高人民法院",
+ "docNumber": "法发〔2006〕14号",
+ "publishedOn": "2006-06-05",
+ "effectiveFrom": "2006-06-05",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/2f3739454ad5b389d5028955c5845c.html",
+ "sourceId": "laws-data",
+ "sourceCommit": "a11f7406a5b273de9e93091519205a1ef87433b5",
+ "status": "community",
+ "sourcePath": "最高人民法院公报/司法文件/200607_最高人民法院关于本院民事审判第三庭对外称“知识产权审判庭”的通知.json",
+ "sourceUrl": "https://github.com/13098806890/laws-data/blob/a11f7406a5b273de9e93091519205a1ef87433b5/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%AC%E6%8A%A5/%E5%8F%B8%E6%B3%95%E6%96%87%E4%BB%B6/200607_%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E6%9C%AC%E9%99%A2%E6%B0%91%E4%BA%8B%E5%AE%A1%E5%88%A4%E7%AC%AC%E4%B8%89%E5%BA%AD%E5%AF%B9%E5%A4%96%E7%A7%B0%E2%80%9C%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%AE%A1%E5%88%A4%E5%BA%AD%E2%80%9D%E7%9A%84%E9%80%9A%E7%9F%A5.json",
+ "gazetteIssue": "2006年07期",
+ "paragraphs": [
+  "最高人民法院",
+  "关于本院民事审判第三庭对外称",
+  "“知识产权审判庭”的通知",
+  "法发〔2006〕14号",
+  "各省、自治区、直辖市高级人民法院，解放军军事法院，新疆维吾尔自治区高级人民法院生产建设兵团分院：",
+  "根据审判工作需要，经中央机构编制委员会办公室批准，最高人民法院民事审判第三庭对外称“最高人民法院知识产权审判庭”。请设置知识产权审判工作机构的地方各级人民法院参照办理。",
+  "特此通知。",
+  "2006年6月5日"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schemaVersion": 1,
+ "sources": [
+  {
+   "id": "china-laws",
+   "repository": "https://github.com/whthomas/china-laws",
+   "commit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+   "commitDate": "2026-12-09",
+   "license": "MIT",
+   "use": "国家法律法规数据库（flk.npc.gov.cn）全量同步，另含发改委、商务部规章"
+  },
+  {
+   "id": "lawrefbook",
+   "repository": "https://github.com/LawRefBook/Laws",
+   "commit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+   "commitDate": "2026-11-18",
+   "license": "未声明",
+   "use": "部门规章、典型案例，以及国家库副本之外的补充"
+  },
+  {
+   "id": "laws-data",
+   "repository": "https://github.com/13098806890/laws-data",
+   "commit": "a11f7406a5b273de9e93091519205a1ef87433b5",
+   "commitDate": "2026-08-10",
+   "license": "MIT",
+   "use": "司法解释补充、最高人民法院公报（司法文件、案例）、英文译名、法条引用关系"
+  },
+  {
+   "id": "chinese-law-dataset",
+   "repository": "https://github.com/lttxzmj/chinese-law-dataset",
+   "commit": "f48860eb19ffa7e40b5a9f914e1aebaa094cd676",
+   "commitDate": "2026-11-16",
+   "license": "CC0-1.0",
+   "use": "最高人民法院指导性案例、公报案例"
+  },
+  {
+   "id": "rmfy-case-reader",
+   "repository": "https://github.com/wesky820/rmfy-case-reader",
+   "commit": "cd89999960bbde44e9ef7584b4feccefe03c196c",
+   "commitDate": "2026-11-30",
+   "license": "MIT",
+   "use": "人民法院案例库参考案例（Resources/seed_cases.sqlite.gz）"
+  },
+  {
+   "id": "holiday-cn",
+   "repository": "https://github.com/NateScarlet/holiday-cn",
+   "commit": "204cfdac67dcadbd6d26d0c56a8a211fa878b56a",
+   "commitDate": "2026-12-09",
+   "license": "MIT",
+   "use": "法定节假日和调休"
+  },
+  {
+   "id": "cn-divisions",
+   "repository": "https://github.com/modood/Administrative-divisions-of-China",
+   "commit": "c49d495b40ac73eb1a66f6eeae5f8fd10696f035",
+   "commitDate": "2025-12-27",
+   "license": "WTFPL",
+   "use": "行政区划代码"
+  },
+  {
+   "id": "crime-kg",
+   "repository": "https://github.com/liuhuanyong/CrimeKgAssitant",
+   "commit": "9945d046e9d6ecb307edb2b385fa391ae362537b",
+   "commitDate": "2018-12-15",
+   "license": "未声明",
+   "use": "罪名知识（约 2018 年）"
+  }
+ ]
+}

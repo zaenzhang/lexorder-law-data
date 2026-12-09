@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 2,
+ "id": "lawsdata-gongbao-66e184e2f1ed0d41f33d",
+ "title": "最高人民法院办公厅关于海事行政案件管辖问题的通知",
+ "shortName": "最高人民法院办公厅关于海事行政案件管辖问题的通知",
+ "citationTitle": "《最高人民法院办公厅关于海事行政案件管辖问题的通知》",
+ "level": "司法文件",
+ "office": "最高人民法院",
+ "docNumber": "法办〔2003〕253号",
+ "publishedOn": "2003-08-11",
+ "effectiveFrom": "2003-08-11",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/e1c6440facac82bdea7074bfec9f41.html",
+ "sourceId": "laws-data",
+ "sourceCommit": "a11f7406a5b273de9e93091519205a1ef87433b5",
+ "status": "community",
+ "sourcePath": "最高人民法院公报/司法文件/200305_最高人民法院办公厅关于海事行政案件管辖问题的通知.json",
+ "sourceUrl": "https://github.com/13098806890/laws-data/blob/a11f7406a5b273de9e93091519205a1ef87433b5/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%AC%E6%8A%A5/%E5%8F%B8%E6%B3%95%E6%96%87%E4%BB%B6/200305_%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%8A%9E%E5%85%AC%E5%8E%85%E5%85%B3%E4%BA%8E%E6%B5%B7%E4%BA%8B%E8%A1%8C%E6%94%BF%E6%A1%88%E4%BB%B6%E7%AE%A1%E8%BE%96%E9%97%AE%E9%A2%98%E7%9A%84%E9%80%9A%E7%9F%A5.json",
+ "gazetteIssue": "2003年05期",
+ "paragraphs": [
+  "最高人民法院办公厅",
+  "关于海事行政案件管辖问题的通知",
+  "法办〔2003〕253号",
+  "各省、自治区、直辖市高级人民法院，新疆维吾尔自治区高级人民法院生产建设兵团分院：",
+  "为规范海事行政案件的管辖问题，根据我院审判委员会第1282次会议决定，特通知如下：",
+  "一、行政案件、行政赔偿案件和审查行政机关申请执行其具体行政行为的案件仍由各级人民法院行政审判庭审理。海事等专门人民法院不审理行政案件、行政赔偿案件，亦不审查和执行行政机关申请执行其具体行政行为的案件。",
+  "二、本通知下发之前，海事法院已经受理的海事行政案件、行政赔偿案件，继续由海事法院审理；海事法院已作出的生效行政判决或者行政裁定的法律效力不受影响。",
+  "2003年8月11日"
+ ]
+}

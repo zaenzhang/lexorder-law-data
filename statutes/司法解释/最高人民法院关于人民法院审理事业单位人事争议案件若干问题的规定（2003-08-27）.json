@@ -1,0 +1,46 @@
+{
+ "schemaVersion": 2,
+ "id": "flk-402881e45ffff95001600072f47d0686",
+ "title": "最高人民法院关于人民法院审理事业单位人事争议案件若干问题的规定",
+ "shortName": "最高人民法院关于人民法院审理事业单位人事争议案件若干问题的规定",
+ "citationTitle": "《最高人民法院关于人民法院审理事业单位人事争议案件若干问题的规定》",
+ "level": "司法解释",
+ "office": "最高人民法院",
+ "docType": "司法解释",
+ "publishedOn": "2003-08-27",
+ "effectiveFrom": "2003-09-05",
+ "effectiveFromBasis": "stated",
+ "structure": "articles",
+ "validity": "有效",
+ "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ1ZmZmZjk1MDAxNjAwMDcyZjQ3ZDA2ODY%3D",
+ "sourceId": "china-laws",
+ "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "status": "community",
+ "sourcePath": "markdown/司法解释/最高人民法院关于人民法院审理事业单位人事争议案件若干问题的规定.md",
+ "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%AE%A1%E7%90%86%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E4%BA%BA%E4%BA%8B%E4%BA%89%E8%AE%AE%E6%A1%88%E4%BB%B6%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "preamble": [
+  "最高人民法院",
+  "关于人民法院审理事业单位人事",
+  "争议案件若干问题的规定",
+  "法释〔2003〕13号",
+  "（2003年6月17日最高人民法院审判委员会第1278次会议通过　2003年8月27日最高人民法院公告公布　自2003年9月5日起施行）",
+  "为了正确审理事业单位与其工作人员之间的人事争议案件，根据《中华人民共和国劳动法》的规定，现对有关问题规定如下："
+ ],
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 事业单位与其工作人员之间因辞职、辞退及履行聘用合同所发生的争议，适用《中华人民共和国劳动法》的规定处理。"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 当事人对依照国家有关规定设立的人事争议仲裁机构所作的人事争议仲裁裁决不服，自收到仲裁裁决之日起十五日内向人民法院提起诉讼的，人民法院应当依法受理。一方当事人在法定期间内不起诉又不履行仲裁裁决，另一方当事人向人民法院申请执行的，人民法院应当依法执行。"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 本规定所称人事争议是指事业单位与其工作人员之间因辞职、辞退及履行聘用合同所发生的争议。"
+  }
+ ]
+}

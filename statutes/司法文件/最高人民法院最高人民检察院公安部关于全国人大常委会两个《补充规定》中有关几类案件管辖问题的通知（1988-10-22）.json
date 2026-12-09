@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 2,
+ "id": "lawsdata-gongbao-e64b6eb3c0edb203460a",
+ "title": "最高人民法院最高人民检察院公安部关于全国人大常委会两个《补充规定》中有关几类案件管辖问题的通知",
+ "shortName": "最高人民法院最高人民检察院公安部关于全国人大常委会两个《补充规定》中有关几类案件管辖问题的通知",
+ "citationTitle": "《最高人民法院最高人民检察院公安部关于全国人大常委会两个《补充规定》中有关几类案件管辖问题的通知》",
+ "level": "司法文件",
+ "office": "最高人民法院",
+ "publishedOn": "1988-10-22",
+ "effectiveFrom": "1988-10-22",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/397f58c8558f956b555e8a09922811.html",
+ "sourceId": "laws-data",
+ "sourceCommit": "a11f7406a5b273de9e93091519205a1ef87433b5",
+ "status": "community",
+ "sourcePath": "最高人民法院公报/司法文件/198804_最高人民法院最高人民检察院公安部关于全国人大常委会两个《补充规定》中有关几类案件管辖问题的通知.json",
+ "sourceUrl": "https://github.com/13098806890/laws-data/blob/a11f7406a5b273de9e93091519205a1ef87433b5/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%AC%E6%8A%A5/%E5%8F%B8%E6%B3%95%E6%96%87%E4%BB%B6/198804_%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E5%85%AC%E5%AE%89%E9%83%A8%E5%85%B3%E4%BA%8E%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%E5%B8%B8%E5%A7%94%E4%BC%9A%E4%B8%A4%E4%B8%AA%E3%80%8A%E8%A1%A5%E5%85%85%E8%A7%84%E5%AE%9A%E3%80%8B%E4%B8%AD%E6%9C%89%E5%85%B3%E5%87%A0%E7%B1%BB%E6%A1%88%E4%BB%B6%E7%AE%A1%E8%BE%96%E9%97%AE%E9%A2%98%E7%9A%84%E9%80%9A%E7%9F%A5.json",
+ "gazetteIssue": "1988年04期",
+ "paragraphs": [
+  "最高人民法院 最高人民检察院 公安部",
+  "关于全国人大常委会两个《补充规定》中",
+  "有关几类案件管辖问题的通知",
+  "〔88〕高检会（研）字第17号",
+  "各省、自治区、直辖市高级人民法院、人民检察院、公安厅（局）：",
+  "根据全国人大常委会制定的《关于惩治走私罪的补充规定》和《关于惩治贪污罪贿赂罪的补充规定》，现将有关几类案件的管辖问题通知如下：",
+  "一、逃汇、套汇案由公安机关立案侦查。",
+  "二、挪用公款案、巨额财产来源不明案、隐瞒不报境外存款案由人民检察院立案侦查。",
+  "1988年10月22日"
+ ]
+}

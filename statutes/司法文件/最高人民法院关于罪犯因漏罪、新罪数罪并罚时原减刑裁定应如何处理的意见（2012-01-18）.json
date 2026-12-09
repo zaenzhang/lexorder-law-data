@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 2,
+ "id": "lawsdata-gongbao-f2870409ad06ead784e1",
+ "title": "最高人民法院关于罪犯因漏罪、新罪数罪并罚时原减刑裁定应如何处理的意见",
+ "shortName": "最高人民法院关于罪犯因漏罪、新罪数罪并罚时原减刑裁定应如何处理的意见",
+ "citationTitle": "《最高人民法院关于罪犯因漏罪、新罪数罪并罚时原减刑裁定应如何处理的意见》",
+ "level": "司法文件",
+ "office": "最高人民法院",
+ "publishedOn": "2012-01-18",
+ "effectiveFrom": "2012-01-18",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/898a16cfbe0a86bfc4b716591f1b0b.html",
+ "sourceId": "laws-data",
+ "sourceCommit": "a11f7406a5b273de9e93091519205a1ef87433b5",
+ "status": "community",
+ "sourcePath": "最高人民法院公报/司法文件/201204_最高人民法院关于罪犯因漏罪、新罪数罪并罚时原减刑裁定应如何处理的意见.json",
+ "sourceUrl": "https://github.com/13098806890/laws-data/blob/a11f7406a5b273de9e93091519205a1ef87433b5/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%AC%E6%8A%A5/%E5%8F%B8%E6%B3%95%E6%96%87%E4%BB%B6/201204_%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E7%BD%AA%E7%8A%AF%E5%9B%A0%E6%BC%8F%E7%BD%AA%E3%80%81%E6%96%B0%E7%BD%AA%E6%95%B0%E7%BD%AA%E5%B9%B6%E7%BD%9A%E6%97%B6%E5%8E%9F%E5%87%8F%E5%88%91%E8%A3%81%E5%AE%9A%E5%BA%94%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86%E7%9A%84%E6%84%8F%E8%A7%81.json",
+ "gazetteIssue": "2012年04期",
+ "paragraphs": [
+  "最高人民法院",
+  "关于罪犯因漏罪、新罪数罪并罚时原减刑裁定",
+  "应如何处理的意见",
+  "法〔2012〕44号",
+  "各省、自治区、直辖市高级人民法院，解放军军事法院，新疆维吾尔自治区高级人民法院生产建设兵团分院：",
+  "近期，我院接到一些地方高级人民法院关于判决宣告以后，刑罚执行完毕以前，罪犯因漏罪或者又犯新罪数罪并罚时，原减刑裁定应如何处理的请示。为统一法律适用，经研究，提出如下意见：",
+  "罪犯被裁定减刑后，因被发现漏罪或者又犯新罪而依法进行数罪并罚时，经减刑裁定减去的刑期不计入已经执行的刑期。",
+  "在此后对因漏罪数罪并罚的罪犯依法减刑，决定减刑的频次、幅度时，应当对其原经减刑裁定减去的刑期酌予考虑。",
+  "2012年1月18日"
+ ]
+}

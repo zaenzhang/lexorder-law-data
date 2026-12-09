@@ -1,0 +1,32 @@
+{
+ "schemaVersion": 2,
+ "id": "lawrefbook-a4adb589c77944b09949d270",
+ "title": "中华人民共和国农业植物品种保护名录（第四批）",
+ "shortName": "农业植物品种保护名录（第四批）",
+ "citationTitle": "《中华人民共和国农业植物品种保护名录（第四批）》",
+ "level": "部门规章",
+ "issuer": "农业农村部",
+ "publishedOn": "2002-01-04",
+ "effectiveFrom": "2002-01-04",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "status": "community",
+ "sourcePath": "部门规章/农业农村部/农业植物品种保护名录（第四批）(2002-01-04).md",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%A4%8D%E7%89%A9%E5%93%81%E7%A7%8D%E4%BF%9D%E6%8A%A4%E5%90%8D%E5%BD%95%EF%BC%88%E7%AC%AC%E5%9B%9B%E6%89%B9%EF%BC%89%282002-01-04%29.md",
+ "header": [
+  "2002年1月4日 农业部令2002年第3号发布",
+  "2002年1月4日 施行"
+ ],
+ "paragraphs": [
+  "属或者种名 学名",
+  "1.甘薯 Ipo moea batatas （L.） Lam.",
+  "2.谷子 Setaria italica （L.） Beauv.",
+  "3.桃 Prunus persica（L.）Batsch.",
+  "4.荔枝 Litchi chinensis Sonn.",
+  "5.普通西瓜 Citrullus lanatus （Thunb.） Matsum et Nakai",
+  "6.普通结球甘蓝 Brassica oleracea L. var. capitata（L.）Alef. var. alba DC.",
+  "7.食用萝卜 Raphanus sativus L. var. longipinnatus Bailey & Raphanus sativus L. var. radiculus Pers."
+ ]
+}

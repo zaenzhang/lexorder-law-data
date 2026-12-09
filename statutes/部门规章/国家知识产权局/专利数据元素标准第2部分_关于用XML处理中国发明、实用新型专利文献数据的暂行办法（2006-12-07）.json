@@ -1,0 +1,25 @@
+{
+ "schemaVersion": 2,
+ "id": "lawrefbook-ff00a615791ae7dde82d21e5",
+ "title": "专利数据元素标准第2部分:关于用XML处理中国发明、实用新型专利文献数据的暂行办法",
+ "shortName": "专利数据元素标准第2部分:关于用XML处理中国发明、实用新型专利文献数据的暂行办法",
+ "citationTitle": "《专利数据元素标准第2部分:关于用XML处理中国发明、实用新型专利文献数据的暂行办法》",
+ "level": "部门规章",
+ "issuer": "国家知识产权局",
+ "publishedOn": "2006-12-07",
+ "effectiveFrom": "2006-12-07",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "status": "community",
+ "sourcePath": "部门规章/国家知识产权局/专利数据元素标准第2部分:关于用XML处理中国发明、实用新型专利文献数据的暂行办法(2006-12-07).md",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80/%E4%B8%93%E5%88%A9%E6%95%B0%E6%8D%AE%E5%85%83%E7%B4%A0%E6%A0%87%E5%87%86%E7%AC%AC2%E9%83%A8%E5%88%86%3A%E5%85%B3%E4%BA%8E%E7%94%A8XML%E5%A4%84%E7%90%86%E4%B8%AD%E5%9B%BD%E5%8F%91%E6%98%8E%E3%80%81%E5%AE%9E%E7%94%A8%E6%96%B0%E5%9E%8B%E4%B8%93%E5%88%A9%E6%96%87%E7%8C%AE%E6%95%B0%E6%8D%AE%E7%9A%84%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282006-12-07%29.md",
+ "header": [
+  "2006年12月7日 国家知识产权局令第44号公布",
+  "2007年1月1日 施行"
+ ],
+ "paragraphs": [
+  "专利数据元素标准第2部分_关于用XML处理中国发明、实用新型专利文献数据的暂行办法"
+ ]
+}

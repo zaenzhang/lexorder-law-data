@@ -1,0 +1,78 @@
+{
+ "schemaVersion": 2,
+ "id": "flk-ff8080816f3cbb3c016f40fc47f00fd5",
+ "title": "中华人民共和国城市维护建设税暂行条例",
+ "shortName": "城市维护建设税暂行条例",
+ "citationTitle": "《中华人民共和国城市维护建设税暂行条例》",
+ "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
+ "publishedOn": "2011-01-08",
+ "effectiveFrom": "2011-01-08",
+ "effectiveFromBasis": "stated",
+ "structure": "articles",
+ "validity": "已废止",
+ "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGZjNDdmMDBmZDU%3D",
+ "sourceId": "china-laws",
+ "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "status": "community",
+ "sourcePath": "markdown/行政法规/中华人民共和国城市维护建设税暂行条例.md",
+ "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9F%8E%E5%B8%82%E7%BB%B4%E6%8A%A4%E5%BB%BA%E8%AE%BE%E7%A8%8E%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B.md",
+ "preamble": [
+  "中华人民共和国",
+  "城市维护建设税暂行条例",
+  "(1985年2月8日国务院发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》修订)"
+ ],
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为了加强城市的维护建设，扩大和稳定城市维护建设资金的来源，特制定本条例。"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 凡缴纳消费税、增值税、营业税的单位和个人，都是城市维护建设税的纳税义务人(以下简称纳税人)，都应当依照本条例的规定缴纳城市维护建设税。"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 城市维护建设税，以纳税人实际缴纳的消费税、增值税、营业税税额为计税依据，分别与消费税、增值税、营业税同时缴纳。"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 城市维护建设税税率如下：\n纳税人所在地在市区的，税率为7%；\n纳税人所在地在县城、镇的，税率为5%；\n纳税人所在地不在市区、县城或镇的，税率为1%。"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 城市维护建设税的征收、管理、纳税环节、奖罚等事项，比照消费税、增值税、营业税的有关规定办理。"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 城市维护建设税应当保证用于城市的公用事业和公共设施的维护建设，具体安排由地方人民政府确定。"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 按照本条例第四条第三项规定缴纳的税款，应当专用于乡镇的维护和建设。"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 开征城市维护建设税后，任何地区和部门，都不得再向纳税人摊派资金或物资。遇到摊派情况，纳税人有权拒绝执行。"
+  },
+  {
+   "number": 9,
+   "label": "第九条",
+   "text": "第九条 省、自治区、直辖市人民政府可以根据本条例，制定实施细则，并送财政部备案。"
+  },
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 本条例自1985年度起施行。"
+  }
+ ]
+}

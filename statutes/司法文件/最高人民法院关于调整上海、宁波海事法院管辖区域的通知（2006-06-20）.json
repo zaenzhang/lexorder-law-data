@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 2,
+ "id": "lawsdata-gongbao-6d95246737de255d8044",
+ "title": "最高人民法院关于调整上海、宁波海事法院管辖区域的通知",
+ "shortName": "最高人民法院关于调整上海、宁波海事法院管辖区域的通知",
+ "citationTitle": "《最高人民法院关于调整上海、宁波海事法院管辖区域的通知》",
+ "level": "司法文件",
+ "office": "最高人民法院",
+ "publishedOn": "2006-06-20",
+ "effectiveFrom": "2006-06-20",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/f7d9e74ae373b412d6591229f793b6.html",
+ "sourceId": "laws-data",
+ "sourceCommit": "a11f7406a5b273de9e93091519205a1ef87433b5",
+ "status": "community",
+ "sourcePath": "最高人民法院公报/司法文件/200607_最高人民法院关于调整上海、宁波海事法院管辖区域的通知.json",
+ "sourceUrl": "https://github.com/13098806890/laws-data/blob/a11f7406a5b273de9e93091519205a1ef87433b5/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%AC%E6%8A%A5/%E5%8F%B8%E6%B3%95%E6%96%87%E4%BB%B6/200607_%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E8%B0%83%E6%95%B4%E4%B8%8A%E6%B5%B7%E3%80%81%E5%AE%81%E6%B3%A2%E6%B5%B7%E4%BA%8B%E6%B3%95%E9%99%A2%E7%AE%A1%E8%BE%96%E5%8C%BA%E5%9F%9F%E7%9A%84%E9%80%9A%E7%9F%A5.json",
+ "gazetteIssue": "2006年07期",
+ "paragraphs": [
+  "最高人民法院",
+  "关于调整上海、宁波海事法院",
+  "管辖区域的通知",
+  "法〔2006〕138号",
+  "辽宁、天津、山东、上海、湖北、浙江、福建、广西、广东、海南省（市、自治区）高级人民法院，大连、天津、青岛、上海、武汉、宁波、厦门、北海、广州、海口海事法院：",
+  "为适应洋山深水港区的建设和发展，经研究，决定调整上海海事法院和宁波海事法院对洋山港及附近海域的管辖区域：",
+  "洋山港及附近海域发生的海事、海商纠纷案件由上海海事法院管辖。",
+  "本通知自即日起开始执行。在执行中如遇有问题，及时上报最高人民法院。",
+  "2006年6月20日"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schemaVersion": 2,
+ "id": "lawsdata-3500714",
+ "title": "最高人民法院关于办理死刑复核案件听取辩护律师意见的办法",
+ "shortName": "最高人民法院关于办理死刑复核案件听取辩护律师意见的办法",
+ "citationTitle": "《最高人民法院关于办理死刑复核案件听取辩护律师意见的办法》",
+ "level": "司法解释",
+ "docNumber": "法〔2014〕346号",
+ "publishedOn": "2015-01-29",
+ "effectiveFrom": "2015-02-01",
+ "effectiveFromBasis": "stated",
+ "structure": "articles",
+ "sourceId": "laws-data",
+ "sourceCommit": "a11f7406a5b273de9e93091519205a1ef87433b5",
+ "status": "community",
+ "sourcePath": "json/司法解释/最高人民法院关于办理死刑复核案件听取辩护律师意见的办法_20150129.json",
+ "sourceUrl": "https://github.com/13098806890/laws-data/blob/a11f7406a5b273de9e93091519205a1ef87433b5/json/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%8A%9E%E7%90%86%E6%AD%BB%E5%88%91%E5%A4%8D%E6%A0%B8%E6%A1%88%E4%BB%B6%E5%90%AC%E5%8F%96%E8%BE%A9%E6%8A%A4%E5%BE%8B%E5%B8%88%E6%84%8F%E8%A7%81%E7%9A%84%E5%8A%9E%E6%B3%95_20150129.json",
+ "articles": [
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 本办法自2015年2月1日起施行。"
+  }
+ ]
+}

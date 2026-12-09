@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 2,
+ "id": "lawrefbook-65ec068bfa6ee9ff6912d142",
+ "title": "中华人民共和国农业植物品种保护名录（第一批）",
+ "shortName": "农业植物品种保护名录（第一批）",
+ "citationTitle": "《中华人民共和国农业植物品种保护名录（第一批）》",
+ "level": "部门规章",
+ "issuer": "农业农村部",
+ "publishedOn": "1999-06-16",
+ "effectiveFrom": "1999-06-16",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "status": "community",
+ "sourcePath": "部门规章/农业农村部/农业植物品种保护名录（第一批）(1999-06-16).md",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%A4%8D%E7%89%A9%E5%93%81%E7%A7%8D%E4%BF%9D%E6%8A%A4%E5%90%8D%E5%BD%95%EF%BC%88%E7%AC%AC%E4%B8%80%E6%89%B9%EF%BC%89%281999-06-16%29.md",
+ "header": [
+  "1999年6月16日 农业部令1999年第14号发布",
+  "1999年6月16日 施行"
+ ],
+ "paragraphs": [
+  "属或者种名 学 名",
+  "1.水稻 Oryza sativa L.",
+  "2.玉米 Zea mays L.",
+  "3.大白菜 Brassica campestris L.ssp.Pekinensis （Lour.） Olsson",
+  "4.马铃薯 Solanum tuberosum L.",
+  "5.春兰 Cymbidium goeringii Rchb.f",
+  "6.菊属 Chrysanthemum L.",
+  "7.石竹属 Dianthus L.",
+  "8.唐菖蒲属 Gladiolus L.",
+  "9.紫花苜蓿 Medicago sativa L.",
+  "10.草地早熟禾 Poa pratensis L."
+ ]
+}

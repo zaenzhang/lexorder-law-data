@@ -1,0 +1,797 @@
+{
+ "schemaVersion": 1,
+ "version": "2026.12.09",
+ "jurisdiction": "cn-mainland",
+ "summary": {
+  "statutes": 32213,
+  "national": 6717,
+  "local": 25496,
+  "articles": 1190341,
+  "unnumbered": 4596,
+  "effectiveDateFromPublication": 1501,
+  "byLevel": {
+   "司法文件": 779,
+   "司法解释": 910,
+   "地方性法规": 25496,
+   "法律": 678,
+   "法律解释": 27,
+   "监察法规": 3,
+   "行政法规": 1222,
+   "部门规章": 3098
+  },
+  "byValidity": {
+   "未标注": 6448,
+   "有效": 16213,
+   "已废止": 2367,
+   "已修改": 7093,
+   "尚未生效": 92
+  },
+  "bySource": {
+   "china-laws": 28267,
+   "lawrefbook": 3123,
+   "laws-data": 813,
+   "lexorder": 10
+  },
+  "cases": 7098,
+  "casesByKind": {
+   "公报案例": 1391,
+   "典型案例": 52,
+   "参考案例": 5373,
+   "指导性案例": 282
+  }
+ },
+ "sources": [
+  {
+   "id": "china-laws",
+   "repository": "https://github.com/whthomas/china-laws",
+   "commit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+   "commitDate": "2026-12-09",
+   "license": "MIT",
+   "use": "国家法律法规数据库（flk.npc.gov.cn）全量同步，另含发改委、商务部规章"
+  },
+  {
+   "id": "lawrefbook",
+   "repository": "https://github.com/LawRefBook/Laws",
+   "commit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+   "commitDate": "2026-11-18",
+   "license": "未声明",
+   "use": "部门规章、典型案例，以及国家库副本之外的补充"
+  },
+  {
+   "id": "laws-data",
+   "repository": "https://github.com/13098806890/laws-data",
+   "commit": "a11f7406a5b273de9e93091519205a1ef87433b5",
+   "commitDate": "2026-08-10",
+   "license": "MIT",
+   "use": "司法解释补充、最高人民法院公报（司法文件、案例）、英文译名、法条引用关系"
+  },
+  {
+   "id": "chinese-law-dataset",
+   "repository": "https://github.com/lttxzmj/chinese-law-dataset",
+   "commit": "f48860eb19ffa7e40b5a9f914e1aebaa094cd676",
+   "commitDate": "2026-11-16",
+   "license": "CC0-1.0",
+   "use": "最高人民法院指导性案例、公报案例"
+  },
+  {
+   "id": "rmfy-case-reader",
+   "repository": "https://github.com/wesky820/rmfy-case-reader",
+   "commit": "cd89999960bbde44e9ef7584b4feccefe03c196c",
+   "commitDate": "2026-11-30",
+   "license": "MIT",
+   "use": "人民法院案例库参考案例（Resources/seed_cases.sqlite.gz）"
+  },
+  {
+   "id": "holiday-cn",
+   "repository": "https://github.com/NateScarlet/holiday-cn",
+   "commit": "204cfdac67dcadbd6d26d0c56a8a211fa878b56a",
+   "commitDate": "2026-12-09",
+   "license": "MIT",
+   "use": "法定节假日和调休"
+  },
+  {
+   "id": "cn-divisions",
+   "repository": "https://github.com/modood/Administrative-divisions-of-China",
+   "commit": "c49d495b40ac73eb1a66f6eeae5f8fd10696f035",
+   "commitDate": "2025-12-27",
+   "license": "WTFPL",
+   "use": "行政区划代码"
+  },
+  {
+   "id": "crime-kg",
+   "repository": "https://github.com/liuhuanyong/CrimeKgAssitant",
+   "commit": "9945d046e9d6ecb307edb2b385fa391ae362537b",
+   "commitDate": "2018-12-15",
+   "license": "未声明",
+   "use": "罪名知识（约 2018 年）"
+  }
+ ],
+ "packs": [
+  {
+   "id": "statutes-national",
+   "kind": "statutes",
+   "title": "全国性法律法规（法律、法律解释、行政法规、监察法规、司法解释、司法文件、部门规章）",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-national.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-national.sqlite.gz",
+   "size": 38843885,
+   "sha256": "8f6adbfcc3ea5a5f9daf0975f6861dd52dccfcf92052454f06f32fd4bcca1b54",
+   "rawSize": 194424832,
+   "rawSha256": "af698d3c550eea698c7cba708464e7e0b22c54612e2b532c1e63934f5da3fd49",
+   "counts": {
+    "statutes": 6717,
+    "articles": 220337,
+    "rows": 341101
+   }
+  },
+  {
+   "id": "statutes-local-11",
+   "kind": "statutes",
+   "title": "地方性法规：北京",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-11.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-11.sqlite.gz",
+   "size": 1553024,
+   "sha256": "7cf3917a5c0ad08a60cd1118431699b2c92d7497d549fa812a56a154390f5611",
+   "rawSize": 7520256,
+   "rawSha256": "c5aba5e1f81b28db621e05a375382355b8b3fe086dcfce051efa93d684b0dc9a",
+   "counts": {
+    "statutes": 211,
+    "articles": 9379,
+    "rows": 10523
+   },
+   "region": "北京",
+   "regionCode": "11"
+  },
+  {
+   "id": "statutes-local-12",
+   "kind": "statutes",
+   "title": "地方性法规：天津",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-12.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-12.sqlite.gz",
+   "size": 2642640,
+   "sha256": "606260260903b714318a0166d720fed18b4f3479ab2bc5eb384e4acfa34d9d45",
+   "rawSize": 12222464,
+   "rawSha256": "5fc523e4f99365575eda8c163b72736df2de7ecdbb22d7e532c88d31326707a1",
+   "counts": {
+    "statutes": 461,
+    "articles": 18675,
+    "rows": 20782
+   },
+   "region": "天津",
+   "regionCode": "12"
+  },
+  {
+   "id": "statutes-local-13",
+   "kind": "statutes",
+   "title": "地方性法规：河北",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-13.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-13.sqlite.gz",
+   "size": 5488895,
+   "sha256": "bc2dd82a646a144b89f7e767d9c450daa6278b3845b72cbd2d8d7bf79df6641f",
+   "rawSize": 26370048,
+   "rawSha256": "80d7946e98b028fc6476d677f9cdd0a08af374584aacba992bafe5067b62feb9",
+   "counts": {
+    "statutes": 850,
+    "articles": 32813,
+    "rows": 39513
+   },
+   "region": "河北",
+   "regionCode": "13"
+  },
+  {
+   "id": "statutes-local-14",
+   "kind": "statutes",
+   "title": "地方性法规：山西",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-14.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-14.sqlite.gz",
+   "size": 4182003,
+   "sha256": "dedd66ad85493b88400e10019ced2b2fcee3d7db17528fd18d9443802bacaeaf",
+   "rawSize": 19660800,
+   "rawSha256": "91230c679311e0a7130a8e80eafa605c8319196ec6732e228c3111a89d6672c0",
+   "counts": {
+    "statutes": 816,
+    "articles": 27730,
+    "rows": 32208
+   },
+   "region": "山西",
+   "regionCode": "14"
+  },
+  {
+   "id": "statutes-local-15",
+   "kind": "statutes",
+   "title": "地方性法规：内蒙古",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-15.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-15.sqlite.gz",
+   "size": 5372480,
+   "sha256": "4fe2be5bc25630bacade29ffac79929e1c93ac7258b9607944413b7954ef03f2",
+   "rawSize": 26107904,
+   "rawSha256": "601dee49d99f846ed4a451417ceb0f06f4fb5ac905f14686016ddb0ebc6a8ab7",
+   "counts": {
+    "statutes": 949,
+    "articles": 32997,
+    "rows": 43101
+   },
+   "region": "内蒙古",
+   "regionCode": "15"
+  },
+  {
+   "id": "statutes-local-21",
+   "kind": "statutes",
+   "title": "地方性法规：辽宁",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-21.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-21.sqlite.gz",
+   "size": 5680284,
+   "sha256": "3977745b3dd5379d2bbaac3d024630ac1955a33de829d42aa094cfff37a04d2a",
+   "rawSize": 27754496,
+   "rawSha256": "15d6e1d842c167604286e62406a0eb2ef7357a26df6936325f986f1cfdc0b1b6",
+   "counts": {
+    "statutes": 1056,
+    "articles": 34704,
+    "rows": 39853
+   },
+   "region": "辽宁",
+   "regionCode": "21"
+  },
+  {
+   "id": "statutes-local-22",
+   "kind": "statutes",
+   "title": "地方性法规：吉林",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-22.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-22.sqlite.gz",
+   "size": 5779574,
+   "sha256": "0e3cd5ab8c33367c0ddecbb90d138566b06ed6554ee67b17cc2c8c8c960acb74",
+   "rawSize": 28254208,
+   "rawSha256": "97c13dced732e8a5f9493898d677d0027319d988d36bac94e24d1e549d28d5e1",
+   "counts": {
+    "statutes": 1001,
+    "articles": 38524,
+    "rows": 49852
+   },
+   "region": "吉林",
+   "regionCode": "22"
+  },
+  {
+   "id": "statutes-local-23",
+   "kind": "statutes",
+   "title": "地方性法规：黑龙江",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-23.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-23.sqlite.gz",
+   "size": 4280171,
+   "sha256": "723a6d8727214168bb07ba28efb32bbb26a25b5cfdb00569b148fecf5b222196",
+   "rawSize": 21561344,
+   "rawSha256": "7e413fef44e094bba0d181716a289d1ffc40ffeaaad50dd21baea78c4ab9eb5c",
+   "counts": {
+    "statutes": 674,
+    "articles": 26743,
+    "rows": 32163
+   },
+   "region": "黑龙江",
+   "regionCode": "23"
+  },
+  {
+   "id": "statutes-local-31",
+   "kind": "statutes",
+   "title": "地方性法规：上海",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-31.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-31.sqlite.gz",
+   "size": 3129703,
+   "sha256": "5c666a69430a6e3e6810cef535aaea156a8a454f81d0518435464deafbcf10db",
+   "rawSize": 15417344,
+   "rawSha256": "b267320bf58feb8a644de3bb8ca593a9a6c6b81207d03cad58ece30ddd19abee",
+   "counts": {
+    "statutes": 447,
+    "articles": 17776,
+    "rows": 20895
+   },
+   "region": "上海",
+   "regionCode": "31"
+  },
+  {
+   "id": "statutes-local-32",
+   "kind": "statutes",
+   "title": "地方性法规：江苏",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-32.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-32.sqlite.gz",
+   "size": 11140649,
+   "sha256": "4fae8ebfc928aea89fe270770adff6cfa972d58d452252bf9bae2d33965eff7e",
+   "rawSize": 54984704,
+   "rawSha256": "389a2bf6dd6f0a281c9b4cae62286cc5cb8cc83febddec10236d99384c69a6c3",
+   "counts": {
+    "statutes": 1634,
+    "articles": 66555,
+    "rows": 78543
+   },
+   "region": "江苏",
+   "regionCode": "32"
+  },
+  {
+   "id": "statutes-local-33",
+   "kind": "statutes",
+   "title": "地方性法规：浙江",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-33.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-33.sqlite.gz",
+   "size": 6990070,
+   "sha256": "cd25260e4e092015513762a2847b60af8c2f4ee4dd90677126951883fa1146a2",
+   "rawSize": 34598912,
+   "rawSha256": "6faa5f1d9393d3519f765f0ca57d4fe9a047a96f2efcd65420c8a4b198d19a55",
+   "counts": {
+    "statutes": 1154,
+    "articles": 42840,
+    "rows": 47639
+   },
+   "region": "浙江",
+   "regionCode": "33"
+  },
+  {
+   "id": "statutes-local-34",
+   "kind": "statutes",
+   "title": "地方性法规：安徽",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-34.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-34.sqlite.gz",
+   "size": 4402090,
+   "sha256": "3b4f17b9020f3852b523e74dbd7c7cf5c5019464147ce4f8db47d72ff9872aca",
+   "rawSize": 21155840,
+   "rawSha256": "4b13e7af5198db8569a0dfab107889c922b5739be170c77159a19700fc98f520",
+   "counts": {
+    "statutes": 780,
+    "articles": 27670,
+    "rows": 30452
+   },
+   "region": "安徽",
+   "regionCode": "34"
+  },
+  {
+   "id": "statutes-local-35",
+   "kind": "statutes",
+   "title": "地方性法规：福建",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-35.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-35.sqlite.gz",
+   "size": 4667753,
+   "sha256": "f63060b296072c5fd6815e3d105ed6814ce234093faf6af8893afba0cf6d609f",
+   "rawSize": 22474752,
+   "rawSha256": "cff7b667b4881902b44aee5fa4d30369f852ed4de99b898cb24c89df55ce1a55",
+   "counts": {
+    "statutes": 791,
+    "articles": 27814,
+    "rows": 32431
+   },
+   "region": "福建",
+   "regionCode": "35"
+  },
+  {
+   "id": "statutes-local-36",
+   "kind": "statutes",
+   "title": "地方性法规：江西",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-36.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-36.sqlite.gz",
+   "size": 3881420,
+   "sha256": "7d6955e4a7053fd6161313bd260d5b9be28b9dbf77d4f9cb33b5b10db070fedd",
+   "rawSize": 19763200,
+   "rawSha256": "cebb5b2e0e06d4fdd5afa1bc0e7634fd9296d0ef0b01394977830dfd13086548",
+   "counts": {
+    "statutes": 551,
+    "articles": 21886,
+    "rows": 27193
+   },
+   "region": "江西",
+   "regionCode": "36"
+  },
+  {
+   "id": "statutes-local-37",
+   "kind": "statutes",
+   "title": "地方性法规：山东",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-37.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-37.sqlite.gz",
+   "size": 8502381,
+   "sha256": "4cedcbfb9e038c11bcb2b7234faa88b81eee4655b7ecf1c94944fe3693d75076",
+   "rawSize": 40251392,
+   "rawSha256": "9d0d1cd92a54df68d86b702feb053ca969e15b416e613e890c006db171d88606",
+   "counts": {
+    "statutes": 1386,
+    "articles": 55417,
+    "rows": 62259
+   },
+   "region": "山东",
+   "regionCode": "37"
+  },
+  {
+   "id": "statutes-local-41",
+   "kind": "statutes",
+   "title": "地方性法规：河南",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-41.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-41.sqlite.gz",
+   "size": 6447933,
+   "sha256": "18ece13b6bc0f76801cbad091416a86af0f9070a0e5fc36314125be52069fb03",
+   "rawSize": 30556160,
+   "rawSha256": "1b7e262987302dbeb8b7f6ef1f4bf8180596adacbe51872d3730abaf303de71c",
+   "counts": {
+    "statutes": 1079,
+    "articles": 42219,
+    "rows": 46755
+   },
+   "region": "河南",
+   "regionCode": "41"
+  },
+  {
+   "id": "statutes-local-42",
+   "kind": "statutes",
+   "title": "地方性法规：湖北",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-42.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-42.sqlite.gz",
+   "size": 6507940,
+   "sha256": "4af251c6192466d53ffbca6ef23f997946413a7f793c6fd9662bd7238c022e67",
+   "rawSize": 31010816,
+   "rawSha256": "afff52ddf7e85b28ed226ff278f3a7e140f8b4abeb6f0d543b00cec7fcfbc47f",
+   "counts": {
+    "statutes": 1036,
+    "articles": 40746,
+    "rows": 46055
+   },
+   "region": "湖北",
+   "regionCode": "42"
+  },
+  {
+   "id": "statutes-local-43",
+   "kind": "statutes",
+   "title": "地方性法规：湖南",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-43.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-43.sqlite.gz",
+   "size": 4175406,
+   "sha256": "12f902ef765018b1082786e0bc56d0ab7b1bb96d138565bdcb4872d0d0de07fc",
+   "rawSize": 20369408,
+   "rawSha256": "25b828be4bbca7d57ea4190910d87ae8d6fffdaa8d4f201f704f7d0188bf7b0b",
+   "counts": {
+    "statutes": 801,
+    "articles": 25125,
+    "rows": 28363
+   },
+   "region": "湖南",
+   "regionCode": "43"
+  },
+  {
+   "id": "statutes-local-44",
+   "kind": "statutes",
+   "title": "地方性法规：广东",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-44.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-44.sqlite.gz",
+   "size": 13681169,
+   "sha256": "59bf9acb08a28ca56c041dd05f90b69cba355cc0309d58702562d619a4302b0c",
+   "rawSize": 68231168,
+   "rawSha256": "db5cfddd222b3a552d4b20adcd6fd625c4a49a4a0e84876be8d9deea37e49d00",
+   "counts": {
+    "statutes": 2014,
+    "articles": 81565,
+    "rows": 98564
+   },
+   "region": "广东",
+   "regionCode": "44"
+  },
+  {
+   "id": "statutes-local-45",
+   "kind": "statutes",
+   "title": "地方性法规：广西",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-45.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-45.sqlite.gz",
+   "size": 4478517,
+   "sha256": "b4e85148298f9aaa627477fdd418c6cfb91e863017a81cf37a56d07c4a87d7b1",
+   "rawSize": 22556672,
+   "rawSha256": "3f61feaa4d935578a7e3371f012a6c9cb47dd271f92471054ad3066443d2710e",
+   "counts": {
+    "statutes": 747,
+    "articles": 28200,
+    "rows": 31126
+   },
+   "region": "广西",
+   "regionCode": "45"
+  },
+  {
+   "id": "statutes-local-46",
+   "kind": "statutes",
+   "title": "地方性法规：海南",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-46.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-46.sqlite.gz",
+   "size": 3553732,
+   "sha256": "7f0e4e9d086fd7c4226d1be0d6039e1bf4bff714b26c9a61c671c32444b84426",
+   "rawSize": 17977344,
+   "rawSha256": "6e728915efea13ecc1ab4e6c262b1d81f082719d45c2a8d35d23bdf0aea90a08",
+   "counts": {
+    "statutes": 604,
+    "articles": 19758,
+    "rows": 24999
+   },
+   "region": "海南",
+   "regionCode": "46"
+  },
+  {
+   "id": "statutes-local-50",
+   "kind": "statutes",
+   "title": "地方性法规：重庆",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-50.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-50.sqlite.gz",
+   "size": 3521310,
+   "sha256": "d5a3dd9c3beb43f099dc8e8170c5adb77cdc6e809beca0407b9b8cfb7f45d28d",
+   "rawSize": 17682432,
+   "rawSha256": "f26baf52d734a95c23cb07ac12d19e8118e27f621fb17cca260439cb4e7e3ca6",
+   "counts": {
+    "statutes": 484,
+    "articles": 21814,
+    "rows": 23868
+   },
+   "region": "重庆",
+   "regionCode": "50"
+  },
+  {
+   "id": "statutes-local-51",
+   "kind": "statutes",
+   "title": "地方性法规：四川",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-51.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-51.sqlite.gz",
+   "size": 5531226,
+   "sha256": "f47732e30c2a43a6fa4e096cbf4385e6bcef1e9d830ba1128c1cf11eaea7b8db",
+   "rawSize": 27316224,
+   "rawSha256": "9e6a6625651807a6afcb8ceb3cf7620ae8e071cb58bdd6fb5c8dc3518b001ae6",
+   "counts": {
+    "statutes": 836,
+    "articles": 32989,
+    "rows": 36918
+   },
+   "region": "四川",
+   "regionCode": "51"
+  },
+  {
+   "id": "statutes-local-52",
+   "kind": "statutes",
+   "title": "地方性法规：贵州",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-52.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-52.sqlite.gz",
+   "size": 5922590,
+   "sha256": "09e53f7cc802888ecba99af999f3f8e2c41c3dc5b5586e4240a9490472e0cb33",
+   "rawSize": 28471296,
+   "rawSha256": "c485ec432e00834bc10462b6417be369584d427767c4e2396ac5d50185f0cc13",
+   "counts": {
+    "statutes": 1052,
+    "articles": 39613,
+    "rows": 43184
+   },
+   "region": "贵州",
+   "regionCode": "52"
+  },
+  {
+   "id": "statutes-local-53",
+   "kind": "statutes",
+   "title": "地方性法规：云南",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-53.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-53.sqlite.gz",
+   "size": 4190857,
+   "sha256": "2f26ba3bb9f0ecb7d77d6eb3e809bef2245bd6ab1e6cb481997034b1f8d3ca0b",
+   "rawSize": 20492288,
+   "rawSha256": "335b5cecd777a94d4f1ddc9e52f720379465c8083019762aea28ff6385b3c4ee",
+   "counts": {
+    "statutes": 724,
+    "articles": 26773,
+    "rows": 30120
+   },
+   "region": "云南",
+   "regionCode": "53"
+  },
+  {
+   "id": "statutes-local-54",
+   "kind": "statutes",
+   "title": "地方性法规：西藏",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-54.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-54.sqlite.gz",
+   "size": 2394867,
+   "sha256": "871c3681ff3e0c9ec230e3f135e557bd1ce691c5b64471fd402368e084e9c1ef",
+   "rawSize": 11673600,
+   "rawSha256": "3a0717806b9f7a62c483404f3a9c6a5b8378e6fd48a9eefb3934b667c90ac57c",
+   "counts": {
+    "statutes": 390,
+    "articles": 15961,
+    "rows": 17564
+   },
+   "region": "西藏",
+   "regionCode": "54"
+  },
+  {
+   "id": "statutes-local-61",
+   "kind": "statutes",
+   "title": "地方性法规：陕西",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-61.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-61.sqlite.gz",
+   "size": 5215345,
+   "sha256": "d9e3209d22b7b50b42c3618eff716bd89bbacb57cfba8c383097df84bb8a1c39",
+   "rawSize": 25571328,
+   "rawSha256": "bedf3888270f9aa1720aa1df7ccdc547d5c913bc19db859a490c65226fbb95d2",
+   "counts": {
+    "statutes": 743,
+    "articles": 32774,
+    "rows": 38628
+   },
+   "region": "陕西",
+   "regionCode": "61"
+  },
+  {
+   "id": "statutes-local-62",
+   "kind": "statutes",
+   "title": "地方性法规：甘肃",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-62.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-62.sqlite.gz",
+   "size": 4110960,
+   "sha256": "0c9094bcf10dd1144a6366d3fdffa21488141a9eba80cda442fed7661f6073d9",
+   "rawSize": 20107264,
+   "rawSha256": "54dc1f2b9f6f0893f2b46cac5cb9102059f17573f33e174b4928d89e0ff97edc",
+   "counts": {
+    "statutes": 650,
+    "articles": 25103,
+    "rows": 28203
+   },
+   "region": "甘肃",
+   "regionCode": "62"
+  },
+  {
+   "id": "statutes-local-63",
+   "kind": "statutes",
+   "title": "地方性法规：青海",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-63.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-63.sqlite.gz",
+   "size": 2807650,
+   "sha256": "1e4da37cb5211499eba557545069f464289560e89a83e90ac57cadd4087d5f96",
+   "rawSize": 13250560,
+   "rawSha256": "eb17f7bc08a0686717ced1b1ce80fe2fd29c51b862f877c289a1be7b1c3ee1a6",
+   "counts": {
+    "statutes": 502,
+    "articles": 18741,
+    "rows": 20394
+   },
+   "region": "青海",
+   "regionCode": "63"
+  },
+  {
+   "id": "statutes-local-64",
+   "kind": "statutes",
+   "title": "地方性法规：宁夏",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-64.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-64.sqlite.gz",
+   "size": 3082811,
+   "sha256": "a3a8095cd42504a82cfd34c5b5867afb8f7c098c8e1ece17c35004674de54932",
+   "rawSize": 14688256,
+   "rawSha256": "7f08eb18a35dff6424a0e2c850b86da9e4d683ced6cf12d10df2029862a3b515",
+   "counts": {
+    "statutes": 567,
+    "articles": 20822,
+    "rows": 24666
+   },
+   "region": "宁夏",
+   "regionCode": "64"
+  },
+  {
+   "id": "statutes-local-65",
+   "kind": "statutes",
+   "title": "地方性法规：新疆",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "statutes-local-65.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/statutes-local-65.sqlite.gz",
+   "size": 2572653,
+   "sha256": "28f052f2d96e178b2b1b6b47db4e58156a55d1dd260bef196b72aaa95732cd4a",
+   "rawSize": 12316672,
+   "rawSha256": "ddbac3655d76c80ba28e2a26181b8f643a4fe37b9a13b64e5780a4e099ef789a",
+   "counts": {
+    "statutes": 506,
+    "articles": 16278,
+    "rows": 19003
+   },
+   "region": "新疆",
+   "regionCode": "65"
+  },
+  {
+   "id": "cases",
+   "kind": "cases",
+   "title": "案例（人民法院案例库、指导性案例、公报案例、典型案例）",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "cases.sqlite.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/cases.sqlite.gz",
+   "size": 26904293,
+   "sha256": "5a7b96f8d85b808b8966eba473944b5701c037e49974cbf7319680df2152e438",
+   "rawSize": 140218368,
+   "rawSha256": "a3c92ec38052cb3caacf55d04f476263df1f776f14ab7483c610bd04f579074c",
+   "counts": {
+    "cases": 7098,
+    "byKind": {
+     "公报案例": 1391,
+     "典型案例": 52,
+     "参考案例": 5373,
+     "指导性案例": 282
+    }
+   }
+  },
+  {
+   "id": "reference",
+   "kind": "reference",
+   "title": "参考表（节假日、行政区划、案由、法院、仲裁机构、罪名、译名、法条引用）",
+   "version": "2026.12.09",
+   "schemaVersion": 1,
+   "file": "reference.tar.gz",
+   "url": "https://github.com/zaenzhang/lexorder-law-data/releases/download/v2026.12.09/reference.tar.gz",
+   "size": 3186898,
+   "sha256": "d70a2b4a2960c1930af0f2d1aeb468726245c511cce45a6b599e2af20ccd5c1c",
+   "rawSize": 14120960,
+   "rawSha256": "47caa2de6b658b7e61a1eaabc9b5120a48554dbd446a99ea334adbcf489dbe10",
+   "counts": {
+    "files": [
+     "arbitration-institutions.json",
+     "article-references.json",
+     "causes.json",
+     "courts.json",
+     "crimes.json",
+     "holidays.json",
+     "law-titles-en.json",
+     "legal-terms-en.json",
+     "regions.json"
+    ]
+   }
+  }
+ ]
+}

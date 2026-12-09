@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 2,
+ "id": "lawrefbook-54913196a6165fc8f32082bb",
+ "title": "中央企业安全生产禁令",
+ "shortName": "中央企业安全生产禁令",
+ "citationTitle": "《中央企业安全生产禁令》",
+ "level": "部门规章",
+ "issuer": "国务院国有资产监督管理委员会",
+ "publishedOn": "2011-01-01",
+ "effectiveFrom": "2011-01-01",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "status": "community",
+ "sourcePath": "部门规章/国务院国有资产监督管理委员会/中央企业安全生产禁令(2011-01-01).md",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%9B%BD%E6%9C%89%E8%B5%84%E4%BA%A7%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%91%98%E4%BC%9A/%E4%B8%AD%E5%A4%AE%E4%BC%81%E4%B8%9A%E5%AE%89%E5%85%A8%E7%94%9F%E4%BA%A7%E7%A6%81%E4%BB%A4%282011-01-01%29.md",
+ "header": [
+  "2010年12月24日 国务院国有资产监督管理委员会令第 24 号公布",
+  "2011年1月1日 施行"
+ ],
+ "paragraphs": [
+  "一、严禁在安全生产条件不具备、隐患未排除、安全措施不到位的情况下组织生产。",
+  "二、严禁使用不具备国家规定资质和安全生产保障能力的承包商和分包商。",
+  "三、严禁超能力、超强度、超定员组织生产。",
+  "四、严禁违章指挥、违章作业、违反劳动纪律。",
+  "五、严禁违反程序擅自压缩工期、改变技术方案和工艺流程。",
+  "六、严禁使用未经检验合格、无安全保障的特种设备。",
+  "七、严禁不具备相应资格的人员从事特种作业。",
+  "八、严禁未经安全培训教育并考试合格的人员上岗作业。",
+  "九、严禁迟报、漏报、谎报、瞒报生产安全事故。"
+ ]
+}

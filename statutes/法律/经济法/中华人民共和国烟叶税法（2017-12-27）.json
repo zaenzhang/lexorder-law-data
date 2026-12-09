@@ -1,0 +1,78 @@
+{
+ "schemaVersion": 2,
+ "id": "flk-2c909fdd678bf17901678bf88e4e0b1d",
+ "title": "中华人民共和国烟叶税法",
+ "shortName": "烟叶税法",
+ "citationTitle": "《中华人民共和国烟叶税法》",
+ "level": "法律",
+ "branch": "经济法",
+ "office": "全国人民代表大会常务委员会",
+ "docType": "法律",
+ "publishedOn": "2017-12-27",
+ "effectiveFrom": "2018-07-01",
+ "effectiveFromBasis": "stated",
+ "structure": "articles",
+ "validity": "有效",
+ "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY4OGU0ZTBiMWQ%3D",
+ "sourceId": "china-laws",
+ "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "status": "community",
+ "sourcePath": "markdown/法律/中华人民共和国烟叶税法.md",
+ "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%83%9F%E5%8F%B6%E7%A8%8E%E6%B3%95.md",
+ "preamble": [
+  "中华人民共和国烟叶税法",
+  "（2017年12月27日第十二届全国人民代表大会常务委员会第三十一次会议通过）"
+ ],
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 在中华人民共和国境内，依照《中华人民共和国烟草专卖法》的规定收购烟叶的单位为烟叶税的纳税人。纳税人应当依照本法规定缴纳烟叶税。"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 本法所称烟叶，是指烤烟叶、晾晒烟叶。"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 烟叶税的计税依据为纳税人收购烟叶实际支付的价款总额。"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 烟叶税的税率为百分之二十。"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 烟叶税的应纳税额按照纳税人收购烟叶实际支付的价款总额乘以税率计算。"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 烟叶税由税务机关依照本法和《中华人民共和国税收征收管理法》的有关规定征收管理。"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 纳税人应当向烟叶收购地的主管税务机关申报缴纳烟叶税。"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 烟叶税的纳税义务发生时间为纳税人收购烟叶的当日。"
+  },
+  {
+   "number": 9,
+   "label": "第九条",
+   "text": "第九条 烟叶税按月计征，纳税人应当于纳税义务发生月终了之日起十五日内申报并缴纳税款。"
+  },
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 本法自2018年7月1日起施行。2006年4月28日国务院公布的《中华人民共和国烟叶税暂行条例》同时废止。"
+  }
+ ]
+}
