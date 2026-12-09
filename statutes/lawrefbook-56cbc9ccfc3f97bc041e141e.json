@@ -1,0 +1,147 @@
+{
+ "id": "lawrefbook-56cbc9ccfc3f97bc041e141e",
+ "title": "建设工程抗震设防要求管理规定",
+ "shortName": "建设工程抗震设防要求管理规定",
+ "citationTitle": "《建设工程抗震设防要求管理规定》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2002-01-28",
+ "effectiveFrom": "2002-01-28",
+ "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "部门规章/中国地震局/建设工程抗震设防要求管理规定(2002-01-28).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E9%9C%87%E5%B1%80/%E5%BB%BA%E8%AE%BE%E5%B7%A5%E7%A8%8B%E6%8A%97%E9%9C%87%E8%AE%BE%E9%98%B2%E8%A6%81%E6%B1%82%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A(2002-01-28).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为了加强对新建、扩建、改建建设工程（以下简称建设工程）抗震设防要求的管理，防御与减轻地震灾害，保护人民生命和财产安全，根据《中华人民共和国防震减灾法》和《地震安全性评价管理条例》，制定本规定。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 在中华人民共和国境内进行建设工程抗震设防要求的确定、使用和监督管理，必须遵守本规定。\n本规定所称抗震设防要求，是指建设工程抗御地震破坏的准则和在一定风险水准下抗震设计采用的地震烈度或地震动参数。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 国务院地震工作主管部门负责全国建设工程抗震设防要求的监督管理工作。\n县级以上地方人民政府负责管理地震工作的部门或者机构，负责本行政区域内建设工程抗震设防要求的监督管理工作。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 建设工程必须按照抗震设防要求进行抗震设防。\n应当进行地震安全性评价的建设工程，其抗震设防要求必须按照地震安全性评价结果确定；其他建设工程的抗震设防要求按照国家颁布的地震动参数区划图或者地震动参数复核、地震小区划结果确定。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 应当进行地震安全性评价的建设工程的建设单位，必须在项目可行性研究阶段，委托具有资质的单位进行地震安全性评价工作，并将地震安全性评价报告报送有关地震工作主管部门或者机构审定。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 国务院地震工作主管部门和省、自治区、直辖市人民政府负责管理地震工作的部门或者机构，应当设立地震安全性评审组织。\n地震安全性评审组织应当由15名以上地震行业及有关行业的技术、管理专家组成，其中技术专家不得少于二分之一。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 国务院地震工作主管部门和省、自治区、直辖市人民政府负责管理地震工作的部门或者机构，应当委托本级地震安全性评审组织，对地震安全性评价报告进行评审。\n地震安全性评审组织应当按照国家地震安全性评价的技术规范和其他有关技术规范，对地震安全性评价报告的基础资料、技术途径和评价结果等进行审查，形成评审意见。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 国务院地震工作主管部门和省、自治区、直辖市人民政府负责管理地震工作的部门或者机构，应当根据地震安全性评审组织的评审意见，结合建设工程特性和其他综合因素，确定建设工程的抗震设防要求。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 9,
+   "label": "第九条",
+   "text": "第九条 下列区域内建设工程的抗震设防要求不应直接采用地震动参数区划图结果，必须进行地震动参数复核：\n（一） 位于地震动峰值加速度区划图峰值加速度分区界线两侧各4公里区域的建设工程；\n（二） 位于某些地震研究程度和资料详细程度较差的边远地区的建设工程。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 下列地区应当根据需要和可能开展地震小区划工作：\n（一）地震重点监视防御区内的大中城市和地震重点监视防御城市；\n（二）位于地震动参数0.15g以上（含0.15g）的大中城市；\n（三）位于复杂工程地质条件区域内的大中城市、大型厂矿企业、长距离生命线工程和新建开发区；\n（四）其他需要开展地震小区划工作的地区。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 11,
+   "label": "第十一条",
+   "text": "第十一条 地震动参数复核和地震小区划工作必须由具有相应地震安全性评价资质的单位进行。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 12,
+   "label": "第十二条",
+   "text": "第十二条 地震动参数复核结果一般由省、自治区、直辖市人民政府负责管理地震工作的部门或者机构负责审定，结果变动显著的，报国务院地震工作主管部门审定；地震小区划结果，由国务院地震工作主管部门负责审定。\n地震动参数复核和地震小区划结果的审定程序按照本规定第七条、第八条的规定执行。\n省、自治区、直辖市人民政府负责管理地震工作的部门或者机构，应当将审定后的地震动参数复核结果报国务院地震工作主管部门备案。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 13,
+   "label": "第十三条",
+   "text": "第十三条 经过地震动参数复核或者地震小区划工作的区域内不需要进行地震安全性评价的建设工程，必须按照地震动参数复核或者地震小区划结果确定的抗震设防要求进行抗震设防。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 14,
+   "label": "第十四条",
+   "text": "第十四条 国务院地震工作主管部门和县级以上地方人民政府负责管理地震工作的部门或者机构，应当会同同级政府有关行业主管部门，加强对建设工程抗震设防要求使用的监督检查，确保建设工程按照抗震设防要求进行抗震设防。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 15,
+   "label": "第十五条",
+   "text": "第十五条 国务院地震工作主管部门和县级以上地方人民政府负责管理地震工作的部门或者机构，应当按照地震动参数区划图规定的抗震设防要求，加强对村镇房屋建设抗震设防的指导，逐步增强村镇房屋抗御地震破坏的能力。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 16,
+   "label": "第十六条",
+   "text": "第十六条 国务院地震工作主管部门和县级以上地方人民政府负责管理地震工作的部门或者机构，应当加强对建设工程抗震设防的宣传教育，提高社会的防震减灾意识，增强社会防御地震灾害的能力。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 17,
+   "label": "第十七条",
+   "text": "第十七条 建设单位违反本规定第十三条的规定，由国务院地震工作主管部门或者县级以上地方人民政府负责管理地震工作的部门或者机构，责令改正，并处5000元以上30000元以下的罚款。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  },
+  {
+   "number": 18,
+   "label": "第十八条",
+   "text": "第十八条 本规定自公布之日起施行。",
+   "versionId": "5bdb19aee1fb61a2ef661c7fd861a03cd38dc942e1d7f80585935ed06a229afd",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "部门规章"
+}

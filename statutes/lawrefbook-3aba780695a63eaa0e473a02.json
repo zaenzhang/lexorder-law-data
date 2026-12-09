@@ -1,0 +1,63 @@
+{
+ "id": "lawrefbook-3aba780695a63eaa0e473a02",
+ "title": "最高人民法院、最高人民检察院、公安部印发《关于当前办理集团犯罪案件中具体应用法律的若干问题的解答》的通知",
+ "shortName": "最高人民法院、最高人民检察院、公安部印发《关于当前办理集团犯罪案件中具体应用法律的若干问题的解答》的通知",
+ "citationTitle": "《最高人民法院、最高人民检察院、公安部印发〈关于当前办理集团犯罪案件中具体应用法律的若干问题的解答〉的通知》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "1984-06-15",
+ "effectiveFrom": "1984-06-15",
+ "versionId": "bd1808454c14e388f5f75d37eadc9537227f19416053e59583bac546523cd9df",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "司法解释/最高人民法院、最高人民检察院、公安部印发《关于当前办理集团犯罪案件中具体应用法律的若干问题的解答》的通知(1984-06-15).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E3%80%81%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E3%80%81%E5%85%AC%E5%AE%89%E9%83%A8%E5%8D%B0%E5%8F%91%E3%80%8A%E5%85%B3%E4%BA%8E%E5%BD%93%E5%89%8D%E5%8A%9E%E7%90%86%E9%9B%86%E5%9B%A2%E7%8A%AF%E7%BD%AA%E6%A1%88%E4%BB%B6%E4%B8%AD%E5%85%B7%E4%BD%93%E5%BA%94%E7%94%A8%E6%B3%95%E5%BE%8B%E7%9A%84%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E7%AD%94%E3%80%8B%E7%9A%84%E9%80%9A%E7%9F%A5(1984-06-15).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 22,
+   "label": "第二十二条",
+   "text": "第二十二条 第一款：共同犯罪是指二人以上共同故意犯罪。",
+   "versionId": "bd1808454c14e388f5f75d37eadc9537227f19416053e59583bac546523cd9df",
+   "status": "community"
+  },
+  {
+   "number": 23,
+   "label": "第二十三条",
+   "text": "第二十三条 ：组织、领导犯罪集团进行犯罪活动的或者在共同犯罪中起主要作用的，是主犯。\n对于主犯，除本法分则已有规定的以外，应当从重处罚。",
+   "versionId": "bd1808454c14e388f5f75d37eadc9537227f19416053e59583bac546523cd9df",
+   "status": "community"
+  },
+  {
+   "number": 24,
+   "label": "第二十四条",
+   "text": "第二十四条 ：在共同犯罪中起次要或者辅助作用的，是从犯。\n对于从犯，应当比照主犯从轻、减轻处罚或者免除处罚。",
+   "versionId": "bd1808454c14e388f5f75d37eadc9537227f19416053e59583bac546523cd9df",
+   "status": "community"
+  },
+  {
+   "number": 25,
+   "label": "第二十五条",
+   "text": "第二十五条 ：对于被胁迫、被诱骗参加犯罪的，应当按照他的犯罪情节，比照从犯减轻处罚或者免除处罚。",
+   "versionId": "bd1808454c14e388f5f75d37eadc9537227f19416053e59583bac546523cd9df",
+   "status": "community"
+  },
+  {
+   "number": 26,
+   "label": "第二十六条",
+   "text": "第二十六条 第一款：教唆他人犯罪的，应当按照他在共同犯罪中所起的作用处罚。教唆不满十八岁的人犯罪的，应当从重处罚。\n《中华人民共和国刑法》第五章“其他规定”的有关条文：",
+   "versionId": "bd1808454c14e388f5f75d37eadc9537227f19416053e59583bac546523cd9df",
+   "status": "community"
+  },
+  {
+   "number": 86,
+   "label": "第八十六条",
+   "text": "第八十六条 ：本法所说的首要分子是指在犯罪集团或者聚众犯罪中起组织、策划、指挥作用的犯罪分子。",
+   "versionId": "bd1808454c14e388f5f75d37eadc9537227f19416053e59583bac546523cd9df",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "publication",
+ "category": "司法解释"
+}

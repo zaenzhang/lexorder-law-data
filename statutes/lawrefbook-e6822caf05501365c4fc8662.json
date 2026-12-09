@@ -1,0 +1,133 @@
+{
+ "id": "lawrefbook-e6822caf05501365c4fc8662",
+ "title": "社会保险业务档案管理规定（试行）",
+ "shortName": "社会保险业务档案管理规定（试行）",
+ "citationTitle": "《社会保险业务档案管理规定（试行）》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2009-07-23",
+ "effectiveFrom": "2009-09-01",
+ "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "部门规章/人力资源社会保障部/社会保险业务档案管理规定（试行）(2009-07-23).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%A9%E4%B8%9A%E5%8A%A1%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89(2009-07-23).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为规范社会保险业务档案管理，维护社会保险业务档案真实、完整和安全，发挥档案的服务作用，根据《中华人民共和国档案法》和社会保险相关法规，制定本规定。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 依法经办养老、医疗、失业、工伤、生育等社会保险业务的机构（以下简称社会保险经办机构），管理社会保险业务档案，适用本规定。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 本规定所称社会保险业务档案，是指社会保险经办机构在办理社会保险业务过程中，直接形成的具有保存和利用价值的专业性文字材料、电子文档、图表、声像等不同载体的历史记录。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 人力资源社会保障行政部门负责社会保险业务档案管理工作的组织领导。\n社会保险经办机构负责社会保险业务档案的管理工作，并接受档案行政管理部门的业务指导。\n社会保险业务档案由县级以上社会保险经办机构集中保存。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 社会保险经办机构配备专门的管理人员和必要的设施、场所，确保档案的安全，并根据需要配备适应档案现代化管理要求的技术设备。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 社会保险经办机构应当认真落实档案保管、保密、利用、移交、鉴定、销毁等管理要求，保证社会保险业务档案妥善保管、有序存放，严防毁损、遗失和泄密。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 社会保险经办机构办理社会保险业务过程中形成的记录、证据、依据，按照《社会保险业务材料归档范围与保管期限》（见附件）进行收集、整理、立卷、归档，确保归档材料的完整、安全，不得伪造、篡改。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 社会保险业务档案分类应当按照社会保险业务经办的规律和特点，以方便归档整理和检索利用为原则，采用“年度—业务环节”或“年度—险种—业务环节”的方法对社会保险业务材料进行分类、整理，并及时编制归档文件目录、卷内目录、案卷目录、备考表等。负责档案管理的机构应当对接收的档案材料及时进行检查、分类、整理、编号、入库保管，并及时编制索引目录。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 9,
+   "label": "第九条",
+   "text": "第九条 社会保险业务档案的保管期限分为永久和定期两类。定期保管期限分为10年、30年、50年、100年，各种社会保险业务档案的具体保管期限按照《社会保险业务材料归档范围与保管期限》执行。\n社会保险业务档案定期保管期限为最低保管期限。社会保险业务档案的保管期限，自形成之日的次年1月1日开始计算。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 社会保险经办机构依法为参保单位和参保个人提供档案信息查询服务。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 11,
+   "label": "第十一条",
+   "text": "第十一条 社会保险经办机构应当对已到期的社会保险业务档案进行鉴定。\n鉴定工作应当由社会保险经办机构相关负责人、业务人员和档案管理人员，以及人力资源社会保障行政部门有关人员组成鉴定小组负责鉴定并提出处理意见。\n鉴定中如发现业务档案保管期限划分过短，有必要继续保存的，应当重新确定保管期限。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 12,
+   "label": "第十二条",
+   "text": "第十二条 社会保险经办机构对经过鉴定可以销毁的档案，编制销毁清册，报同级人力资源社会保障行政部门备案，经社会保险经办机构主要负责人批准后销毁。\n未经鉴定和批准，不得销毁任何档案。\n社会保险经办机构应当派两人以上监督销毁档案。监督人员要在销毁清册上签名，并注明销毁的方式和时间。销毁清册永久保存。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 13,
+   "label": "第十三条",
+   "text": "第十三条 社会保险经办机构按照有关规定，将永久保存的社会保险业务档案向同级国家综合档案馆移交。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 14,
+   "label": "第十四条",
+   "text": "第十四条 社会保险经办机构有下列行为之一的，限期改正，并对直接负责的工作人员、主管人员和其他直接责任人员依法给予处分；给参保单位或者个人造成损失的，依法承担赔偿责任：\n（一） 不按规定归档或者不按规定移交档案的；\n（二） 伪造、篡改、隐匿档案或者擅自销毁档案的；\n（三） 玩忽职守，造成档案遗失、毁损的；\n（四） 违规提供、抄录档案，泄漏用人单位或者个人信息的；\n（五）违反社会保险业务档案和国家档案法律、法规的其他行为。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 15,
+   "label": "第十五条",
+   "text": "第十五条 各类社会保险业务档案中涉及会计、电子文档等档案材料，国家有特别规定的，从其规定。",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  },
+  {
+   "number": 16,
+   "label": "第十六条",
+   "text": "第十六条 本规定自2009年9月1日起施行。\n附件\n社会保险业务材料归档范围与保管期限",
+   "versionId": "bb9c1e6097c24e4a9f481bd51459fbce908328ac9263966ebed52d5c2dab10f7",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "部门规章"
+}

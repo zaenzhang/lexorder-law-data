@@ -1,0 +1,35 @@
+{
+ "id": "lawrefbook-c0ffe75eb4deb7a529f7dad6",
+ "title": "国务院关于修改和废止部分行政法规的决定",
+ "shortName": "国务院关于修改和废止部分行政法规的决定",
+ "citationTitle": "《国务院关于修改和废止部分行政法规的决定》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2012-11-09",
+ "effectiveFrom": "2013-01-01",
+ "versionId": "913dc6267cc09929acc72cd4c0272fe52b34d4f5451bfa52fab694f328780b92",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "行政法规/国务院关于修改和废止部分行政法规的决定（2012年）(2012-11-09).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%85%B3%E4%BA%8E%E4%BF%AE%E6%94%B9%E5%92%8C%E5%BA%9F%E6%AD%A2%E9%83%A8%E5%88%86%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84%E7%9A%84%E5%86%B3%E5%AE%9A%EF%BC%882012%E5%B9%B4%EF%BC%89(2012-11-09).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 65,
+   "label": "第六十五条",
+   "text": "第六十五条修改为：“对价值超过应纳税额且不可分割的商品、货物或者其他财产，税务机关在纳税人、扣缴义务人或者纳税担保人无其他可供强制执行的财产的情况下，可以整体扣押、查封、拍卖。”",
+   "versionId": "913dc6267cc09929acc72cd4c0272fe52b34d4f5451bfa52fab694f328780b92",
+   "status": "community"
+  },
+  {
+   "number": 69,
+   "label": "第六十九条",
+   "text": "第六十九条第二款修改为：“拍卖或者变卖所得抵缴税款、滞纳金、罚款以及拍卖、变卖等费用后，剩余部分应当在3日内退还被执行人。”\n（四）删去《中华人民共和国道路运输条例》第二十一条。\n（五）删去《铁路交通事故应急救援和调查处理条例》第三十三条。",
+   "versionId": "913dc6267cc09929acc72cd4c0272fe52b34d4f5451bfa52fab694f328780b92",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "行政法规"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "lawrefbook-375333c9ae34c7396b6fc854",
+ "title": "处方药与非处方药分类管理办法（试行）",
+ "shortName": "处方药与非处方药分类管理办法（试行）",
+ "citationTitle": "《处方药与非处方药分类管理办法（试行）》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "1999-06-18",
+ "effectiveFrom": "2000-01-01",
+ "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "部门规章/市场监督管理总局/处方药与非处方药分类管理办法（试行）(1999-06-18).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B8%82%E5%9C%BA%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%80%BB%E5%B1%80/%E5%A4%84%E6%96%B9%E8%8D%AF%E4%B8%8E%E9%9D%9E%E5%A4%84%E6%96%B9%E8%8D%AF%E5%88%86%E7%B1%BB%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89(1999-06-18).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为保障人民用药安全有效、使用方便，根据《中共中央、国务院关于卫生改革与发展的决定》，制定处方药与非处方药分类管理办法。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 根据药品品种、规格、适应症、剂量及给药途径不同，对药品分别按处方药与非处方药进行管理。\n处方药必须凭执业医师或执业助理医师处方才可调配、购买和使用；非处方药不需要凭执业医师或执业助理医师处方即可自行判断、购买和使用。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 国家药品监督管理局负责处方药与非处方药分类管理办法的制定。各级药品监督管理部门负责辖区内处方药与非处方药分类管理的组织实施和监督管理。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 国家药品监督管理局负责非处方药目录的遴选、审批、发布和调整工作。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 处方药、非处方药生产企业必须具有《药品生产企业许可证》，其生产品种必须取得药品批准文号。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 非处方药标签和说明书除符合规定外，用语应当科学、易懂，便于消费者自行判断、选择和使用。非处方药的标签和说明书必须经国家药品监督管理局批准。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 非处方药的包装必须印有国家指定的非处方药专有标识，必须符合质量要求，方便储存、运输和使用。每个销售基本单元包装必须附有标签和说明书。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 根据药品的安全性，非处方药分为甲、乙两类。\n经营处方药、非处方药的批发企业和经营处方药、甲类非处方药的零售企业必须具有《药品经营企业许可证》。\n经省级药品监督管理部门或其授权的药品监督管理部门批准的其它商业企业可以零售乙类非处方药。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 9,
+   "label": "第九条",
+   "text": "第九条 零售乙类非处方药的商业企业必须配备专职的具有高中以上文化程度，经专业培训后，由省级药品监督管理部门或其授权的药品监督管理部门考核合格并取得上岗证的人员。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 医疗机构根据医疗需要可以决定或推荐使用非处方药。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 11,
+   "label": "第十一条",
+   "text": "第十一条 消费者有权自主选购非处方药，并须按非处方药标签和说明书所示内容使用。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 12,
+   "label": "第十二条",
+   "text": "第十二条 处方药只准在专业性医药报刊进行广告宣传，非处方药经审批可以在大众传播媒介进行广告宣传。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 13,
+   "label": "第十三条",
+   "text": "第十三条 处方药与非处方药分类管理有关审批、流通、广告等具体办法另行制定。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 14,
+   "label": "第十四条",
+   "text": "第十四条 本办法由国家药品监督管理局负责解释。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  },
+  {
+   "number": 15,
+   "label": "第十五条",
+   "text": "第十五条 本办法自2000年1月1日起施行。",
+   "versionId": "f02c5ef3eadbd6c3b17a6ccd77b79cc76323bc8899cd184085760785c75908f5",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "部门规章"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "lawrefbook-60df7eaea442f48ccc055c0a",
+ "title": "最高人民法院关于人民法院执行设定抵押的房屋的规定",
+ "shortName": "最高人民法院关于人民法院执行设定抵押的房屋的规定",
+ "citationTitle": "《最高人民法院关于人民法院执行设定抵押的房屋的规定》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2005-12-14",
+ "effectiveFrom": "2005-12-21",
+ "versionId": "1adbf4fcd5e1a9df761e74fe2f9ae63ff57927029ac470bc2337bc37fe8020a0",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "司法解释/最高人民法院关于人民法院执行设定抵押的房屋的规定(2005-12-14).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E6%89%A7%E8%A1%8C%E8%AE%BE%E5%AE%9A%E6%8A%B5%E6%8A%BC%E7%9A%84%E6%88%BF%E5%B1%8B%E7%9A%84%E8%A7%84%E5%AE%9A(2005-12-14).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 对于被执行人所有的已经依法设定抵押的房屋，人民法院可以查封，并可以根据抵押权人的申请，依法拍卖、变卖或者抵债。",
+   "versionId": "1adbf4fcd5e1a9df761e74fe2f9ae63ff57927029ac470bc2337bc37fe8020a0",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 人民法院对已经依法设定抵押的被执行人及其所扶养家属居住的房屋，在裁定拍卖、变卖或者抵债后，应当给予被执行人六个月的宽限期。在此期限内，被执行人应当主动腾空房屋，人民法院不得强制被执行人及其所扶养家属迁出该房屋。",
+   "versionId": "1adbf4fcd5e1a9df761e74fe2f9ae63ff57927029ac470bc2337bc37fe8020a0",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 上述宽限期届满后，被执行人仍未迁出的，人民法院可以作出强制迁出裁定，并按照民事诉讼法第二百二十九条的规定执行。\n强制迁出时，被执行人无法自行解决居住问题的，经人民法院审查属实，可以由申请执行人为被执行人及其所扶养家属提供临时住房。",
+   "versionId": "1adbf4fcd5e1a9df761e74fe2f9ae63ff57927029ac470bc2337bc37fe8020a0",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 申请执行人提供的临时住房，其房屋品质、地段可以不同于被执行人原住房，面积参照建设部、财政部、民政部、国土资源部和国家税务总局联合发布的《城镇最低收入家庭廉租住房管理办法》所规定的人均廉租住房面积标准确定。",
+   "versionId": "1adbf4fcd5e1a9df761e74fe2f9ae63ff57927029ac470bc2337bc37fe8020a0",
+   "status": "community"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 申请执行人提供的临时住房，应当计收租金。租金标准由申请执行人和被执行人双方协商确定；协商不成的，由人民法院参照当地同类房屋租金标准确定，当地无同类房屋租金标准可以参照的，参照当地房屋租赁市场平均租金标准确定。\n已经产生的租金，可以从房屋拍卖或者变卖价款中优先扣除。",
+   "versionId": "1adbf4fcd5e1a9df761e74fe2f9ae63ff57927029ac470bc2337bc37fe8020a0",
+   "status": "community"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 被执行人属于低保对象且无法自行解决居住问题的，人民法院不应强制迁出。",
+   "versionId": "1adbf4fcd5e1a9df761e74fe2f9ae63ff57927029ac470bc2337bc37fe8020a0",
+   "status": "community"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 本规定自公布之日起施行。施行前本院已公布的司法解释与本规定不一致的，以本规定为准。",
+   "versionId": "1adbf4fcd5e1a9df761e74fe2f9ae63ff57927029ac470bc2337bc37fe8020a0",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "司法解释"
+}

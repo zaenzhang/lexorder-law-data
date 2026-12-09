@@ -1,0 +1,61 @@
+{
+ "schemaVersion": 1,
+ "version": "2026.12.09",
+ "jurisdiction": "cn-mainland",
+ "statutes": {
+  "count": 4765,
+  "articles": 203080,
+  "effectiveDateFromPublication": 1467,
+  "skipped": 403,
+  "failures": 37,
+  "byCategory": {
+   "部门规章": 2708,
+   "行政法规": 1042,
+   "司法解释": 548,
+   "行政法": 153,
+   "经济法": 105,
+   "宪法相关法": 61,
+   "民法商法": 52,
+   "社会法": 32,
+   "刑法": 17,
+   "宪法": 16,
+   "诉讼与非诉讼程序法": 15,
+   "律迹补充的历史版本": 12,
+   "生态环境法": 2,
+   "有关法律问题和重大问题的决定": 1,
+   "民法典": 1
+  },
+  "sources": [
+   {
+    "id": "lawrefbook",
+    "repository": "https://github.com/LawRefBook/Laws",
+    "commit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da"
+   },
+   {
+    "id": "lexorder",
+    "note": "12 个历史版本，逐部自官方发布页整理"
+   }
+  ]
+ },
+ "cases": {
+  "count": 5652,
+  "guiding": 279,
+  "byCategory": {
+   "民事": 2377,
+   "刑事": 2161,
+   "行政": 628,
+   "执行": 315,
+   "执行实施": 96,
+   "国家赔偿": 52,
+   "调解": 23
+  },
+  "sources": [
+   {
+    "id": "rmfy-case-reader",
+    "repository": "https://github.com/wesky820/rmfy-case-reader",
+    "file": "Resources/seed_cases.sqlite.gz",
+    "commit": "cd89999960bbde44e9ef7584b4feccefe03c196c"
+   }
+  ]
+ }
+}

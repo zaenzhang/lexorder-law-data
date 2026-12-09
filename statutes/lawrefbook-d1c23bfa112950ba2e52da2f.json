@@ -1,0 +1,168 @@
+{
+ "id": "lawrefbook-d1c23bfa112950ba2e52da2f",
+ "title": "禁止进口限制进口技术管理办法",
+ "shortName": "禁止进口限制进口技术管理办法",
+ "citationTitle": "《禁止进口限制进口技术管理办法》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2019-11-30",
+ "effectiveFrom": "2019-11-30",
+ "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "部门规章/商务部/禁止进口限制进口技术管理办法(2019-11-30).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E7%A6%81%E6%AD%A2%E8%BF%9B%E5%8F%A3%E9%99%90%E5%88%B6%E8%BF%9B%E5%8F%A3%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95(2019-11-30).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为促进我国技术进口的发展，根据《中华人民共和国对外贸易法》、《中华人民共和国技术进出口管理条例》，制定本办法。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 凡列入《中国禁止进口限制进口技术目录》(另行发布)中禁止进口的技术，不得进口。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 国家对限制进口的技术实行许可证管理，凡进口列入《中国禁止进口限制进口技术目录》中限制进口技术的，应按本办法履行进口许可手续。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 各省、自治区、直辖市商务主管部门(以下简称地方商务主管部门)是限制进口技术的审查机关，负责本行政区域内限制进口技术的许可工作。中 央管理企业，按属地原则到地方商务主管部门办理许可手续。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 技术进口经营者进口本办法第三条所规定的限制进口技术时，应填写《中国限制进口技术申请书》(以下简称《申请书》，见附表1)，报送地方 商务主管部门履行进口许可手续。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 地方商务主管部门自收到《申请书》之日起30个工作日内，对申请进口的技术进行审查，并决定是否准予进口。\n申请人提供的申请材料不完备、申请内容不清或有其他申请不符合规定的情形，地方商务主管部门可要求申请人对申请材料进行修改或补充。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 限制进口技术的审查应包括以下内容：\n（一）是否危及国家安全、社会公共利益或者公共道德；\n（二）是否危害人的健康或安全和动物、植物的生命或健康；\n（三）是否破坏环境；\n（四）是否符合我国对外承诺的义务",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 商务主管部门及其工作人员对在技术进口审查中所知悉的商业秘 密负有保密义务。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 9,
+   "label": "第九条",
+   "text": "第九条 进口申请获得批准后，由地方商务主管部门颁发由商务部统一印制和编号的《中华人民共和国技术进口许可意向书》(以下简称《技术进口许可 意向书》，见附表2)。《技术进口许可意向书》的有效期为3年。\n技术进口经营者取得《技术进口许可意向书》后，可对外签订技术进口合同。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 技术进口经营者签订技术进口合同后，应持《技术进口许可意向书》、合同副本及其附件、签约双方法律地位证明文件到地方商务主管部门申 请技术进口许可证。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 11,
+   "label": "第十一条",
+   "text": "第十一条 地方商务主管部门应自收到本办法第十条所规定的文件之日起10个工作日内，对技术进口合同的真实性进行审查，并决定是否准予许可。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 12,
+   "label": "第十二条",
+   "text": "第十二条 技术进口经营者依照本办法第五条向地方商务主管部门提出技术进口申请，履行进口许可手续时，可一并提交已签订的技术进口合同副本及 其附件和签约双方法律地位证明文件。\n地方商务主管部门应在收到前款规定的文件之日起40个工作日内，对申请进口的技术进行审查，并对技术进口合同的真实性进行审查，决定是否准予许可。\n申请人提供的申请材料不完备、申请内容不清或有其它申请不符合规定的情形，地方商务主管部门可要求申请人对申请材料进行修改或补充。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 13,
+   "label": "第十三条",
+   "text": "第十三条 技术进口经许可的，地方商务主管部门向进口经营者颁发由商务部统一印制和编号的《中华人民共和国技术进口许可证》(以下简称《技术进 口许可证》，见附表3)。限制进口技术的进口合同自技术进口许可证颁发之日起生效。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 14,
+   "label": "第十四条",
+   "text": "第十四条 技术进口经营者到地方商务主管部门领取技术进口许可证前，应登录商务部网站上的\"技术进出口合同信息管理系统\"(网址： jsjckqy.fwmys.mofcom.gov.cn )，按程序录入合同内容。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 15,
+   "label": "第十五条",
+   "text": "第十五条 需经有关部门审批或核准的投资项目，如涉及限制进口技术，技术进口经营者依照本办法第五条或第十二条规定向地方商务主管部门提出技 术进口申请时，应提交有关部门的批准文件。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 16,
+   "label": "第十六条",
+   "text": "第十六条 技术进口经营者获得《技术进口许可证》后，如需更改技术进口内容，应按本办法规定的程序重新履行技术进口许可手续。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 17,
+   "label": "第十七条",
+   "text": "第十七条 技术进口经营者凭《技术进口许可证》，办理外汇、银行、税务、海关等相关手续。\n凡进口《中国禁止进口限制进口技术目录》中限制进口技术的，技术进口经营者应主动向海关出具《技术进口许可证》，海关凭《技术进口许可证》办理验放手续。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 18,
+   "label": "第十八条",
+   "text": "第十八条 商务部负责对地方商务主管部门的技术进口许可进行监督检查。\n地方商务主管部门应在每年1月31日前将上年度批准的技术进口许可事项向商务部备案。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 19,
+   "label": "第十九条",
+   "text": "第十九条 凡违反本办法规定的，将依据《中华人民共和国技术进出口管理条例》，追究有关当事人和单位的责任。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 20,
+   "label": "第二十条",
+   "text": "第二十条 国防军工专有技术的进口不适用本办法。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  },
+  {
+   "number": 21,
+   "label": "第二十一条",
+   "text": "第二十一条 本办法自公布之日起30日后施行。2002年1月1日起施行的《禁止进口限制进口技术管理办法》(对外贸易经济合作部 国家经济贸易委员会 2001年第18号令)同时废止。",
+   "versionId": "460f78040fca2f3fba2b354d8782d9c6cabc6bd48652b99c12845fb26df1926e",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "publication",
+ "category": "部门规章"
+}

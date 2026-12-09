@@ -1,0 +1,49 @@
+{
+ "id": "lawrefbook-d21fb3988c32885de408dfb7",
+ "title": "最高人民法院关于审理涉及夫妻债务纠纷案件适用法律有关问题的解释",
+ "shortName": "最高人民法院关于审理涉及夫妻债务纠纷案件适用法律有关问题的解释",
+ "citationTitle": "《最高人民法院关于审理涉及夫妻债务纠纷案件适用法律有关问题的解释》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2018-01-16",
+ "effectiveFrom": "2018-01-18",
+ "versionId": "aeec519dd32aa6aa00558b91b9351e385d070df0947c40cbb144fea4652727de",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "司法解释/最高人民法院关于审理涉及夫妻债务纠纷案件适用法律有关问题的解释(2018-01-16).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E6%B6%89%E5%8F%8A%E5%A4%AB%E5%A6%BB%E5%80%BA%E5%8A%A1%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E6%9C%89%E5%85%B3%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A(2018-01-16).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 夫妻双方共同签字或者夫妻一方事后追认等共同意思表示所负的债务，应当认定为夫妻共同债务。",
+   "versionId": "aeec519dd32aa6aa00558b91b9351e385d070df0947c40cbb144fea4652727de",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 夫妻一方在婚姻关系存续期间以个人名义为家庭日常生活需要所负的债务，债权人以属于夫妻共同债务为由主张权利的，人民法院应予支持。",
+   "versionId": "aeec519dd32aa6aa00558b91b9351e385d070df0947c40cbb144fea4652727de",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 夫妻一方在婚姻关系存续期间以个人名义超出家庭日常生活需要所负的债务，债权人以属于夫妻共同债务为由主张权利的，人民法院不予支持，但债权人能够证明该债务用于夫妻共同生活、共同生产经营或者基于夫妻双方共同意思表示的除外。",
+   "versionId": "aeec519dd32aa6aa00558b91b9351e385d070df0947c40cbb144fea4652727de",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 本解释自2018年1月18日起施行。\n本解释施行后，最高人民法院此前作出的相关司法解释与本解释相抵触的，以本解释为准。",
+   "versionId": "aeec519dd32aa6aa00558b91b9351e385d070df0947c40cbb144fea4652727de",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "司法解释"
+}

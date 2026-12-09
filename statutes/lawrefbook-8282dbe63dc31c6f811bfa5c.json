@@ -1,0 +1,42 @@
+{
+ "id": "lawrefbook-8282dbe63dc31c6f811bfa5c",
+ "title": "麻醉药品和精神药品管理条例",
+ "shortName": "麻醉药品和精神药品管理条例",
+ "citationTitle": "《麻醉药品和精神药品管理条例》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2016-02-06",
+ "effectiveFrom": "2016-02-06",
+ "versionId": "1b8cedcfa302658d9dfb04c44fe0ba624fcacd179834173f6d5255349c5cbf19",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "行政法规/麻醉药品和精神药品管理条例(2016-02-06).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%BA%BB%E9%86%89%E8%8D%AF%E5%93%81%E5%92%8C%E7%B2%BE%E7%A5%9E%E8%8D%AF%E5%93%81%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B(2016-02-06).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为加强麻醉药品和精神药品的管理，保证麻醉药品和精神药品的合法、安全、合理使用，防止流入非法渠道，根据药品管理法和其他有关法律的规定，制定本条例。",
+   "versionId": "1b8cedcfa302658d9dfb04c44fe0ba624fcacd179834173f6d5255349c5cbf19",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 麻醉药品药用原植物的种植，麻醉药品和精神药品的实验研究、生产、经营、使用、储存、运输等活动以及监督管理，适用本条例。\n麻醉药品和精神药品的进出口依照有关法律的规定办理。",
+   "versionId": "1b8cedcfa302658d9dfb04c44fe0ba624fcacd179834173f6d5255349c5cbf19",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 本条例所称麻醉药品和精神药品，是指列入麻醉药品目录、精神药品目录(以下称目录)的药品和其他物质。精神药品分为第一类精神药品和第二类精神药品。",
+   "versionId": "1b8cedcfa302658d9dfb04c44fe0ba624fcacd179834173f6d5255349c5cbf19",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "publication",
+ "category": "行政法规"
+}

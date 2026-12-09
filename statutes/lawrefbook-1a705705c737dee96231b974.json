@@ -1,0 +1,126 @@
+{
+ "id": "lawrefbook-1a705705c737dee96231b974",
+ "title": "关于境内企业承接服务外包业务信息保护的若干规定",
+ "shortName": "关于境内企业承接服务外包业务信息保护的若干规定",
+ "citationTitle": "《关于境内企业承接服务外包业务信息保护的若干规定》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2009-12-28",
+ "effectiveFrom": "2010-02-01",
+ "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "部门规章/商务部/关于境内企业承接服务外包业务信息保护的若干规定(2009-12-28).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%A2%83%E5%86%85%E4%BC%81%E4%B8%9A%E6%89%BF%E6%8E%A5%E6%9C%8D%E5%8A%A1%E5%A4%96%E5%8C%85%E4%B8%9A%E5%8A%A1%E4%BF%A1%E6%81%AF%E4%BF%9D%E6%8A%A4%E7%9A%84%E8%8B%A5%E5%B9%B2%E8%A7%84%E5%AE%9A(2009-12-28).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为促进承接服务外包业务的中国境内企业（以下称接包方）妥善保护保密信息，维护公平竞争环境，促进我国服务外包产业的进一步发展，根据《中华人民共和国合同法》等法律、行政法规，制定本规定。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 本规定所称的承接服务外包业务是指接包方通过合同向境内外的企业、机构、组织或个人（以下称发包方）提供的信息技术外包服务、技术性业务流程外包服务等服务的行为。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 本规定所称保密信息是指符合以下条件的业务资料或数据：\n（一）接包方在承接服务外包业务过程中从发包方所获取；\n（二）发包方采取了保密措施且不为公众知悉；\n（三）接包方根据合同约定应当承担保密义务。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 接包方及其股东、董事、监事、经理和员工不得违反服务外包合同的约定，披露、使用或者允许他人使用其所掌握的发包方的保密信息。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 接包方应成立信息保护机构或指定专职人员负责制定本企业的信息保护规章制度，对保密信息采取合理的、具体的、有效的保密措施，包括：\n（一）限定涉密人员的范围；\n（二）对保密信息载体及其存储场所采取技术物理控制，以避免信息被他人不当访问或获取；\n（三）对保密信息的记录载体进行分级管理；\n（四）对配方含量和程序步骤等重要信息加密保存或保存于受限区域；\n（五）对保密信息载体使用密码；\n（六）对存有保密信息的厂房、车间、办公室等场所限制来访者或者对他们提出保密要求；\n（七）对存有保密信息的计算机建立有效的网络管理和数据保护措施，建立严格的身份认证和访问授权体系，采用完善的系统备份和故障恢复手段，定期进行安全补丁和病毒库的升级；\n（八）接包方与发包方约定的其他措施。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 接包方应通过与员工，特别是涉密人员签订保密协议、竞业禁止协议，以及与涉密的第三方人员签订保密协议等措施确保信息安全。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 接包方应当加强对员工的信息安全培训，增强员工的保密意识，避免泄漏保密信息事故的发生。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 鼓励接包方积极借鉴国内外信息安全认证要求、行业最佳实践来制定企业内部信息安全管理体系，并获取国内、国际信息安全认证。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 9,
+   "label": "第九条",
+   "text": "第九条 接包方应积极开展对内部信息安全管理体系的检查及维护，持续改进企业内部信息安全体系。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 接包方违反与发包方之间的保密协议或服务外包合同中的保密条款，发包方可以根据保密协议或服务外包合同的约定提起仲裁或向有管辖权的法院起诉。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 11,
+   "label": "第十一条",
+   "text": "第十一条 接包方应与发包方明确约定接包方在为发包方提供服务、履行信息保密义务的过程中所产生的知识产权或技术成果的归属。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 12,
+   "label": "第十二条",
+   "text": "第十二条 接包方不得侵犯发包方依法享有的商标、专利、著作权等知识产权权利。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 13,
+   "label": "第十三条",
+   "text": "第十三条 相关行业协会等中介组织应加强行业自律管理，可根据需要定期公布接包方的信息保密工作情况。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 14,
+   "label": "第十四条",
+   "text": "第十四条 本规定由商务部、工业和信息化部负责解释。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  },
+  {
+   "number": 15,
+   "label": "第十五条",
+   "text": "第十五条 本规定自2010年2月1日起施行。",
+   "versionId": "8bc0f1841ff33072c75a61ac93e692069ba7a4876189e7d7c2488f5edd0d1c7c",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "部门规章"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "lawrefbook-27d9bc05ede15a10941342c9",
+ "title": "关于《期货交易管理条例》第七十条第五项“其他操纵期货交易价格行为”的规定",
+ "shortName": "关于《期货交易管理条例》第七十条第五项“其他操纵期货交易价格行为”的规定",
+ "citationTitle": "《关于〈期货交易管理条例〉第七十条第五项“其他操纵期货交易价格行为”的规定》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2019-11-18",
+ "effectiveFrom": "2019-11-18",
+ "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "部门规章/中国证券监督管理委员会/关于《期货交易管理条例》第七十条第五项“其他操纵期货交易价格行为”的规定(2019-11-18).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%88%B8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%91%98%E4%BC%9A/%E5%85%B3%E4%BA%8E%E3%80%8A%E6%9C%9F%E8%B4%A7%E4%BA%A4%E6%98%93%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%E3%80%8B%E7%AC%AC%E4%B8%83%E5%8D%81%E6%9D%A1%E7%AC%AC%E4%BA%94%E9%A1%B9%E2%80%9C%E5%85%B6%E4%BB%96%E6%93%8D%E7%BA%B5%E6%9C%9F%E8%B4%A7%E4%BA%A4%E6%98%93%E4%BB%B7%E6%A0%BC%E8%A1%8C%E4%B8%BA%E2%80%9D%E7%9A%84%E8%A7%84%E5%AE%9A(2019-11-18).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为防范和打击操纵期货交易价格违法行为，依据《期货交易管理条例》第四十六条和第七十条，制定本规定。",
+   "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 不以成交为目的，频繁申报、撤单或者大额申报、撤单，影响期货交易价格或者期货交易量，并进行与申报方向相反的交易或者谋取相关利益的，构成操纵。",
+   "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 编造、传播虚假信息或者误导性信息，影响期货交易价格或者期货交易量，并进行相关交易或者谋取相关利益的，构成操纵。",
+   "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 对合约或合约标的物作出公开评价、预测或者投资建议，影响期货交易价格或者期货交易量，并进行与其评价、预测或者投资建议方向相反的期货交易的，构成操纵。",
+   "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+   "status": "community"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 在临近交割月或者交割月，利用不正当手段规避持仓限制，形成持仓优势，影响期货交易价格的，构成操纵。",
+   "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+   "status": "community"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 任何单位或者个人不得以其他方式操纵期货交易价格。",
+   "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+   "status": "community"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 任何单位或者个人有本规定行为的，依照《期货交易管理条例》第七十条的规定处理。",
+   "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+   "status": "community"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 本规定自公布之日起施行。",
+   "versionId": "a61326b9d801c1edbce21032cf78ed3590fba7c14bebd50bd0a77abfb6e92ba0",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "部门规章"
+}

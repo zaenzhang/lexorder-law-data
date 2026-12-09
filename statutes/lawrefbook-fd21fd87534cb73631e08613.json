@@ -1,0 +1,42 @@
+{
+ "id": "lawrefbook-fd21fd87534cb73631e08613",
+ "title": "最高人民法院关于审理涉台民商事案件法律适用问题的规定",
+ "shortName": "最高人民法院关于审理涉台民商事案件法律适用问题的规定",
+ "citationTitle": "《最高人民法院关于审理涉台民商事案件法律适用问题的规定》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "2010-12-27",
+ "effectiveFrom": "2011-01-01",
+ "versionId": "a6dfe4c7daed00ada46fba1ceffe802abc9c818146c6e518b9d79479c670fa21",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "司法解释/最高人民法院关于审理涉台民商事案件法律适用问题的规定(2010-12-27).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E6%B6%89%E5%8F%B0%E6%B0%91%E5%95%86%E4%BA%8B%E6%A1%88%E4%BB%B6%E6%B3%95%E5%BE%8B%E9%80%82%E7%94%A8%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A(2010-12-27).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 人民法院审理涉台民商事案件，应当适用法律和司法解释的有关规定。\n根据法律和司法解释中选择适用法律的规则，确定适用台湾地区民事法律的，人民法院予以适用。",
+   "versionId": "a6dfe4c7daed00ada46fba1ceffe802abc9c818146c6e518b9d79479c670fa21",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 台湾地区当事人在人民法院参与民事诉讼，与大陆当事人有同等的诉讼权利和义务，其合法权益受法律平等保护。",
+   "versionId": "a6dfe4c7daed00ada46fba1ceffe802abc9c818146c6e518b9d79479c670fa21",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 根据本规定确定适用有关法律违反国家法律的基本原则或者社会公共利益的，不予适用。",
+   "versionId": "a6dfe4c7daed00ada46fba1ceffe802abc9c818146c6e518b9d79479c670fa21",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "stated",
+ "category": "司法解释"
+}

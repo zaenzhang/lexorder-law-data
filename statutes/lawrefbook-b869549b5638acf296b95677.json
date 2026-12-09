@@ -1,0 +1,119 @@
+{
+ "id": "lawrefbook-b869549b5638acf296b95677",
+ "title": "机动出租车驾驶员个人所得税征收管理暂行办法",
+ "shortName": "机动出租车驾驶员个人所得税征收管理暂行办法",
+ "citationTitle": "《机动出租车驾驶员个人所得税征收管理暂行办法》",
+ "publisher": "LawRefBook/Laws",
+ "publishedOn": "1995-03-14",
+ "effectiveFrom": "1995-03-14",
+ "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourcePath": "部门规章/国家税务总局/机动出租车驾驶员个人所得税征收管理暂行办法(1995-03-14).md",
+ "profileVersion": "lawrefbook-markdown-1",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8A%A1%E6%80%BB%E5%B1%80/%E6%9C%BA%E5%8A%A8%E5%87%BA%E7%A7%9F%E8%BD%A6%E9%A9%BE%E9%A9%B6%E5%91%98%E4%B8%AA%E4%BA%BA%E6%89%80%E5%BE%97%E7%A8%8E%E5%BE%81%E6%94%B6%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95(1995-03-14).md",
+ "status": "community",
+ "schemaVersion": 1,
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 为了加强对机动出租车驾驶员（包括大、中、小客货运机动出租车驾驶员，下同）个人所得税的征收管理，根据《中华人民共和国个人所得税法》及其实施条例、《中华人民共和国税收征收管理法》（以下简称征管法）及有关行政法规的规定制定本办法。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 各种机动出租车驾驶员为个人所得税的纳税义务人，其从事出租车运营取得的收入，应依法缴纳个人所得税。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 税务机关可以委托出租汽车经营单位、交通管理部门和运输服务站或者其他有关部门（单位）代收代缴出租车驾驶员应纳的个人所得税。被委托的单位为扣缴义务人，应按期代收代缴出租车驾驶员应纳的个人所得税。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 4,
+   "label": "第四条",
+   "text": "第四条 没有扣缴义务人或扣缴义务人未按规定扣缴税款的，出租车驾驶员应自行向单位所在地或准运证发放地的主管税务机关申报纳税。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 5,
+   "label": "第五条",
+   "text": "第五条 出租车驾驶员办理了个体出租车营业执照的，应在领取营业执照后30日内到当地主管税务机关办理税务登记。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 6,
+   "label": "第六条",
+   "text": "第六条 出租车驾驶员从事出租车运营取得的收入，适用的个人所得税项目为：\n（一）出租汽车经营单位对出租车驾驶员采取单车承包或承租方式运营，出租车驾驶员从事客货运营取得的收入，按工资、薪金所得项目征税。\n（二）从事个体出租车运营的出租车驾驶员取得的收入，按个体工商户的生产、经营所得项目缴纳个人所得税。\n（三）出租车属个人所有，但挂靠出租汽车经营单位或企事业单位，驾驶员向挂靠单位缴纳管理费的，或出租汽车经营单位将出租车所有权转移给驾驶员的，出租车驾驶员从事客货运营取得的收入，比照个体工商户的生产、经营所得项目征税。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 7,
+   "label": "第七条",
+   "text": "第七条 县级以上（含县级）税务机关可以根据出租车的不同经营方式、不同车型、收费标准、缴纳的承包承租费等情况，核定出租车驾驶员的营业额并确定征收率或征收额，按月征收出租车驾驶员应纳的个人所得税。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 8,
+   "label": "第八条",
+   "text": "第八条 出租车驾驶员能够提供有效停运证明的，税务机关应根据其停运期长短，相应核减其停运期间应缴纳的个人所得税。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 9,
+   "label": "第九条",
+   "text": "第九条 纳税义务人和扣缴义务人未按规定缴纳、扣缴个人所得税的，主管税务机关应按《征管法》及有关法律、行政法规的规定予以处罚，触犯刑律的移送司法机关处理。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 10,
+   "label": "第十条",
+   "text": "第十条 扣缴义务人每月所扣的税款、自行申报纳税人每月应纳的税款，应当在次月7日内缴入国库，并向主管税务机关报送扣缴个人所得税报告表或纳税申报表以及税务机关要求报送的其他资料。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 11,
+   "label": "第十一条",
+   "text": "第十一条 对扣缴义务人按照所扣缴或代收代缴的税款，付给2%的手续费。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 12,
+   "label": "第十二条",
+   "text": "第十二条 各省、自治区、直辖市税务局可根据本办法规定的原则，结合当地实际制定有关具体办法，并报国家税务总局备案。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 13,
+   "label": "第十三条",
+   "text": "第十三条 本办法由国家税务总局负责解释。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  },
+  {
+   "number": 14,
+   "label": "第十四条",
+   "text": "第十四条 本办法从1995年4月1日起执行。",
+   "versionId": "bf44ade558358f2c24f02fbf1cd396cc31d2eb28e538d4e98b7ed3ac050b16f7",
+   "status": "community"
+  }
+ ],
+ "effectiveFromBasis": "publication",
+ "category": "部门规章"
+}
