@@ -11,6 +11,8 @@
  "publishedOn": "2007-04-10",
  "effectiveFrom": "2007-04-10",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2020-09-01",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
  "officialUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/200703/t20070309_960698.html",
  "sourceId": "china-laws",

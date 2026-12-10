@@ -8,6 +8,8 @@
  "publishedOn": "1987-10-13",
  "effectiveFrom": "1988-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2008-12-27",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",

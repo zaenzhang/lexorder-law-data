@@ -10,6 +10,8 @@
  "publishedOn": "2001-09-05",
  "effectiveFrom": "2001-09-05",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-05-01",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
  "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTBhYTAwNTEyZmQ%3D",
