@@ -12,6 +12,7 @@ Only the Python standard library is used.
 from datetime import date
 import argparse, base64, gzip, hashlib, io, json, os, re, shutil, sqlite3, subprocess, sys, tarfile, urllib.parse
 import practice
+from cn_text import NUM, cn2int, effective, name_key, split_articles
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--sources", required=True); ap.add_argument("--repo", required=True)
@@ -33,69 +34,9 @@ def write_json(path, value, indent=1):
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(value, f, ensure_ascii=False, indent=indent); f.write("\n")
 
-def name_key(title):
-    t = re.sub(r"[\s　《》〈〉]", "", title).replace("(", "（").replace(")", "）")
-    return re.sub(r"^中华人民共和国", "", t)
-
 def blob_url(source_id, path):
     s = LOCK[source_id]
     return f"{s['repository']}/blob/{s['commit']}/{urllib.parse.quote(path)}"
-
-DIGITS = {c: i for i, c in enumerate("零一二三四五六七八九")}
-def cn2int(text):
-    text = text.replace("〇", "零").replace("两", "二")
-    if text.isdigit(): return int(text)
-    section = current = 0
-    for ch in text:
-        if ch in DIGITS: current = DIGITS[ch]
-        elif ch == "十": section += (current or 1) * 10; current = 0
-        elif ch == "百": section += (current or 1) * 100; current = 0
-        elif ch == "千": section += (current or 1) * 1000; current = 0
-        else: return 0
-    return section + current
-
-NUM = "〇零一二两三四五六七八九十百千0-9"
-ART = re.compile(rf"^第([{NUM}]+)条(?:之([一二三四五六七八九十]+))?(.*)$", re.S)
-HEAD = re.compile(rf"^第[{NUM}]+(分编|编|章|节)(?:[ 　\t]|$)")
-RANK = {"编": 0, "分编": 1, "章": 2, "节": 3}
-
-def split_articles(lines):
-    """Split body lines into (preamble, articles, appendix). Numbering that runs backwards ends the article list."""
-    preamble, articles, appendix, path, last, done = [], [], [], [None] * 4, None, False
-    for raw in lines:
-        line = re.sub(r"^[#>\s　]+", "", raw).strip()
-        if not line: continue
-        if done: appendix.append(line); continue
-        h = HEAD.match(line)
-        if h and len(line) < 60:
-            r = RANK[h.group(1)]; path[r] = re.sub(r"[ 　\t]+", " ", line); path[r + 1:] = [None] * (3 - r); continue
-        m = ART.match(line)
-        if m:
-            key = (cn2int(m.group(1)), cn2int(m.group(2)) if m.group(2) else 0)
-            rest = m.group(3)
-            spaced = rest[:1] in (" ", "　", "\t", "")
-            follows = (last is None and key == (1, 0)) or (last is not None and (key == (last[0] + 1, 0) or key == (last[0], last[1] + 1)))
-            if key[0] and (follows or (spaced and (last is None or key > last))):
-                label = f"第{m.group(1)}条" + (f"之{m.group(2)}" if m.group(2) else "")
-                art = {"number": key[0], "label": label, "text": (label + " " + rest.strip()).strip()}
-                if key[1]: art["subNumber"] = key[1]
-                chapter = " / ".join(p for p in path if p)
-                if chapter: art["chapter"] = chapter
-                articles.append(art); last = key; continue
-            if key[0] and spaced and last is not None and key <= last and key[0] <= 3:
-                done = True; appendix.append(line); continue  # a second document (附件、被引用的条文) starts here
-        if articles: articles[-1]["text"] += "\n" + line
-        else: preamble.append(line)
-    return preamble, articles, appendix
-
-def effective(published, stated, text):
-    """Return (effectiveFrom, basis)."""
-    if stated: return stated, "stated"
-    tail = text[-1500:]
-    m = re.findall(r"自(\d{4})年(\d{1,2})月(\d{1,2})日起(?:施行|实施|执行|生效|试行)", tail)
-    if m: return "%04d-%02d-%02d" % tuple(int(x) for x in m[-1]), "stated"
-    if re.search(r"自(?:公布|发布|颁布|印发|通过)之日起(?:施行|实施|执行|生效|试行)", tail): return published, "stated"
-    return published, "publication"
 
 # ------------------------------------------------------------------ regions
 REGION_CODES = {"北京": "11", "天津": "12", "河北": "13", "山西": "14", "内蒙古": "15", "辽宁": "21", "吉林": "22", "黑龙江": "23",
@@ -294,8 +235,9 @@ for fn in sorted(os.listdir(extra_dir)):
            "publishedOn": x["publishedOn"], "effectiveFrom": x["effectiveFrom"], "effectiveFromBasis": "stated"}
     if x.get("effectiveTo"): doc["effectiveTo"] = x["effectiveTo"]
     doc.update(validity="已修改", structure="articles", officialUrl=x.get("sourceUrl"), sourceId="lexorder", status=x.get("status", "draft"),
-               sourcePath=f"extra/statutes/{fn}",
-               articles=[{k: a[k] for k in ("number", "subNumber", "label", "text") if a.get(k)} for a in x["articles"]])
+               sourcePath=f"extra/statutes/{fn}")
+    if x.get("headingsSource"): doc["headingsSource"] = x["headingsSource"]  # where chapter headings of an old text were taken from
+    doc["articles"] = [{k: a[k] for k in ("number", "subNumber", "label", "text", "chapter") if a.get(k)} for a in x["articles"]]
     statutes.append(doc); stats["sources"]["lexorder"] = stats["sources"].get("lexorder", 0) + 1
 
 def is_local(s): return s["level"] == "地方性法规"
@@ -535,7 +477,7 @@ def statute_pack(pid, title, docs, extra=None):
     db = sqlite3.connect(path); db.executescript(STATUTE_SCHEMA)
     rows = 0
     for s in docs:
-        more = {k: s[k] for k in ("preamble", "appendix", "header", "gazetteIssue", "sourcePath") if s.get(k)}
+        more = {k: s[k] for k in ("preamble", "appendix", "header", "gazetteIssue", "sourcePath", "headingsSource") if s.get(k)}
         db.execute("insert into statutes values(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
             s["id"], s["title"], s.get("shortName"), name_key(s["title"]), s["level"], s.get("branch"), s.get("issuer"), s.get("region"),
             s.get("regionCode"), s.get("office"), s.get("docType"), s.get("docNumber"), s["publishedOn"], s.get("effectiveFrom"),
