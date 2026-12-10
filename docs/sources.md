@@ -12,7 +12,7 @@
 | [NateScarlet/holiday-cn](https://github.com/NateScarlet/holiday-cn) | 法定节假日和调休 | MIT | `204cfdac67`（2026-12-09） |
 | [modood/Administrative-divisions-of-China](https://github.com/modood/Administrative-divisions-of-China) | 行政区划代码 | WTFPL | `c49d495b40`（2025-12-27） |
 | [liuhuanyong/CrimeKgAssitant](https://github.com/liuhuanyong/CrimeKgAssitant) | 罪名知识（约 2018 年） | 未声明 | `9945d046e9`（2018-12-15） |
-| 律迹自行整理 | 公司法、劳动法、劳动合同法、行政诉讼法、仲裁法的 10 个历史版本（`extra/statutes/`）；案由、法院、仲裁机构表 | — | — |
+| 律迹自行整理 | 公司法、劳动法、劳动合同法、行政诉讼法、仲裁法的 10 个历史版本（`extra/statutes/`）；中国内地办案资料（`jurisdictions/cn-mainland/`，2026-12-10 从律迹主仓库 zaenzhang/LexOrder@f95ff75 迁入，各项出处见该目录的 README） | — | — |
 
 “未声明”表示来源仓库没有许可文件。这部分数据按学习、研究用途收录并标明出处，作者有异议时会撤下。
 

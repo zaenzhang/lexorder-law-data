@@ -1,8 +1,8 @@
 # lexorder-law-data
 
-律迹（Lexorder）使用的中国内地法律数据：法律法规、案例和办案常用的参考表。数据全部来自公开的开源仓库和官方公开文本，逐项标明出处，供学习和研究使用。
+律迹（Lexorder）使用的法律数据：法律法规、案例、参考表，以及每个法域办案要用的资料（期限规则、节假日、文书模板、法院名录等）。凡是离线使用、随法域切换的数据都在这里维护和发版，律迹主仓库只放程序。目前收录中国内地。数据来自公开的开源仓库和官方公开文本，逐项标明出处，供学习和研究使用。
 
-**当前版本 2026.12.09** · [下载](https://github.com/zaenzhang/lexorder-law-data/releases/latest) · [字段说明](docs/schema.md) · [数据来源](docs/sources.md) · [版本记录](docs/release-notes.md)
+**当前版本 2026.12.10** · [下载](https://github.com/zaenzhang/lexorder-law-data/releases/latest) · [字段说明](docs/schema.md) · [数据来源](docs/sources.md) · [版本记录](docs/release-notes.md)
 
 | 内容 | 数量 |
 |---|---:|
@@ -10,7 +10,8 @@
 | ├ 全国性文件（法律、法律解释、行政法规、监察法规、司法解释、司法文件、部门规章） | 6,717 件 |
 | └ 地方性法规（31 个省级地区） | 25,496 件 |
 | 案例（参考案例 5,373、指导性案例 282、公报案例 1,391、典型案例 52） | 7,098 篇 |
-| 参考表（节假日 2007–2027、行政区划、案由、法院、仲裁机构、罪名、英文法规名、英文术语、法条引用关系） | 9 张 |
+| 参考表（节假日 2007–2027、行政区划、罪名、英文法规名、英文术语、法条引用关系） | 6 张 |
+| 中国内地办案资料（法域档案、精选法规 75 件、期限规则 60 条、节假日 2025–2027、文书模板 61 个、版式 2 个、审查清单 6 个、法院名录 152 家和代字表 3,582 家、仲裁机构 15 家、案由、区划） | 1 包 |
 
 ## 使用
 
@@ -29,6 +30,7 @@ cases/
   指导性案例/  公报案例/<年份>/  典型案例/<专题>/
 reference/                     参考表（JSON）
 extra/statutes/                律迹自行整理的历史版本
+jurisdictions/<法域代码>/       按法域的办案资料，见 jurisdictions/README.md
 ```
 
 ### 程序下载
@@ -47,6 +49,9 @@ https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/catalog.
 | `statutes-local-<省级代码>.sqlite.gz` | 一个省的地方性法规，共 31 个 | 1.5–14 MB |
 | `cases.sqlite.gz` | 全部案例 | 26 MB |
 | `reference.tar.gz` | 参考表 | 3 MB |
+| `practice-cn-mainland.tar.gz` | 中国内地办案资料，登记在 `catalog.json` 的 `practice` 里 | 4 MB |
+
+办案资料包和其他包不同：律迹的安装包在构建时已经带上一份固定版本，没有网络也能算期限、起草文书、核对引文；`catalog.json` 里有更新的版本时，可以在 设置 → 法规库 里更新。
 
 字段只增加、不改变已有字段的含义；不兼容的改动会提高 `schemaVersion`。
 
@@ -79,7 +84,7 @@ https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/catalog.
 
 中期
 
-- [ ] **法院名录**：目前 152 家，补全全国中级、基层法院和林区、农垦、铁路法院，带案号代字和区划码。
+- [ ] **法院名录**：详细名录 152 家，另有 2015 年代字表 3,582 家；补全全国中级、基层法院和林区、农垦、铁路法院，按现行设置更新代字和区划码。
 - [ ] **仲裁机构**：补全各地仲裁委员会和劳动人事争议仲裁委员会。
 - [ ] **核对草稿表**：节假日、案由、期限规则逐项对照官方文件，核对过的标注日期。
 - [ ] **罪名表**：按刑法修正案（十一）（十二）和最新罪名规定更新（现为 2018 年前后的整理）。
@@ -102,7 +107,7 @@ https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/catalog.
 
 ### 新法域
 
-除中国内地以外的法域在律迹里目前只是占位配置，律师核对前保持停用。加入一个法域的步骤：在 `docs/sources.md` 登记来源和固定提交 → 按 `docs/schema.md` 导出法规和参考表（节假日、法院、期限规则）→ 生成独立数据包并在 `catalog.json` 标注 `jurisdiction` → 律师核对后在律迹里启用。
+除中国内地以外的法域在律迹里目前只是占位配置，律师核对前保持停用。加入一个法域的步骤：在 `docs/sources.md` 登记来源和固定提交 → 按 `docs/schema.md` 导出法规和案例，生成独立数据包并在 `catalog.json` 标注 `jurisdiction` → 在 `jurisdictions/<法域代码>/` 放办案资料（节假日、法院、期限规则、文书模板等，见 `jurisdictions/README.md`）→ 律师核对后在律迹里启用。
 
 | 法域 | 代码 | 可能的来源 |
 |---|---|---|
@@ -122,7 +127,11 @@ scripts/fetch_sources.sh /tmp/sources       # 按 sources.lock.json 取各来源
 python3 scripts/build.py --sources /tmp/sources --repo . --dist dist --version <YYYY.MM.DD>
 ```
 
-构建会重写 `statutes/`、`cases/`、`reference/` 里由来源生成的文件和 `catalog.json`，并在 `dist/` 生成数据包。生成结果不手工修改；`extra/statutes/` 以及 `reference/` 里的 `causes.json`、`courts.json`、`arbitration-institutions.json` 由律迹人工维护。
+构建会重写 `statutes/`、`cases/`、`reference/` 和 `catalog.json`，并在 `dist/` 生成数据包。生成结果不手工修改；`extra/statutes/` 和 `jurisdictions/` 由律迹人工维护，构建只读取、不改写。只改了 `jurisdictions/` 时，可以单独打办案资料包，不需要取来源：
+
+```
+python3 scripts/practice.py --repo . --dist dist --version <YYYY.MM.DD>
+```
 
 发版：更新 `sources.lock.json` 的提交号，重新构建并提交，推送 `v<版本号>` tag，`.github/workflows/release.yml` 会构建数据包并创建 Release。Release 里的 `catalog.json` 是校验值的准绳。
 
