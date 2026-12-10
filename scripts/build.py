@@ -2,26 +2,38 @@
 """Build lexorder-law-data from the pinned upstream sources.
 
 Usage: build.py --sources <dir> --repo <dir> --dist <dir> --version <YYYY.MM.DD> [--no-tree]
+                [--first-release] [--verify-catalog <catalog.json>]
 
 <sources> holds one checkout per entry of sources.lock.json, named by its id
 (see scripts/fetch_sources.sh). The build writes
   * the readable tree in the repository (statutes/ for national documents, cases/, reference/)
   * the release packs, catalog.json and quality.json in <dist>
+Each pack's updatedIn compares its contentSha256 with the catalog.json of the last released tag (git tags
+must be fetched). A release build passes --verify-catalog with the committed catalog.json instead: every
+pack must have the digest written there, and its updatedIn is kept.
 Only the Python standard library is used.
 """
 from datetime import date
 import argparse, base64, gzip, hashlib, io, json, os, re, shutil, sqlite3, subprocess, sys, tarfile, urllib.parse
-import practice, quality, versions
+import practice, packinfo, quality, versions
 from cn_text import NUM, cn2int, effective, leaked_headings, name_key, split_articles
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--sources", required=True); ap.add_argument("--repo", required=True)
 ap.add_argument("--dist", required=True); ap.add_argument("--version", required=True)
 ap.add_argument("--no-tree", action="store_true", help="only build the release packs")
+ap.add_argument("--first-release", action="store_true", help="no earlier release tag exists; every pack is new")
+ap.add_argument("--verify-catalog", help="committed catalog.json whose contentSha256 values the packs must match")
 args = ap.parse_args()
 SRC, REPO, DIST, VERSION = args.sources, args.repo, args.dist, args.version
 LOCK = {s["id"]: s for s in json.load(open(os.path.join(REPO, "sources.lock.json"), encoding="utf-8"))["sources"]}
 RELEASE_URL = f"https://github.com/zaenzhang/lexorder-law-data/releases/download/v{VERSION}/"
+if args.verify_catalog:
+    COMMITTED = json.load(open(args.verify_catalog, encoding="utf-8"))
+    PREVIOUS = None
+else:
+    COMMITTED = None
+    PREVIOUS = packinfo.require_previous(REPO, VERSION, args.first_release)[1]  # fail early, before the long build
 
 # ------------------------------------------------------------------ helpers
 BAD = re.compile(r'[\\/:*?"<>|\r\n\t]')
@@ -485,7 +497,9 @@ if not args.no_tree:
 # ------------------------------------------------------------------ release packs
 os.makedirs(DIST, exist_ok=True)
 packs = []
-def finish_pack(pid, kind, title, raw_path, counts, extra=None):
+def finish_pack(pid, kind, title, raw_path, counts, extra=None, content=None):
+    """content: the pack's contentSha256 (computed here for SQLite packs)."""
+    if content is None: content = packinfo.sqlite_sha256(raw_path)
     raw = open(raw_path, "rb").read()
     name = os.path.basename(raw_path) + ".gz"
     buf = io.BytesIO()
@@ -494,7 +508,7 @@ def finish_pack(pid, kind, title, raw_path, counts, extra=None):
     open(os.path.join(DIST, name), "wb").write(data); os.remove(raw_path)
     packs.append({"id": pid, "kind": kind, "title": title, "version": VERSION, "schemaVersion": 1, "file": name, "url": RELEASE_URL + name,
                   "size": len(data), "sha256": hashlib.sha256(data).hexdigest(), "rawSize": len(raw), "rawSha256": hashlib.sha256(raw).hexdigest(),
-                  "counts": counts, "jurisdiction": "cn-mainland", **(extra or {})})
+                  "contentSha256": content, "counts": counts, "jurisdiction": "cn-mainland", **(extra or {})})
 
 STATUTE_SCHEMA = """
 pragma journal_mode=off; pragma synchronous=off;
@@ -576,28 +590,34 @@ db.commit(); db.execute("vacuum"); db.close()
 finish_pack("cases", "cases", "案例（人民法院案例库、指导性案例、公报案例、典型案例）", path, {"cases": len(cases), "byKind": kinds})
 
 tar_path = os.path.join(DIST, "reference.tar")
+ref_files = []
 with tarfile.open(tar_path, "w") as tar:
     for fn in sorted(os.listdir(ref_dir)):
         if not fn.endswith(".json"): continue
         info = tarfile.TarInfo("reference/" + fn); data = open(os.path.join(ref_dir, fn), "rb").read()
         info.size, info.mtime, info.mode = len(data), 0, 0o644
         tar.addfile(info, io.BytesIO(data))
+        ref_files.append((info.name, packinfo.json_without(data, ("source", "commit"))))
 finish_pack("reference", "reference", "参考表（节假日、行政区划、罪名、译名、法条引用）", tar_path,
-            {"files": sorted(f for f in os.listdir(ref_dir) if f.endswith(".json"))})
+            {"files": sorted(f for f in os.listdir(ref_dir) if f.endswith(".json"))}, content=packinfo.files_sha256(ref_files))
 
 levels, validity = {}, {}
 for s in statutes:
     levels[s["level"]] = levels.get(s["level"], 0) + 1
     validity[s.get("validity") or "未标注"] = validity.get(s.get("validity") or "未标注", 0) + 1
+practice_packs = practice.build_packs(REPO, DIST, VERSION, RELEASE_URL)
+if COMMITTED: packinfo.take_committed(packs + practice_packs, COMMITTED)
+else: packinfo.set_updated_in(packs + practice_packs, PREVIOUS, VERSION)
 catalog = {
     "schemaVersion": 1, "version": VERSION, "jurisdiction": "cn-mainland",
+    "notesUrl": packinfo.NOTES_URL.format(version=VERSION),
     "summary": {"statutes": len(statutes), "national": len(national), "local": len(local),
                 "articles": sum(len(s.get("articles", [])) for s in statutes), "unnumbered": stats["unnumbered"],
                 "effectiveDateFromPublication": sum(1 for s in statutes if s["effectiveFromBasis"] == "publication" and not s.get("originalEffectiveFrom")),
                 "byLevel": levels, "byValidity": validity, "bySource": stats["sources"], "cases": len(cases), "casesByKind": kinds},
-    "sources": list(LOCK.values()), "packs": packs,
+    "sources": list(LOCK.values()), "packs": [packinfo.order_entry(p) for p in packs],
     # Listed apart from packs: clients released before practice packs existed reject a pack kind they do not know.
-    "practice": practice.build_packs(REPO, DIST, VERSION, RELEASE_URL),
+    "practice": [packinfo.order_entry(p) for p in practice_packs],
 }
 write_json(os.path.join(DIST, "catalog.json"), catalog)
 if not args.no_tree: write_json(os.path.join(REPO, "catalog.json"), catalog)
