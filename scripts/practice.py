@@ -3,7 +3,8 @@
 
 A practice pack is what the app needs to work in a jurisdiction besides the large libraries: the
 jurisdiction profile, deadline rules, holiday calendars, document templates and styles, review
-libraries, court and arbitration directories, causes of action, regions and the curated statutes.
+libraries, court and arbitration directories, causes of action, regions, the curated statutes and the
+research-notes seed (area names and method pages).
 The pack is a tar of the folder, unchanged, under "<jurisdiction>/", plus "<jurisdiction>/pack.json".
 
 build.py calls build_packs() for a release. Run this file alone to build only these packs:
@@ -13,7 +14,7 @@ build.py calls build_packs() for a release. Run this file alone to build only th
 import argparse, gzip, hashlib, io, json, os, tarfile
 
 SCHEMA_VERSION = 1
-TITLES = {"cn-mainland": "中国内地办案资料（法域档案、期限规则、节假日、文书模板和版式、审查清单、法院和仲裁机构名录、案由、行政区划、精选法规）"}
+TITLES = {"cn-mainland": "中国内地办案资料（法域档案、期限规则、节假日、文书模板和版式、审查清单、法院和仲裁机构名录、案由、行政区划、精选法规、研究笔记的领域和方法页）"}
 SKIP_DIRS = {"__pycache__"}
 SKIP_FILES = {".DS_Store", "README.md"}
 
@@ -50,6 +51,12 @@ def counts(folder):
     for key, rel, field in (("courts", "courts.json", "courts"), ("courtCodes", "court-code-table-2015.json", "courts"),
                             ("arbitrationInstitutions", "arbitration-institutions.json", "institutions")):
         if has(rel): out[key] = len(load(rel)[field])
+    if has("research-wiki/manifest.json"):
+        wiki = load("research-wiki/manifest.json")
+        # A page the manifest lists must be in the pack, or the app would offer a page it cannot open.
+        for page in wiki["pages"]:
+            if not has("research-wiki/" + page["file"]): raise SystemExit(f"research-wiki: missing {page['file']}")
+        out["researchAreas"], out["researchPages"] = len(wiki["areas"]), len(wiki["pages"])
     return out
 
 

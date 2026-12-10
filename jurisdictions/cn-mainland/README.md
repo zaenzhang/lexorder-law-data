@@ -13,6 +13,7 @@
 | `review-packs/` | 合同审查清单：买卖、租赁、借款担保、劳动、股权转让、数据处理 | 6 个 | 每一项的 `citations` |
 | `research-sources/` | 法律检索来源目录（官方库和商业库的入口） | 1 份 | 文件内注明核对日期 |
 | `invoice-templates/` | 律师费账单模板 | 1 个 | 律迹自制 |
+| `research-wiki/` | 研究笔记的领域叫法、类案检索和新旧法衔接方法页、类案检索报告模板 | 18 个领域，3 页 | 各页末尾的“出处” |
 | `courts.json` | 法院名录（名称、层级、代字、地址等） | 152 家 | 文件内 `notes` |
 | `court-code-table-2015.json` | 各级法院代字表 | 3,582 家 | 最高人民法院 2015 年发布的代字表，由 `scripts/build_court_code_table.py` 从原始 .docx 生成；此后的增设、撤并、更名没有反映 |
 | `arbitration-institutions.json` | 仲裁机构 | 15 家 | 文件内注明 |
