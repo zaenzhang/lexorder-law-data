@@ -57,6 +57,10 @@ reference/                                          节假日、行政区划、�
 - `structure: unnumbered` 表示这份文件没有“第几条”的结构（批复、解释、决定等），正文按段落保存。
 - `reference/crimes.json` 整理于 2018 年前后，此后的刑法修正案和司法解释没有反映。
 
+## 路线图
+
+接下来要补的法域、数据集和质量改进见 [ROADMAP.md](ROADMAP.md)。
+
 ## 重新生成和发版
 
 只需要 Python 3 标准库。
