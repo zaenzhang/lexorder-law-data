@@ -7,11 +7,14 @@ libraries, court and arbitration directories, causes of action, regions, the cur
 research-notes seed (area names and method pages).
 The pack is a tar of the folder, unchanged, under "<jurisdiction>/", plus "<jurisdiction>/pack.json".
 
-build.py calls build_packs() for a release. Run this file alone to build only these packs:
+build.py calls build_packs() for a release. Run this file alone to build only these packs; it also
+rewrites the practice[] entries of the repository's catalog.json (contentSha256 and updatedIn are worked
+out the same way as in build.py, against the last released tag):
 
   python3 scripts/practice.py --repo . --dist dist --version 2026.12.10
 """
 import argparse, gzip, hashlib, io, json, os, tarfile
+import packinfo
 
 SCHEMA_VERSION = 1
 TITLES = {"cn-mainland": "中国内地办案资料（法域档案、期限规则、节假日、文书模板和版式、审查清单、法院和仲裁机构名录、案由、行政区划、精选法规、研究笔记的领域和方法页）"}
@@ -85,17 +88,34 @@ def build_packs(repo, dist, version, release_url):
         with gzip.GzipFile(filename="", mode="wb", fileobj=out, compresslevel=9, mtime=0) as g: g.write(raw)
         data, name = out.getvalue(), pid + ".tar.gz"
         with open(os.path.join(dist, name), "wb") as f: f.write(data)
+        # The content digest leaves out pack.json's version, so an unchanged folder keeps its digest.
+        content = packinfo.files_sha256([(f"{jurisdiction}/{rel}", packinfo.json_without(data, ("version",)) if rel == "pack.json" else data)
+                                         for rel, data in entries])
         packs.append({"id": pid, "kind": "practice", "jurisdiction": jurisdiction, "title": TITLES.get(jurisdiction, f"办案资料：{jurisdiction}"),
                       "version": version, "schemaVersion": SCHEMA_VERSION, "file": name, "url": release_url + name,
                       "size": len(data), "sha256": hashlib.sha256(data).hexdigest(), "rawSize": len(raw),
-                      "rawSha256": hashlib.sha256(raw).hexdigest(), "counts": {**count, "files": len(entries)}})
+                      "rawSha256": hashlib.sha256(raw).hexdigest(), "contentSha256": content, "counts": {**count, "files": len(entries)}})
     return packs
+
+
+def update_catalog(repo, built, version, first_release=False):
+    """Replace the practice[] entries of <repo>/catalog.json with freshly built ones."""
+    path = os.path.join(repo, "catalog.json")
+    with open(path, encoding="utf-8") as f: catalog = json.load(f)
+    _, previous = packinfo.require_previous(repo, version, first_release)
+    packinfo.set_updated_in(built, previous, version)
+    catalog["practice"] = [packinfo.order_entry(p) for p in built]
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(catalog, f, ensure_ascii=False, indent=1); f.write("\n")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True); ap.add_argument("--dist", required=True); ap.add_argument("--version", required=True)
+    ap.add_argument("--first-release", action="store_true", help="no earlier release tag exists; every pack is new")
     args = ap.parse_args()
-    built = build_packs(os.path.abspath(args.repo), os.path.abspath(args.dist), args.version,
+    repo = os.path.abspath(args.repo)
+    built = build_packs(repo, os.path.abspath(args.dist), args.version,
                         f"https://github.com/zaenzhang/lexorder-law-data/releases/download/v{args.version}/")
-    for p in built: print(p["file"], p["size"], p["sha256"], json.dumps(p["counts"], ensure_ascii=False))
+    update_catalog(repo, built, args.version, args.first_release)
+    for p in built: print(p["file"], p["size"], p["sha256"], "updatedIn", p["updatedIn"], json.dumps(p["counts"], ensure_ascii=False))

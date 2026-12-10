@@ -9,6 +9,8 @@
  "publishedOn": "2004-01-01",
  "effectiveFrom": "2004-09-11",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2017-10-01",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",

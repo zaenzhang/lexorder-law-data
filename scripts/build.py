@@ -2,25 +2,38 @@
 """Build lexorder-law-data from the pinned upstream sources.
 
 Usage: build.py --sources <dir> --repo <dir> --dist <dir> --version <YYYY.MM.DD> [--no-tree]
+                [--first-release] [--verify-catalog <catalog.json>]
 
 <sources> holds one checkout per entry of sources.lock.json, named by its id
 (see scripts/fetch_sources.sh). The build writes
   * the readable tree in the repository (statutes/ for national documents, cases/, reference/)
-  * the release packs and catalog.json in <dist>
+  * the release packs, catalog.json and quality.json in <dist>
+Each pack's updatedIn compares its contentSha256 with the catalog.json of the last released tag (git tags
+must be fetched). A release build passes --verify-catalog with the committed catalog.json instead: every
+pack must have the digest written there, and its updatedIn is kept.
 Only the Python standard library is used.
 """
 from datetime import date
 import argparse, base64, gzip, hashlib, io, json, os, re, shutil, sqlite3, subprocess, sys, tarfile, urllib.parse
-import practice
+import practice, packinfo, quality, versions
+from cn_text import NUM, cn2int, effective, leaked_headings, name_key, split_articles
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--sources", required=True); ap.add_argument("--repo", required=True)
 ap.add_argument("--dist", required=True); ap.add_argument("--version", required=True)
 ap.add_argument("--no-tree", action="store_true", help="only build the release packs")
+ap.add_argument("--first-release", action="store_true", help="no earlier release tag exists; every pack is new")
+ap.add_argument("--verify-catalog", help="committed catalog.json whose contentSha256 values the packs must match")
 args = ap.parse_args()
 SRC, REPO, DIST, VERSION = args.sources, args.repo, args.dist, args.version
 LOCK = {s["id"]: s for s in json.load(open(os.path.join(REPO, "sources.lock.json"), encoding="utf-8"))["sources"]}
 RELEASE_URL = f"https://github.com/zaenzhang/lexorder-law-data/releases/download/v{VERSION}/"
+if args.verify_catalog:
+    COMMITTED = json.load(open(args.verify_catalog, encoding="utf-8"))
+    PREVIOUS = None
+else:
+    COMMITTED = None
+    PREVIOUS = packinfo.require_previous(REPO, VERSION, args.first_release)[1]  # fail early, before the long build
 
 # ------------------------------------------------------------------ helpers
 BAD = re.compile(r'[\\/:*?"<>|\r\n\t]')
@@ -33,69 +46,9 @@ def write_json(path, value, indent=1):
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(value, f, ensure_ascii=False, indent=indent); f.write("\n")
 
-def name_key(title):
-    t = re.sub(r"[\s　《》〈〉]", "", title).replace("(", "（").replace(")", "）")
-    return re.sub(r"^中华人民共和国", "", t)
-
 def blob_url(source_id, path):
     s = LOCK[source_id]
     return f"{s['repository']}/blob/{s['commit']}/{urllib.parse.quote(path)}"
-
-DIGITS = {c: i for i, c in enumerate("零一二三四五六七八九")}
-def cn2int(text):
-    text = text.replace("〇", "零").replace("两", "二")
-    if text.isdigit(): return int(text)
-    section = current = 0
-    for ch in text:
-        if ch in DIGITS: current = DIGITS[ch]
-        elif ch == "十": section += (current or 1) * 10; current = 0
-        elif ch == "百": section += (current or 1) * 100; current = 0
-        elif ch == "千": section += (current or 1) * 1000; current = 0
-        else: return 0
-    return section + current
-
-NUM = "〇零一二两三四五六七八九十百千0-9"
-ART = re.compile(rf"^第([{NUM}]+)条(?:之([一二三四五六七八九十]+))?(.*)$", re.S)
-HEAD = re.compile(rf"^第[{NUM}]+(分编|编|章|节)(?:[ 　\t]|$)")
-RANK = {"编": 0, "分编": 1, "章": 2, "节": 3}
-
-def split_articles(lines):
-    """Split body lines into (preamble, articles, appendix). Numbering that runs backwards ends the article list."""
-    preamble, articles, appendix, path, last, done = [], [], [], [None] * 4, None, False
-    for raw in lines:
-        line = re.sub(r"^[#>\s　]+", "", raw).strip()
-        if not line: continue
-        if done: appendix.append(line); continue
-        h = HEAD.match(line)
-        if h and len(line) < 60:
-            r = RANK[h.group(1)]; path[r] = re.sub(r"[ 　\t]+", " ", line); path[r + 1:] = [None] * (3 - r); continue
-        m = ART.match(line)
-        if m:
-            key = (cn2int(m.group(1)), cn2int(m.group(2)) if m.group(2) else 0)
-            rest = m.group(3)
-            spaced = rest[:1] in (" ", "　", "\t", "")
-            follows = (last is None and key == (1, 0)) or (last is not None and (key == (last[0] + 1, 0) or key == (last[0], last[1] + 1)))
-            if key[0] and (follows or (spaced and (last is None or key > last))):
-                label = f"第{m.group(1)}条" + (f"之{m.group(2)}" if m.group(2) else "")
-                art = {"number": key[0], "label": label, "text": (label + " " + rest.strip()).strip()}
-                if key[1]: art["subNumber"] = key[1]
-                chapter = " / ".join(p for p in path if p)
-                if chapter: art["chapter"] = chapter
-                articles.append(art); last = key; continue
-            if key[0] and spaced and last is not None and key <= last and key[0] <= 3:
-                done = True; appendix.append(line); continue  # a second document (附件、被引用的条文) starts here
-        if articles: articles[-1]["text"] += "\n" + line
-        else: preamble.append(line)
-    return preamble, articles, appendix
-
-def effective(published, stated, text):
-    """Return (effectiveFrom, basis)."""
-    if stated: return stated, "stated"
-    tail = text[-1500:]
-    m = re.findall(r"自(\d{4})年(\d{1,2})月(\d{1,2})日起(?:施行|实施|执行|生效|试行)", tail)
-    if m: return "%04d-%02d-%02d" % tuple(int(x) for x in m[-1]), "stated"
-    if re.search(r"自(?:公布|发布|颁布|印发|通过)之日起(?:施行|实施|执行|生效|试行)", tail): return published, "stated"
-    return published, "publication"
 
 # ------------------------------------------------------------------ regions
 REGION_CODES = {"北京": "11", "天津": "12", "河北": "13", "山西": "14", "内蒙古": "15", "辽宁": "21", "吉林": "22", "黑龙江": "23",
@@ -132,11 +85,11 @@ NATIONAL_OFFICE = re.compile(r"^(全国人民代表大会|全国人大|国务院
 
 # ------------------------------------------------------------------ statutes
 statutes, by_key, titles, ids, dates = [], set(), set(), set(), {}
-stats = {"sources": {}, "unnumbered": 0, "publicationDates": 0}
+stats = {"sources": {}, "unnumbered": 0}
 
 def add_statute(source_id, uid, title, level, published, stated_eff, lines, *, branch=None, issuer=None, region=None,
                 office=None, doc_type=None, doc_number=None, validity=None, official_url=None, source_path=None,
-                force_unnumbered=False, extra=None):
+                force_unnumbered=False, extra=None, repealed_on=None):
     title = title.strip()
     preamble, articles, appendix = ([], [], []) if force_unnumbered else split_articles(lines)
     doc = {"schemaVersion": 2, "id": uid, "title": title, "shortName": re.sub(r"^中华人民共和国", "", title),
@@ -158,7 +111,7 @@ def add_statute(source_id, uid, title, level, published, stated_eff, lines, *, b
         eff, basis = effective(published, stated_eff, "\n".join(body))
         doc.update(effectiveFrom=eff, effectiveFromBasis=basis, structure="unnumbered")
         stats["unnumbered"] += 1
-    if basis == "publication": stats["publicationDates"] += 1
+    if repealed_on: doc.update(effectiveTo=repealed_on, effectiveToBasis="source")
     if validity: doc["validity"] = validity
     if official_url: doc["officialUrl"] = official_url
     doc.update(sourceId=source_id, sourceCommit=LOCK[source_id]["commit"] if source_id in LOCK else None, status="community")
@@ -199,6 +152,8 @@ def law_branch(title):
 # 1) whthomas/china-laws: the national database (flk.npc.gov.cn) plus NDRC / MOFCOM rules
 root = os.path.join(SRC, "china-laws", "markdown")
 VALID = {"有效": "有效", "已修改": "已修改", "已废止": "已废止", "尚未生效": "尚未生效"}
+DAY = re.compile(r"\d{4}-\d{2}-\d{2}$")
+source_titles, repealed_by = {}, []  # china-laws id -> title; (row, id of the repealing document)
 for dirpath, _, files in sorted(os.walk(root)):
     for fn in sorted(files):
         if not fn.endswith(".md"): continue
@@ -226,10 +181,15 @@ for dirpath, _, files in sorted(os.walk(root)):
                 level, branch = ("法律", typ) if "全国人" in (office or "全国人") else ("行政法规", None)
             else:
                 level, region = "地方性法规", detect_region(office, title) or "未识别"
-        add_statute("china-laws", uid, title, level, published, (fm.get("effective_date") or "")[:10] or None, lines,
-                    branch=branch, issuer=issuer, region=region, office=office, doc_type=typ,
-                    validity=VALID.get(fm.get("status", "")), official_url=fm.get("url") or None, source_path=rel,
-                    force_unnumbered=typ == "修改、废止的决定")
+        if fm.get("id"): source_titles[fm["id"]] = title
+        repealed_on = (fm.get("repealed_date") or "")[:10]
+        doc = add_statute("china-laws", uid, title, level, published, (fm.get("effective_date") or "")[:10] or None, lines,
+                          branch=branch, issuer=issuer, region=region, office=office, doc_type=typ,
+                          validity=VALID.get(fm.get("status", "")), official_url=fm.get("url") or None, source_path=rel,
+                          force_unnumbered=typ == "修改、废止的决定", repealed_on=repealed_on if DAY.match(repealed_on) else None)
+        if doc and doc.get("effectiveTo") and fm.get("repealed_by"): repealed_by.append((doc, fm["repealed_by"]))
+for doc, by in repealed_by:
+    doc["repealedBy"] = f"《{source_titles[by]}》" if by in source_titles else by
 
 # 2) LawRefBook/Laws: department rules and whatever the national database copy lacks
 LAWS_LEVEL = {"行政法规": "行政法规", "司法解释": "司法解释", "部门规章": "部门规章", "法律解释": "法律解释", **{k: "法律" for k in LAW_BRANCHES},
@@ -292,11 +252,44 @@ for fn in sorted(os.listdir(extra_dir)):
     doc = {"schemaVersion": 2, "id": "lexorder-" + x["id"], "title": x["title"], "shortName": x.get("shortName"),
            "citationTitle": x.get("citationTitle"), "level": "法律", "branch": law_branch(x["title"]), "office": x.get("publisher"),
            "publishedOn": x["publishedOn"], "effectiveFrom": x["effectiveFrom"], "effectiveFromBasis": "stated"}
-    if x.get("effectiveTo"): doc["effectiveTo"] = x["effectiveTo"]
+    if x.get("effectiveTo"): doc.update(effectiveTo=x["effectiveTo"], effectiveToBasis="curated")
     doc.update(validity="已修改", structure="articles", officialUrl=x.get("sourceUrl"), sourceId="lexorder", status=x.get("status", "draft"),
-               sourcePath=f"extra/statutes/{fn}",
-               articles=[{k: a[k] for k in ("number", "subNumber", "label", "text") if a.get(k)} for a in x["articles"]])
+               sourcePath=f"extra/statutes/{fn}")
+    if x.get("headingsSource"): doc["headingsSource"] = x["headingsSource"]  # where chapter headings of an old text were taken from
+    doc["articles"] = [{k: a[k] for k in ("number", "subNumber", "label", "text", "chapter") if a.get(k)} for a in x["articles"]]
     statutes.append(doc); stats["sources"]["lexorder"] = stats["sources"].get("lexorder", 0) + 1
+
+# 5) version chains and validity dates: curated dates, consolidated texts, repeals, next versions (docs/schema.md)
+for s in statutes: s["_name"] = name_key(s["title"])
+curated_dir = os.path.join(REPO, "jurisdictions", "cn-mainland", "statutes")
+curated = []
+for fn in sorted(os.listdir(curated_dir)):
+    if not fn.endswith(".json") or fn == "index.json": continue
+    x = json.load(open(os.path.join(curated_dir, fn), encoding="utf-8"))
+    curated.append({"_name": name_key(x["title"]), "publishedOn": x["publishedOn"], "effectiveFrom": x["effectiveFrom"], "effectiveTo": x.get("effectiveTo"),
+                    "versionKind": x.get("versionKind"), "file": f"jurisdictions/cn-mainland/statutes/{fn}"})
+date_stats = {"curated": versions.apply_curated(statutes, curated)}
+# Amending or repealing decisions and documents without numbered articles are not versions of anything.
+chains = versions.build_chains(statutes, lambda s: s["structure"] != "articles" or s.get("docType") == "修改、废止的决定")
+date_stats["consolidatedText"] = len(versions.fix_consolidated(chains))
+# A retroactive commencement date is plausible for judicial interpretations, judicial documents and rules.
+date_stats["inherited"] = len(versions.mark_inherited(chains, {"法律", "法律解释", "行政法规", "监察法规", "地方性法规"}))
+repeals = []
+for group in json.load(open(os.path.join(REPO, "extra", "repeals.json"), encoding="utf-8"))["repeals"]:
+    for title in group["documents"]:
+        repeals.append({"title": title, "_name": name_key(title), "region": group.get("region"), "effectiveTo": group["effectiveTo"], "repealedBy": group["repealedBy"]})
+date_stats["repeal"] = len(versions.apply_repeals(chains, repeals))
+date_stats["nextVersion"] = len(versions.assign_next_version(chains))
+versions.check(statutes)
+DATE_FIELDS = ("originalEffectiveFrom", "effectiveTo", "effectiveToBasis", "repealedBy")
+for s in statutes:  # keep the date fields together, after effectiveFromBasis
+    out = {}
+    for k, v in s.items():
+        if k in DATE_FIELDS: continue
+        out[k] = v
+        if k == "effectiveFromBasis": out.update((f, s[f]) for f in DATE_FIELDS if s.get(f))
+    s.clear(); s.update(out)
+print("validity dates:", json.dumps(date_stats))
 
 def is_local(s): return s["level"] == "地方性法规"
 def statute_folder(s):
@@ -311,7 +304,7 @@ for s in statutes:
 statutes.sort(key=lambda s: s["_file"])
 
 def statute_meta(s):
-    m = {k: v for k, v in s.items() if k not in ("articles", "paragraphs", "preamble", "appendix", "header", "schemaVersion", "_file") and v is not None}
+    m = {k: v for k, v in s.items() if k not in ("articles", "paragraphs", "preamble", "appendix", "header", "schemaVersion") and not k.startswith("_") and v is not None}
     m["articleCount"] = len(s.get("articles", [])); m["file"] = s["_file"]
     return m
 
@@ -481,7 +474,7 @@ national = [s for s in statutes if not is_local(s)]
 local = [s for s in statutes if is_local(s)]
 if not args.no_tree:
     for d in ("statutes", "cases"): shutil.rmtree(os.path.join(REPO, d), ignore_errors=True)
-    for s in national: write_json(os.path.join(REPO, s["_file"]), {k: v for k, v in s.items() if k != "_file"})
+    for s in national: write_json(os.path.join(REPO, s["_file"]), {k: v for k, v in s.items() if not k.startswith("_")})
     metas = [statute_meta(s) for s in national]
     write_json(os.path.join(REPO, "statutes", "index.json"), {"schemaVersion": 2, "version": VERSION, "jurisdiction": "cn-mainland",
                "note": "只列全国性文件；地方性法规按省份打包发布，见 statutes/地方性法规/README.md 和 catalog.json。", "statutes": metas})
@@ -504,7 +497,9 @@ if not args.no_tree:
 # ------------------------------------------------------------------ release packs
 os.makedirs(DIST, exist_ok=True)
 packs = []
-def finish_pack(pid, kind, title, raw_path, counts, extra=None):
+def finish_pack(pid, kind, title, raw_path, counts, extra=None, content=None):
+    """content: the pack's contentSha256 (computed here for SQLite packs)."""
+    if content is None: content = packinfo.sqlite_sha256(raw_path)
     raw = open(raw_path, "rb").read()
     name = os.path.basename(raw_path) + ".gz"
     buf = io.BytesIO()
@@ -513,7 +508,7 @@ def finish_pack(pid, kind, title, raw_path, counts, extra=None):
     open(os.path.join(DIST, name), "wb").write(data); os.remove(raw_path)
     packs.append({"id": pid, "kind": kind, "title": title, "version": VERSION, "schemaVersion": 1, "file": name, "url": RELEASE_URL + name,
                   "size": len(data), "sha256": hashlib.sha256(data).hexdigest(), "rawSize": len(raw), "rawSha256": hashlib.sha256(raw).hexdigest(),
-                  "counts": counts, "jurisdiction": "cn-mainland", **(extra or {})})
+                  "contentSha256": content, "counts": counts, "jurisdiction": "cn-mainland", **(extra or {})})
 
 STATUTE_SCHEMA = """
 pragma journal_mode=off; pragma synchronous=off;
@@ -522,7 +517,7 @@ create table statutes(
   id text primary key, title text not null, short_name text, name_key text not null, level text not null, branch text, issuer text,
   region text, region_code text, office text, doc_type text, doc_number text, published_on text not null, effective_from text,
   effective_from_basis text, effective_to text, validity text, structure text not null, official_url text, source_id text not null,
-  source_url text, status text, article_count integer not null, extra text);
+  source_url text, status text, article_count integer not null, extra text, effective_to_basis text, repealed_by text);
 create index statutes_name on statutes(name_key, published_on);
 create table articles(
   statute_id text not null, seq integer not null, number integer, sub_number integer not null default 0, label text, chapter text,
@@ -535,12 +530,13 @@ def statute_pack(pid, title, docs, extra=None):
     db = sqlite3.connect(path); db.executescript(STATUTE_SCHEMA)
     rows = 0
     for s in docs:
-        more = {k: s[k] for k in ("preamble", "appendix", "header", "gazetteIssue", "sourcePath") if s.get(k)}
-        db.execute("insert into statutes values(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+        more = {k: s[k] for k in ("preamble", "appendix", "header", "gazetteIssue", "sourcePath", "originalEffectiveFrom", "headingsSource") if s.get(k)}
+        db.execute("insert into statutes values(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
             s["id"], s["title"], s.get("shortName"), name_key(s["title"]), s["level"], s.get("branch"), s.get("issuer"), s.get("region"),
             s.get("regionCode"), s.get("office"), s.get("docType"), s.get("docNumber"), s["publishedOn"], s.get("effectiveFrom"),
             s.get("effectiveFromBasis"), s.get("effectiveTo"), s.get("validity"), s["structure"], s.get("officialUrl"), s["sourceId"],
-            s.get("sourceUrl"), s.get("status"), len(s.get("articles", [])), json.dumps(more, ensure_ascii=False) if more else None))
+            s.get("sourceUrl"), s.get("status"), len(s.get("articles", [])), json.dumps(more, ensure_ascii=False) if more else None,
+            s.get("effectiveToBasis"), s.get("repealedBy")))
         if s["structure"] == "articles":
             body = [(s["id"], i, a["number"], a.get("subNumber", 0), a["label"], a.get("chapter"), a["text"]) for i, a in enumerate(s["articles"])]
         else:
@@ -594,31 +590,46 @@ db.commit(); db.execute("vacuum"); db.close()
 finish_pack("cases", "cases", "案例（人民法院案例库、指导性案例、公报案例、典型案例）", path, {"cases": len(cases), "byKind": kinds})
 
 tar_path = os.path.join(DIST, "reference.tar")
+ref_files = []
 with tarfile.open(tar_path, "w") as tar:
     for fn in sorted(os.listdir(ref_dir)):
         if not fn.endswith(".json"): continue
         info = tarfile.TarInfo("reference/" + fn); data = open(os.path.join(ref_dir, fn), "rb").read()
         info.size, info.mtime, info.mode = len(data), 0, 0o644
         tar.addfile(info, io.BytesIO(data))
+        ref_files.append((info.name, packinfo.json_without(data, ("source", "commit"))))
 finish_pack("reference", "reference", "参考表（节假日、行政区划、罪名、译名、法条引用）", tar_path,
-            {"files": sorted(f for f in os.listdir(ref_dir) if f.endswith(".json"))})
+            {"files": sorted(f for f in os.listdir(ref_dir) if f.endswith(".json"))}, content=packinfo.files_sha256(ref_files))
 
 levels, validity = {}, {}
 for s in statutes:
     levels[s["level"]] = levels.get(s["level"], 0) + 1
     validity[s.get("validity") or "未标注"] = validity.get(s.get("validity") or "未标注", 0) + 1
+practice_packs = practice.build_packs(REPO, DIST, VERSION, RELEASE_URL)
+if COMMITTED: packinfo.take_committed(packs + practice_packs, COMMITTED)
+else: packinfo.set_updated_in(packs + practice_packs, PREVIOUS, VERSION)
 catalog = {
     "schemaVersion": 1, "version": VERSION, "jurisdiction": "cn-mainland",
+    "notesUrl": packinfo.NOTES_URL.format(version=VERSION),
     "summary": {"statutes": len(statutes), "national": len(national), "local": len(local),
                 "articles": sum(len(s.get("articles", [])) for s in statutes), "unnumbered": stats["unnumbered"],
-                "effectiveDateFromPublication": stats["publicationDates"], "byLevel": levels, "byValidity": validity,
-                "bySource": stats["sources"], "cases": len(cases), "casesByKind": kinds},
-    "sources": list(LOCK.values()), "packs": packs,
+                "effectiveDateFromPublication": sum(1 for s in statutes if s["effectiveFromBasis"] == "publication" and not s.get("originalEffectiveFrom")),
+                "byLevel": levels, "byValidity": validity, "bySource": stats["sources"], "cases": len(cases), "casesByKind": kinds},
+    "sources": list(LOCK.values()), "packs": [packinfo.order_entry(p) for p in packs],
     # Listed apart from packs: clients released before practice packs existed reject a pack kind they do not know.
-    "practice": practice.build_packs(REPO, DIST, VERSION, RELEASE_URL),
+    "practice": [packinfo.order_entry(p) for p in practice_packs],
 }
 write_json(os.path.join(DIST, "catalog.json"), catalog)
 if not args.no_tree: write_json(os.path.join(REPO, "catalog.json"), catalog)
+
+# Quality report: attached to the release, not part of catalog.json.
+national_chains = {k: m for k, m in chains.items() if not k[0]}
+local_chains = {k: m for k, m in chains.items() if k[0]}
+write_json(os.path.join(DIST, "quality.json"), {
+    "schemaVersion": 1, "version": VERSION, "description": quality.DESCRIPTION,
+    "jurisdictions": {"cn-mainland": {"statutes": {
+        "national": quality.statute_report(national, national_chains, leaked_headings),
+        "local": quality.statute_report(local, local_chains, leaked_headings)}}}})
 with open(os.path.join(DIST, "SHA256SUMS"), "w", newline="\n") as f:
     for p in packs + catalog["practice"]: f.write(f"{p['sha256']}  {p['file']}\n")
 print(json.dumps(catalog["summary"], ensure_ascii=False, indent=1))

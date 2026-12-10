@@ -11,6 +11,8 @@
  "publishedOn": "2020-12-26",
  "effectiveFrom": "2021-03-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-03-01",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "有效",
  "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3OTZhNjM2YTAxNzk4MjJhMTk2NDBjOTI%3D",

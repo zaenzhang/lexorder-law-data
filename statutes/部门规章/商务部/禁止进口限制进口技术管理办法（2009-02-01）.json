@@ -11,6 +11,8 @@
  "publishedOn": "2009-02-01",
  "effectiveFrom": "2009-02-01",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2019-11-30",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "有效",
  "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_49ccabcd9a7a4536ac7df03e0191d06a.html",

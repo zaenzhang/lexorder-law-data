@@ -9,6 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # tags and history: catalog.json of earlier releases
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -17,11 +19,16 @@ jobs:
           version="${GITHUB_REF_NAME#v}"
           test "$(python3 -c "import json;print(json.load(open('catalog.json'))['version'])")" = "$version"
           echo "VERSION=$version" >> "$GITHUB_ENV"
+      - name: Unit tests
+        run: python3 -m unittest scripts/test_build.py
+      - name: Check the curated statutes' headings against the tree
+        run: python3 scripts/statute_headings.py --repo . --check
       - name: Fetch pinned sources
         run: scripts/fetch_sources.sh "$RUNNER_TEMP/sources"
       - name: Build packs
-        run: python3 scripts/build.py --sources "$RUNNER_TEMP/sources" --repo . --dist dist --version "$VERSION" --no-tree
+        # Fails when a pack's contentSha256 differs from the committed catalog.json; updatedIn is taken from it.
+        run: python3 scripts/build.py --sources "$RUNNER_TEMP/sources" --repo . --dist dist --version "$VERSION" --no-tree --verify-catalog catalog.json
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/*.gz dist/catalog.json dist/SHA256SUMS --title "$GITHUB_REF_NAME" --notes-file docs/release-notes.md
+        run: gh release create "$GITHUB_REF_NAME" dist/*.gz dist/catalog.json dist/SHA256SUMS dist/quality.json --title "$GITHUB_REF_NAME" --notes-file docs/release-notes.md
