@@ -11,6 +11,7 @@ Only the Python standard library is used.
 """
 from datetime import date
 import argparse, base64, gzip, hashlib, io, json, os, re, shutil, sqlite3, subprocess, sys, tarfile, urllib.parse
+import practice
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--sources", required=True); ap.add_argument("--repo", required=True)
@@ -512,7 +513,7 @@ def finish_pack(pid, kind, title, raw_path, counts, extra=None):
     open(os.path.join(DIST, name), "wb").write(data); os.remove(raw_path)
     packs.append({"id": pid, "kind": kind, "title": title, "version": VERSION, "schemaVersion": 1, "file": name, "url": RELEASE_URL + name,
                   "size": len(data), "sha256": hashlib.sha256(data).hexdigest(), "rawSize": len(raw), "rawSha256": hashlib.sha256(raw).hexdigest(),
-                  "counts": counts, **(extra or {})})
+                  "counts": counts, "jurisdiction": "cn-mainland", **(extra or {})})
 
 STATUTE_SCHEMA = """
 pragma journal_mode=off; pragma synchronous=off;
@@ -599,7 +600,7 @@ with tarfile.open(tar_path, "w") as tar:
         info = tarfile.TarInfo("reference/" + fn); data = open(os.path.join(ref_dir, fn), "rb").read()
         info.size, info.mtime, info.mode = len(data), 0, 0o644
         tar.addfile(info, io.BytesIO(data))
-finish_pack("reference", "reference", "参考表（节假日、行政区划、案由、法院、仲裁机构、罪名、译名、法条引用）", tar_path,
+finish_pack("reference", "reference", "参考表（节假日、行政区划、罪名、译名、法条引用）", tar_path,
             {"files": sorted(f for f in os.listdir(ref_dir) if f.endswith(".json"))})
 
 levels, validity = {}, {}
@@ -613,10 +614,12 @@ catalog = {
                 "effectiveDateFromPublication": stats["publicationDates"], "byLevel": levels, "byValidity": validity,
                 "bySource": stats["sources"], "cases": len(cases), "casesByKind": kinds},
     "sources": list(LOCK.values()), "packs": packs,
+    # Listed apart from packs: clients released before practice packs existed reject a pack kind they do not know.
+    "practice": practice.build_packs(REPO, DIST, VERSION, RELEASE_URL),
 }
 write_json(os.path.join(DIST, "catalog.json"), catalog)
 if not args.no_tree: write_json(os.path.join(REPO, "catalog.json"), catalog)
 with open(os.path.join(DIST, "SHA256SUMS"), "w", newline="\n") as f:
-    for p in packs: f.write(f"{p['sha256']}  {p['file']}\n")
+    for p in packs + catalog["practice"]: f.write(f"{p['sha256']}  {p['file']}\n")
 print(json.dumps(catalog["summary"], ensure_ascii=False, indent=1))
-print("packs:", len(packs), "total", sum(p["size"] for p in packs) // 1048576, "MB")
+print("packs:", len(packs) + len(catalog["practice"]), "total", sum(p["size"] for p in packs + catalog["practice"]) // 1048576, "MB")

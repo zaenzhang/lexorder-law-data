@@ -5,12 +5,15 @@
 ## catalog.json
 
 ```
-{ schemaVersion, version, jurisdiction, summary, sources[], packs[] }
-packs[]: { id, kind: statutes|cases|reference, title, version, schemaVersion, file, url,
+{ schemaVersion, version, jurisdiction, summary, sources[], packs[], practice[] }
+packs[]: { id, kind: statutes|cases|reference, jurisdiction, title, version, schemaVersion, file, url,
            size, sha256,          // 压缩后文件
            rawSize, rawSha256,    // 解压后文件
            counts, region?, regionCode? }
+practice[]: 字段同 packs[]，kind 固定为 practice，每个法域一项
 ```
+
+办案资料包单独列在 `practice` 里：早于它发布的客户端不认识 `practice` 这种包，放进 `packs` 会让它们读不了整个目录。
 
 ## 法规包（statutes-*.sqlite）
 
@@ -69,9 +72,31 @@ case_statutes(case_id, law, law_key, article, article_number)   -- 案例引用�
 |---|---|
 | `holidays.json` | 2007–2027 年法定节假日和调休（`isOffDay=false` 是调休上班日） |
 | `regions.json` | 省、地、县三级行政区划代码 |
-| `causes.json` | 民事、行政案由和刑事罪名 |
-| `courts.json` | 法院名录（首批） |
-| `arbitration-institutions.json` | 仲裁机构 |
 | `crimes.json` | 856 个罪名的概念、构成、认定、处罚、法条、司法解释（约 2018 年） |
 | `law-titles-en.json`、`legal-terms-en.json` | 法规名称和术语的英文译名（非官方） |
 | `article-references.json` | 法条之间的引用关系（机器解析） |
+
+## 办案资料包（practice-<法域代码>.tar.gz）
+
+普通 ustar 格式的 tar，内容是 `jurisdictions/<法域代码>/` 的原样文件，路径以 `<法域代码>/` 开头，另加一个 `<法域代码>/pack.json`：
+
+```
+{ schemaVersion, id, kind: "practice", jurisdiction, version, counts }
+```
+
+同一份目录每次打出来的 tar 字节相同（文件按路径排序，时间、属主、权限固定）。
+
+| 路径 | 内容 | 格式 |
+|---|---|---|
+| `profile/` | 法域档案 | TOML；`profile.toml` 的 `id` 是法域代码，`version` 是档案版本 |
+| `statutes/` | 精选法规 | `index.json` 目录加每件一个 JSON，字段同上文“仓库里的 JSON”，另有 `versionId`、`citationTitle` |
+| `deadlines/*.json` | 期限规则表 | `{ version, status, rules[] }`，每条有 `id`、`amount`、`unit`、触发事件和依据 |
+| `calendars/<法域代码>-<年>.json` | 节假日 | `{ year, status, holidays[], workdays[] }`，逐日 |
+| `templates/<id>.json` + `<id>.docx` | 文书模板 | 字段定义和版面成对 |
+| `doc-styles/*.json` | 文书版式 | 纸张、字体、段落、页码 |
+| `review-packs/*.json` | 合同审查清单 | `{ id, version, columns[] }`，每列带 `citations` |
+| `research-sources/*.json` | 检索来源目录 | `{ version, sources[] }` |
+| `invoice-templates/` | 账单模板 | `.docx` |
+| `courts.json`、`court-code-table-2015.json`、`arbitration-institutions.json`、`causes.json`、`regions.json` | 名录和代码表 | 见各文件的 `notes` |
+
+律迹主仓库的法域登记表（`apps/server/resources/lexorder/jurisdictions/index.json`）记录每类资料在包里的相对路径，读取时由对应功能的代码校验格式。字段的不兼容改动提高 `pack.json` 的 `schemaVersion`，律迹只安装它认识的版本。

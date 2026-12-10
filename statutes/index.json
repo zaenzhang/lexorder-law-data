@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "version": "2026.12.09",
+ "version": "2026.12.10",
  "jurisdiction": "cn-mainland",
  "note": "只列全国性文件；地方性法规按省份打包发布，见 statutes/地方性法规/README.md 和 catalog.json。",
  "statutes": [
