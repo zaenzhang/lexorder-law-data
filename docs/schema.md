@@ -97,6 +97,22 @@ case_statutes(case_id, law, law_key, article, article_number)   -- 案例引用�
 | `review-packs/*.json` | 合同审查清单 | `{ id, version, columns[] }`，每列带 `citations` |
 | `research-sources/*.json` | 检索来源目录 | `{ version, sources[] }` |
 | `invoice-templates/` | 账单模板 | `.docx` |
+| `research-wiki/` | 研究笔记的法域内容 | `manifest.json` 加 Markdown 页面，见下 |
 | `courts.json`、`court-code-table-2015.json`、`arbitration-institutions.json`、`causes.json`、`regions.json` | 名录和代码表 | 见各文件的 `notes` |
+
+### research-wiki/
+
+律迹的“研究笔记”对每个法域是同一个页面，随法域变化的内容从这里读。没有这个目录的法域照常可用，只是领域用通用叫法，没有法域专属的方法页。
+
+`manifest.json`：
+
+```
+{ schemaVersion: 1, jurisdiction, language, status, checkedOn, notes,
+  tools[],   // 这个法域可用的内置检索入口：statute-search（查法条）、case-library（案例库）
+  areas[],   // { id, label }：领域的稳定编号和这个法域的叫法；编号沿用律迹的通用领域表，可以增加法域自己的领域
+  pages[] }  // { id, kind: "method" | "template", title, summary, file, knowledgeType? }
+```
+
+`pages[].file` 是相对 `research-wiki/` 的 Markdown 路径，文件名用 ASCII（tar 的路径上限是 100 字节）。`method` 是只读的检索方法页，页末写明条文出处和核对日期。`template` 是新建笔记时的正文骨架，不带一级标题，`knowledgeType` 是笔记类型（`issue`、`case-note`、`legislation-note`、`comparison`）。
 
 律迹主仓库的法域登记表（`apps/server/resources/lexorder/jurisdictions/index.json`）记录每类资料在包里的相对路径，读取时由对应功能的代码校验格式。字段的不兼容改动提高 `pack.json` 的 `schemaVersion`，律迹只安装它认识的版本。

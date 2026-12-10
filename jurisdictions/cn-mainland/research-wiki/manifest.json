@@ -1,0 +1,37 @@
+{
+ "schemaVersion": 1,
+ "jurisdiction": "cn-mainland",
+ "language": "zh-Hans",
+ "status": "draft",
+ "checkedOn": "2026-12-10",
+ "notes": "律迹整理，没有经过执业律师逐条核对。方法页引用的条文出处写在各页末尾。",
+ "tools": ["statute-search", "case-library"],
+ "areas": [
+  {"id": "contracts", "label": "合同"},
+  {"id": "torts", "label": "侵权责任"},
+  {"id": "corporate", "label": "公司与商事"},
+  {"id": "employment", "label": "劳动与社会保障"},
+  {"id": "property", "label": "物权、不动产与建设工程"},
+  {"id": "family", "label": "婚姻家庭与继承"},
+  {"id": "finance", "label": "金融与证券"},
+  {"id": "insolvency", "label": "破产与重整"},
+  {"id": "intellectual-property", "label": "知识产权"},
+  {"id": "competition", "label": "反垄断与反不正当竞争"},
+  {"id": "privacy-technology", "label": "数据、网络与个人信息"},
+  {"id": "tax", "label": "税务与海关"},
+  {"id": "public", "label": "行政与宪法"},
+  {"id": "regulatory", "label": "环境资源与行业监管"},
+  {"id": "criminal", "label": "刑事"},
+  {"id": "immigration", "label": "出入境与国籍"},
+  {"id": "procedure", "label": "诉讼、仲裁与执行"},
+  {"id": "international", "label": "涉外与国际法"}
+ ],
+ "pages": [
+  {"id": "similar-case-search", "kind": "method", "title": "类案检索怎么做",
+   "summary": "检索范围和顺序、怎么判断是不是类案、检索结果在法庭上有什么分量。", "file": "methods/similar-case-search.md"},
+  {"id": "temporal-application", "kind": "method", "title": "法条时效与新旧法衔接",
+   "summary": "先定法律事实发生的时间，再定适用哪个版本的条文。", "file": "methods/temporal-application.md"},
+  {"id": "similar-case-report", "kind": "template", "title": "类案检索报告", "knowledgeType": "issue",
+   "summary": "按检索主体、时间、平台、方法、结果和运用情况记录一次类案检索。", "file": "templates/similar-case-report.md"}
+ ]
+}

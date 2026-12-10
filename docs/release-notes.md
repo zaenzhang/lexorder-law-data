@@ -8,13 +8,11 @@
 
 ## 新增
 
-- **中国内地办案资料包** `practice-cn-mainland.tar.gz`：法域档案、精选法规 75 件、期限规则 60 条、2025–2027 年节假日、文书模板 61 个和版式、审查清单、法院名录、仲裁机构、案由、行政区划。源文件在 `jurisdictions/cn-mainland/`。
-- `catalog.json` 新增 `practice` 列表，每个数据包增加 `jurisdiction` 字段，便于按法域选用。
+- **研究笔记资料**：办案资料包新增 `research-wiki/` 目录，供律迹的“研究笔记”按法域使用。中国内地首批包括 18 个法律领域的叫法、2 篇检索方法（类案检索怎么做、法条时效与新旧法衔接）和 1 个笔记模板（类案检索报告）。方法页和模板标记为草稿，引用的条文已与官方文本核对。格式见 [docs/schema.md](https://github.com/zaenzhang/lexorder-law-data/blob/main/docs/schema.md)。
 
 ## 变更
 
-- 案由、法院、仲裁机构三张表从参考表包移到办案资料包，参考表包现为 6 张表。
-- 法规（32,213 件）和案例（7,098 篇）的内容与 2026.12.09 相同。
+- 法规、案例、参考表和其他办案资料的内容与 2026.12.10 相同。
 
 ## 下载
 
@@ -29,19 +27,17 @@
 
 ---
 
-# v2026.12.10
+# v2026.12.11
 
 Open legal data packs for [LexOrder](https://github.com/zaenzhang/LexOrder) and other tools. In LexOrder, install or update them under **Settings → 法规库** (statute library); no manual download is needed.
 
 ## New
 
-- **Mainland China practice pack** `practice-cn-mainland.tar.gz`: the jurisdiction profile, 75 selected statutes, 60 deadline rules, public holidays for 2025–2027, 61 document templates with layouts, review checklists, court and arbitration institution directories, causes of action and administrative regions. Sources live in `jurisdictions/cn-mainland/`.
-- `catalog.json` gains a `practice` list, and every pack carries a `jurisdiction` field.
+- **Research notes material**: the practice pack gains a `research-wiki/` folder that LexOrder's research notes read per jurisdiction. Mainland China starts with names for 18 areas of law, 2 research method pages (searching similar cases; temporal application of old and new law) and 1 note template (similar-case search report). The method pages and template are marked as drafts; the provisions they quote were checked against the official texts. The format is described in [docs/schema.md](https://github.com/zaenzhang/lexorder-law-data/blob/main/docs/schema.md).
 
 ## Changes
 
-- The causes of action, courts and arbitration institutions tables moved from the reference pack to the practice pack; the reference pack now holds 6 tables.
-- Statutes (32,213) and cases (7,098) are unchanged from 2026.12.09.
+- Statutes, cases, reference tables and the rest of the practice data are unchanged from 2026.12.10.
 
 ## Download
 
