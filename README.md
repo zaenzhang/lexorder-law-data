@@ -30,7 +30,9 @@ cases/
   指导性案例/  公报案例/<年份>/  典型案例/<专题>/
 reference/                     参考表（JSON）
 extra/statutes/                律迹自行整理的历史版本
+extra/repeals.json             律迹整理的废止记录（来源没写失效日期的）
 jurisdictions/<法域代码>/       按法域的办案资料，见 jurisdictions/README.md
+eval/case-search/              类案检索评估集
 ```
 
 ### 程序下载
@@ -41,7 +43,7 @@ jurisdictions/<法域代码>/       按法域的办案资料，见 jurisdictions
 https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/catalog.json
 ```
 
-`catalog.json` 列出每个包的 `id`、`url`、`size`、`sha256` 和数量。客户端先读它，只下载需要的包，校验 `sha256` 后导入，再在本机建全文索引（SQLite FTS5 trigram 即可，中文不需要分词库）。
+`catalog.json` 列出每个包的 `id`、`url`、`size`、`sha256`、数量，以及内容摘要 `contentSha256` 和内容最后一次变化所在的版本 `updatedIn`；顶层的 `notesUrl` 指向本版本的发布说明。客户端先读它，只下载需要的包，校验 `sha256` 后导入，再在本机建全文索引（SQLite FTS5 trigram 即可，中文不需要分词库）。判断有没有更新时比较 `updatedIn`，内容没变的包不必重新下载。每个版本另附质量报告 `quality.json`（缺时效、缺日期、施行区间冲突等指标）。
 
 | 数据包 | 内容 | 大小 |
 |---|---|---:|
@@ -59,7 +61,9 @@ https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/catalog.
 
 - `status: community` 表示来自社区整理，没有逐条核验；`draft` 表示律迹整理的草稿。引用前请对照官方文本（`officialUrl` 指向国家法律法规数据库）。
 - `validity` 是来源标注的时效（有效、已修改、已废止、尚未生效）。没有标注不代表有效。
-- `effectiveFromBasis: publication` 表示来源没写施行日期，`effectiveFrom` 暂记为公布日期。
+- `effectiveFromBasis: publication` 表示来源没写施行日期，`effectiveFrom` 暂记为公布日期；汇编文本沿用了原法施行日的，也改记为公布日期，原值在 `originalEffectiveFrom`。`inherited` 表示施行日期沿用自没有收录的更早文本，这一版本公布前的文本可能不同。
+- `effectiveTo` 是失效日期，不含当日（这一天起不再适用）。`effectiveToBasis` 说明来由：`source` 来源写明、`curated` 律迹整理、`repeal` 废止记录（`repealedBy` 写明依据）、`next-version` 同一法规下一版本的施行日。没有 `effectiveTo` 不代表仍然有效。
+- 司法解释等文件的分部标题（“一、管辖”“（一）不动产抵押”）和法律的编章一样记在条文的 `chapter` 里。
 - `structure: unnumbered` 表示文件没有“第几条”结构（批复、解释、决定等），正文按段落保存。
 
 ## 来源
@@ -77,10 +81,12 @@ https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/catalog.
 近期
 
 - [ ] **时效**：6,448 件法规没有时效标注（多数来自 LawRefBook 和 laws-data），对照国家法律法规数据库补 `validity` 和 `officialUrl`。
-- [ ] **失效日期**：新增 `effectiveTo`。已修改、已废止的版本目前没有失效日期，按日期查询会返回旧版本。
-- [ ] **施行日期**：1,501 件只有公布日期，从“自……起施行”条款、修改决定和官方页面补齐。
+- [ ] **失效日期**（部分完成）：已新增 `effectiveTo`（不含当日）和依据 `effectiveToBasis`，7,723 个版本有了失效日期：按版本链 7,640、来源写明 50、律迹整理 24、《民法典》第一千二百六十条废止的九部法律 9。还缺：没有后续版本、来源也没写废止日的已废止文件（《民法典》名单以外，现有 1,910 件标为已废止但没有失效日期），法释〔2020〕16 号一次废止的 116 件司法解释，以及律迹主程序里写死的民法典废止名单（新数据发布后删除）。
+- [ ] **施行日期**：1,500 件只有公布日期，从“自……起施行”条款、修改决定和官方页面补齐。汇编文本沿用原法施行日的 133 个版本已改记为公布日期；其中由同一天的修改决定另定施行日期的（如刑法修正案（九）），按决定推算实际施行日。
+- [ ] **编章目录**：司法解释的“一、……”分部标题已识别，精选法规 75 件中 46 件有编章目录。公司法 1993/1999/2004/2005 版和行政诉讼法 1989 版还没有，需要在能访问官方网站的电脑上按原文补（`extra/statutes/` 的 `headingsSource`）。
 - [ ] **条号**：12 件全国性文件有重复条号，修正切条规则，构建时把条号重复列为错误。
-- [ ] **质量报告**：每次构建输出缺时效、缺日期、条号重复等指标，随 Release 发布。
+- [x] **质量报告**：每次构建输出 `quality.json`（缺时效、只有公布日期、施行日早于公布日、同名同日重复、施行区间冲突、已修改或已废止但没有失效日期、漏进正文的标题行、重复条号、版本链），随 Release 发布。
+- [ ] **类案检索评估集**：现有自动生成的冒烟测试集（`eval/case-search/`）。下一步请律师写 30–50 个查询，并对前 10 个结果判断相关度。
 
 中期
 
@@ -93,7 +99,7 @@ https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/catalog.
 
 远期
 
-- [ ] **版本链**：同一法规的各版本连成链，可按任意日期取当时有效的文本。
+- [ ] **版本链**：同一法规的各版本已按地区和名称连成链，可按日期取当时有效的版本；以后改用官方编号做链的标识（其他法域用 ELI、CELEX 等），并补齐缺失的历史版本。
 - [ ] **增量包**：客户端只下载上一版本之后的变化。
 - [ ] **CI 检查**：质量指标变差时提示。
 
@@ -123,17 +129,29 @@ https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/catalog.
 只需要 Python 3 标准库。
 
 ```
+git fetch --tags                             # updatedIn 要和上一个发布版本比较
 scripts/fetch_sources.sh /tmp/sources       # 按 sources.lock.json 取各来源
 python3 scripts/build.py --sources /tmp/sources --repo . --dist dist --version <YYYY.MM.DD>
+python3 scripts/statute_headings.py --repo .  # 把编章标题拷进精选法规
+python3 -m unittest scripts/test_build.py
 ```
 
-构建会重写 `statutes/`、`cases/`、`reference/` 和 `catalog.json`，并在 `dist/` 生成数据包。生成结果不手工修改；`extra/statutes/` 和 `jurisdictions/` 由律迹人工维护，构建只读取、不改写。只改了 `jurisdictions/` 时，可以单独打办案资料包，不需要取来源：
+构建会重写 `statutes/`、`cases/`、`reference/` 和 `catalog.json`，并在 `dist/` 生成数据包和质量报告 `quality.json`。生成结果不手工修改；`extra/` 和 `jurisdictions/` 由律迹人工维护，构建只读取、不改写（精选法规的编章标题由 `statute_headings.py` 从 `statutes/` 树拷入）。只改了 `jurisdictions/` 时，可以单独打办案资料包，不需要取来源；它同时改写 `catalog.json` 里 `practice` 的条目：
 
 ```
 python3 scripts/practice.py --repo . --dist dist --version <YYYY.MM.DD>
 ```
 
-发版：更新 `sources.lock.json` 的提交号，重新构建并提交，推送 `v<版本号>` tag，`.github/workflows/release.yml` 会构建数据包并创建 Release。Release 里的 `catalog.json` 是校验值的准绳。
+类案检索评估集由案例包生成：`python3 scripts/case_eval.py --pack dist/cases.sqlite.gz --catalog catalog.json --repo . --out eval/case-search/cn-mainland.json`。
+
+发版：重新构建并提交，推送 `v<版本号>` tag，`.github/workflows/release.yml` 会跑单元测试和编章检查，重新构建数据包（每个包的 `contentSha256` 必须与提交的 `catalog.json` 一致，`updatedIn` 取提交的值）并创建 Release，附上 `quality.json`。Release 里的 `catalog.json` 是校验值的准绳。
+
+### 发版节奏
+
+- **常规版本**：每月上旬一次。手工把 `sources.lock.json` 里各来源的提交号改到最新 → 取来源、构建 → 写本版的发布说明 `docs/release-notes/v<版本号>.md`（同时更新 `docs/release-notes.md`，发布流程用它作 Release 描述）→ 合并 → 由维护者推 tag。不设定时任务，发版要有人推 tag。
+- **修正版本**：发现错误随时发。同一天再发一版用 `YYYY.MM.DD.1`。版本号补零，按文本比较即是先后顺序。
+- **发布说明**：每个版本一份，写给使用者：新增、变更、修复、已知问题。
+- **只提示真正的更新**：每个包的 `updatedIn` 是内容最后一次变化所在的版本，由 `contentSha256` 与上一个发布 tag 的 `catalog.json` 比较得出。律迹只在 `updatedIn` 晚于已安装版本时提示更新。
 
 ## 参与
 
