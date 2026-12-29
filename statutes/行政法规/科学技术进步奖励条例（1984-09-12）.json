@@ -10,6 +10,9 @@
  "publishedOn": "1984-09-12",
  "effectiveFrom": "1984-09-12",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2013-07-18",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家科学技术奖励条例》第二十五条",
  "structure": "articles",
  "officialUrl": "https://zjdy.zjdafw.gov.cn/zjzb/ZJZB-1984-10-14.pdf",
  "sourceId": "cn-law-files",
@@ -97,5 +100,6 @@
    "label": "第十五条",
    "text": "第十五条 本条例自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

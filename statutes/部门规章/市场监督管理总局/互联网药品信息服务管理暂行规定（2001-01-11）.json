@@ -9,6 +9,9 @@
  "publishedOn": "2001-01-11",
  "effectiveFrom": "2001-02-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2004-07-08",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《互联网药品信息服务管理办法》第二十九条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -100,5 +103,6 @@
    "label": "第十六条",
    "text": "第十六条 本规定自2001年2月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

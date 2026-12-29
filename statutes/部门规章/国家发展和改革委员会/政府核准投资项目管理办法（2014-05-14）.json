@@ -11,6 +11,9 @@
  "publishedOn": "2014-05-14",
  "effectiveFrom": "2014-06-14",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2017-04-08",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《企业投资项目核准和备案管理办法》第六十六条",
  "structure": "articles",
  "officialUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/201405/t20140526_960780.html",
  "sourceId": "china-laws",
@@ -254,5 +257,6 @@
    "text": "第三十八条 本办法自2014年6月14日起施行。《企业投资项目核准暂行办法》（国家发展和改革委员会第19号令）同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

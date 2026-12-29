@@ -10,6 +10,9 @@
  "publishedOn": "1991-10-21",
  "effectiveFrom": "1992-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2015-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国预算法》第一百零一条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -489,5 +492,6 @@
    "text": "第七十八条 本条例自1992年1月1日起施行。1951年8月19日中央人民政府政务院公布的《预算决算暂行条例》同时废止。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

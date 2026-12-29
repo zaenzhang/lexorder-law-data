@@ -11,6 +11,9 @@
  "effectiveFrom": "1994-10-09",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "1991-01-01",
+ "effectiveTo": "2018-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国行政复议法》第四十三条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -365,5 +368,6 @@
    "text": "第五十七条 本条例自1991年1月1日起施行。",
    "chapter": "第十章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

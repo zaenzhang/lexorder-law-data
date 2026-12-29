@@ -9,6 +9,9 @@
  "publishedOn": "2004-11-05",
  "effectiveFrom": "2004-12-20",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2017-11-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《互联网域名管理办法》第五十八条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -290,5 +293,6 @@
    "text": "第四十五条 本办法自2004年12月20日起施行。2002年8月1日公布的《中国互联网络域名管理办法》（信息产业部令第24号）同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

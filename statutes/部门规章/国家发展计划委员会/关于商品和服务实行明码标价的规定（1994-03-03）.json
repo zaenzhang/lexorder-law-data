@@ -11,6 +11,9 @@
  "publishedOn": "1994-03-03",
  "effectiveFrom": "2001-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2022-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《明码标价和禁止价格欺诈规定》第二十七条",
  "structure": "articles",
  "officialUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/200507/t20050708_960573.html",
  "sourceId": "china-laws",
@@ -151,5 +154,6 @@
    "label": "第二十五条",
    "text": "第二十五条 本规定自2001年1月1日起施行。国家计划委员会1994年2月28日发布的《关于商品和服务实行明码标价的规定》和1994年3月3日发布的《关于商品和服务实行明码标价的规定实施细则》同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

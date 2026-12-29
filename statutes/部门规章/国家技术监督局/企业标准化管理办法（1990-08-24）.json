@@ -12,6 +12,9 @@
  "publishedOn": "1990-08-24",
  "effectiveFrom": "1990-08-24",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《企业标准化促进办法》第三十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-06/25/content_5723656.htm",
  "sourceId": "cn-law-files",
@@ -174,5 +177,6 @@
    "text": "第二十五条 本办法自发布之日起实施。原国家标准总局以国标发（１９８１）３５６号文颁发的《工业企业标准化工作管理办法（试行）》即行废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

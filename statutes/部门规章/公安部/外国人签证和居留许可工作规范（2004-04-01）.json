@@ -9,6 +9,9 @@
  "publishedOn": "2004-04-01",
  "effectiveFrom": "2004-04-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2013-09-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《外国人签证证件签发工作规范》第二十二条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -277,5 +280,6 @@
    "text": "第四十三条 本规范自2004年4月1日起执行，2000年2月18日公安部制定的《公安机关签证工作规范》同时废止。以往规定与本规范不一致的以本规范为准，另有专门协议的按照专门协议办理。",
    "chapter": "第四章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

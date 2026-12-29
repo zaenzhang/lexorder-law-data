@@ -116,3 +116,26 @@ def documents(root):
             path = os.path.join(folder, name)
             fm, body = front_matter(open(path, encoding="utf-8").read().replace("\r\n", "\n"))
             if fm: yield "/".join(os.path.relpath(path, root).split(os.sep)), fm, body
+
+
+MARKS = re.compile(r"^[（(]已记录[）)]|[（(](?:已?失效|已?废止)[）)]$")
+CITY_OFFICE = re.compile(r"^(?:.{2,8}?(?:省|自治区))?([^省]{1,14}?(?:自治州|自治县|自治旗|地区|市|盟|州|县))(?:人民|第[一二三四五六七八九十]+届|革命)")
+MUNICIPALITIES = ("北京市", "上海市", "天津市", "重庆市")
+
+
+def clean_title(title):
+    """(title without the marks a compiler added, whether a mark says it is no longer in force)."""
+    return MARKS.sub("", title), bool(re.search(r"[（(](?:已?失效|已?废止)[）)]$", title))
+
+
+def local_kind(title):
+    """Kinds of local regulations that may depart from national law."""
+    if title.endswith("自治条例"): return "自治条例"
+    if re.match(r"[^《]{2,6}经济特区", title): return "经济特区法规"
+    return None
+
+
+def city(office, region):
+    """City, prefecture or autonomous county whose organ made a local document; None for the province's own."""
+    m = CITY_OFFICE.match(office or "") if region else None
+    return m.group(1) if m and m.group(1) not in MUNICIPALITIES else None

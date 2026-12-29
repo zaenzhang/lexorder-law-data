@@ -11,6 +11,9 @@
  "publishedOn": "1993-04-12",
  "effectiveFrom": "1993-05-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1999-01-22",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《失业保险条例》第三十三条",
  "structure": "articles",
  "officialUrl": "https://www.sz.gov.cn/zfgb/1993/gb40/content/post_10085239.html",
  "sourceId": "cn-law-files",
@@ -184,5 +187,6 @@
    "text": "第二十六条 本规定自一九九三年五月一日起施行。一九八六年七月十二日国务院发布的《国营企业职工待业保险暂行规定》同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -10,6 +10,9 @@
  "publishedOn": "1991-05-07",
  "effectiveFrom": "1991-05-07",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2003-11-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国认证认可条例》第七十八条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -190,5 +193,6 @@
    "text": "第二十八条 本条例自发布之日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

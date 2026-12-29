@@ -11,6 +11,9 @@
  "publishedOn": "2005-10-13",
  "effectiveFrom": "2005-12-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《电力市场运行基本规则》第四十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2022-08/12/content_5713177.htm",
  "sourceId": "cn-law-files",
@@ -296,5 +299,6 @@
    "text": "第四十五条 本规则自2005年12月1日起施行。国家电力监管委员会2003年7月24日公布的《电力市场运营基本规则(试行)》同时废止。",
    "chapter": "第十一章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

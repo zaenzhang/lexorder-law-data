@@ -10,6 +10,9 @@
  "publishedOn": "1987-03-27",
  "effectiveFrom": "1987-03-27",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2011-01-08",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《企业债券管理条例》第三十九条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -201,5 +204,6 @@
    "text": "第三十条 本条例自发布之日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

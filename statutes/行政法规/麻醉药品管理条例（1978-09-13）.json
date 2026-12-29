@@ -10,6 +10,9 @@
  "publishedOn": "1978-09-13",
  "effectiveFrom": "1978-09-13",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1987-11-28",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《麻醉药品管理办法》第三十八条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -141,5 +144,6 @@
    "text": "第二十条 本条例自发布之日起施行。一九五〇年十一月发布的《管理麻醉药品暂行条例》同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

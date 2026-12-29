@@ -10,6 +10,9 @@
  "publishedOn": "1987-12-12",
  "effectiveFrom": "1987-12-12",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2011-11-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《退役士兵安置条例》第五十三条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -116,5 +119,6 @@
    "label": "第十九条",
    "text": "第十九条 本条例自发布之日起施行。一九五八年三月十七日《国务院关于处理义务兵退伍的暂行规定》同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

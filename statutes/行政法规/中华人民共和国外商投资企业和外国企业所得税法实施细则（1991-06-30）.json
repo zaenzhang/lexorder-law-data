@@ -11,6 +11,9 @@
  "publishedOn": "1991-06-30",
  "effectiveFrom": "1991-07-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2008-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国企业所得税法实施条例》第一百三十二条",
  "structure": "articles",
  "officialUrl": "https://www.gqb.gov.cn/news/2019/0605/46373.shtml",
  "sourceId": "cn-law-files",
@@ -707,5 +710,6 @@
    "text": "第一百一十四条 本细则自《中华人民共和国外商投资企业和外国企业所得税法》施行之日起施行。《中华人民共和国中外合资经营企业所得税法施行细则》和《中华人民共和国外国企业所得税法施行细则》同时废止。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

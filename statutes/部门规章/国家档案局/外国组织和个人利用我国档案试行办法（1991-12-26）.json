@@ -9,6 +9,9 @@
  "publishedOn": "1991-12-26",
  "effectiveFrom": "1991-12-26",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2022-08-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家档案馆档案开放办法》第三十四条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -70,5 +73,6 @@
    "label": "第十条",
    "text": "第十条 本办法自一九九二年七月一日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -9,6 +9,9 @@
  "publishedOn": "2006-11-02",
  "effectiveFrom": "2007-05-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《拖拉机和联合收割机驾驶证管理规定》第三十五条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -367,5 +370,6 @@
    "text": "第五十八条 本规定自2007年5月1日起施行，1999年4月30日农业部发布的《联合收割机及驾驶员安全监理规定》（农业部令第10号）同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

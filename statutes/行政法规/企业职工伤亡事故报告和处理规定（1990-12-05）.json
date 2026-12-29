@@ -10,6 +10,9 @@
  "publishedOn": "1990-12-05",
  "effectiveFrom": "1990-12-05",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2007-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《生产安全事故报告和调查处理条例》第四十六条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -177,5 +180,6 @@
    "text": "第二十六条 本规定自一九九一年五月一日起施行，一九五六年国务院发布的《工人职员伤亡事故报告规程》同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

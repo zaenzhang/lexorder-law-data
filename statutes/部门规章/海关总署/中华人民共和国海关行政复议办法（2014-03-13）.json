@@ -11,6 +11,9 @@
  "publishedOn": "2014-03-13",
  "effectiveFrom": "2007-11-01",
  "effectiveFromBasis": "inherited",
+ "effectiveTo": "2024-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国海关审理行政复议案件程序规定》第三十八条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2014-03/13/content_5723333.htm",
  "sourceId": "cn-law-files",
@@ -713,5 +716,6 @@
    "text": "第一百一十五条 本办法自2007年11月1日起施行。1999年8月30日海关总署令第78号发布的《中华人民共和国海关实施〈行政复议法〉办法》同时废止。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

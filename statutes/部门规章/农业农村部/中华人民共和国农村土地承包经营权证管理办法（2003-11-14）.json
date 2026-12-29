@@ -12,6 +12,9 @@
  "publishedOn": "2003-11-14",
  "effectiveFrom": "2003-11-14",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2023-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《农村土地承包合同管理办法》第三十四条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2003-11/14/content_5721317.htm",
  "sourceId": "cn-law-files",
@@ -174,5 +177,6 @@
    "label": "第三十条",
    "text": "第三十条 本办法自2004年1月1日起正式施行"
   }
- ]
+ ],
+ "validity": "已废止"
 }

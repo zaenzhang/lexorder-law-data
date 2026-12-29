@@ -11,6 +11,9 @@
  "publishedOn": "2007-02-28",
  "effectiveFrom": "2007-02-28",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2015-12-16",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院、最高人民检察院关于办理危害生产安全刑事案件适用法律若干问题的解释》第十七条",
  "structure": "articles",
  "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/1082.html",
  "sourceId": "cn-law-files",
@@ -91,5 +94,6 @@
    "label": "第十二条",
    "text": "第十二条 危害矿山生产安全构成犯罪的人，在矿山生产安全事故发生后，积极组织、参与事故抢救的，可以酌情从轻处罚。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

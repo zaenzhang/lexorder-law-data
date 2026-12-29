@@ -11,6 +11,9 @@
  "publishedOn": "1982-08-06",
  "effectiveFrom": "1982-08-06",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1987-09-10",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国价格管理条例》第三十九条",
  "structure": "articles",
  "officialUrl": "https://www.beijing.gov.cn/zhengce/zfwj/zfwj/szfwj/201905/t20190523_70628.html",
  "sourceId": "cn-law-files",
@@ -269,5 +272,6 @@
    "text": "第四十一条 本条例自发布之日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

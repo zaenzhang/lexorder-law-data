@@ -11,6 +11,9 @@
  "publishedOn": "1990-12-09",
  "effectiveFrom": "1990-12-09",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1997-05-09",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国行政监察法》第四十八条",
  "structure": "articles",
  "officialUrl": "https://www.jyg.gov.cn/rsj/zwxxgk/zc/gjfg/ldjc/art/2022/art_e84dc701fd3649efb491b7d0ae9bc7bf.html",
  "sourceId": "cn-law-files",
@@ -329,5 +332,6 @@
    "text": "第五十一条 本条例自发布之日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

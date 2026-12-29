@@ -11,6 +11,9 @@
  "publishedOn": "2010-12-27",
  "effectiveFrom": "2010-12-27",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2026-08-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《社会团体分支机构、代表机构管理办法》第二十九条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2011-07/30/content_5713138.htm",
  "sourceId": "cn-law-files",
@@ -118,5 +121,6 @@
    "label": "第十九条",
    "text": "第十九条 本办法自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

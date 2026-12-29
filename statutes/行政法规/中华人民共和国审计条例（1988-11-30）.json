@@ -10,6 +10,9 @@
  "publishedOn": "1988-11-30",
  "effectiveFrom": "1988-11-30",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2006-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国审计法》第五十四条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -261,5 +264,6 @@
    "text": "第四十条 本条例自一九八九年一月一日起施行。 一九八五年八月二十九日发布的《国务院关于审计工作的暂行规定》同时废止。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

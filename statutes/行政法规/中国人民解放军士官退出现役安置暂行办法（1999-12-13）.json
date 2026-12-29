@@ -10,6 +10,9 @@
  "publishedOn": "1999-12-13",
  "effectiveFrom": "1999-12-13",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2011-11-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《退役士兵安置条例》第五十三条",
  "structure": "unnumbered",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -66,5 +69,6 @@
   "十七、士官退出现役后，到安置地的县（市）人民政府民政部门报到前发生的问题，由原部队负责处理；报到后发生的问题，由当地人民政府负责处理。",
   "十八、本办法适用于中国人民武装警察部队。",
   "十九、本办法自下发之日起施行。以往有关规定与此不符的即行废止。执行中的有关问题，由民政部、总参谋部负责解释。"
- ]
+ ],
+ "validity": "已废止"
 }

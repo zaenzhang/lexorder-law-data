@@ -10,6 +10,9 @@
  "publishedOn": "1999-06-02",
  "effectiveFrom": "1999-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2007-04-15",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《期货交易管理条例》第八十六条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -447,5 +450,6 @@
    "text": "第七十一条 本条例自1999年9月1日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

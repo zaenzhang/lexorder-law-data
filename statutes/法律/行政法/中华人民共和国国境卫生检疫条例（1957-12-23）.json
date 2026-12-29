@@ -11,6 +11,9 @@
  "publishedOn": "1957-12-23",
  "effectiveFrom": "1957-12-23",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2018-04-27",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国国境卫生检疫法》第二十七条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -62,5 +65,6 @@
    "label": "第八条",
    "text": "第八条 本条例自公布日施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

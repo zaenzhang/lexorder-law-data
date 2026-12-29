@@ -10,6 +10,9 @@
  "publishedOn": "1957-02-21",
  "effectiveFrom": "1957-02-21",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "1979-09-18",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国对外国籍船舶管理规则》第五十三条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -92,5 +95,6 @@
    "label": "第十四条",
    "text": "第十四条 本办法经国务院批准由交通部颁布施行。交通部一九五二年五月二十日发布的《外籍轮船进出口管理暂行办法》同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

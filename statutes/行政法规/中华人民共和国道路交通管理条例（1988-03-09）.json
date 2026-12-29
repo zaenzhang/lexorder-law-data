@@ -10,6 +10,9 @@
  "publishedOn": "1988-03-09",
  "effectiveFrom": "1988-08-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2004-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国道路交通安全法实施条例》第一百一十五条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -580,5 +583,6 @@
    "text": "第九十三条 本条例自1988年8月1日起施行。1955年公布的《城市交通规则》同时废止。",
    "chapter": "第十章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

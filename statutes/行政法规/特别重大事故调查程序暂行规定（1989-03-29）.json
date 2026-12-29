@@ -10,6 +10,9 @@
  "publishedOn": "1989-03-29",
  "effectiveFrom": "1989-03-29",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2007-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《生产安全事故报告和调查处理条例》第四十六条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -189,5 +192,6 @@
    "text": "第二十八条 本规定自发布之日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

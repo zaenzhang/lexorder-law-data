@@ -11,6 +11,9 @@
  "publishedOn": "2020-07-10",
  "effectiveFrom": "2020-07-10",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-02-17",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《首次公开发行股票注册管理办法》第七十一条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-12/16/content_5724603.htm",
  "sourceId": "cn-law-files",
@@ -510,5 +513,6 @@
    "text": "第八十一条 本办法自公布之日起施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

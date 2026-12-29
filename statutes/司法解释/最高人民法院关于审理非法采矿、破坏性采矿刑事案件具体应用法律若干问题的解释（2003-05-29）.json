@@ -11,6 +11,9 @@
  "publishedOn": "2003-05-29",
  "effectiveFrom": "2003-06-03",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2016-12-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院最高人民检察院关于办理非法采矿、破坏性采矿刑事案件适用法律若干问题的解释》第十六条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/d3a3b1078ce393a15c482819df79d0.html",
  "sourceId": "cn-law-files",
@@ -72,5 +75,6 @@
    "label": "第九条",
    "text": "第九条 各省、自治区、直辖市高级人民法院，可以根据本地区的实际情况，在5万元至10万元、30万元至50万元的幅度内，确定执行本解释第三条、第五条的起点数额标准，并报最高人民法院备案。\n2003年5月29日"
   }
- ]
+ ],
+ "validity": "已废止"
 }

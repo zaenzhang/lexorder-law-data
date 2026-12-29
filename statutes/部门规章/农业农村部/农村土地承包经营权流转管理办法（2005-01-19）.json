@@ -9,6 +9,9 @@
  "publishedOn": "2005-01-19",
  "effectiveFrom": "2005-01-19",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2021-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《农村土地经营权流转管理办法》第三十六条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -235,5 +238,6 @@
    "text": "第三十六条 本办法自2005年3月1日起正式施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

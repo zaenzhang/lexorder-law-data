@@ -10,6 +10,9 @@
  "publishedOn": "2006-04-28",
  "effectiveFrom": "2006-04-28",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国烟叶税法》第十条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -72,5 +75,6 @@
    "label": "第十条",
    "text": "第十条 本条例自公布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -10,6 +10,9 @@
  "publishedOn": "1987-06-16",
  "effectiveFrom": "1987-06-16",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2005-02-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《财政违法行为处罚处分条例》第三十五条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -146,5 +149,6 @@
    "label": "第二十五条",
    "text": "第二十五条 本规定自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

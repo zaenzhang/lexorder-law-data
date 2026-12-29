@@ -11,6 +11,9 @@
  "publishedOn": "1994-12-20",
  "effectiveFrom": "1994-12-20",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2013-07-18",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国务院关于废止和修改部分行政法规的决定》",
  "structure": "articles",
  "officialUrl": "https://www.nea.gov.cn/2012-01/04/c_131060647.htm",
  "sourceId": "cn-law-files",
@@ -149,5 +152,6 @@
    "text": "第二十一条 本办法自发布之日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

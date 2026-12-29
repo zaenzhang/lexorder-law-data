@@ -11,6 +11,9 @@
  "publishedOn": "2009-05-13",
  "effectiveFrom": "2009-05-13",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2014-12-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院最高人民检察院关于办理危害药品安全刑事案件适用法律若干问题的解释》第十七条",
  "structure": "articles",
  "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/68.html",
  "sourceId": "cn-law-files",
@@ -71,5 +74,6 @@
    "label": "第八条",
    "text": "第八条 最高人民法院、最高人民检察院以前发布的司法解释、规范性文件与本解释不一致的，以本解释为准。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

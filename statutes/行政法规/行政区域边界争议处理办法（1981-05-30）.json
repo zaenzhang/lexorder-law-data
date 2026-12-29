@@ -10,6 +10,9 @@
  "publishedOn": "1981-05-30",
  "effectiveFrom": "1981-05-30",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1989-02-03",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《行政区域边界争议处理条例》第二十二条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -86,5 +89,6 @@
    "label": "第十三条",
    "text": "第十三条 本办法自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

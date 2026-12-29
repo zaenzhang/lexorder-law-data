@@ -12,6 +12,9 @@
  "publishedOn": "2001-02-26",
  "effectiveFrom": "2001-02-26",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2026-11-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《农业农村部植物新品种复审委员会审理规定》第三十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2001-02/26/content_5721397.htm",
  "sourceId": "cn-law-files",
@@ -282,5 +285,6 @@
    "text": "第四十三条 本规定自发布之日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

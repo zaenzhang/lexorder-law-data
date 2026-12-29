@@ -12,6 +12,9 @@
  "publishedOn": "2020-07-03",
  "effectiveFrom": "2020-07-03",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-02-17",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《上市公司证券发行注册管理办法》第八十九条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-12/16/content_5726823.htm",
  "sourceId": "cn-law-files",
@@ -582,5 +585,6 @@
    "text": "第九十三条 本办法自公布之日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

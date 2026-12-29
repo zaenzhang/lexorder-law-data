@@ -10,6 +10,9 @@
  "publishedOn": "2017-08-29",
  "effectiveFrom": "2017-08-29",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2020-08-20",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《法律援助值班律师工作办法》第三十六条",
  "structure": "unnumbered",
  "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/57572.html",
  "sourceId": "cn-law-files",
@@ -44,5 +47,6 @@
   "人民法院、人民检察院、公安机关、国家安全机关、司法行政机关建立刑事法律援助工作联席会议制度，定期沟通法律援助值班律师工作情况。",
   "九、对于律师资源短缺的地区和单位，法律援助机构要根据律师资源和刑事法律援助需求等，统筹调配律师资源，探索建立政府购买值班律师服务机制，保障法律援助值班律师工作正常有序开展。",
   "十、国家安全机关适用本意见中有关公安机关的规定。"
- ]
+ ],
+ "validity": "已废止"
 }

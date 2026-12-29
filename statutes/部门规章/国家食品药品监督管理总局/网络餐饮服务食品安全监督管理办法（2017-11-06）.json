@@ -12,6 +12,9 @@
  "publishedOn": "2017-11-06",
  "effectiveFrom": "2018-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2026-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《网络餐饮服务经营者落实食品安全主体责任监督管理规定》第四十八条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2020-11/03/content_5723693.htm",
  "sourceId": "cn-law-files",
@@ -254,5 +257,6 @@
    "label": "第四十六条",
    "text": "第四十六条 本办法自2018年1月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

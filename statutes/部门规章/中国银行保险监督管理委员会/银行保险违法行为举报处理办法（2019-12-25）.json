@@ -11,6 +11,9 @@
  "publishedOn": "2019-12-25",
  "effectiveFrom": "2020-03-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家金融监督管理总局信访工作办法》第五十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5496779.htm",
  "sourceId": "cn-law-files",
@@ -140,5 +143,6 @@
    "label": "第二十四条",
    "text": "第二十四条 本办法自2020年3月1日起施行。《保险违法行为举报处理工作办法》和《保险消费投诉处理管理办法》同时废止。原中国银监会、原中国保监会以前发布的规定与本办法不一致的，以本办法为准。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

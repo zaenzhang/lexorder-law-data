@@ -9,6 +9,9 @@
  "publishedOn": "2001-04-03",
  "effectiveFrom": "2001-04-03",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2019-03-24",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《互联网上网服务营业场所管理条例》第三十七条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -144,5 +147,6 @@
    "label": "第二十五条",
    "text": "第二十五条 本办法自发布之日起施行"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -12,6 +12,9 @@
  "publishedOn": "2004-06-07",
  "effectiveFrom": "2004-06-07",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《社会组织名称管理办法》第二十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2006-06/07/content_5713158.htm",
  "sourceId": "cn-law-files",
@@ -104,5 +107,6 @@
    "label": "第十六条",
    "text": "第十六条 本规定自2004年6月7日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

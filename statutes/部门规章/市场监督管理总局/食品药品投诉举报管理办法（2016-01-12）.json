@@ -9,6 +9,9 @@
  "publishedOn": "2016-01-12",
  "effectiveFrom": "2016-03-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2020-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《市场监督管理投诉举报处理暂行办法》第四十条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -259,5 +262,6 @@
    "text": "第四十条 本办法自2016年3月1日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

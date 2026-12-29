@@ -10,6 +10,9 @@
  "publishedOn": "2003-01-02",
  "effectiveFrom": "2003-07-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国环境保护税法实施条例》第二十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/content/2003/content_62565.htm",
  "sourceId": "cn-law-files",
@@ -175,5 +178,6 @@
    "text": "第二十六条 本条例自2003年7月1日起施行。1982年2月5日国务院发布的《征收排污费暂行办法》和1988年7月28日国务院发布的《污染源治理专项基金有偿使用暂行办法》同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

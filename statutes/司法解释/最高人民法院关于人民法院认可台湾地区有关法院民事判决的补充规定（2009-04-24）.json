@@ -11,6 +11,9 @@
  "publishedOn": "2009-04-24",
  "effectiveFrom": "2009-04-24",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2015-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于认可和执行台湾地区法院民事判决的规定》第二十三条",
  "structure": "articles",
  "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/63.html",
  "sourceId": "cn-law-files",
@@ -79,5 +82,6 @@
    "label": "第十条",
    "text": "第十条 人民法院受理申请人申请后，应当在六个月内审结。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -11,6 +11,9 @@
  "publishedOn": "2004-08-11",
  "effectiveFrom": "2004-09-11",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2020-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《政府采购信息发布管理办法》第二十一条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/202309/content_6901890.htm",
  "sourceId": "cn-law-files",
@@ -239,5 +242,6 @@
    "text": "第三十六条 本办法自2004年9月11日起施行。财政部2000年9月11日颁布实施的《政府采购信息公告管理办法》（财库[2000]7号）同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

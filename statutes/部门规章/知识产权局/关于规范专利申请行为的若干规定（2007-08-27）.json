@@ -12,6 +12,9 @@
  "publishedOn": "2007-08-27",
  "effectiveFrom": "2007-10-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-01-20",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《规范申请专利行为的规定》第十三条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2007-08/27/content_5720186.htm",
  "sourceId": "cn-law-files",
@@ -59,5 +62,6 @@
    "label": "第七条",
    "text": "第七条 本规定自2007年10月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -10,6 +10,9 @@
  "publishedOn": "1951-03-23",
  "effectiveFrom": "1951-03-23",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2017-11-05",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国海关法》第一百零二条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -848,5 +851,6 @@
   "第十九章 附则",
   "第二一六条 在本法不适用的特定地区，得由海关总署依本法制定原则及当地具体情况，另订条例报请中央人民政府政务院批准施行。",
   "第二一七条 本法经中央人民政府政务院政务会议通过公布施行。"
- ]
+ ],
+ "validity": "已废止"
 }

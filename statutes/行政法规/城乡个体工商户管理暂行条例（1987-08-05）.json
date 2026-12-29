@@ -10,6 +10,9 @@
  "publishedOn": "1987-08-05",
  "effectiveFrom": "1987-08-05",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2016-02-06",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《个体工商户条例》第三十条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -161,5 +164,6 @@
    "label": "第二十八条",
    "text": "第二十八条 本条例自一九八七年九月一日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -9,6 +9,9 @@
  "publishedOn": "1988-11-24",
  "effectiveFrom": "1988-11-24",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2005-12-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《期刊出版管理规定》第六十六条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -259,5 +262,6 @@
    "text": "第四十条 本规定自发布之日起施行。\n分类:中华人民共和国已废止部门规章\n分类:中华人民共和国新闻出版署",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

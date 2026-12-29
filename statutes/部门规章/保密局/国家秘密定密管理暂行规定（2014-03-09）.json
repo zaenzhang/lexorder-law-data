@@ -11,6 +11,9 @@
  "publishedOn": "2014-03-09",
  "effectiveFrom": "2014-03-09",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家秘密定密管理规定》第五十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2014-03/09/content_5720162.htm",
  "sourceId": "cn-law-files",
@@ -305,5 +308,6 @@
    "text": "第四十七条 本规定自公布之日起施行。1990年9月19日国家保密局令第2号发布的《国家秘密保密期限的规定》和1990年10月6日国家保密局、国家技术监督局令第3号发布的《国家秘密文件、资料和其他物品标志的规定》同时废止。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

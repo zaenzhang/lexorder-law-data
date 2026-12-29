@@ -12,6 +12,9 @@
  "publishedOn": "1991-02-26",
  "effectiveFrom": "1991-02-26",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《农业农村标准化管理办法》第二十一条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2020-02/28/content_5723737.htm",
  "sourceId": "cn-law-files",
@@ -109,5 +112,6 @@
    "label": "第十七条",
    "text": "第十七条 本办法自发布之日起实施。原国家标准局颁发的《农业地方标准和农业推荐性标准代号、编号的规定》、《关于改革农业标准化工作的几项规定》即行废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

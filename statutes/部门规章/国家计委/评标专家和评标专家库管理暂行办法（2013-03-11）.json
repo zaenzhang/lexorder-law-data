@@ -11,6 +11,9 @@
  "publishedOn": "2013-03-11",
  "effectiveFrom": "2013-03-11",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2025-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《评标专家和评标专家库管理办法》第三十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-12/01/content_5713207.htm",
  "sourceId": "cn-law-files",
@@ -118,5 +121,6 @@
    "label": "第十九条",
    "text": "第十九条 本办法自二〇〇三年四月一日起实施。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

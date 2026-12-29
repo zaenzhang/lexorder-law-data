@@ -11,6 +11,9 @@
  "publishedOn": "1996-10-15",
  "effectiveFrom": "1996-10-15",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2009-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《旅行社条例》第六十八条",
  "structure": "articles",
  "officialUrl": "https://www.fuxin.gov.cn/content/1996/391241.html",
  "sourceId": "cn-law-files",
@@ -268,5 +271,6 @@
    "text": "第四十条 本条例自发布之日起施行。1985年5月11日国务院发布的《旅行社管理暂行条例》同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

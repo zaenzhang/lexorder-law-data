@@ -11,6 +11,9 @@
  "publishedOn": "1988-12-27",
  "effectiveFrom": "1988-12-27",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2005-11-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《麻醉药品和精神药品管理条例》第八十九条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/shuju/1988/gwyb198828.pdf",
  "sourceId": "cn-law-files",
@@ -188,5 +191,6 @@
    "text": "第二十八条 本办法自发布之日起施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

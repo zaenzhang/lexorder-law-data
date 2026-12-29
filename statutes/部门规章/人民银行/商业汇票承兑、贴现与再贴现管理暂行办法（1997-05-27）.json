@@ -11,6 +11,9 @@
  "publishedOn": "1997-05-27",
  "effectiveFrom": "1997-05-27",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《商业汇票承兑、贴现与再贴现管理办法》第四十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/1997-05/27/content_5712724.htm",
  "sourceId": "cn-law-files",
@@ -263,5 +266,6 @@
    "text": "第四十条 本办法自颁布之日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -9,6 +9,9 @@
  "publishedOn": "2006-11-24",
  "effectiveFrom": "2007-03-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家国防科技工业局行政处罚实施办法》第二十六条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -166,5 +169,6 @@
    "text": "第二十四条 本办法自2007年3月1日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

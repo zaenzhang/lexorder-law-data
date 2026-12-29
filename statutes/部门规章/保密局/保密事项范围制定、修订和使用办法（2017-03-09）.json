@@ -11,6 +11,9 @@
  "publishedOn": "2017-03-09",
  "effectiveFrom": "2017-04-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家秘密定密管理规定》第五十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2017-03/09/content_5720163.htm",
  "sourceId": "cn-law-files",
@@ -221,5 +224,6 @@
    "text": "第三十三条 本办法自2017年4月1日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

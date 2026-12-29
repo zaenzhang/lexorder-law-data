@@ -111,6 +111,21 @@ def apply_repeals(chains, repeals):
     return changed
 
 
+def apply_repeal_clauses(chains, repeals):
+    """Repeals read from the texts themselves (scripts/repeals.py) end the last version of the named document.
+    Skipped when the data does not have that document, when it already ended, or when a version was published
+    after the repeal: a clause is weaker evidence than a date from the sources. Returns the rows changed."""
+    changed = []
+    for rep in repeals:
+        members = chains.get((rep.get("region") or "", rep["_name"]))
+        if not members: continue
+        r = members[-1]
+        if r.get("effectiveTo") or r["publishedOn"] >= rep["publishedOn"] or r["effectiveFrom"] >= rep["effectiveTo"]: continue
+        r["effectiveTo"], r["effectiveToBasis"], r["repealedBy"] = rep["effectiveTo"], "repeal", rep["repealedBy"]
+        changed.append(r)
+    return changed
+
+
 def assign_next_version(chains):
     """effectiveTo of a version without one = effectiveFrom of the next version in the chain that takes
     effect strictly later. Versions taking effect on the same day share the interval; readers take the

@@ -11,6 +11,9 @@
  "publishedOn": "1995-01-12",
  "effectiveFrom": "1995-01-12",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-09-18",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《戒毒条例》第四十六条",
  "structure": "articles",
  "officialUrl": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3096/site/attach/zfgb/199506.pdf",
  "sourceId": "cn-law-files",
@@ -137,5 +140,6 @@
    "label": "第二十二条",
    "text": "第二十二条 本办法自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

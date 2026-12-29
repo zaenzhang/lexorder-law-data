@@ -10,6 +10,9 @@
  "publishedOn": "1995-01-25",
  "effectiveFrom": "1995-01-25",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2011-01-17",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家赔偿费用管理条例》第十四条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -101,5 +104,6 @@
    "label": "第十六条",
    "text": "第十六条 本办法自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

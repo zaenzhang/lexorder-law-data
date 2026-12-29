@@ -11,6 +11,9 @@
  "publishedOn": "2017-05-02",
  "effectiveFrom": "2017-06-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《网信部门行政执法程序规定》第五十八条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/202507/content_7030258.htm",
  "sourceId": "cn-law-files",
@@ -314,5 +317,6 @@
    "text": "第四十九条 本规定自2017年6月1日起施行。\n附 件：\n1.案件来源登记表\n2.立案审批表\n3.不予立案审批表\n4.撤销立案审批表\n5.询问笔录\n6.登记保存物品清单\n7.登记保存物品通知书\n8.电子取证工作记录\n9.案件处理意见报告\n10.举行听证通知书\n11.听证笔录\n12.执法约谈笔录\n13.行政处罚意见告知书\n14.行政处罚决定书\n15.履行行政处罚决定催告书\n16.行政处罚强制执行申请书\n17.行政处罚结案报告",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -12,6 +12,9 @@
  "publishedOn": "2008-12-31",
  "effectiveFrom": "2009-04-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-10-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《企业名称登记管理规定实施办法》第五十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-07/03/content_5723530.htm",
  "sourceId": "cn-law-files",
@@ -149,5 +152,6 @@
    "label": "第二十五条",
    "text": "第二十五条 本办法于2009年4月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

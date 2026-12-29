@@ -10,6 +10,9 @@
  "publishedOn": "1988-09-27",
  "effectiveFrom": "1988-09-27",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2004-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《基金会管理条例》第四十八条",
  "structure": "articles",
  "officialUrl": "https://www.qingxin.gov.cn/bmxz/bm/qxqmzj/gzwj/zcwj/content/post_697478.html",
  "sourceId": "cn-law-files",
@@ -93,5 +96,6 @@
    "label": "第十四条",
    "text": "第十四条 本办法自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

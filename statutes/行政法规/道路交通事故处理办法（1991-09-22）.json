@@ -10,6 +10,9 @@
  "publishedOn": "1991-09-22",
  "effectiveFrom": "1991-09-22",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2004-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国道路交通安全法实施条例》第一百一十五条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -321,5 +324,6 @@
    "text": "第五十条 本办法自一九九二年一月一日起施行。在本办法施行以前发生的交通事故，仍按照当地原有规定处理。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

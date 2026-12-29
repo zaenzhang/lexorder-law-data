@@ -10,6 +10,9 @@
  "publishedOn": "1960-01-12",
  "effectiveFrom": "1960-01-12",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2004-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国道路交通安全法实施条例》第一百一十五条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -274,5 +277,6 @@
    "text": "第四十二条 本办法经中华人民共和国国务院批准后，由中华人民共和国交通部公布施行。\n本办法公布后，原中央人民政府政务院1950年3月20日批准公布的“汽车管理暂行办法”和中央人民政府交通部1950年7月15日公布的“汽车管理暂行办法实施细则”的有关规定，不再适用。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -12,6 +12,9 @@
  "publishedOn": "2007-10-08",
  "effectiveFrom": "2007-11-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《应急管理部行政复议和行政应诉工作办法》第四十七条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2007-10/08/content_5712832.htm",
  "sourceId": "cn-law-files",
@@ -282,5 +285,6 @@
    "text": "第四十三条 本规定自2007年11月1日起施行。原国家经济贸易委员会2003年2月18日公布的《安全生产行政复议暂行办法》和原国家安全生产监督管理局（国家煤矿安全监察局）2003年6月20日公布的《煤矿安全监察行政复议规定》同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

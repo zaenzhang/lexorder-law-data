@@ -12,6 +12,9 @@
  "effectiveFrom": "2018-11-23",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "2003-01-01",
+ "effectiveTo": "2024-09-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《实施金伯利进程证书制度管理规定》第二十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2018-11/23/content_5723431.htm",
  "sourceId": "cn-law-files",
@@ -162,5 +165,6 @@
    "text": "第二十三条 本规定自2003年1月1日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -11,6 +11,9 @@
  "publishedOn": "1999-11-24",
  "effectiveFrom": "2000-03-10",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-02-08",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于适用〈中华人民共和国行政诉讼法〉的解释》第一百六十三条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/678855d4eb9a54b7e98c6fc1494067.html",
  "sourceId": "cn-law-files",
@@ -616,5 +619,6 @@
    "text": "第九十八条 本解释自发布之日起施行，最高人民法院《关于贯彻执行〈中华人民共和国行政诉讼法〉若干问题的意见（试行）》同时废止；最高人民法院以前所作的司法解释以及与有关机关联合发布的规范性文件，凡与本解释不一致的，按本解释执行。",
    "chapter": "八、其他"
   }
- ]
+ ],
+ "validity": "已废止"
 }

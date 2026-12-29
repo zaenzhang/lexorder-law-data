@@ -12,6 +12,9 @@
  "publishedOn": "2009-08-19",
  "effectiveFrom": "2009-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-12-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国海关进出口货物征税管理办法》第八十四条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2009-08/19/content_5723388.htm",
  "sourceId": "cn-law-files",
@@ -149,5 +152,6 @@
    "label": "第二十五条",
    "text": "第二十五条 本办法自2009年9月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

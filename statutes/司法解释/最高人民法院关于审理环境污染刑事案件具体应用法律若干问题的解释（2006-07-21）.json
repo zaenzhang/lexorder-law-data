@@ -11,6 +11,9 @@
  "publishedOn": "2006-07-21",
  "effectiveFrom": "2006-07-21",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2013-06-17",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释》第十二条",
  "structure": "articles",
  "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/1046.html",
  "sourceId": "cn-law-files",
@@ -54,5 +57,6 @@
    "label": "第五条",
    "text": "第五条 单位犯刑法第三百三十八条、第三百三十九条规定之罪的，定罪量刑标准依照刑法和本解释的有关规定执行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

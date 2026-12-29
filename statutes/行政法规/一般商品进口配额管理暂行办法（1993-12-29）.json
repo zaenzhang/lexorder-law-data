@@ -10,6 +10,9 @@
  "publishedOn": "1993-12-29",
  "effectiveFrom": "1994-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2002-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国货物进出口管理条例》第七十七条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -121,5 +124,6 @@
    "label": "第二十条",
    "text": "第二十条 过去有关规定凡与本办法规定不一致的，以本办法为准。本办法自1994年1月1日起执行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -11,6 +11,9 @@
  "publishedOn": "2020-02-14",
  "effectiveFrom": "2006-05-08",
  "effectiveFromBasis": "inherited",
+ "effectiveTo": "2023-02-17",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《上市公司证券发行注册管理办法》第八十九条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-12/16/content_5724596.htm",
  "sourceId": "cn-law-files",
@@ -479,5 +482,6 @@
    "text": "第七十六条 本办法自2006年5月8日起施行。《上市公司新股发行管理办法》(证监会令第1号)、《关于做好上市公司新股发行工作的通知》(证监发[2001]43号)、《关于上市公司增发新股有关条件的通知》(证监发[2002]55号)、《上市公司发行可转换公司债券实施办法》(证监会令第2号)和《关于做好上市公司可转换公司债券发行工作的通知》(证监发行字[2001]115号)同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

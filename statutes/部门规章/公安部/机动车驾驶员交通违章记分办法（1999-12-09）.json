@@ -9,6 +9,9 @@
  "publishedOn": "1999-12-09",
  "effectiveFrom": "1999-12-09",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2004-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《机动车驾驶证申领和使用规定》第五十六条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -169,5 +172,6 @@
    "text": "第二十五条 本办法自二OOO年三月一日起施行。\n分类:中华人民共和国已废止部门规章",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

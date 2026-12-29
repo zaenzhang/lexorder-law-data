@@ -12,6 +12,9 @@
  "publishedOn": "2004-08-11",
  "effectiveFrom": "2004-09-11",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《政府采购质疑和投诉办法》第四十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2004-08/11/content_5717162.htm",
  "sourceId": "cn-law-files",
@@ -216,5 +219,6 @@
    "text": "第三十二条 本办法自2004年9月11日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

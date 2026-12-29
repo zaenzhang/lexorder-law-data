@@ -11,6 +11,9 @@
  "publishedOn": "2015-10-30",
  "effectiveFrom": "2010-03-01",
  "effectiveFromBasis": "inherited",
+ "effectiveTo": "2025-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《种畜禽生产经营许可管理办法》第二十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2010-03/01/content_5721392.htm",
  "sourceId": "cn-law-files",
@@ -173,5 +176,6 @@
    "text": "第二十五条 本办法自2010年3月1日起施行。1998年11月5日农业部发布的《<种畜禽生产经营许可证>管理办法》（农业部令第4号）同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

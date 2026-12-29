@@ -9,8 +9,8 @@ import json, os, sys, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import cn_law_files  # noqa: E402
-from cn_text import heading_candidate, leaked_headings, split_articles  # noqa: E402
+import cn_law_files, repeals, versions  # noqa: E402
+from cn_text import heading_candidate, leaked_headings, name_key, split_articles  # noqa: E402
 
 REPO = os.path.dirname(HERE)
 
@@ -331,6 +331,46 @@ class GoldenHeadings(unittest.TestCase):
                 self.assertEqual(got, want)
                 self.assertTrue(all(a.get("chapter") for a in doc["articles"]))
                 self.assertEqual(leaked_headings(doc), 0)
+
+
+class Repeals(unittest.TestCase):
+    def test_whole_documents(self):
+        for text, want in (
+            ("第三十三条　本条例自发布之日起施行。1993年4月12日国务院发布的《国有企业职工待业保险规定》同时废止。", ["国有企业职工待业保险规定"]),
+            ("1994年7月1日浙江省第八届人民代表大会常务委员会通过的《浙江省蔬菜基地建设保护条例》、《浙江省基本农田保护条例》同时废止。", ["浙江省蔬菜基地建设保护条例", "浙江省基本农田保护条例"]),
+            ("根据《关于修改部分法规的决定》修正的《广西壮族自治区防震减灾条例》同时废止", ["广西壮族自治区防震减灾条例"]),
+            ("《北京市关于游行示威的若干暂行规定》自本办法施行之日起即行废止。", ["北京市关于游行示威的若干暂行规定"]),
+            ("《福建省实施〈中华人民共和国土地管理法〉办法》同时废止", ["福建省实施〈中华人民共和国土地管理法〉办法"]),
+        ): self.assertEqual(repeals.repealed_titles(text), want)
+
+    def test_parts_of_documents_do_not_count(self):
+        for text in ("《甲办法》第三条同时废止。", "《甲办法》中有关收费的规定同时废止。", "《甲办法》与本办法不一致的，同时废止。", "依照《甲办法》作出的决定不同时废止。"):
+            self.assertEqual(repeals.repealed_titles(text), [])
+
+    def test_decisions(self):
+        self.assertEqual(repeals.decided_titles("某市人民代表大会常务委员会关于废止《甲条例》的决定", ["决定废止《甲条例》、《乙条例》。", "废止《丙条例》第三条。"]), ["甲条例", "乙条例"])
+
+    def test_ends_the_last_version(self):
+        old = {"id": "a", "title": "甲办法", "region": "上海", "level": "地方政府规章", "publishedOn": "2001-01-01", "effectiveFrom": "2001-02-01", "effectiveFromBasis": "stated", "structure": "articles"}
+        new = {**old, "id": "b", "title": "甲乙条例", "publishedOn": "2010-01-01", "effectiveFrom": "2010-03-01", "articles": [{"label": "第九条", "text": "《甲办法》同时废止。"}]}
+        elsewhere = {**old, "id": "c", "region": "广东"}
+        rows = [old, new, elsewhere]
+        for r in rows: r["_name"] = name_key(r["title"])
+        versions.apply_repeal_clauses(versions.build_chains(rows, lambda r: False), repeals.find(rows, name_key))
+        self.assertEqual((old["effectiveTo"], old["repealedBy"]), ("2010-03-01", "《甲乙条例》第九条"))
+        self.assertNotIn("effectiveTo", elsewhere)
+
+
+class Sorting(unittest.TestCase):
+    def test_title_marks(self):
+        self.assertEqual(cn_law_files.clean_title("关于试点工作的决定（失效）"), ("关于试点工作的决定", True))
+        self.assertEqual(cn_law_files.clean_title("产业目录（2021年版）"), ("产业目录（2021年版）", False))
+
+    def test_city(self):
+        for office, want in (("广东省深圳市人民代表大会常务委员会", "深圳市"), ("深圳市人民政府", "深圳市"), ("广东省人民代表大会常务委员会", None), ("上海市人民政府", None),
+                             ("红河哈尼族彝族自治州人民代表大会", "红河哈尼族彝族自治州"), ("内蒙古自治区人民政府", None)):
+            self.assertEqual(cn_law_files.city(office, "某省"), want)
+        self.assertIsNone(cn_law_files.city("国务院", None))
 
 
 if __name__ == "__main__":

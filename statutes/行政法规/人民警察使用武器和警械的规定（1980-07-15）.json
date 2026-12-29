@@ -10,6 +10,9 @@
  "publishedOn": "1980-07-15",
  "effectiveFrom": "1980-07-15",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "1996-01-16",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国人民警察使用警械和武器条例》第十七条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -71,5 +74,6 @@
    "label": "第十条",
    "text": "第十条 人民警察正在执行公务的各种警车，可以使用特殊音响警报器和红色回转警灯。对使用特殊音响警报器和红色回转警灯的警车，其它车辆应当避让。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

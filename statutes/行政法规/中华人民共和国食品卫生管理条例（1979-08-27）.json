@@ -10,6 +10,9 @@
  "publishedOn": "1979-08-27",
  "effectiveFrom": "1979-08-27",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "1983-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国食品卫生法（试行）》第四十五条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -190,5 +193,6 @@
    "text": "第二十八条 本条例由国务院颁布之日起施行，国务院一九六五年批转的《食品卫生管理试行条例》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

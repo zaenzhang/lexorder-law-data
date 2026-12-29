@@ -10,6 +10,9 @@
  "publishedOn": "1987-12-01",
  "effectiveFrom": "1988-03-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1999-10-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《导游人员管理条例》第二十七条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -126,5 +129,6 @@
    "label": "第二十一条",
    "text": "第二十一条 本规定自1988年3月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

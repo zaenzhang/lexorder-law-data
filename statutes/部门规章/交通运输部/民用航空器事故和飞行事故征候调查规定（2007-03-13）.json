@@ -9,6 +9,9 @@
  "publishedOn": "2007-03-13",
  "effectiveFrom": "2007-04-15",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2020-04-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《民用航空器事件技术调查规定》第六十条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -349,5 +352,6 @@
    "text": "第五十五条 本规定自2007年4月15日起施行。民航总局于2000年7月19日公布施行的《民用航空器飞行事故调查规定》（中国民用航空总局令第93号）同时废止。\n关于《民用航空器飞行事故调查规定》修订的说明（略）",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

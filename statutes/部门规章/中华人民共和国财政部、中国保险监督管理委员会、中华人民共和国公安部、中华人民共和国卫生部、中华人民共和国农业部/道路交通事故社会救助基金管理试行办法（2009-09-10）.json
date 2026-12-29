@@ -12,6 +12,9 @@
  "publishedOn": "2009-09-10",
  "effectiveFrom": "2010-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2022-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《道路交通事故社会救助基金管理办法》第四十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2009-09/10/content_5717215.htm",
  "sourceId": "cn-law-files",
@@ -264,5 +267,6 @@
    "text": "第四十条 本办法自2010年1月1日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

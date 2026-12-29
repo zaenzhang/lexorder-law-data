@@ -11,6 +11,9 @@
  "publishedOn": "2009-07-23",
  "effectiveFrom": "2009-10-27",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《固定资产贷款管理办法》第六十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2009-07/23/content_5725880.htm",
  "sourceId": "cn-law-files",
@@ -281,5 +284,6 @@
    "text": "第四十三条 本办法自发布之日起三个月后施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

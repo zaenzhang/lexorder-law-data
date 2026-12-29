@@ -11,6 +11,9 @@
  "publishedOn": "1990-03-02",
  "effectiveFrom": "1990-03-02",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2017-12-26",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《食盐专营办法》第三十六条",
  "structure": "articles",
  "officialUrl": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/199003/t19900302_1162178.html",
  "sourceId": "cn-law-files",
@@ -221,5 +224,6 @@
    "text": "第三十三条 本条例自发布之日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }
