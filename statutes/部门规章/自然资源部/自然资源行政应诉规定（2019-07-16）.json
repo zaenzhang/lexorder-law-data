@@ -1,29 +1,32 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-83a3fb89842f3ef426960061",
+ "id": "cnlaw-8935a5b7b8076a78573de1da",
  "title": "自然资源行政应诉规定",
  "shortName": "自然资源行政应诉规定",
  "citationTitle": "《自然资源行政应诉规定》",
  "level": "部门规章",
  "issuer": "自然资源部",
+ "office": "自然资源部",
+ "docType": "部门规章",
  "publishedOn": "2019-07-16",
  "effectiveFrom": "2019-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2019-07/26/content_5711400.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/自然资源部/自然资源行政应诉规定(2019-07-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E8%A1%8C%E6%94%BF%E5%BA%94%E8%AF%89%E8%A7%84%E5%AE%9A%282019-07-16%29.md",
- "header": [
-  "2019年7月16日 自然资源部第2次部务会议审议通过",
-  "2019年9月1日 施行"
+ "sourcePath": "corpus/部门规章/自然资源部/自然资源行政应诉规定/versions/2019-07-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E8%A1%8C%E6%94%BF%E5%BA%94%E8%AF%89%E8%A7%84%E5%AE%9A/versions/2019-07-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2019年7月16日自然资源部第2次部务会议审议通过 自2019年9月1日起施行）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为规范自然资源行政应诉工作，保护公民、法人和其他组织的合法权益，推进自然资源法治建设，根据《中华人民共和国行政诉讼法》和国务院有关规定，结合自然资源管理工作实际，制定本规定。"
+   "text": "第一条 为规范自然资源行政应诉工作，保护公民、法人和其他组织的合法权益，推进自然资源法治建设,根据《中华人民共和国行政诉讼法》和国务院有关规定，结合自然资源管理工作实际，制定本规定。"
   },
   {
    "number": 2,
@@ -68,7 +71,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 自然资源主管部门可以根据应诉工作的需要，聘请律师或者安排公职律师办理自然资源行政诉讼案件。"
+   "text": "第十条 自然资源主管部门可以根据应诉工作的需要,聘请律师或者安排公职律师办理自然资源行政诉讼案件。"
   },
   {
    "number": 11,

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-35e4a634ed55ebf58a8354b5",
+ "id": "cnlaw-33f2f9c18937c45a30e3801e",
  "title": "中华人民共和国海关对我出国人员进出境免验范围的规定",
  "shortName": "海关对我出国人员进出境免验范围的规定",
  "citationTitle": "《中华人民共和国海关对我出国人员进出境免验范围的规定》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "1985-01-25",
  "effectiveFrom": "1985-02-25",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1985-01/25/content_5723481.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关对我出国人员进出境免验范围的规定(1985-01-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E5%AF%B9%E6%88%91%E5%87%BA%E5%9B%BD%E4%BA%BA%E5%91%98%E8%BF%9B%E5%87%BA%E5%A2%83%E5%85%8D%E9%AA%8C%E8%8C%83%E5%9B%B4%E7%9A%84%E8%A7%84%E5%AE%9A%281985-01-25%29.md",
- "header": [
-  "1985年1月25日 海关总署〔1985〕署行字第57号文发布",
-  "1985年2月25日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关对我出国人员进出境免验范围的规定/versions/1985-01-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E5%AF%B9%E6%88%91%E5%87%BA%E5%9B%BD%E4%BA%BA%E5%91%98%E8%BF%9B%E5%87%BA%E5%A2%83%E5%85%8D%E9%AA%8C%E8%8C%83%E5%9B%B4%E7%9A%84%E8%A7%84%E5%AE%9A/versions/1985-01-25.md",
+ "verification": "official",
+ "preamble": [
+  "(1985年1月25日海关总署〔1985〕署行字第57号文发布 自1985年2月25日起施行)"
  ],
  "articles": [
   {

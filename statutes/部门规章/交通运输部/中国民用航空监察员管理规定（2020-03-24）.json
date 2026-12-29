@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7b616e65e57cb1accdabc7b5",
+ "id": "cnlaw-d3806eb65ed6790b0c833ed4",
  "title": "中国民用航空监察员管理规定",
  "shortName": "中国民用航空监察员管理规定",
  "citationTitle": "《中国民用航空监察员管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第7号",
  "publishedOn": "2020-03-24",
  "effectiveFrom": "2020-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2020-03/24/content_5711547.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/中国民用航空监察员管理规定(2020-03-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%9B%BD%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E7%9B%91%E5%AF%9F%E5%91%98%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282020-03-24%29.md",
- "header": [
-  "2020年3月24日 交通运输部令第7号公布",
-  "2020年5月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/中国民用航空监察员管理规定/versions/2020-03-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%9B%BD%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E7%9B%91%E5%AF%9F%E5%91%98%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2020-03-24.md",
+ "verification": "official",
+ "preamble": [
+  "(2020年3月24日交通运输部令第7号公布 自2020年5月1日起施行)"
  ],
  "articles": [
   {
@@ -101,7 +105,7 @@
   {
    "number": 14,
    "label": "第十四条",
-   "text": "第十四条 申请监管类监察员证应当具备下列条件：\n（一）政治过硬，忠于职守，敬业奉献；\n（二）遵纪守法，廉洁奉公，品行良好；\n（三）为民航行政机关中拟从事行政执法工作的执法岗位工作人员、受委托组织中拟从事行政执法工作的编制内工作人员；\n（四）熟悉相关法律、行政法规和部门规章，具备良好的法律素养；\n（五）参加入门培训并且通过民航行政执法能力考评，或者获得民航局有关部门对其专业能力的认可；\n（六）一年内不存在监察员培训考试作弊的情形；\n（七）无相关严重失信行为记录。\n申请督导类监察员证的，应当是符合前款除第五项、第六项之外其他条 件的民航各级行政机关的相关负责人，或者是符合前款规定的民航局工作人员。",
+   "text": "第十四条 申请监管类监察员证应当具备下列条件：\n（一）政治过硬，忠于职守，敬业奉献；\n（二）遵纪守法，廉洁奉公，品行良好；\n（三）为民航行政机关中拟从事行政执法工作的执法岗位工作人员、受委托组织中拟从事行政执法工作的编制内工作人员；\n（四）熟悉相关法律、行政法规和部门规章，具备良好的法律素养；\n（五）参加入门培训并且通过民航行政执法能力考评，或者获得民航局有关部门对其专业能力的认可；\n（六）一年内不存在监察员培训考试作弊的情形；\n（七）无相关严重失信行为记录。\n申请督导类监察员证的，应当是符合前款除第五项、第六项之外其他条　件的民航各级行政机关的相关负责人，或者是符合前款规定的民航局工作人员。",
    "chapter": "第三章 证件申请"
   },
   {

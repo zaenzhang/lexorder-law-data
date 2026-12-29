@@ -13,12 +13,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY1YWFlNDAwNjk%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5aae40069",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/第五届全国人民代表大会常务委员会关于批准《广东省经济特区条例》的决议.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E7%AC%AC%E4%BA%94%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%85%B3%E4%BA%8E%E6%89%B9%E5%87%86%E3%80%8A%E5%B9%BF%E4%B8%9C%E7%9C%81%E7%BB%8F%E6%B5%8E%E7%89%B9%E5%8C%BA%E6%9D%A1%E4%BE%8B%E3%80%8B%E7%9A%84%E5%86%B3%E8%AE%AE.md",
+ "sourcePath": "corpus/法律/第五届全国人民代表大会常务委员会关于批准《广东省经济特区条例》的决议/versions/1980-08-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E7%AC%AC%E4%BA%94%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%85%B3%E4%BA%8E%E6%89%B9%E5%87%86%E3%80%8A%E5%B9%BF%E4%B8%9C%E7%9C%81%E7%BB%8F%E6%B5%8E%E7%89%B9%E5%8C%BA%E6%9D%A1%E4%BE%8B%E3%80%8B%E7%9A%84%E5%86%B3%E8%AE%AE/versions/1980-08-26.md",
+ "verification": "official",
  "preamble": [
   "第五届全国人民代表大会常务委员会关于批准广东省经济特区条例的决议",
   "（1980年8月26日通过）",
@@ -47,7 +48,7 @@
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 特区为客商提供广阔的经营范围，创造良好的经营条件，保证稳定的经营场所。切在国际经济合作和技术交流中具有积极意义的工业、农业、畜牧业、养殖业、旅游业、住宅和建筑业、高级技术研究制造业，以及客商与我方共同感兴趣的其他行业，都可以投资兴办或者与我方合资兴办。",
+   "text": "第四条 特区为客商提供广阔的经营范围，创造良好的经营条件，保证稳定的经营场所。一切在国际经济合作和技术交流中具有积极意义的工业、农业、畜牧业、养殖业、旅游业、住宅和建筑业、高级技术研究制造业，以及客商与我方共同感兴趣的其他行业，都可以投资兴办或者与我方合资兴办。",
    "chapter": "第一章 总则"
   },
   {
@@ -161,7 +162,7 @@
   {
    "number": 23,
    "label": "第二十三条",
-   "text": "第二十三条 广东省经济特区管理委员会行使以下职权：\n1．制订特区发展计划并组织实施；\n2．审核、批准客商在特区的投资项目；\n3．办理特区工商登记和土地核配；\n4．协调设在特区内的银行、保险、税务、海关、边检、邮电等机构的工作关系；\n5．为特区企业所需的职工提供来源，并保护职工的正当权益；\n6．举办特区教育、文化、卫生和各项公益事业；\n7．维护特区治安，依法保护特区内人身和财产不受侵犯。",
+   "text": "第二十三条 广东省经济特区管理委员会行使以下职权：\n1.制订特区发展计划并组织实施；\n2.审核、批准客商在特区的投资项目；\n3.办理特区工商登记和土地核配；\n4.协调设在特区内的银行、保险、税务、海关、边检、邮电等机构的工作关系；\n5.为特区企业所需的职工提供来源，并保护职工的正当权益；\n6.举办特区教育、文化、卫生和各项公益事业；\n7.维护特区治安，依法保护特区内人身和财产不受侵犯。",
    "chapter": "第五章 组织管理"
   },
   {

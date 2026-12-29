@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0fdeaf2cf226ce0360442b7f",
+ "id": "cnlaw-0e552f00fae2380ed77cb541",
  "title": "农业农村部植物新品种复审委员会审理规定",
  "shortName": "农业农村部植物新品种复审委员会审理规定",
  "citationTitle": "《农业农村部植物新品种复审委员会审理规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2026-09-15",
  "effectiveFrom": "2026-11-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202610/content_7082788.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业农村部植物新品种复审委员会审理规定(2026-09-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8%E6%A4%8D%E7%89%A9%E6%96%B0%E5%93%81%E7%A7%8D%E5%A4%8D%E5%AE%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282026-09-15%29.md",
- "header": [
-  "2026年9月15日 农业农村部令2026年第3号公布",
-  "2026年11月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/农业农村部植物新品种复审委员会审理规定/versions/2026-09-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8%E6%A4%8D%E7%89%A9%E6%96%B0%E5%93%81%E7%A7%8D%E5%A4%8D%E5%AE%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2026-09-15.md",
+ "verification": "official",
+ "preamble": [
+  "（2026年9月15日农业农村部令2026年第3号公布 自2026年11月1日起施行）"
  ],
  "articles": [
   {

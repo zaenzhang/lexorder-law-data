@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-feccebd37b74c4b188502d3f",
+ "id": "cnlaw-b40979e8baadb8eab57d583d",
  "title": "机关事业单位工作人员带薪年休假实施办法",
  "shortName": "机关事业单位工作人员带薪年休假实施办法",
  "citationTitle": "《机关事业单位工作人员带薪年休假实施办法》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
+ "docNumber": "人事部令第9号",
  "publishedOn": "2008-02-15",
  "effectiveFrom": "2008-02-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711294.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/机关事业单位工作人员带薪年休假实施办法(2008-02-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E6%9C%BA%E5%85%B3%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%B8%A6%E8%96%AA%E5%B9%B4%E4%BC%91%E5%81%87%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282008-02-15%29.md",
- "header": [
-  "2008年2月15日 人事部令第9号公布 自公布之日施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/机关事业单位工作人员带薪年休假实施办法/versions/2008-02-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E6%9C%BA%E5%85%B3%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%B8%A6%E8%96%AA%E5%B9%B4%E4%BC%91%E5%81%87%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2008-02-15.md",
+ "verification": "official",
+ "preamble": [
+  "（2008年2月15日人事部令第9号公布 自公布之日起施行）"
  ],
  "articles": [
   {

@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7fbf8c7d166ee37bd1682261",
+ "id": "cnlaw-981bc76457a3643a161f89c3",
  "title": "边境地区地面无线电业务频率国际协调规定",
  "shortName": "边境地区地面无线电业务频率国际协调规定",
  "citationTitle": "《边境地区地面无线电业务频率国际协调规定》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国工业和信息化部令第38号",
  "publishedOn": "2016-12-06",
  "effectiveFrom": "2017-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722705.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/边境地区地面无线电业务频率国际协调规定(2016-12-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E8%BE%B9%E5%A2%83%E5%9C%B0%E5%8C%BA%E5%9C%B0%E9%9D%A2%E6%97%A0%E7%BA%BF%E7%94%B5%E4%B8%9A%E5%8A%A1%E9%A2%91%E7%8E%87%E5%9B%BD%E9%99%85%E5%8D%8F%E8%B0%83%E8%A7%84%E5%AE%9A%282016-12-06%29.md",
- "header": [
-  "2016年12月6日 中华人民共和国工业和信息化部令第38号公布",
-  "2017年2月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/边境地区地面无线电业务频率国际协调规定/versions/2016-12-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E8%BE%B9%E5%A2%83%E5%9C%B0%E5%8C%BA%E5%9C%B0%E9%9D%A2%E6%97%A0%E7%BA%BF%E7%94%B5%E4%B8%9A%E5%8A%A1%E9%A2%91%E7%8E%87%E5%9B%BD%E9%99%85%E5%8D%8F%E8%B0%83%E8%A7%84%E5%AE%9A/versions/2016-12-06.md",
+ "verification": "official",
+ "preamble": [
+  "（2016年12月6日中华人民共和国工业和信息化部令第38号公布。自2017年2月1日起施行。）"
  ],
  "articles": [
   {
@@ -107,7 +111,7 @@
   {
    "number": 15,
    "label": "第十五条",
-   "text": "第十五条 申请在边境地区设置使用无线电台（站），符合下列情形之一的，省、自治区无线电管理机构应当告知申请人需要进行频率协调：\n（一）根据我国与相邻国家签订的双边协议或者会议纪要应当进行协调的；\n（二）无线电信号可能产生跨境覆盖，并对境外合法无线电台（站）及其使用的相应频率造成有害干扰的；\n（三）用于跨境通信的；\n（四）《无线电规则》规定应当进行协调的其他情形。\n前款所称境外合法无线电台（站），是指列入国际频率登记总表的无线电台（站）或者与我国完成频率协调的无线电台（站）。",
+   "text": "第十五条 申请在边境地区设置使用无线电台（站），符合下列情形之一的，省、自治区无线电管理机构应当告知申请人需要进行频率协调:\n（一）根据我国与相邻国家签订的双边协议或者会议纪要应当进行协调的；\n（二）无线电信号可能产生跨境覆盖，并对境外合法无线电台（站）及其使用的相应频率造成有害干扰的；\n（三）用于跨境通信的；\n（四）《无线电规则》规定应当进行协调的其他情形。\n前款所称境外合法无线电台（站），是指列入国际频率登记总表的无线电台（站）或者与我国完成频率协调的无线电台（站）。",
    "chapter": "第三章 无线电台（站）使用频率的协调"
   },
   {

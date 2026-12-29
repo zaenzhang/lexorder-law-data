@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d8ca262b5420a1c8d043968a",
+ "id": "cnlaw-81c1c982af3f6c372bc090e2",
  "title": "关于企业实行不定时工作制和综合计算工时工作制的审批办法",
  "shortName": "关于企业实行不定时工作制和综合计算工时工作制的审批办法",
  "citationTitle": "《关于企业实行不定时工作制和综合计算工时工作制的审批办法》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
  "publishedOn": "1994-12-14",
- "effectiveFrom": "1994-12-14",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1995-01-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711263.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/关于企业实行不定时工作制和综合计算工时工作制的审批办法(1994-12-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%85%B3%E4%BA%8E%E4%BC%81%E4%B8%9A%E5%AE%9E%E8%A1%8C%E4%B8%8D%E5%AE%9A%E6%97%B6%E5%B7%A5%E4%BD%9C%E5%88%B6%E5%92%8C%E7%BB%BC%E5%90%88%E8%AE%A1%E7%AE%97%E5%B7%A5%E6%97%B6%E5%B7%A5%E4%BD%9C%E5%88%B6%E7%9A%84%E5%AE%A1%E6%89%B9%E5%8A%9E%E6%B3%95%281994-12-14%29.md",
- "header": [
-  "1994年12月14日 劳部发〔1994〕503号公布",
-  "1995年1月1日 施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/关于企业实行不定时工作制和综合计算工时工作制的审批办法/versions/1994-12-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%85%B3%E4%BA%8E%E4%BC%81%E4%B8%9A%E5%AE%9E%E8%A1%8C%E4%B8%8D%E5%AE%9A%E6%97%B6%E5%B7%A5%E4%BD%9C%E5%88%B6%E5%92%8C%E7%BB%BC%E5%90%88%E8%AE%A1%E7%AE%97%E5%B7%A5%E6%97%B6%E5%B7%A5%E4%BD%9C%E5%88%B6%E7%9A%84%E5%AE%A1%E6%89%B9%E5%8A%9E%E6%B3%95/versions/1994-12-14.md",
+ "verification": "official",
+ "preamble": [
+  "（1994年12月14日劳部发〔1994〕503号公布 自1995年1月1日起施行）"
  ],
  "articles": [
   {

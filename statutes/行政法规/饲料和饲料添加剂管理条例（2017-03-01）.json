@@ -12,14 +12,14 @@
  "effectiveFromBasis": "inherited",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTAwN2I5MTEwY2E%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41007b9110ca",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/饲料和饲料添加剂管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%A5%B2%E6%96%99%E5%92%8C%E9%A5%B2%E6%96%99%E6%B7%BB%E5%8A%A0%E5%89%82%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/饲料和饲料添加剂管理条例/versions/2017-03-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%A5%B2%E6%96%99%E5%92%8C%E9%A5%B2%E6%96%99%E6%B7%BB%E5%8A%A0%E5%89%82%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2017-03-01.md",
+ "verification": "official",
  "preamble": [
-  "饲料和饲料添加剂管理条例",
   "(1999年5月29日中华人民共和国国务院令第266号发布　根据2001年11月29日《国务院关于修改〈饲料和饲料添加剂管理条例〉的决定》第一次修订　2011年10月26日国务院第177次常务会议修订通过　根据2013年12月7日《国务院关于修改部分行政法规的决定》第二次修订　根据2016年2月6日《国务院关于修改部分行政法规的决定》第三次修订　根据2017年3月1日《国务院关于修改和废止部分行政法规的决定》第四次修订)"
  ],
  "articles": [
@@ -146,7 +146,7 @@
   {
    "number": 21,
    "label": "第二十一条",
-   "text": "第二十一条 饲料、饲料添加剂的包装上应当附具标签。标签应当以中文或者适用符号标明产品名称、原料组成、产品成分分析保证值、净重或者净含量、贮存条件、使用说明、注意事项、生产日期、保质期、生产企业名称以及地址、许可证明文件编号和产品质量标准等。加入药物饲料添加剂的，还应当标明\"加入药物饲料添加剂\"字样，并标明其通用名称、含量和休药期。乳和乳制品以外的动物源性饲料，还应当标明\"本产品不得饲喂反刍动物\"字样。",
+   "text": "第二十一条 饲料、饲料添加剂的包装上应当附具标签。标签应当以中文或者适用符号标明产品名称、原料组成、产品成分分析保证值、净重或者净含量、贮存条件、使用说明、注意事项、生产日期、保质期、生产企业名称以及地址、许可证明文件编号和产品质量标准等。加入药物饲料添加剂的，还应当标明“加入药物饲料添加剂”字样，并标明其通用名称、含量和休药期。乳和乳制品以外的动物源性饲料，还应当标明“本产品不得饲喂反刍动物”字样。",
    "chapter": "第三章 生产、经营和使用"
   },
   {

@@ -11,7 +11,7 @@
  "publishedOn": "2002-01-30",
  "effectiveFrom": "2002-02-05",
  "effectiveFromBasis": "stated",
- "effectiveTo": "2003-09-27",
+ "effectiveTo": "2021-05-10",
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "officialUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/200507/t20050707_960597.html",
@@ -282,5 +282,6 @@
    "text": "第四十三条 本办法中的最终用户为直接申领到农产品进口关税配额的生产企业、贸易商、批发商和分销商等。附件：一、国家计委授权机构名单\n二、农产品进口关税配额证（A类）\n三、农产品进口关税配额证（B类）\n四、农产品进口关税配额安排通知书",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

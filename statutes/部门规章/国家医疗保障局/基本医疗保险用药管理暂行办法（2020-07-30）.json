@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-80899978928811f7ee7239d9",
+ "id": "cnlaw-e2e4d121e44a2acd4dedc05b",
  "title": "基本医疗保险用药管理暂行办法",
  "shortName": "基本医疗保险用药管理暂行办法",
  "citationTitle": "《基本医疗保险用药管理暂行办法》",
  "level": "部门规章",
  "issuer": "国家医疗保障局",
+ "office": "国家医疗保障局",
+ "docType": "部门规章",
  "publishedOn": "2020-07-30",
  "effectiveFrom": "2020-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5547646.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家医疗保障局/基本医疗保险用药管理暂行办法(2020-07-30).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E5%B1%80/%E5%9F%BA%E6%9C%AC%E5%8C%BB%E7%96%97%E4%BF%9D%E9%99%A9%E7%94%A8%E8%8D%AF%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282020-07-30%29.md",
- "header": [
-  "2020年7月30日 《基本医疗保险用药管理暂行办法》已经国家医疗保障局局务会审议通过，现予公布",
-  "2020年9月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/国家医疗保障局/基本医疗保险用药管理暂行办法/versions/2020-07-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E5%B1%80/%E5%9F%BA%E6%9C%AC%E5%8C%BB%E7%96%97%E4%BF%9D%E9%99%A9%E7%94%A8%E8%8D%AF%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2020-07-30.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

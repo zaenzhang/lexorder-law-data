@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjEzNWY0NjAxNmYxZDBmYzU3NjEzMTc%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d0fc5761317",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国船舶吨税法（2018）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%88%B9%E8%88%B6%E5%90%A8%E7%A8%8E%E6%B3%95%EF%BC%882018%EF%BC%89.md",
+ "sourcePath": "corpus/法律/中华人民共和国船舶吨税法/versions/2018-10-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%88%B9%E8%88%B6%E5%90%A8%E7%A8%8E%E6%B3%95/versions/2018-10-26.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国船舶吨税法",
   "（2017年12月27日第十二届全国人民代表大会常务委员会第三十一次会议通过　根据2018年10月26日第十三届全国人民代表大会常务委员会第六次会议《关于修改〈中华人民共和国野生动物保护法〉等十五部法律的决定》修正）"
  ],
  "articles": [
@@ -132,7 +132,7 @@
   {
    "number": 22,
    "label": "第二十二条",
-   "text": "第二十二条 本法自2018年7月1日起施行。2011年12月5日国务院公布的《中华人民共和国船舶吨税暂行条例》同时废止。"
+   "text": "第二十二条 本法自2018年7月1日起施行。2011年12月5日国务院公布的《中华人民共和国船舶吨税暂行条例》同时废止。\n附：\n吨税税目税率表\n<table>\n<tr><th rowspan=\"3\">税　　目<br>（按船舶净吨位划分）</th><th colspan=\"6\">税　　率（元/净吨）</th><th rowspan=\"3\">备　　注</th></tr>\n<tr><th colspan=\"3\">普通税率<br>（按执照期限划分）</th><th colspan=\"3\">优惠税率<br>（按执照期限划分）</th></tr>\n<tr><th>1年</th><th>90日</th><th>30日</th><th>1年</th><th>90日</th><th>30日</th></tr>\n<tr><td>不超过2000净吨</td><td>12.6</td><td>4.2</td><td>2.1</td><td>9.0</td><td>3.0</td><td>1.5</td><td rowspan=\"4\">1.拖船按照发动机功率每千瓦折合净吨位0.67吨。<br>2.无法提供净吨位证明文件的游艇，按照发动机功率每千瓦折合净吨位0.05吨。<br>3.拖船和非机动驳船分别按相同净吨位船舶税率的50%计征税款。</td></tr>\n<tr><td>超过2000净吨，但不超过10000净吨</td><td>24.0</td><td>8.0</td><td>4.0</td><td>17.4</td><td>5.8</td><td>2.9</td></tr>\n<tr><td>超过10000净吨，但不超过50000净吨</td><td>27.6</td><td>9.2</td><td>4.6</td><td>19.8</td><td>6.6</td><td>3.3</td></tr>\n<tr><td>超过50000净吨</td><td>31.8</td><td>10.6</td><td>5.3</td><td>22.8</td><td>7.6</td><td>3.8</td></tr>\n</table>"
   }
  ]
 }

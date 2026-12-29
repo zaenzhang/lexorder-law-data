@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-056922a34efd6a6ce04edfff",
+ "id": "cnlaw-90574d55d723fbb4e35dfea2",
  "title": "兽药生产质量管理规范（2020年修订）",
  "shortName": "兽药生产质量管理规范（2020年修订）",
  "citationTitle": "《兽药生产质量管理规范（2020年修订）》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2020-04-21",
  "effectiveFrom": "2020-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2020-04/21/content_5721345.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/兽药生产质量管理规范（2020年修订）(2020-04-21).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%85%BD%E8%8D%AF%E7%94%9F%E4%BA%A7%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%E8%A7%84%E8%8C%83%EF%BC%882020%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%282020-04-21%29.md",
- "header": [
-  "2020年4月21日 农业农村部令2020年第3号公布"
+ "sourcePath": "corpus/部门规章/农业农村部/兽药生产质量管理规范（2020年修订）/versions/2020-04-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%85%BD%E8%8D%AF%E7%94%9F%E4%BA%A7%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%E8%A7%84%E8%8C%83%EF%BC%882020%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89/versions/2020-04-21.md",
+ "verification": "official",
+ "preamble": [
+  "（2020年4月21日农业农村部令2020年第3号公布）"
  ],
  "articles": [
   {

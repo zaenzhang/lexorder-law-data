@@ -5,23 +5,33 @@
  "shortName": "一九八九年国库券条例",
  "citationTitle": "《一九八九年国库券条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
+ "docNumber": "中华人民共和国国务院令第30号",
  "publishedOn": "1989-03-02",
  "effectiveFrom": "1989-03-02",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://file.henan.gov.cn/4500000001/2020-04-29/1588170656324qst4koqs.pdf",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/一九八九年国库券条例(1989-03-02).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%80%E4%B9%9D%E5%85%AB%E4%B9%9D%E5%B9%B4%E5%9B%BD%E5%BA%93%E5%88%B8%E6%9D%A1%E4%BE%8B%281989-03-02%29.md",
- "header": [
-  "1989年3月2日 中华人民共和国国务院发布"
+ "sourcePath": "corpus/行政法规/一九八九年国库券条例/versions/1989-03-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%80%E4%B9%9D%E5%85%AB%E4%B9%9D%E5%B9%B4%E5%9B%BD%E5%BA%93%E5%88%B8%E6%9D%A1%E4%BE%8B/versions/1989-03-02.md",
+ "verification": "official",
+ "preamble": [
+  "中华人民共和国1989年国库券条例",
+  "中华人民共和国国务院令",
+  "第30号",
+  "现发布《中华人民共和国1989年国库券条例》自发布之日起施行。",
+  "总理　李鹏",
+  "1989年3月2日"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了集中社会资金，进行社会主义现代化建设，决定发行一九八九年中华人民和国国库券。"
+   "text": "第一条 为了集中社会资金，进行社会主义现代化建设，决定发行一九八九年中华人民共和国国库券。"
   },
   {
    "number": 2,
@@ -41,7 +51,7 @@
   {
    "number": 5,
    "label": "第五条",
-   "text": "第五条 国库券的利率为年息百分之十四。\n国库券从当年7月1日起计息。国库券利息在偿还本金时一次付给，不计复利。"
+   "text": "第五条 国库券的利率为年息14%。国库券从当年7月1日起计息。国库券利息在偿还本金时一次付给，不计复利。"
   },
   {
    "number": 6,
@@ -51,7 +61,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 国库券从当年3月10开始发行，9月30日结束。"
+   "text": "第七条 国库券从当年3月10日开始发行，9月30日结束。"
   },
   {
    "number": 8,
@@ -66,7 +76,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 国库券可以转让，可以在银行抵押货款，但不得作为货币流通。"
+   "text": "第十条 国库券可以转让，可以在银行抵押贷款，但不得作为货币流通。"
   },
   {
    "number": 11,

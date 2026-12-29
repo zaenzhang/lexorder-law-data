@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOThiZDAxNmY0MjUxY2Q0ZjA0ZjU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f4251cd4f04f5",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国药品管理法实施条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%8D%AF%E5%93%81%E7%AE%A1%E7%90%86%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国药品管理法实施条例/versions/2019-03-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%8D%AF%E5%93%81%E7%AE%A1%E7%90%86%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B/versions/2019-03-02.md",
+ "verification": "unverified",
  "preamble": [
-  "中华人民共和国药品管理法实施条例",
   "(2002年8月4日中华人民共和国国务院令第360号公布　根据2016年2月6日《国务院关于修改部分行政法规的决定》第一次修订　根据2019年3月2日《国务院关于修改部分行政法规的决定》第二次修订)"
  ],
  "articles": [
@@ -490,13 +490,13 @@
   {
    "number": 78,
    "label": "第七十八条",
-   "text": "第七十八条 《药品管理法》第四十一条中\"首次在中国销售的药品\"，是指国内或者国外药品生产企业第一次在中国销售的药品，包括不同药品生产企业生产的相同品种。",
+   "text": "第七十八条 《药品管理法》第四十一条中“首次在中国销售的药品”，是指国内或者国外药品生产企业第一次在中国销售的药品，包括不同药品生产企业生产的相同品种。",
    "chapter": "第十章 附则"
   },
   {
    "number": 79,
    "label": "第七十九条",
-   "text": "第七十九条 《药品管理法》第五十九条第二款\"禁止药品的生产企业、经营企业或者其代理人以任何名义给予使用其药品的医疗机构的负责人、药品采购人员、医师等有关人员以财物或者其他利益\"中的\"财物或者其他利益\"，是指药品的生产企业、经营企业或者其代理人向医疗机构的负责人、药品采购人员、医师等有关人员提供的目的在于影响其药品采购或者药品处方行为的不正当利益。",
+   "text": "第七十九条 《药品管理法》第五十九条第二款“禁止药品的生产企业、经营企业或者其代理人以任何名义给予使用其药品的医疗机构的负责人、药品采购人员、医师等有关人员以财物或者其他利益”中的“财物或者其他利益”，是指药品的生产企业、经营企业或者其代理人向医疗机构的负责人、药品采购人员、医师等有关人员提供的目的在于影响其药品采购或者药品处方行为的不正当利益。",
    "chapter": "第十章 附则"
   },
   {

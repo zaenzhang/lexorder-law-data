@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-2cd44ea167ffe45275817bb0",
+ "id": "cnlaw-027d83917b84dca370af40c4",
  "title": "中华人民共和国海关行业标准管理办法（试行）",
  "shortName": "海关行业标准管理办法（试行）",
  "citationTitle": "《中华人民共和国海关行业标准管理办法（试行）》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2017-12-20",
  "effectiveFrom": "2006-02-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-12/20/content_5723337.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关行业标准管理办法（试行）(2017-12-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%282017-12-20%29.md",
- "header": [
-  "2005年12月29日 海关总署令第140号公布",
-  "2006年2月1日 施行",
-  "2017年12月20日 海关总署令第235号《海关总署关于修改部分规章的决定》修改"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关行业标准管理办法（试行）/versions/2017-12-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2017-12-20.md",
+ "verification": "official",
+ "preamble": [
+  "（2005年12月29日海关总署令第140号公布，自2006年2月1日起施行， 根据2017年12月20日海关总署令第235号《海关总署关于修改部分规章的决定》修改）"
  ],
  "articles": [
   {

@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-105123dc1202a395525fe032",
+ "id": "cnlaw-dc2ccd42e0e46871132167fd",
  "title": "新化学物质环境管理登记办法",
  "shortName": "新化学物质环境管理登记办法",
  "citationTitle": "《新化学物质环境管理登记办法》",
  "level": "部门规章",
  "issuer": "生态环境部",
+ "office": "生态环境部",
+ "docType": "部门规章",
+ "docNumber": "生态环境部令第40号",
  "publishedOn": "2026-10-24",
  "effectiveFrom": "2026-10-24",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202610/content_7084525.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/生态环境部/新化学物质环境管理登记办法(2026-10-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E6%96%B0%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95%282026-10-24%29.md",
- "header": [
-  "2026年10月24日 生态环境部令第40号公布，自公布之日施行"
+ "sourcePath": "corpus/部门规章/生态环境部/新化学物质环境管理登记办法/versions/2026-10-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E6%96%B0%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95/versions/2026-10-24.md",
+ "verification": "official",
+ "preamble": [
+  "（2026年10月24日生态环境部令第40号公布，自公布之日起施行）"
  ],
  "articles": [
   {

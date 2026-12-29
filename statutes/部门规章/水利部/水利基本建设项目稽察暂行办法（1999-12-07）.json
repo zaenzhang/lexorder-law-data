@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-08d8f58d74870c4fd5623ea3",
+ "id": "cnlaw-ae2198d509432f76abec32ff",
  "title": "水利基本建设项目稽察暂行办法",
  "shortName": "水利基本建设项目稽察暂行办法",
  "citationTitle": "《水利基本建设项目稽察暂行办法》",
  "level": "部门规章",
  "issuer": "水利部",
+ "office": "水利部",
+ "docType": "部门规章",
+ "docNumber": "水利部令第11号",
  "publishedOn": "1999-12-07",
  "effectiveFrom": "1999-12-07",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1999-12/07/content_5712321.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/水利部/水利基本建设项目稽察暂行办法(1999-12-07).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E5%88%A9%E5%9F%BA%E6%9C%AC%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E7%A8%BD%E5%AF%9F%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%281999-12-07%29.md",
- "header": [
-  "1999年12月7日 水利部令第11号发布 自颁布之日施行"
+ "sourcePath": "corpus/部门规章/水利部/水利基本建设项目稽察暂行办法/versions/1999-12-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E5%88%A9%E5%9F%BA%E6%9C%AC%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E7%A8%BD%E5%AF%9F%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/1999-12-07.md",
+ "verification": "official",
+ "preamble": [
+  "（1999年12月7日水利部令第11号发布 　自颁布之日起施行）"
  ],
  "articles": [
   {
@@ -232,7 +237,7 @@
   {
    "number": 36,
    "label": "第三十六条",
-   "text": "第三十六条 稽察人员开展稽察工作，应当履行 以下义务：\n（一）依法行使职责，坚持原则，秉公办事，自觉 维护国家利益；\n（二）深入项目现场，客观公正、实事求是地反映 建设的情况和问题，认真完成稽察任务；\n（三）自觉遵守廉洁自律的有关规定；\n（四）保守国家秘密和被稽察单位的商业秘密。",
+   "text": "第三十六条 稽察人员开展稽察工作，应当履行　以下义务：\n（一）依法行使职责，坚持原则，秉公办事，自觉　维护国家利益；\n（二）深入项目现场，客观公正、实事求是地反映　建设的情况和问题，认真完成稽察任务；\n（三）自觉遵守廉洁自律的有关规定；\n（四）保守国家秘密和被稽察单位的商业秘密。",
    "chapter": "第六章 稽察人员、被稽察单位权利和义务"
   },
   {

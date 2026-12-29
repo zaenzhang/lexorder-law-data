@@ -1,25 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0bf1c8f84b690cf0ea0947eb",
+ "id": "cnlaw-8a0d0a7535bd193f7505ed77",
  "title": "行政单位财务规则",
  "shortName": "行政单位财务规则",
  "citationTitle": "《行政单位财务规则》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2012-12-06",
  "effectiveFrom": "2013-01-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2023-03-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2012-12/06/content_5717185.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/行政单位财务规则(2012-12-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%A1%8C%E6%94%BF%E5%8D%95%E4%BD%8D%E8%B4%A2%E5%8A%A1%E8%A7%84%E5%88%99%282012-12-06%29.md",
- "header": [
-  "2012年12月6日 中华人民共和国财政部令第113号公布",
-  "2013年1月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/行政单位财务规则/versions/2012-12-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%A1%8C%E6%94%BF%E5%8D%95%E4%BD%8D%E8%B4%A2%E5%8A%A1%E8%A7%84%E5%88%99/versions/2012-12-06.md",
+ "verification": "official",
+ "preamble": [
+  "（2012-12-06财政部中华人民共和国财政部令第71号公布　2013-01-01实施）"
  ],
  "articles": [
   {
@@ -400,5 +403,6 @@
    "text": "第六十三条 本规则自2013年1月1日起施行。\n附：行政单位财务分析指标\n1.支出增长率，衡量行政单位支出的增长水平。计算公式为：\n支出增长率＝(本期支出总额÷上期支出总额-1)×100%\n2.当年预算支出完成率，衡量行政单位当年支出总预算及分项预算完成的程度。计算公式为：\n当年预算支出完成率＝年终执行数÷（年初预算数±年中预算调整数）×100%\n年终执行数不含上年结转和结余支出数。\n3.人均开支，衡量行政单位人均年消耗经费水平。计算公式为：\n人均开支＝本期支出数÷本期平均在职人员数×100%\n4.项目支出占总支出的比率，衡量行政单位的支出结构。计算公式为：\n项目支出比率=本期项目支出数÷本期支出总数 ×100%\n5.人员支出、公用支出占总支出的比率，衡量行政单位的支出结构。计算公式为：\n人员支出比率=本期人员支出数÷本期支出总数 ×100%\n公用支出比率=本期公用支出数÷本期支出总数 ×100%\n6.人均办公使用面积，衡量行政单位办公用房配备情况。计算公式为：\n人均办公使用面积=本期末单位办公用房使用面积÷本期末在职人员数\n7.人车比例，衡量行政单位公务用车配备情况。计算公式为：\n人车比例=本期末在职人员数÷本期末公务用车实有数 :1",
    "chapter": "第十一章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

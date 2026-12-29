@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181944069720194960dcea345a2&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%9B%91%E5%AF%9F%E6%B3%95",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181944069720194960dcea345a2",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国监察法（2024）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%9B%91%E5%AF%9F%E6%B3%95%EF%BC%882024%EF%BC%89.md",
+ "sourcePath": "corpus/法律/中华人民共和国监察法/versions/2024-12-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%9B%91%E5%AF%9F%E6%B3%95/versions/2024-12-25.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国监察法",
   "（2018年3月20日第十三届全国人民代表大会第一次会议通过　根据2024年12月25日第十四届全国人民代表大会常务委员会第十三次会议《关于修改〈中华人民共和国监察法〉的决定》修正）",
   "目　　录"
  ],
@@ -29,37 +29,37 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了深入开展廉政建设和反腐败工作，加强对所有行使公权力的公职人员的监督，实现国家监察全面覆盖，持续深化国家监察体制改革，推进国家治理体系和治理能力现代化，根据宪法，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 坚持中国共产党对国家监察工作的领导，以马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想为指导，构建集中统一、权威高效的中国特色国家监察体制。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 各级监察委员会是行使国家监察职能的专责机关，依照本法对所有行使公权力的公职人员（以下称公职人员）进行监察，调查职务违法和职务犯罪，开展廉政建设和反腐败工作，维护宪法和法律的尊严。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 监察委员会依照法律规定独立行使监察权，不受行政机关、社会团体和个人的干涉。\n监察机关办理职务违法和职务犯罪案件，应当与审判机关、检察机关、执法部门互相配合，互相制约。\n监察机关在工作中需要协助的，有关机关和单位应当根据监察机关的要求依法予以协助。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国家监察工作严格遵照宪法和法律，以事实为根据，以法律为准绳；权责对等，严格监督；遵守法定程序，公正履行职责；尊重和保障人权，在适用法律上一律平等，保障监察对象及相关人员的合法权益；惩戒与教育相结合，宽严相济。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国家监察工作坚持标本兼治、综合治理，强化监督问责，严厉惩治腐败；深化改革、健全法治，有效制约和监督权力；加强法治教育和道德教育，弘扬中华优秀传统文化，构建不敢腐、不能腐、不想腐的长效机制。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
@@ -485,13 +485,13 @@
    "number": 77,
    "label": "第七十七条",
    "text": "第七十七条 中国人民解放军和中国人民武装警察部队开展监察工作，由中央军事委员会根据本法制定具体规定。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   },
   {
    "number": 78,
    "label": "第七十八条",
    "text": "第七十八条 本法自公布之日起施行。《中华人民共和国行政监察法》同时废止。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   }
  ]
 }

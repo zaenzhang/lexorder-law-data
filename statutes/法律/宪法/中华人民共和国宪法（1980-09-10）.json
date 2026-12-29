@@ -6,23 +6,24 @@
  "citationTitle": "《中华人民共和国宪法》",
  "level": "法律",
  "branch": "宪法",
+ "office": "全国人民代表大会",
+ "docType": "宪法",
  "publishedOn": "1980-09-10",
  "effectiveFrom": "1980-09-10",
  "effectiveFromBasis": "publication",
  "effectiveTo": "1982-12-04",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "宪法/宪法(1980-09-10).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E5%AE%AA%E6%B3%95/%E5%AE%AA%E6%B3%95%281980-09-10%29.md",
- "header": [
+ "sourcePath": "corpus/宪法/中华人民共和国宪法/versions/1980-09-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%AE%AA%E6%B3%95/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95/versions/1980-09-10.md",
+ "verification": "unverified",
+ "preamble": [
   "1978年3月5日 第五届全国人民代表大会第一次会议通过",
   "1979年7月1日 第五届全国人民代表大会第二次会议通过的《关于修正〈中华人民共和国宪法〉若干规定的决议》",
-  "1980年9月10日 第五届全国人民代表大会第三次会议通过的《关于修改〈中华人民共和国宪法〉第四十五条的决议》"
- ],
- "preamble": [
+  "1980年9月10日 第五届全国人民代表大会第三次会议通过的《关于修改〈中华人民共和国宪法〉第四十五条的决议》",
   "序言",
   "中国人民经过一百多年的英勇奋斗，终于在伟大领袖和导师毛泽东主席为首的中国共产党的领导下，用人民革命战争推翻了帝国主义、封建主义和官僚资本主义的反动统治，取得了新民主主义革命的彻底胜利，在1949年建立了中华人民共和国。",
   "中华人民共和国的成立，标志着我国社会主义历史阶段的开始。建国以后，在毛主席和中国共产党领导下，我国各族人民在政治、经济、文化、军事、外交各条战线贯彻执行毛主席的无产阶级革命路线，经过反对国内外敌人的反复斗争，经过无产阶级文化大革命，取得了社会主义革命和社会主义建设的伟大胜利。我国的无产阶级专政得到了巩固和加强。我国已经成为初步繁荣昌盛的社会主义国家。",
@@ -393,5 +394,6 @@
    "text": "第六十条 中华人民共和国国旗是五星红旗。\n中华人民共和国国徽，中间是五星照耀下的天安门，周围是谷穗和齿轮。\n中华人民共和国首都是北京。",
    "chapter": "第四章 国旗、国徽、首都"
   }
- ]
+ ],
+ "validity": "已修改"
 }

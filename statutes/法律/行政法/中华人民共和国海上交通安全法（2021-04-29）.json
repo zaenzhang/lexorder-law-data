@@ -13,16 +13,16 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3OTE4ZmE5NjAxNzkyMDQ5YjU4ODAyZGU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081817918fa9601792049b58802de",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国海上交通安全法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E4%B8%8A%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国海上交通安全法/versions/2021-04-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E4%B8%8A%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95/versions/2021-04-29.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国海上交通安全法",
-  "中华人民共和国海上交通安全法",
-  "（1983年9月2日第六届全国人民代表大会常务委员会第二次会议通过　根据2016年11月7日第十二届全国人民代表大会常务委员会第二十四次会议《关于修改〈中华人民共和国对外贸易法〉等十二部法律的决定》修正　2021年4月29日第十三届全国人民代表大会常务委员会第二十八次会议修订）"
+  "（1983年9月2日第六届全国人民代表大会常务委员会第二次会议通过　根据2016年11月7日第十二届全国人民代表大会常务委员会第二十四次会议《关于修改〈中华人民共和国对外贸易法〉等十二部法律的决定》修正　2021年4月29日第十三届全国人民代表大会常务委员会第二十八次会议修订）",
+  "目　　录"
  ],
  "articles": [
   {

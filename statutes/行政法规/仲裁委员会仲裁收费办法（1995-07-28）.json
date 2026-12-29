@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTQ1ZmNlODFmYTQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4145fce81fa4",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/仲裁委员会仲裁收费办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BB%B2%E8%A3%81%E5%A7%94%E5%91%98%E4%BC%9A%E4%BB%B2%E8%A3%81%E6%94%B6%E8%B4%B9%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/仲裁委员会仲裁收费办法/versions/1995-07-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BB%B2%E8%A3%81%E5%A7%94%E5%91%98%E4%BC%9A%E4%BB%B2%E8%A3%81%E6%94%B6%E8%B4%B9%E5%8A%9E%E6%B3%95/versions/1995-07-28.md",
+ "verification": "unverified",
  "preamble": [
-  "仲裁委员会仲裁收费办法",
   "(1995年7月28日国务院发布　自1995年9月1日起施行)"
  ],
  "articles": [
@@ -96,7 +96,7 @@
   {
    "number": 15,
    "label": "第十五条",
-   "text": "第十五条 本办法自1995年9月1日起施行。\n附件：\n仲裁委员会仲裁案件受理费表\n争议金额(人民币) 仲裁案件受理费(人民币)\n1000元以下的部分 40－100元\n1001元至50000元的部分 按4%－5%交纳\n50001元至100000元的部分 按3%－4%交纳\n100001元至200000元的部分 按2%－3%交纳\n200001元至500000元的部分 按1%－2%交纳\n500001元至1000000元的部分 按0.5%－1%交纳\n1000001元以上的部分 按0.25%－0.5%交纳"
+   "text": "第十五条 本办法自1995年9月1日起施行。\n附件：\n仲裁委员会仲裁案件受理费表\n争议金额(人民币)             仲裁案件受理费(人民币)\n1000元以下的部分            40－100元\n1001元至50000元的部分      按4%－5%交纳\n50001元至100000元的部分    按3%－4%交纳\n100001元至200000元的部分   按2%－3%交纳\n200001元至500000元的部分   按1%－2%交纳\n500001元至1000000元的部分  按0.5%－1%交纳\n1000001元以上的部分         按0.25%－0.5%交纳"
   }
  ]
 }

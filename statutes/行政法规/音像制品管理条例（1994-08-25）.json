@@ -5,18 +5,21 @@
  "shortName": "音像制品管理条例",
  "citationTitle": "《音像制品管理条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1994-08-25",
  "effectiveFrom": "1994-10-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2002-02-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/音像制品管理条例(1994-08-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%9F%B3%E5%83%8F%E5%88%B6%E5%93%81%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%281994-08-25%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/音像制品管理条例/versions/1994-08-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%9F%B3%E5%83%8F%E5%88%B6%E5%93%81%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/1994-08-25.md",
+ "verification": "unverified",
+ "preamble": [
   "1994年8月25日 中华人民共和国国务院令第165号发布"
  ],
  "articles": [
@@ -260,5 +263,6 @@
    "text": "第四十条 本条例自1994年10月1日起施行。1982年12月23日经国务院批准原广播电视部发布的《录音录像制品管理暂行规定》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

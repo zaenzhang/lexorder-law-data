@@ -16,20 +16,20 @@
  "repealedBy": "《中华人民共和国民法典》第一千二百六十条",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY2MDUzYTAyMTc%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf6053a0217",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国合同法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%90%88%E5%90%8C%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国合同法/versions/1999-03-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%90%88%E5%90%8C%E6%B3%95/versions/1999-03-15.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国合同法",
   "（1999年3月15日第九届全国人民代表大会第二次会议通过）",
   "目　　录",
-  "总则",
-  "分则",
-  "附则",
-  "总则"
+  "总　　则",
+  "分　　则",
+  "附　　则",
+  "总　　则"
  ],
  "articles": [
   {
@@ -803,7 +803,7 @@
   {
    "number": 129,
    "label": "第一百二十九条",
-   "text": "第一百二十九条 因国际货物买卖合同和技术进出口合同争议提起诉讼或者申请仲裁的期限为四年，自当事人知道或者应当知道其权利受到侵害之日起计算。因其他合同争议提起诉讼或者申请仲裁的期限，依照有关法律的规定。\n分则",
+   "text": "第一百二十九条 因国际货物买卖合同和技术进出口合同争议提起诉讼或者申请仲裁的期限为四年，自当事人知道或者应当知道其权利受到侵害之日起计算。因其他合同争议提起诉讼或者申请仲裁的期限，依照有关法律的规定。\n分　　则",
    "chapter": "第八章 其他规定"
   },
   {
@@ -2591,7 +2591,7 @@
   {
    "number": 427,
    "label": "第四百二十七条",
-   "text": "第四百二十七条 居间人未促成合同成立的，不得要求支付报酬，但可以要求委托人支付从事居间活动支出的必要费用。\n附则",
+   "text": "第四百二十七条 居间人未促成合同成立的，不得要求支付报酬，但可以要求委托人支付从事居间活动支出的必要费用。\n附　　则",
    "chapter": "第二十三章 居间合同"
   },
   {

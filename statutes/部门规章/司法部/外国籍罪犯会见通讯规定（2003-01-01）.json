@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d07bd7abb0831f9d6637d19e",
+ "id": "cnlaw-b51379e599c5781589ce9f2b",
  "title": "外国籍罪犯会见通讯规定",
  "shortName": "外国籍罪犯会见通讯规定",
  "citationTitle": "《外国籍罪犯会见通讯规定》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
+ "docNumber": "司法部令第76号",
  "publishedOn": "2003-01-01",
  "effectiveFrom": "2003-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2003-01/01/content_5713680.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/外国籍罪犯会见通讯规定(2003-01-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%A4%96%E5%9B%BD%E7%B1%8D%E7%BD%AA%E7%8A%AF%E4%BC%9A%E8%A7%81%E9%80%9A%E8%AE%AF%E8%A7%84%E5%AE%9A%282003-01-01%29.md",
- "header": [
-  "2003年1月1日 司法部令第76号发布 自发布之日施行"
+ "sourcePath": "corpus/部门规章/司法部/外国籍罪犯会见通讯规定/versions/2003-01-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%A4%96%E5%9B%BD%E7%B1%8D%E7%BD%AA%E7%8A%AF%E4%BC%9A%E8%A7%81%E9%80%9A%E8%AE%AF%E8%A7%84%E5%AE%9A/versions/2003-01-01.md",
+ "verification": "official",
+ "preamble": [
+  "（2003年1月1日司法部令第76号发布　自发布之日起施行）"
  ],
  "articles": [
   {

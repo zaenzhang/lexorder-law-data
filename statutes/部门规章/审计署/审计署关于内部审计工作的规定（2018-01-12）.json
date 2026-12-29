@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1e498a5c6773b63b09c57171",
+ "id": "cnlaw-423f4c5209e523af6880244c",
  "title": "审计署关于内部审计工作的规定",
  "shortName": "审计署关于内部审计工作的规定",
  "citationTitle": "《审计署关于内部审计工作的规定》",
  "level": "部门规章",
  "issuer": "审计署",
+ "office": "审计署",
+ "docType": "部门规章",
  "publishedOn": "2018-01-12",
  "effectiveFrom": "2018-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2018/content_5288830.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/审计署/审计署关于内部审计工作的规定(2018-01-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AE%A1%E8%AE%A1%E7%BD%B2/%E5%AE%A1%E8%AE%A1%E7%BD%B2%E5%85%B3%E4%BA%8E%E5%86%85%E9%83%A8%E5%AE%A1%E8%AE%A1%E5%B7%A5%E4%BD%9C%E7%9A%84%E8%A7%84%E5%AE%9A%282018-01-12%29.md",
- "header": [
-  "2018年1月12日 审计署令第11号公布",
-  "2018年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/审计署/审计署关于内部审计工作的规定/versions/2018-01-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AE%A1%E8%AE%A1%E7%BD%B2/%E5%AE%A1%E8%AE%A1%E7%BD%B2%E5%85%B3%E4%BA%8E%E5%86%85%E9%83%A8%E5%AE%A1%E8%AE%A1%E5%B7%A5%E4%BD%9C%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2018-01-12.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了加强内部审计工作，建立健全内部审计制度，提升内部审计工作质量，充分发挥内部审计作用，根据《中华人民共和国审计法》《中华人民共和国审计法实施条例》以及国家其他有关规定，制定本规定。",
+   "text": "第一条 为了加强内部审计工作，建立健全内部审计制度，提升内部审计工作质量，充分发挥内部审计作用，根据《中华人民共和国审计法》、《中华人民共和国审计法实施条例》以及国家其他有关规定，制定本规定。",
    "chapter": "第一章 总则"
   },
   {

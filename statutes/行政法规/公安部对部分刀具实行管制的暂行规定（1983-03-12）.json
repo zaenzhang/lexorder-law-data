@@ -12,14 +12,14 @@
  "effectiveFromBasis": "publication",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGU4MjlhMjBhNTY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e829a20a56",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/公安部对部分刀具实行管制的暂行规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%85%AC%E5%AE%89%E9%83%A8%E5%AF%B9%E9%83%A8%E5%88%86%E5%88%80%E5%85%B7%E5%AE%9E%E8%A1%8C%E7%AE%A1%E5%88%B6%E7%9A%84%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/公安部对部分刀具实行管制的暂行规定/versions/1983-03-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%85%AC%E5%AE%89%E9%83%A8%E5%AF%B9%E9%83%A8%E5%88%86%E5%88%80%E5%85%B7%E5%AE%9E%E8%A1%8C%E7%AE%A1%E5%88%B6%E7%9A%84%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A/versions/1983-03-12.md",
+ "verification": "unverified",
  "preamble": [
-  "公安部对部分刀具实行管制的暂行规定",
   "(1982年8月30日国务院批准)"
  ],
  "articles": [
@@ -56,7 +56,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 购买上述管制范围内刀具的单位和个人，必须符合第三、四条关于持有和使用的规定。\n军队和警察，\n由县、团以上单位凭上一级主管部门批准的函件，向指定单位定购。专业狩猎人员和地质、勘探等野外作业人员，由所属单位向所在地县、市公安局(公安分局)申请《特种刀具购买证》，凭证购买。三棱刮刀，凭单位介绍信向批准经销的商店购买。"
+   "text": "第七条 购买上述管制范围内刀具的单位和个人，必须符合第三、四条关于持有和使用的规定。 军队和警察， 由县、团以上单位凭上一级主管部门批准的函件，向指定单位定购。专业狩猎人员和地质、勘探等野外作业人员，由所属单位向所在地县、市公安局(公安分局)申请《特种刀具购买证》，凭证购买。三棱刮刀，凭单位介绍信向批准经销的商店购买。"
   },
   {
    "number": 8,
@@ -66,7 +66,7 @@
   {
    "number": 9,
    "label": "第九条",
-   "text": "第九条 严禁任何单位和个人非法制造、销售和贩卖匕首、三棱刀、弹簧刀等属于管制范围内的各种刀具。\n严禁非法携带上述刀具进入车站、\n码头、机场、公园、商场、影剧院、展览馆或其它公共场所和乘坐火车、汽车、轮船、飞机。"
+   "text": "第九条 严禁任何单位和个人非法制造、销售和贩卖匕首、三棱刀、弹簧刀等属于管制范围内的各种刀具。 严禁非法携带上述刀具进入车站、 码头、机场、公园、商场、影剧院、展览馆或其它公共场所和乘坐火车、汽车、轮船、飞机。"
   },
   {
    "number": 10,
@@ -76,7 +76,7 @@
   {
    "number": 11,
    "label": "第十一条",
-   "text": "第十一条 《特种刀具生产许可证》、《匕道佩带证》和《特种刀具购买证》，样式由公安部统一规定，各省、市、自治区公安厅、局统一印制．"
+   "text": "第十一条 《特种刀具生产许可证》、《匕首佩带证》和《特种刀具购买证》，样式由公安部统一规定，各省、市、自治区公安厅、局统一印制．"
   },
   {
    "number": 12,

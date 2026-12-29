@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f529c1105b96580dab345925",
+ "id": "cnlaw-f7de679e1d3d87d4a21a54d6",
  "title": "专利优先审查管理办法",
  "shortName": "专利优先审查管理办法",
  "citationTitle": "《专利优先审查管理办法》",
  "level": "部门规章",
  "issuer": "国家知识产权局",
+ "office": "国家知识产权局",
+ "docType": "部门规章",
  "publishedOn": "2017-06-27",
  "effectiveFrom": "2017-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2017/content_5237713.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家知识产权局/专利优先审查管理办法(2017-06-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80/%E4%B8%93%E5%88%A9%E4%BC%98%E5%85%88%E5%AE%A1%E6%9F%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-06-27%29.md",
- "header": [
-  "2017年6月27日 国家知识产权局令第76号公布",
-  "2017年8月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/国家知识产权局/专利优先审查管理办法/versions/2017-06-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80/%E4%B8%93%E5%88%A9%E4%BC%98%E5%85%88%E5%AE%A1%E6%9F%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-06-27.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -68,12 +68,12 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 国家知识产权局同意进行优先审查的，应当自同意之日起，在以下期限内结案：\n（一）发明专利申请在四十五日内发出第一次审查意见通知书，并在一年内结案；\n（二）实用新型和外观设计专利申请在两个月内结案；\n（三）专利复审案件在七个月内结案；\n（四）发明和实用新型专利无效宣告案件在五个月内结案，外观设计专利无效宣告案件在四个月内结案。"
+   "text": "第十条 国家知识产权局同意进行优先审查的，应当自同意之日起，在以下期限内结案：\n（一）发明专利申请在45日内发出第一次审查意见通知书，并在1年内结案；\n（二）实用新型和外观设计专利申请在2个月内结案；\n（三）专利复审案件在7个月内结案；\n（四）发明和实用新型专利无效宣告案件在5个月内结案，外观设计专利无效宣告案件在4个月内结案。"
   },
   {
    "number": 11,
    "label": "第十一条",
-   "text": "第十一条 对于优先审查的专利申请，申请人应当尽快作出答复或者补正。申请人答复发明专利审查意见通知书的期限为通知书发文日起两个月，申请人答复实用新型和外观设计专利审查意见通知书的期限为通知书发文日起十五日。"
+   "text": "第十一条 对于优先审查的专利申请，申请人应当尽快作出答复或者补正。申请人答复发明专利审查意见通知书的期限为通知书发文日起2个月，申请人答复实用新型和外观设计专利审查意见通知书的期限为通知书发文日起15日。"
   },
   {
    "number": 12,

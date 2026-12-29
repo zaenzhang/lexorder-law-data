@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-318e2735708ffdd638fe74f9",
+ "id": "cnlaw-ec464b34f00c8565e7f8bec0",
  "title": "医疗机构投诉管理办法",
  "shortName": "医疗机构投诉管理办法",
  "citationTitle": "《医疗机构投诉管理办法》",
  "level": "部门规章",
  "issuer": "国家卫生健康委员会",
+ "office": "国家卫生健康委员会",
+ "docType": "部门规章",
  "publishedOn": "2019-03-06",
  "effectiveFrom": "2019-04-10",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2019/content_5404153.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家卫生健康委员会/医疗机构投诉管理办法(2019-03-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A/%E5%8C%BB%E7%96%97%E6%9C%BA%E6%9E%84%E6%8A%95%E8%AF%89%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282019-03-06%29.md",
- "header": [
-  "2019年3月6日 国家卫生健康委员会令第3号公布",
-  "2019年4月10日 施行"
- ],
+ "sourcePath": "corpus/部门规章/国家卫生健康委员会/医疗机构投诉管理办法/versions/2019-03-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A/%E5%8C%BB%E7%96%97%E6%9C%BA%E6%9E%84%E6%8A%95%E8%AF%89%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-03-06.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

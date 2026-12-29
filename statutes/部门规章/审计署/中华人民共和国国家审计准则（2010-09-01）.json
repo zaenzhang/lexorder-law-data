@@ -1,23 +1,33 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c230d9e8ad883f489e91310f",
+ "id": "cnlaw-f3cacbc347a1ff3a660a1de6",
  "title": "中华人民共和国国家审计准则",
  "shortName": "国家审计准则",
  "citationTitle": "《中华人民共和国国家审计准则》",
  "level": "部门规章",
  "issuer": "审计署",
+ "office": "审计署",
+ "docType": "部门规章",
+ "docNumber": "审计署令第8号",
  "publishedOn": "2010-09-01",
  "effectiveFrom": "2011-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.audit.gov.cn/n11/n536/n538/c141164/content.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/审计署/国家审计准则(2010-09-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AE%A1%E8%AE%A1%E7%BD%B2/%E5%9B%BD%E5%AE%B6%E5%AE%A1%E8%AE%A1%E5%87%86%E5%88%99%282010-09-01%29.md",
- "header": [
-  "2010年9月1日 审计署令第8号公布",
-  "2011年1月1日 施行"
+ "sourcePath": "corpus/部门规章/审计署/中华人民共和国国家审计准则/versions/2010-09-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AE%A1%E8%AE%A1%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%AE%A1%E8%AE%A1%E5%87%86%E5%88%99/versions/2010-09-01.md",
+ "verification": "official",
+ "preamble": [
+  "中华人民共和国审计署令",
+  "第8号",
+  "《中华人民共和国国家审计准则》已经审计署审计长会议通过，现予公布，自2011年1月1日起施行。",
+  "审 计 长 刘家义",
+  "二○一○年九月一日",
+  "中华人民共和国国家审计准则",
+  "目 录"
  ],
  "articles": [
   {
@@ -239,7 +249,7 @@
   {
    "number": 37,
    "label": "第三十七条",
-   "text": "第三十七条 审计机关年度审计项目计划的内容主要包括：\n（一）审计项目名称；\n（二）审计目标，即实施审计项目预期要完成的任务和结? 果；\n（三）审计范围，即审计项目涉及的具体单位、事项和所属期间；\n（四）审计重点；\n（五）审计项目组织和实施单位；\n（六）审计资源。\n采取跟踪审计方式实施的审计项目，年度审计项目计划应当列明跟踪的具体方式和要求。\n专项审计调查项目的年度审计项目计划应当列明专项审计调查的要求。",
+   "text": "第三十七条 审计机关年度审计项目计划的内容主要包括：\n（一）审计项目名称；\n（二）审计目标，即实施审计项目预期要完成的任务和结 果；\n（三）审计范围，即审计项目涉及的具体单位、事项和所属期间；\n（四）审计重点；\n（五）审计项目组织和实施单位；\n（六）审计资源。\n采取跟踪审计方式实施的审计项目，年度审计项目计划应当列明跟踪的具体方式和要求。\n专项审计调查项目的年度审计项目计划应当列明专项审计调查的要求。",
    "chapter": "第三章 审计计划"
   },
   {

@@ -8,19 +8,20 @@
  "branch": "社会法",
  "office": "全国人民代表大会常务委员会",
  "docType": "法律",
+ "docNumber": "中华人民共和国主席令第37号",
  "publishedOn": "2015-12-27",
  "effectiveFrom": "2016-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY3ZjlkNjA4ODk%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7f9d60889",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国反家庭暴力法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8F%8D%E5%AE%B6%E5%BA%AD%E6%9A%B4%E5%8A%9B%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国反家庭暴力法/versions/2015-12-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8F%8D%E5%AE%B6%E5%BA%AD%E6%9A%B4%E5%8A%9B%E6%B3%95/versions/2015-12-27.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国反家庭暴力法",
   "（2015年12月27日第十二届全国人民代表大会常务委员会第十八次会议通过）",
   "目　　录"
  ],
@@ -184,7 +185,7 @@
   {
    "number": 27,
    "label": "第二十七条",
-   "text": "第二十七条 作出人身安全保护令，应当具备下列条件:\n（一）有明确的被申请人；\n（二）有具体的请求；\n（三）有遭受家庭暴力或者面临家庭暴力现实危险的情形。",
+   "text": "第二十七条 作出人身安全保护令，应当具备下列条件：\n（一）有明确的被申请人；\n（二）有具体的请求；\n（三）有遭受家庭暴力或者面临家庭暴力现实危险的情形。",
    "chapter": "第四章 人身安全保护令"
   },
   {
@@ -196,7 +197,7 @@
   {
    "number": 29,
    "label": "第二十九条",
-   "text": "第二十九条 人身安全保护令可以包括下列措施:\n（一）禁止被申请人实施家庭暴力；\n（二）禁止被申请人骚扰、跟踪、接触申请人及其相关近亲属；\n（三）责令被申请人迁出申请人住所；\n（四）保护申请人人身安全的其他措施。",
+   "text": "第二十九条 人身安全保护令可以包括下列措施：\n（一）禁止被申请人实施家庭暴力；\n（二）禁止被申请人骚扰、跟踪、接触申请人及其相关近亲属；\n（三）责令被申请人迁出申请人住所；\n（四）保护申请人人身安全的其他措施。",
    "chapter": "第四章 人身安全保护令"
   },
   {

@@ -12,16 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTQyMTJmNjFmMWM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2018/content_5341391.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/行政区划管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%88%92%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "行政区划管理条例",
-  "(2017年11月22日国务院第193次常务会议通过　2018年10月10日中华人民共和国国务院令第704号公布　自2019年1月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/行政区划管理条例/versions/2018-10-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%88%92%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2018-10-10.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -56,7 +53,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 下列行政区划的变更由国务院审批：\n(一)省、自治区、直辖市的行政区域界线的变更，人民政府驻地的迁移，简称、排列顺序的变更；\n(二)自治州、县、自治县、市、市辖区的设立、撤销、更名和隶属关系的变更以及自治州、自治县、设区的市人民政府驻地的迁移；\n(三)自治州、自治县的行政区域界线的变更，县、市、市辖区的行政区域界线的重大变更；\n(四)凡涉及海岸线、海岛、边疆要地、湖泊、重要资源地区及特殊情况地区的隶属关系或者行政区域界线的变更。"
+   "text": "第七条 下列行政区划的变更由国务院审批：\n（一）省、自治区、直辖市的行政区域界线的变更，人民政府驻地的迁移，简称、排列顺序的变更；\n（二）自治州、县、自治县、市、市辖区的设立、撤销、更名和隶属关系的变更以及自治州、自治县、设区的市人民政府驻地的迁移；\n（三）自治州、自治县的行政区域界线的变更，县、市、市辖区的行政区域界线的重大变更；\n（四）凡涉及海岸线、海岛、边疆要地、湖泊、重要资源地区及特殊情况地区的隶属关系或者行政区域界线的变更。"
   },
   {
    "number": 8,
@@ -86,7 +83,7 @@
   {
    "number": 13,
    "label": "第十三条",
-   "text": "第十三条 申请变更行政区划向上级人民政府提交的材料应当包括：\n(一)申请书；\n(二)与行政区划变更有关的历史、地理、民族、经济、人口、资源环境、行政区域面积和隶属关系的基本情况；\n(三)风险评估报告；\n(四)专家论证报告；\n(五)征求社会公众等意见的情况；\n(六)变更前的行政区划图和变更方案示意图；\n(七)国务院民政部门规定应当提交的其他材料。"
+   "text": "第十三条 申请变更行政区划向上级人民政府提交的材料应当包括：\n（一）申请书；\n（二）与行政区划变更有关的历史、地理、民族、经济、人口、资源环境、行政区域面积和隶属关系的基本情况；\n（三）风险评估报告；\n（四）专家论证报告；\n（五）征求社会公众等意见的情况；\n（六）变更前的行政区划图和变更方案示意图；\n（七）国务院民政部门规定应当提交的其他材料。"
   },
   {
    "number": 14,

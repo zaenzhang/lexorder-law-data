@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1fec151033ea2ad46fa94343",
+ "id": "cnlaw-835dec017f9d161c4eed1940",
  "title": "甘草和麻黄草采集管理办法",
  "shortName": "甘草和麻黄草采集管理办法",
  "citationTitle": "《甘草和麻黄草采集管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "农业部令第1号",
  "publishedOn": "2001-10-16",
  "effectiveFrom": "2001-10-16",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202607/content_7074652.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/甘草和麻黄草采集管理办法(2001-10-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E7%94%98%E8%8D%89%E5%92%8C%E9%BA%BB%E9%BB%84%E8%8D%89%E9%87%87%E9%9B%86%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282001-10-16%29.md",
- "header": [
-  "2001年10月16日 农业部令第1号公布"
+ "sourcePath": "corpus/部门规章/农业农村部/甘草和麻黄草采集管理办法/versions/2001-10-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E7%94%98%E8%8D%89%E5%92%8C%E9%BA%BB%E9%BB%84%E8%8D%89%E9%87%87%E9%9B%86%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2001-10-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2001年10月16日农业部令第1号公布）"
  ],
  "articles": [
   {

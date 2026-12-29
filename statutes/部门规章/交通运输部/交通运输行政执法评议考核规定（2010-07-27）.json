@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-4fb3e453cfe289719137b42f",
+ "id": "cnlaw-c209bf65fef09d33747d46d5",
  "title": "交通运输行政执法评议考核规定",
  "shortName": "交通运输行政执法评议考核规定",
  "citationTitle": "《交通运输行政执法评议考核规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第2号",
  "publishedOn": "2010-07-27",
- "effectiveFrom": "2010-07-27",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "2010-10-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-07/09/content_5717923.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/交通运输行政执法评议考核规定(2010-07-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E8%AF%84%E8%AE%AE%E8%80%83%E6%A0%B8%E8%A7%84%E5%AE%9A%282010-07-27%29.md",
- "header": [
-  "2010年7月27日 交通运输部令第2号公布",
-  "2010年10月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/交通运输行政执法评议考核规定/versions/2010-07-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E8%AF%84%E8%AE%AE%E8%80%83%E6%A0%B8%E8%A7%84%E5%AE%9A/versions/2010-07-27.md",
+ "verification": "official",
+ "preamble": [
+  "(2010年7月27日交通运输部令第2号公布 自2010年10月1日起施行)"
  ],
  "articles": [
   {
@@ -47,7 +51,7 @@
   {
    "number": 5,
    "label": "第五条",
-   "text": "第五条 执法评议考核的主要内容包括：\n（一）在行政处罚过程中的执法情况；\n（二）在行政强制过程中的执法情况；\n（三）办理行政许可的情况；\n（四）办理行政复议、行政诉讼、国家赔偿以及控告申诉案件的情况；\n（五）开展执法监督和执法责任追究工作的情况。",
+   "text": "第五条 执法评议考核的主要内容包括：\n（一）在行政处罚过程中的执法情况；\n（二）在行政强制过程中的执法情况；\n（三）办理行政许可的情况；\n（四）办理行政复议、行政诉讼、国家赔偿以及控告申诉案件的情况;\n（五）开展执法监督和执法责任追究工作的情况。",
    "chapter": "第二章 执法评议考核的内容与标准"
   },
   {

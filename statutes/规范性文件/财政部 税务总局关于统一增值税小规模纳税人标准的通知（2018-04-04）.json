@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-19c0b0f5f4d0da9272ab6fdd",
+ "title": "财政部 税务总局关于统一增值税小规模纳税人标准的通知",
+ "shortName": "财政部 税务总局关于统一增值税小规模纳税人标准的通知",
+ "citationTitle": "《财政部 税务总局关于统一增值税小规模纳税人标准的通知》",
+ "level": "规范性文件",
+ "office": "财政部、国家税务总局",
+ "docType": "规范性文件",
+ "docNumber": "财税〔2018〕33号",
+ "publishedOn": "2018-04-04",
+ "effectiveFrom": "2018-05-01",
+ "effectiveFromBasis": "stated",
+ "structure": "unnumbered",
+ "officialUrl": "https://www.chinatax.gov.cn/chinatax/n810341/n810765/n3359382/201804/c3545194/content.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/规范性文件/财政部 税务总局关于统一增值税小规模纳税人标准的通知/versions/2018-04-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A7%84%E8%8C%83%E6%80%A7%E6%96%87%E4%BB%B6/%E8%B4%A2%E6%94%BF%E9%83%A8%20%E7%A8%8E%E5%8A%A1%E6%80%BB%E5%B1%80%E5%85%B3%E4%BA%8E%E7%BB%9F%E4%B8%80%E5%A2%9E%E5%80%BC%E7%A8%8E%E5%B0%8F%E8%A7%84%E6%A8%A1%E7%BA%B3%E7%A8%8E%E4%BA%BA%E6%A0%87%E5%87%86%E7%9A%84%E9%80%9A%E7%9F%A5/versions/2018-04-04.md",
+ "verification": "official",
+ "paragraphs": [
+  "各省、自治区、直辖市、计划单列市财政厅（局）、国家税务局、地方税务局，新疆生产建设兵团财政局：",
+  "为完善增值税制度，进一步支持中小微企业发展，现将统一增值税小规模纳税人标准有关事项通知如下：",
+  "一、增值税小规模纳税人标准为年应征增值税销售额500万元及以下。",
+  "二、按照《中华人民共和国增值税暂行条例实施细则》第二十八条规定已登记为增值税一般纳税人的单位和个人，在2018年12月31日前，可转登记为小规模纳税人，其未抵扣的进项税额作转出处理。",
+  "三、本通知自2018年5月1日起执行。",
+  "财政部 税务总局",
+  "2018年4月4日"
+ ]
+}

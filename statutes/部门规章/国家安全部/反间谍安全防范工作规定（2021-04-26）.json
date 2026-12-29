@@ -1,23 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-874ee195ff261831e19a74b7",
+ "id": "cnlaw-47c7baa33ce0301c5529490e",
  "title": "反间谍安全防范工作规定",
  "shortName": "反间谍安全防范工作规定",
  "citationTitle": "《反间谍安全防范工作规定》",
  "level": "部门规章",
  "issuer": "国家安全部",
+ "office": "国家安全部",
+ "docType": "部门规章",
  "publishedOn": "2021-04-26",
  "effectiveFrom": "2021-04-26",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5609088.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家安全部/反间谍安全防范工作规定(2021-04-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E9%83%A8/%E5%8F%8D%E9%97%B4%E8%B0%8D%E5%AE%89%E5%85%A8%E9%98%B2%E8%8C%83%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A%282021-04-26%29.md",
- "header": [
-  "2021年4月26日 中华人民共和国国家安全部令2021年第1号公布"
- ],
+ "sourcePath": "corpus/部门规章/国家安全部/反间谍安全防范工作规定/versions/2021-04-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E9%83%A8/%E5%8F%8D%E9%97%B4%E8%B0%8D%E5%AE%89%E5%85%A8%E9%98%B2%E8%8C%83%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A/versions/2021-04-26.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

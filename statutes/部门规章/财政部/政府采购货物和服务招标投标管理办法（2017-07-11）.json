@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-3f0c48bf8883f6780df592c9",
+ "id": "cnlaw-4c733fbd9efc8cdbe7249fd9",
  "title": "政府采购货物和服务招标投标管理办法",
  "shortName": "政府采购货物和服务招标投标管理办法",
  "citationTitle": "《政府采购货物和服务招标投标管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2017-07-11",
  "effectiveFrom": "2017-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-07/11/content_5727444.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/政府采购货物和服务招标投标管理办法(2017-07-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E8%B4%A7%E7%89%A9%E5%92%8C%E6%9C%8D%E5%8A%A1%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-07-11%29.md",
- "header": [
-  "2017年7月11日 财政部中华人民共和国财政部令第87号公布",
-  "2017年10月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/政府采购货物和服务招标投标管理办法/versions/2017-07-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E8%B4%A7%E7%89%A9%E5%92%8C%E6%9C%8D%E5%8A%A1%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-07-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2017-07-11财政部中华人民共和国财政部令第87号公布　2017-10-01实施）"
  ],
  "articles": [
   {
@@ -41,7 +44,7 @@
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 属于地方预算的政府采购项目，省、自治区、直辖市人民政府根据实际情况，可以确定分别适用于本行政区域省级、设区的市级、县级公开招标数额标准。",
+   "text": "第四条 属于地方预算的政府采购项目,省、自治区、直辖市人民政府根据实际情况，可以确定分别适用于本行政区域省级、设区的市级、县级公开招标数额标准。",
    "chapter": "第一章 总则"
   },
   {
@@ -395,7 +398,7 @@
   {
    "number": 63,
    "label": "第六十三条",
-   "text": "第六十三条 投标人存在下列情况之一的，投标无效：\n（一）未按照招标文件的规定提交投标保证金的；\n（二）投标文件未按招标文件要求签署、盖章的；\n（三）不具备招标文件中规定的资格要求的；\n（四）报价超过招标文件中规定的预算金额或者最高限价的；\n（五）投标文件含有采购人不能接受的附加条件的；\n（六）法律、法规和招标文件规定的其他无效情形。",
+   "text": "第六十三条 投标人存在下列情况之一的，投标无效:\n（一）未按照招标文件的规定提交投标保证金的；\n（二）投标文件未按招标文件要求签署、盖章的；\n（三）不具备招标文件中规定的资格要求的；\n（四）报价超过招标文件中规定的预算金额或者最高限价的；\n（五）投标文件含有采购人不能接受的附加条件的;\n（六）法律、法规和招标文件规定的其他无效情形。",
    "chapter": "第四章 开标、评标"
   },
   {

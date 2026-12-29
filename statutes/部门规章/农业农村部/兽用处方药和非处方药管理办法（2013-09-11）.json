@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7093263beaad56c89881b554",
+ "id": "cnlaw-0aeb01bef78fdb86e0ef576d",
  "title": "兽用处方药和非处方药管理办法",
  "shortName": "兽用处方药和非处方药管理办法",
  "citationTitle": "《兽用处方药和非处方药管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2013-09-11",
  "effectiveFrom": "2014-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2013-09/11/content_5721384.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/兽用处方药和非处方药管理办法(2013-09-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%85%BD%E7%94%A8%E5%A4%84%E6%96%B9%E8%8D%AF%E5%92%8C%E9%9D%9E%E5%A4%84%E6%96%B9%E8%8D%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282013-09-11%29.md",
- "header": [
-  "2013年9月11日 农业部令2013年第2号公布"
+ "sourcePath": "corpus/部门规章/农业农村部/兽用处方药和非处方药管理办法/versions/2013-09-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%85%BD%E7%94%A8%E5%A4%84%E6%96%B9%E8%8D%AF%E5%92%8C%E9%9D%9E%E5%A4%84%E6%96%B9%E8%8D%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2013-09-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2013年9月11日农业部令2013年第2号公布）"
  ],
  "articles": [
   {

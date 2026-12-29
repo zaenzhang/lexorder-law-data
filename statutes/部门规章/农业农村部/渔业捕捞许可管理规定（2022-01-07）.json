@@ -1,26 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-4f1ed15fe6acf826fe8f4140",
+ "id": "cnlaw-ab22fd9f50c535ad834cdd6d",
  "title": "渔业捕捞许可管理规定",
  "shortName": "渔业捕捞许可管理规定",
  "citationTitle": "《渔业捕捞许可管理规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2022-01-07",
  "effectiveFrom": "2022-01-07",
- "effectiveFromBasis": "publication",
- "originalEffectiveFrom": "2019-01-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-01/07/content_5721373.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/渔业捕捞许可管理规定(2022-01-07).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E4%B8%9A%E6%8D%95%E6%8D%9E%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282022-01-07%29.md",
- "header": [
-  "2018年12月3日 农业农村部令2018年第1号公布",
-  "2020年7月8日 农业农村部令2020年第5号",
-  "2022年1月7日 农业农村部令2022年第1号修订",
-  "2022年1月7日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/渔业捕捞许可管理规定/versions/2022-01-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E4%B8%9A%E6%8D%95%E6%8D%9E%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2022-01-07.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年12月3日农业农村部令2018年第1号公布 2020年7月8日农业农村部令2020年第5号、2022年1月7日农业农村部令2022年第1号修订 自2022年1月7日起施行）"
  ],
  "articles": [
   {

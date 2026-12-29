@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7cda73df455fd764bb5bc33e",
+ "id": "cnlaw-3e4adc7cd558e8d5f896c436",
  "title": "客渡轮专用信号标志管理规定",
  "shortName": "客渡轮专用信号标志管理规定",
  "citationTitle": "《客渡轮专用信号标志管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通部令第26号",
  "publishedOn": "1990-09-24",
- "effectiveFrom": "1990-09-24",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1991-07-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1990-09/24/content_5718074.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/客渡轮专用信号标志管理规定(1990-09-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%AE%A2%E6%B8%A1%E8%BD%AE%E4%B8%93%E7%94%A8%E4%BF%A1%E5%8F%B7%E6%A0%87%E5%BF%97%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%281990-09-24%29.md",
- "header": [
-  "1990年9月24日 交通部令第26号公布",
-  "1991年7月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/客渡轮专用信号标志管理规定/versions/1990-09-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%AE%A2%E6%B8%A1%E8%BD%AE%E4%B8%93%E7%94%A8%E4%BF%A1%E5%8F%B7%E6%A0%87%E5%BF%97%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1990-09-24.md",
+ "verification": "official",
+ "preamble": [
+  "(1990年9月24日交通部令第26号公布 自1991年7月1日起施行)"
  ],
  "articles": [
   {

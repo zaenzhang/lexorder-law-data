@@ -5,18 +5,21 @@
  "shortName": "出版管理条例",
  "citationTitle": "《出版管理条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1997-01-02",
  "effectiveFrom": "1997-02-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2002-02-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/出版管理条例(1997-01-02).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%87%BA%E7%89%88%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%281997-01-02%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/出版管理条例/versions/1997-01-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%87%BA%E7%89%88%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/1997-01-02.md",
+ "verification": "unverified",
+ "preamble": [
   "1997年1月2日 中华人民共和国国务院令第210号公布"
  ],
  "articles": [
@@ -362,5 +365,6 @@
    "text": "第五十七条 本条例自1997年2月1日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

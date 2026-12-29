@@ -15,15 +15,15 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjEzNWY0NjAxNmYyMTY5ZGU5YjFhY2U%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f2169de9b1ace",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国反不正当竞争法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8F%8D%E4%B8%8D%E6%AD%A3%E5%BD%93%E7%AB%9E%E4%BA%89%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国反不正当竞争法/versions/2019-04-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8F%8D%E4%B8%8D%E6%AD%A3%E5%BD%93%E7%AB%9E%E4%BA%89%E6%B3%95/versions/2019-04-23.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国反不正当竞争法",
-  "（1993年9月2日第八届全国人民代表大会常务委员会第三次会议通过　2017年11月4日第十二届全国人民代表大会常务委员会第三十次会议修订　根据2019年4月23日第十三届全国人民代表大会常务委员会第十次会议《关于修改\\<中华人民共和国建筑法\\>等八部法律的决定》修正）",
+  "（1993年9月2日第八届全国人民代表大会常务委员会第三次会议通过　2017年11月4日第十二届全国人民代表大会常务委员会第三十次会议修订　根据2019年4月23日第十三届全国人民代表大会常务委员会第十次会议《关于修改〈中华人民共和国建筑法〉等八部法律的决定》修正）",
   "目　　录"
  ],
  "articles": [
@@ -31,31 +31,31 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了促进社会主义市场经济健康发展，鼓励和保护公平竞争，制止不正当竞争行为，保护经营者和消费者的合法权益，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 经营者在生产经营活动中，应当遵循自愿、平等、公平、诚信的原则，遵守法律和商业道德。\n本法所称的不正当竞争行为，是指经营者在生产经营活动中，违反本法规定，扰乱市场竞争秩序，损害其他经营者或者消费者的合法权益的行为。\n本法所称的经营者，是指从事商品生产、经营或者提供服务（以下所称商品包括服务）的自然人、法人和非法人组织。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 各级人民政府应当采取措施，制止不正当竞争行为，为公平竞争创造良好的环境和条件。\n国务院建立反不正当竞争工作协调机制，研究决定反不正当竞争重大政策，协调处理维护市场竞争秩序的重大问题。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 县级以上人民政府履行工商行政管理职责的部门对不正当竞争行为进行查处；法律、行政法规规定由其他部门查处的，依照其规定。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国家鼓励、支持和保护一切组织和个人对不正当竞争行为进行社会监督。\n国家机关及其工作人员不得支持、包庇不正当竞争行为。\n行业组织应当加强行业自律，引导、规范会员依法竞争，维护市场竞争秩序。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
@@ -223,7 +223,7 @@
    "number": 33,
    "label": "第三十三条",
    "text": "第三十三条 本法自2018年1月1日起施行。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   }
  ]
 }

@@ -12,16 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTMyM2ViZTFjNWM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2017/content_5225860.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/志愿服务条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%BF%97%E6%84%BF%E6%9C%8D%E5%8A%A1%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "志愿服务条例",
-  "(2017年6月7日国务院第175次常务会议通过　2017年8月22日中华人民共和国国务院令第685号公布　自2017年12月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/志愿服务条例/versions/2017-08-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%BF%97%E6%84%BF%E6%9C%8D%E5%8A%A1%E6%9D%A1%E4%BE%8B/versions/2017-08-22.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -260,7 +257,7 @@
   {
    "number": 40,
    "label": "第四十条",
-   "text": "第四十条 县级以上人民政府民政部门和其他有关部门及其工作人员有下列情形之一的，由上级机关或者监察机关责令改正；依法应当给予处分的，由任免机关或者监察机关对直接负责的主管人员和其他直接责任人员给予处分：\n(一)强行指派志愿者、志愿服务组织提供服务；\n(二)未依法履行监督管理职责；\n(三)其他滥用职权、玩忽职守、徇私舞弊的行为。",
+   "text": "第四十条 县级以上人民政府民政部门和其他有关部门及其工作人员有下列情形之一的，由上级机关或者监察机关责令改正；依法应当给予处分的，由任免机关或者监察机关对直接负责的主管人员和其他直接责任人员给予处分：\n（一）强行指派志愿者、志愿服务组织提供服务；\n（二）未依法履行监督管理职责；\n（三）其他滥用职权、玩忽职守、徇私舞弊的行为。",
    "chapter": "第五章 法律责任"
   },
   {

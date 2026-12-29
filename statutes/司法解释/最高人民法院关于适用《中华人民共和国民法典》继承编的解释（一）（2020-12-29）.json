@@ -7,21 +7,26 @@
  "level": "司法解释",
  "office": "最高人民法院",
  "docType": "司法解释",
+ "docNumber": "法释〔2020〕23号",
  "publishedOn": "2020-12-29",
  "effectiveFrom": "2021-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3N2U3NWY4ODAxNzgwMDZhMzA4NjFhYzM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/282091.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于适用《中华人民共和国民法典》继承编的解释（一）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8%E3%80%8B%E7%BB%A7%E6%89%BF%E7%BC%96%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E4%B8%80%EF%BC%89.md",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于适用《中华人民共和国民法典》继承编的解释（一）/versions/2020-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8%E3%80%8B%E7%BB%A7%E6%89%BF%E7%BC%96%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E4%B8%80%EF%BC%89/versions/2020-12-29.md",
+ "verification": "official",
  "preamble": [
-  "最高人民法院关于适用\\",
-  "《中华人民共和国民法典》继承编的解释（一）",
+  "《最高人民法院关于适用〈中华人民共和国民法典〉继承编的解释（一）》已于2020年12月25日由最高人民法院审判委员会第1825次会议通过，现予公布，自2021年1月1日起施行。",
+  "最高人民法院",
+  "2020年12月29日",
   "法释〔2020〕23号",
+  "最高人民法院关于适用",
+  "《中华人民共和国民法典》继承编的解释（一）",
   "（2020年12月25日最高人民法院审判委员会",
   "第1825次会议通过，自2021年1月1日起施行）",
   "为正确审理继承纠纷案件，根据《中华人民共和国民法典》等相关法律规定，结合审判实践，制定本解释。"
@@ -60,7 +65,7 @@
   {
    "number": 6,
    "label": "第六条",
-   "text": "第六条 继承人是否符合民法典第一千一百二十五条第一款第三项规定的\"虐待被继承人情节严重\"，可以从实施虐待行为的时间、手段、后果和社会影响等方面认定。\n虐待被继承人情节严重的，不论是否追究刑事责任，均可确认其丧失继承权。",
+   "text": "第六条 继承人是否符合民法典第一千一百二十五条第一款第三项规定的“虐待被继承人情节严重”，可以从实施虐待行为的时间、手段、后果和社会影响等方面认定。\n虐待被继承人情节严重的，不论是否追究刑事责任，均可确认其丧失继承权。",
    "chapter": "一、一般规定"
   },
   {
@@ -78,7 +83,7 @@
   {
    "number": 9,
    "label": "第九条",
-   "text": "第九条 继承人伪造、篡改、隐匿或者销毁遗嘱，侵害了缺乏劳动能力又无生活来源的继承人的利益，并造成其生活困难的，应当认定为民法典第一千一百二十五条第一款第四项规定的\"情节严重\"。",
+   "text": "第九条 继承人伪造、篡改、隐匿或者销毁遗嘱，侵害了缺乏劳动能力又无生活来源的继承人的利益，并造成其生活困难的，应当认定为民法典第一千一百二十五条第一款第四项规定的“情节严重”。",
    "chapter": "一、一般规定"
   },
   {

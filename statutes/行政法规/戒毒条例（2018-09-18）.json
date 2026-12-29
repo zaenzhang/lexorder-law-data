@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTAyODIyOTExMzM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f410282291133",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/戒毒条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%88%92%E6%AF%92%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/戒毒条例/versions/2018-09-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%88%92%E6%AF%92%E6%9D%A1%E4%BE%8B/versions/2018-09-18.md",
+ "verification": "official",
  "preamble": [
-  "戒毒条例",
   "(2011年6月26日中华人民共和国国务院令第597号公布　根据2018年9月18日《国务院关于修改部分行政法规的决定》修订)"
  ],
  "articles": [
@@ -142,7 +142,7 @@
   {
    "number": 20,
    "label": "第二十条",
-   "text": "第二十条 社区戒毒人员在社区戒毒期间，逃避或者拒绝接受检测3次以上，擅自离开社区戒毒执行地所在县(市、区)3次以上或者累计超过30日的，属于《中华人民共和国禁毒法》规定的\"严重违反社区戒毒协议\"。",
+   "text": "第二十条 社区戒毒人员在社区戒毒期间，逃避或者拒绝接受检测3次以上，擅自离开社区戒毒执行地所在县(市、区)3次以上或者累计超过30日的，属于《中华人民共和国禁毒法》规定的“严重违反社区戒毒协议”。",
    "chapter": "第三章 社区戒毒"
   },
   {

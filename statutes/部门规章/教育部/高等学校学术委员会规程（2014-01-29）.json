@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1f2511ad1c788f12b8c11a76",
+ "id": "cnlaw-77134c12c83f7669985b94d1",
  "title": "高等学校学术委员会规程",
  "shortName": "高等学校学术委员会规程",
  "citationTitle": "《高等学校学术委员会规程》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2014-01-29",
  "effectiveFrom": "2014-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2014/content_2667612.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/高等学校学术委员会规程(2014-01-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E5%AD%A6%E6%9C%AF%E5%A7%94%E5%91%98%E4%BC%9A%E8%A7%84%E7%A8%8B%282014-01-29%29.md",
- "header": [
-  "2014年1月29日 中华人民共和国教育部令第35号公布",
-  "2014年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/高等学校学术委员会规程/versions/2014-01-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E5%AD%A6%E6%9C%AF%E5%A7%94%E5%91%98%E4%BC%9A%E8%A7%84%E7%A8%8B/versions/2014-01-29.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -59,7 +59,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 学术委员会委员应当具备以下条件：\n（一）遵守宪法法律，学风端正、治学严谨、公道正派；\n（二）学术造诣高，在本学科或者专业领域具有良好的学术声誉和公认的学术成果；\n（三） 关心学校建设和发展，有参与学术议事的意愿和能力，能够正常履行职责；\n（四）学校规定的其他条件。",
+   "text": "第七条 学术委员会委员应当具备以下条件：\n（一）遵守宪法法律，学风端正、治学严谨、公道正派；\n（二）学术造诣高，在本学科或者专业领域具有良好的学术声誉和公认的学术成果；\n（三）关心学校建设和发展，有参与学术议事的意愿和能力，能够正常履行职责；\n（四）学校规定的其他条件。",
    "chapter": "第二章 组成规则"
   },
   {

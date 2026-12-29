@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTAyYjNhNzExM2Q%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4102b3a7113d",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/控制对企业进行经济检查的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%8E%A7%E5%88%B6%E5%AF%B9%E4%BC%81%E4%B8%9A%E8%BF%9B%E8%A1%8C%E7%BB%8F%E6%B5%8E%E6%A3%80%E6%9F%A5%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/控制对企业进行经济检查的规定/versions/1999-07-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%8E%A7%E5%88%B6%E5%AF%B9%E4%BC%81%E4%B8%9A%E8%BF%9B%E8%A1%8C%E7%BB%8F%E6%B5%8E%E6%A3%80%E6%9F%A5%E7%9A%84%E8%A7%84%E5%AE%9A/versions/1999-07-23.md",
+ "verification": "official",
  "preamble": [
-  "控制对企业进行经济检查的规定",
   "(1999年7月9日国务院批准　1999年7月23日国家经济贸易委员会发布　自发布之日起施行)"
  ],
  "articles": [

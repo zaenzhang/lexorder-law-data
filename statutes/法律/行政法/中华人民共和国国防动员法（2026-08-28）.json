@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=7d951fed0e964a509d223ebd47af0f5a&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E9%98%B2%E5%8A%A8%E5%91%98%E6%B3%95",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=7d951fed0e964a509d223ebd47af0f5a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国国防动员法（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E9%98%B2%E5%8A%A8%E5%91%98%E6%B3%95%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/法律/中华人民共和国国防动员法/versions/2026-08-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E9%98%B2%E5%8A%A8%E5%91%98%E6%B3%95/versions/2026-08-28.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国国防动员法",
   "（2010年2月26日第十一届全国人民代表大会常务委员会第十三次会议通过　2026年8月28日第十四届全国人民代表大会常务委员会第二十四次会议修订）",
   "目　　录"
  ],
@@ -29,73 +29,73 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了加强国防建设，完善国防动员制度，保障国防动员工作的顺利进行，维护国家的主权、统一、领土完整、安全和发展利益，根据宪法，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 国防动员的准备、实施以及相关活动，适用本法。\n本法所称国防动员，是指为了应对国家主权、统一、领土完整、安全和发展利益遭受的威胁，国家依法采取必要的措施，保障平战快速转换，将经济和社会实力转化为国防实力的活动。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 国防动员工作坚持中国共产党的领导，贯彻习近平强军思想，坚持总体国家安全观，贯彻新时代军事战略方针，坚持平战结合、军地协同、寓军于民的方针，遵循统一领导、全民参与、分工协作、分级负责、长期准备、重点建设、统筹兼顾、高效持续的原则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国家加强国防动员建设，统筹发展和安全，完善与国防安全需要相适应、与经济社会发展相协调、与突发事件应急机制相衔接的国防动员体系，提升国防动员信息化、智能化水平，增强国防动员潜力和能力，推进国防动员现代化，巩固提高一体化国家战略体系和能力。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国家实行国防动员工作目标责任制，对中央国家机关有关部门、地方各级人民政府、有关军事机关加强督促、检查。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国家建立国防动员能力检验评估机制，构建国防动员能力检验评估体系。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 国家建立适应国防动员需要的数据服务保障制度，依法收集、使用与国防动员密切相关的数据，并保障数据安全。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
    "label": "第八条",
    "text": "第八条 国家推进先进技术在国防动员中的应用，发展新兴领域国防动员力量。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 9,
    "label": "第九条",
    "text": "第九条 国家保障国防动员所需经费。国防动员经费按照中央与地方财政事权和支出责任划分原则，分别列入中央和地方预算。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 10,
    "label": "第十条",
    "text": "第十条 组织和公民在和平时期应当依法完成国防动员准备工作；国家决定实施国防动员后，应当完成规定的国防动员任务。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 11,
    "label": "第十一条",
    "text": "第十一条 任何组织和个人应当对在国防动员工作中知悉的国家秘密、工作秘密、商业秘密和个人隐私、个人信息依法予以保密，不得泄露或者向他人非法提供。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 12,
    "label": "第十二条",
    "text": "第十二条 国家依法保障参加国防动员活动的组织和个人的合法权益。对在国防动员工作中做出突出贡献的组织和个人，按照有关规定给予表彰、奖励。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 13,
@@ -515,7 +515,7 @@
    "number": 82,
    "label": "第八十二条",
    "text": "第八十二条 本法自2026年10月1日起施行。",
-   "chapter": "第十四章 附 则"
+   "chapter": "第十四章 附则"
   }
  ]
 }

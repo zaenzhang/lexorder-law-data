@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-624458fdd12181d08dd577cb",
+ "id": "cnlaw-d69f9d485de5ed8bd10fff97",
  "title": "铁路专用设备缺陷产品召回管理办法",
  "shortName": "铁路专用设备缺陷产品召回管理办法",
  "citationTitle": "《铁路专用设备缺陷产品召回管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2018-08-31",
  "effectiveFrom": "2018-08-31",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-08/31/content_5718091.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/铁路专用设备缺陷产品召回管理办法(2018-08-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%93%81%E8%B7%AF%E4%B8%93%E7%94%A8%E8%AE%BE%E5%A4%87%E7%BC%BA%E9%99%B7%E4%BA%A7%E5%93%81%E5%8F%AC%E5%9B%9E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282018-08-31%29.md",
- "header": [
-  "2015年11月19日 交通运输部令第23号发布",
-  "2018年8月31日 交通运输部《关于修改〈铁路专用设备缺陷产品召回管理办法〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/铁路专用设备缺陷产品召回管理办法/versions/2018-08-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%93%81%E8%B7%AF%E4%B8%93%E7%94%A8%E8%AE%BE%E5%A4%87%E7%BC%BA%E9%99%B7%E4%BA%A7%E5%93%81%E5%8F%AC%E5%9B%9E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2018-08-31.md",
+ "verification": "official",
+ "preamble": [
+  "(2015年11月19日交通运输部令第23号发布 根据2018年8月31日交通运输部《关于修改〈铁路专用设备缺陷产品召回管理办法〉的决定》修正)"
  ],
  "articles": [
   {

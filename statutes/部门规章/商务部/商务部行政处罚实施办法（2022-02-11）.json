@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8e9995cf20e3b01a8c18c03f",
+ "id": "cnlaw-799ffc56121e0ae51ba4139d",
  "title": "商务部行政处罚实施办法",
  "shortName": "商务部行政处罚实施办法",
  "citationTitle": "《商务部行政处罚实施办法》",
  "level": "部门规章",
  "issuer": "商务部",
+ "office": "商务部",
+ "docType": "部门规章",
  "publishedOn": "2022-02-11",
  "effectiveFrom": "2022-02-11",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-02/11/content_5712349.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/商务部/商务部行政处罚实施办法(2022-02-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%95%86%E5%8A%A1%E9%83%A8%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282022-02-11%29.md",
- "header": [
-  "2018年12月10日 商务部令第8号公布",
-  "2022年2月11日 商务部第1号令修订"
+ "sourcePath": "corpus/部门规章/商务部/商务部行政处罚实施办法/versions/2022-02-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%95%86%E5%8A%A1%E9%83%A8%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2022-02-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年12月10日商务部令第8号公布　根据2022年2月11日商务部第1号令修订）"
  ],
  "articles": [
   {

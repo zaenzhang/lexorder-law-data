@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOTc4NDAxNmY0MjVkNzI1NzA1NDU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f425d72570545",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国防汛条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%98%B2%E6%B1%9B%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国防汛条例/versions/2011-01-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%98%B2%E6%B1%9B%E6%9D%A1%E4%BE%8B/versions/2011-01-08.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国防汛条例",
   "(1991年7月2日中华人民共和国国务院令第86号公布　根据2005年7月15日《国务院关于修改〈中华人民共和国防汛条例〉的决定》第一次修订　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第二次修订)"
  ],
  "articles": [
@@ -38,7 +38,7 @@
   {
    "number": 3,
    "label": "第三条",
-   "text": "第三条 防汛工作实行\"安全第一，常备不懈，以防为主，全力抢险\"的方针，遵循团结协作和局部利益服从全局利益的原则。",
+   "text": "第三条 防汛工作实行“安全第一，常备不懈，以防为主，全力抢险”的方针，遵循团结协作和局部利益服从全局利益的原则。",
    "chapter": "第一章 总则"
   },
   {

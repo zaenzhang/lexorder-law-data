@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0672bb4aa3a6a8d89a0295e8",
+ "id": "cnlaw-dc3088f3c106466e448c22ed",
  "title": "律师事务所收费程序规则",
  "shortName": "律师事务所收费程序规则",
  "citationTitle": "《律师事务所收费程序规则》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
  "publishedOn": "2004-03-19",
  "effectiveFrom": "2004-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2005/content_63288.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/律师事务所收费程序规则(2004-03-19).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%BE%8B%E5%B8%88%E4%BA%8B%E5%8A%A1%E6%89%80%E6%94%B6%E8%B4%B9%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%88%99%282004-03-19%29.md",
- "header": [
-  "2004年3月19日 司法部令第87号发布",
-  "2004年5月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/司法部/律师事务所收费程序规则/versions/2004-03-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%BE%8B%E5%B8%88%E4%BA%8B%E5%8A%A1%E6%89%80%E6%94%B6%E8%B4%B9%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%88%99/versions/2004-03-19.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -103,7 +103,7 @@
   {
    "number": 17,
    "label": "第十七条",
-   "text": "第十七条 律师事务所经有关部门批准，可以设立用于存放代委托人保管的合同资金、执行回款、履约保证金等款项的专用账户。\n律师事务所应当严格管理专用账户，防范风险。对专用账户资金的支付，必须严格审核把关，专款专用。严禁将专用账户的资金挪作他用。"
+   "text": "第十七条 律师事务所经有关部门批准,可以设立用于存放代委托人保管的合同资金、执行回款、履约保证金等款项的专用账户。\n律师事务所应当严格管理专用账户，防范风险。对专用账户资金的支付，必须严格审核把关，专款专用。严禁将专用账户的资金挪作他用。"
   },
   {
    "number": 18,
@@ -123,7 +123,7 @@
   {
    "number": 21,
    "label": "第二十一条",
-   "text": "第二十一条 律师事务所的收费行为，应当接受当地价格主管部门、司法行政机关的监督检查。"
+   "text": "第二十一条 律师事务所的收费行为,应当接受当地价格主管部门、司法行政机关的监督检查。"
   },
   {
    "number": 22,

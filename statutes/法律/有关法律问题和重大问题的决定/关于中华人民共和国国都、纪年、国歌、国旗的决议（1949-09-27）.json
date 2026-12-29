@@ -1,0 +1,29 @@
+{
+ "schemaVersion": 2,
+ "id": "flk-ff808081777d07c501777fe0418d03be",
+ "title": "关于中华人民共和国国都、纪年、国歌、国旗的决议",
+ "shortName": "关于中华人民共和国国都、纪年、国歌、国旗的决议",
+ "citationTitle": "《关于中华人民共和国国都、纪年、国歌、国旗的决议》",
+ "level": "法律",
+ "branch": "有关法律问题和重大问题的决定",
+ "office": "中国人民政治协商会议",
+ "docType": "有关法律问题和重大问题的决定",
+ "publishedOn": "1949-09-27",
+ "effectiveFrom": "1949-09-27",
+ "effectiveFromBasis": "stated",
+ "structure": "unnumbered",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808081777d07c501777fe0418d03be",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/法律/关于中华人民共和国国都、纪年、国歌、国旗的决议/versions/1949-09-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E5%85%B3%E4%BA%8E%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E9%83%BD%E3%80%81%E7%BA%AA%E5%B9%B4%E3%80%81%E5%9B%BD%E6%AD%8C%E3%80%81%E5%9B%BD%E6%97%97%E7%9A%84%E5%86%B3%E8%AE%AE/versions/1949-09-27.md",
+ "verification": "official",
+ "paragraphs": [
+  "（1949年9月27日中国人民政治协商会议第一届全体会议通过）",
+  "一、全体一致通过：中华人民共和国的国都定于北平。自即日起，改名北平为北京。",
+  "二、全体一致通过：中华人民共和国的纪年采用公元。今年为一九四九年。",
+  "三、全体一致通过：在中华人民共和国的国歌未正式制定前，以“义勇军进行曲”为国歌。",
+  "四、全体一致通过：中华人民共和国的国旗为红地五星旗，象征中国革命人民大团结。"
+ ]
+}

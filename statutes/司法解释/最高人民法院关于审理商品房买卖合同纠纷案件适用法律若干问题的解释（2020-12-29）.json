@@ -12,12 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3OTlkZWY5ODAxNzliMDljNDU4MDE4NDY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09c45801846",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于审理商品房买卖合同纠纷案件适用法律若干问题的解释.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E5%95%86%E5%93%81%E6%88%BF%E4%B9%B0%E5%8D%96%E5%90%88%E5%90%8C%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于审理商品房买卖合同纠纷案件适用法律若干问题的解释/versions/2020-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E5%95%86%E5%93%81%E6%88%BF%E4%B9%B0%E5%8D%96%E5%90%88%E5%90%8C%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A/versions/2020-12-29.md",
+ "verification": "unverified",
  "preamble": [
   "最高人民法院",
   "关于审理商品房买卖合同纠纷案件适用法律",
@@ -144,7 +145,7 @@
   {
    "number": 24,
    "label": "第二十四条",
-   "text": "第二十四条 本解释自2003年６月１日起施行。\n《中华人民共和国城市房地产管理法》施行后订立的商品房买卖合同发生的纠纷案件，本解释公布施行后尚在一审、二审阶段的，适用本解释。\n《中华人民共和国城市房地产管理法》施行后订立的商品房买卖合同发生的纠纷案件，在本解释公布施行前已经终审，当事人申请再审或者按照审判监督程序决定再审的，不适用本解释。\n《中华人民共和国城市房地产管理法》施行前发生的商品房买卖行为，适用当时的法律、法规和《最高人民法院关于审理房地产管理法施行前房地产开发经营案件若干问题的解答》。\nPAGE\n126"
+   "text": "第二十四条 本解释自2003年６月１日起施行。\n《中华人民共和国城市房地产管理法》施行后订立的商品房买卖合同发生的纠纷案件，本解释公布施行后尚在一审、二审阶段的，适用本解释。\n《中华人民共和国城市房地产管理法》施行后订立的商品房买卖合同发生的纠纷案件，在本解释公布施行前已经终审，当事人申请再审或者按照审判监督程序决定再审的，不适用本解释。\n《中华人民共和国城市房地产管理法》施行前发生的商品房买卖行为，适用当时的法律、法规和《最高人民法院关于审理房地产管理法施行前房地产开发经营案件若干问题的解答》。"
   }
  ]
 }

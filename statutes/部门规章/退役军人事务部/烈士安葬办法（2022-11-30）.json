@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b31787dd8793752eb0020b58",
+ "id": "cnlaw-40aaf9d5104960b4aa5b6463",
  "title": "烈士安葬办法",
  "shortName": "烈士安葬办法",
  "citationTitle": "《烈士安葬办法》",
  "level": "部门规章",
  "issuer": "退役军人事务部",
+ "office": "退役军人事务部",
+ "docType": "部门规章",
  "publishedOn": "2022-11-30",
  "effectiveFrom": "2023-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-12/22/content_5733242.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/退役军人事务部/烈士安葬办法(2022-11-30).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E9%80%80%E5%BD%B9%E5%86%9B%E4%BA%BA%E4%BA%8B%E5%8A%A1%E9%83%A8/%E7%83%88%E5%A3%AB%E5%AE%89%E8%91%AC%E5%8A%9E%E6%B3%95%282022-11-30%29.md",
- "header": [
-  "2013年4月3日 民政部令第46号公布",
-  "2022年11月30日 退役军人事务部令第8号修订"
+ "sourcePath": "corpus/部门规章/退役军人事务部/烈士安葬办法/versions/2022-11-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E9%80%80%E5%BD%B9%E5%86%9B%E4%BA%BA%E4%BA%8B%E5%8A%A1%E9%83%A8/%E7%83%88%E5%A3%AB%E5%AE%89%E8%91%AC%E5%8A%9E%E6%B3%95/versions/2022-11-30.md",
+ "verification": "official",
+ "preamble": [
+  "（2013年4月3日民政部令第46号公布，2022年11月30日退役军人事务部令第8号修订）"
  ],
  "articles": [
   {

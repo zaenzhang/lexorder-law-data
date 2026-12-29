@@ -1,29 +1,32 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-3823e2873eefa814dea69fb8",
+ "id": "cnlaw-e075eadeeb321de741565902",
  "title": "农业转基因生物加工审批办法",
  "shortName": "农业转基因生物加工审批办法",
  "citationTitle": "《农业转基因生物加工审批办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2019-04-25",
  "effectiveFrom": "2006-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2006-07/01/content_5721366.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业转基因生物加工审批办法(2019-04-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E8%BD%AC%E5%9F%BA%E5%9B%A0%E7%94%9F%E7%89%A9%E5%8A%A0%E5%B7%A5%E5%AE%A1%E6%89%B9%E5%8A%9E%E6%B3%95%282019-04-25%29.md",
- "header": [
-  "2006年1月27日 农业部令第59号公布",
-  "2019年4月25日 农业农村部令2019年第2号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/农业转基因生物加工审批办法/versions/2019-04-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E8%BD%AC%E5%9F%BA%E5%9B%A0%E7%94%9F%E7%89%A9%E5%8A%A0%E5%B7%A5%E5%AE%A1%E6%89%B9%E5%8A%9E%E6%B3%95/versions/2019-04-25.md",
+ "verification": "official",
+ "preamble": [
+  "（2006年1月27日农业部令第59号公布，2019年4月25日农业农村部令2019年第2号修订）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了加强农业转基因生物加工审批管理，根据《农业转基因生物安全管理条例》的有关规定，制定本办法。"
+   "text": "第一条 为了加强农业转基因生物加工审批管理,根据《农业转基因生物安全管理条例》的有关规定,制定本办法。"
   },
   {
    "number": 2,

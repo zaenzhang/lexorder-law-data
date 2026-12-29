@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5e162a869519c6ef8c88e6b7",
+ "id": "cnlaw-4cb2840d8c6fafbefd5f95dc",
  "title": "水域滩涂养殖发证登记办法",
  "shortName": "水域滩涂养殖发证登记办法",
  "citationTitle": "《水域滩涂养殖发证登记办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2010-05-24",
  "effectiveFrom": "2010-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-07/01/content_5721348.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/水域滩涂养殖发证登记办法(2010-05-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E5%9F%9F%E6%BB%A9%E6%B6%82%E5%85%BB%E6%AE%96%E5%8F%91%E8%AF%81%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95%282010-05-24%29.md",
- "header": [
-  "2010年5月24日 农业部令2010年第9号公布"
+ "sourcePath": "corpus/部门规章/农业农村部/水域滩涂养殖发证登记办法/versions/2010-05-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E5%9F%9F%E6%BB%A9%E6%B6%82%E5%85%BB%E6%AE%96%E5%8F%91%E8%AF%81%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95/versions/2010-05-24.md",
+ "verification": "official",
+ "preamble": [
+  "（2010年5月24日农业部令2010年第9号公布）"
  ],
  "articles": [
   {

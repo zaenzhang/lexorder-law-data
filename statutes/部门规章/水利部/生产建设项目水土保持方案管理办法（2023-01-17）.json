@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-364d2a5aaaa1d198918298aa",
+ "id": "cnlaw-33be3e2a5be44a6f1395558b",
  "title": "生产建设项目水土保持方案管理办法",
  "shortName": "生产建设项目水土保持方案管理办法",
  "citationTitle": "《生产建设项目水土保持方案管理办法》",
  "level": "部门规章",
  "issuer": "水利部",
+ "office": "水利部",
+ "docType": "部门规章",
  "publishedOn": "2023-01-17",
  "effectiveFrom": "2023-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2023/content_5750628.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/水利部/生产建设项目水土保持方案管理办法(2023-01-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E7%94%9F%E4%BA%A7%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E6%B0%B4%E5%9C%9F%E4%BF%9D%E6%8C%81%E6%96%B9%E6%A1%88%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282023-01-17%29.md",
- "header": [
-  "2023年1月17日 水利部令第53号发布",
-  "2023年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/水利部/生产建设项目水土保持方案管理办法/versions/2023-01-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E7%94%9F%E4%BA%A7%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E6%B0%B4%E5%9C%9F%E4%BF%9D%E6%8C%81%E6%96%B9%E6%A1%88%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2023-01-17.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

@@ -6,6 +6,8 @@
  "citationTitle": "《中华人民共和国专利法》",
  "level": "法律",
  "branch": "民法商法",
+ "office": "全国人民代表大会常务委员会",
+ "docType": "法律",
  "publishedOn": "1992-09-04",
  "effectiveFrom": "1992-09-04",
  "effectiveFromBasis": "publication",
@@ -13,15 +15,15 @@
  "effectiveTo": "2000-08-25",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.cnipa.gov.cn/art/2015/9/6/art_97_28190.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "民法商法/专利法(1992-09-04).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E6%B0%91%E6%B3%95%E5%95%86%E6%B3%95/%E4%B8%93%E5%88%A9%E6%B3%95%281992-09-04%29.md",
- "header": [
-  "1984年3月12日 第六届全国人民代表大会常务委员会第四次会议通过",
-  "1992年9月4日 第七届全国人民代表大会常务委员会第二十七次会议《关于修改〈中华人民共和国专利法〉的决定》第一次修正",
-  "1993年1月1日 施行"
+ "sourcePath": "corpus/法律/中华人民共和国专利法/versions/1992-09-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%B8%93%E5%88%A9%E6%B3%95/versions/1992-09-04.md",
+ "verification": "official",
+ "preamble": [
+  "（1984年3月12日第六届全国人民代表大会常务委员会第四次会议通过　根据1992年9月4日第七届全国人民代表大会常务委员会第二十七次会议《关于修改<中华人民共和国专利法>的决定》修正）"
  ],
  "articles": [
   {
@@ -438,5 +440,6 @@
    "text": "第六十九条 本法自1985年4月1日起施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

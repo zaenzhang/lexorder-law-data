@@ -12,14 +12,14 @@
  "effectiveFromBasis": "publication",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOTc4NDAxNmY0MjQzZWE0MzA0MWE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4243ea43041a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/防治布氏杆菌病暂行办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%98%B2%E6%B2%BB%E5%B8%83%E6%B0%8F%E6%9D%86%E8%8F%8C%E7%97%85%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/防治布氏杆菌病暂行办法/versions/1980-01-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%98%B2%E6%B2%BB%E5%B8%83%E6%B0%8F%E6%9D%86%E8%8F%8C%E7%97%85%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/1980-01-31.md",
+ "verification": "official",
  "preamble": [
-  "防治布氏杆菌病暂行办法",
   "(1979年12月22日国务院批准　1980年1月31日卫生部、农业部发布)"
  ],
  "articles": [
@@ -104,7 +104,7 @@
   {
    "number": 14,
    "label": "第十四条",
-   "text": "第十四条 各级医疗和卫生防疫单位都要积极承担布病的诊治任务，对从事人畜布病防治科研人员及重点职业人群都要进行定期检查。发现急性病人要立即给予治疗，同时要有计划地治疗慢性病人。治疗经费可根据情况实行\"收、减、免\"，经费由卫生防疫事业费开支。",
+   "text": "第十四条 各级医疗和卫生防疫单位都要积极承担布病的诊治任务，对从事人畜布病防治科研人员及重点职业人群都要进行定期检查。发现急性病人要立即给予治疗，同时要有计划地治疗慢性病人。治疗经费可根据情况实行“收、减、免”，经费由卫生防疫事业费开支。",
    "chapter": "第四章 防护和治疗"
   },
   {

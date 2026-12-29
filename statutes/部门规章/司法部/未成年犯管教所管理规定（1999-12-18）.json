@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-861f0207f81a8863b02cc5eb",
+ "id": "cnlaw-fe32e92a345b9c5174234a66",
  "title": "未成年犯管教所管理规定",
  "shortName": "未成年犯管教所管理规定",
  "citationTitle": "《未成年犯管教所管理规定》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
+ "docNumber": "司法部令第56号",
  "publishedOn": "1999-12-18",
  "effectiveFrom": "1999-12-18",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1999-12/18/content_5713682.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/未成年犯管教所管理规定(1999-12-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E6%9C%AA%E6%88%90%E5%B9%B4%E7%8A%AF%E7%AE%A1%E6%95%99%E6%89%80%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%281999-12-18%29.md",
- "header": [
-  "1999年12月18日 司法部令第56号发布 自发布之日施行"
+ "sourcePath": "corpus/部门规章/司法部/未成年犯管教所管理规定/versions/1999-12-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E6%9C%AA%E6%88%90%E5%B9%B4%E7%8A%AF%E7%AE%A1%E6%95%99%E6%89%80%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1999-12-18.md",
+ "verification": "official",
+ "preamble": [
+  "（1999年12月18日司法部令第56号发布 自发布之日起施行）"
  ],
  "articles": [
   {

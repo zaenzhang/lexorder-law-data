@@ -7,25 +7,28 @@
  "level": "司法解释",
  "office": "最高人民法院",
  "docType": "司法解释",
+ "docNumber": "法释〔2015〕6号",
  "publishedOn": "2015-02-28",
  "effectiveFrom": "2015-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ1ZmZiNWM0YzAxNWZmYjVkYjI2OTAwMGI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/13551.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于扣押与拍卖船舶适用法律若干问题的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E6%89%A3%E6%8A%BC%E4%B8%8E%E6%8B%8D%E5%8D%96%E8%88%B9%E8%88%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于扣押与拍卖船舶适用法律若干问题的规定/versions/2015-02-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E6%89%A3%E6%8A%BC%E4%B8%8E%E6%8B%8D%E5%8D%96%E8%88%B9%E8%88%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2015-02-28.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国最高人民法院",
-  "公 告",
-  "最高人民法院《关于扣押与拍卖船舶适用法律若干问题的规定》已于2014年12月8日由最高人民法院审判委员会第1631次会议通过，现予公布，自2015年3月1日起施行。",
-  "2015年2月28日",
+  "《最高人民法院关于扣押与拍卖船舶适用法律若干问题的规定》已于2014年12月8日由最高人民法院审判委员会第1631次会议通过，现予公布，自2015年3月1日起施行。",
   "最高人民法院",
-  "关于扣押与拍卖船舶适用法律若干问题的规定",
+  "2015年2月28日",
   "法释〔2015〕6号",
+  "最高人民法院关于",
+  "扣押与拍卖船舶适用法律若干问题的规定",
+  "（2014年12月8日最高人民法院审判委员会",
+  "第1631次会议通过，自2015年3月1日起施行）",
   "为规范海事诉讼中扣押与拍卖船舶，根据《中华人民共和国民事诉讼法》《中华人民共和国海事诉讼特别程序法》等法律，结合司法实践，制定本规定。"
  ],
  "articles": [
@@ -152,7 +155,7 @@
   {
    "number": 25,
    "label": "第二十五条",
-   "text": "第二十五条 本规定施行前已经实施的船舶扣押与拍卖，本规定施行后当事人申请复议的，不适用本规定。\n本规定施行后，最高人民法院1994年7月6日制定的《关于海事法院拍卖被扣押船舶清偿债务的规定》（法发〔1994〕14号）同时废止。最高人民法院以前发布的司法解释和规范性文件与本规定不一致的，以本规定为准。"
+   "text": "第二十五条 本规定施行前已经实施的船舶扣押与拍卖，本规定施行后当事人申请复议的，不适用本规定。\n本规定施行后，最高人民法院1994年7月6日制定的《关于海事法院拍卖被扣押船舶清偿债务的规定》(法发〔1994〕14号)同时废止。最高人民法院以前发布的司法解释和规范性文件与本规定不一致的，以本规定为准。"
   }
  ]
 }

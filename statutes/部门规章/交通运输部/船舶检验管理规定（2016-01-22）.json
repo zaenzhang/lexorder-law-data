@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d89c2f4063edf2413f124a0c",
+ "id": "cnlaw-d3d0584711ff8be74b4dc813",
  "title": "船舶检验管理规定",
  "shortName": "船舶检验管理规定",
  "citationTitle": "《船舶检验管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2016-01-22",
  "effectiveFrom": "2016-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-01/22/content_5726174.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/船舶检验管理规定(2016-01-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E6%A3%80%E9%AA%8C%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282016-01-22%29.md",
- "header": [
-  "2016年1月22日 交通运输部令2016年第2号公布",
-  "2016年5月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/船舶检验管理规定/versions/2016-01-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E6%A3%80%E9%AA%8C%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2016-01-22.md",
+ "verification": "official",
+ "preamble": [
+  "(2016年1月22日交通运输部令2016年第2号公布 自2016年5月1日起施行)"
  ],
  "articles": [
   {

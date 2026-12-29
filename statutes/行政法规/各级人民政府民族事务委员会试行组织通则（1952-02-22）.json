@@ -5,16 +5,19 @@
  "shortName": "各级人民政府民族事务委员会试行组织通则",
  "citationTitle": "《各级人民政府民族事务委员会试行组织通则》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1952-02-22",
  "effectiveFrom": "1952-02-22",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/各级人民政府民族事务委员会试行组织通则(1952-02-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%90%84%E7%BA%A7%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E6%B0%91%E6%97%8F%E4%BA%8B%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E8%AF%95%E8%A1%8C%E7%BB%84%E7%BB%87%E9%80%9A%E5%88%99%281952-02-22%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/各级人民政府民族事务委员会试行组织通则/versions/1952-02-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%90%84%E7%BA%A7%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E6%B0%91%E6%97%8F%E4%BA%8B%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E8%AF%95%E8%A1%8C%E7%BB%84%E7%BB%87%E9%80%9A%E5%88%99/versions/1952-02-22.md",
+ "verification": "unverified",
+ "preamble": [
   "1952年2月22日 中央人民政府政务院发布"
  ],
  "articles": [

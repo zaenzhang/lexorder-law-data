@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c516d920c3545b0729b6a8d2",
+ "id": "cnlaw-92919757d7ac2098b5fb8fd7",
  "title": "审计机关审计听证规定",
  "shortName": "审计机关审计听证规定",
  "citationTitle": "《审计机关审计听证规定》",
  "level": "部门规章",
  "issuer": "审计署",
+ "office": "审计署",
+ "docType": "部门规章",
+ "docNumber": "审计署令第14号",
  "publishedOn": "2021-11-19",
  "effectiveFrom": "2021-11-19",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-11/19/content_5712797.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/审计署/审计机关审计听证规定(2021-11-19).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AE%A1%E8%AE%A1%E7%BD%B2/%E5%AE%A1%E8%AE%A1%E6%9C%BA%E5%85%B3%E5%AE%A1%E8%AE%A1%E5%90%AC%E8%AF%81%E8%A7%84%E5%AE%9A%282021-11-19%29.md",
- "header": [
-  "2021年11月19日 审计署令第14号公布",
-  "2021年11月19日 施行"
+ "sourcePath": "corpus/部门规章/审计署/审计机关审计听证规定/versions/2021-11-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AE%A1%E8%AE%A1%E7%BD%B2/%E5%AE%A1%E8%AE%A1%E6%9C%BA%E5%85%B3%E5%AE%A1%E8%AE%A1%E5%90%AC%E8%AF%81%E8%A7%84%E5%AE%9A/versions/2021-11-19.md",
+ "verification": "official",
+ "preamble": [
+  "（2021年11月19日审计署令第14号公布 自2021年11月19日起施行）"
  ],
  "articles": [
   {

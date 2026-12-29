@@ -12,15 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff80818199e72aa4019a2a0237d51a76&fileId=&type=&title=%E5%AF%86%E4%BA%91%E6%B0%B4%E5%BA%93%E6%B0%B4%E6%BA%90%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/2025/issue_12366/202510/content_7046044.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/密云水库水源保护条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%AF%86%E4%BA%91%E6%B0%B4%E5%BA%93%E6%B0%B4%E6%BA%90%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "密云水库水源保护条例"
- ],
+ "sourcePath": "corpus/行政法规/密云水库水源保护条例/versions/2025-10-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%AF%86%E4%BA%91%E6%B0%B4%E5%BA%93%E6%B0%B4%E6%BA%90%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B/versions/2025-10-06.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

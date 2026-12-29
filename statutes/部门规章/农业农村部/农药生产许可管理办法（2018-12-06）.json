@@ -1,29 +1,34 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9192de094e44d7e7052b4a60",
+ "id": "cnlaw-ce77b4e394a54d08dd84a090",
  "title": "农药生产许可管理办法",
  "shortName": "农药生产许可管理办法",
  "citationTitle": "《农药生产许可管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2018-12-06",
  "effectiveFrom": "2017-08-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
+ "effectiveTo": "2026-01-01",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-12/06/content_5721338.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农药生产许可管理办法(2018-12-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E7%94%9F%E4%BA%A7%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282018-12-06%29.md",
- "header": [
-  "2017年6月21日 农业部令2017年第4号公布",
-  "2018年12月6日 农业农村部令2018年第2号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/农药生产许可管理办法/versions/2018-12-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E7%94%9F%E4%BA%A7%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2018-12-06.md",
+ "verification": "official",
+ "preamble": [
+  "（2017年6月21日农业部令2017年第4号公布，2018年12月6日农业农村部令2018年第2号修订）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了规范农药生产行为，加强农药生产管理，保证农药产品质量，根据《农药管理条例》，制定本办法。",
+   "text": "第一条 为了规范农药生产行为，加强农药生产管理，保证农药产品质量，根据《农药管理条例》,制定本办法。",
    "chapter": "第一章 总则"
   },
   {
@@ -101,7 +106,7 @@
   {
    "number": 14,
    "label": "第十四条",
-   "text": "第十四条 农药生产企业扩大生产范围或者改变生产地址的，应当按照本办法的规定重新申请农药生产许可证。化学农药生产企业改变生产地址的，还应当进入市级以上化工园区或者工业园区。\n新增生产地址的，按新设立农药生产企业要求办理。",
+   "text": "第十四条 农药生产企业扩大生产范围或者改变生产地址的,应当按照本办法的规定重新申请农药生产许可证。化学农药生产企业改变生产地址的，还应当进入市级以上化工园区或者工业园区。\n新增生产地址的，按新设立农药生产企业要求办理。",
    "chapter": "第三章 变更与延续"
   },
   {
@@ -200,5 +205,6 @@
    "text": "第三十条 本办法自2017年8月1日起实施。\n在本办法实施前已取得农药生产批准证书或者农药生产许可证的农药生产企业，可以在有效期内继续生产相应的农药产品。有效期届满，需要继续生产农药的，农药生产企业应当在有效期届满九十日前，按照本办法的规定，向省级农业部门申请农药生产许可证。\n在本办法实施前已取得农药登记证但未取得农药生产批准证书或者农药生产许可证，需要继续生产农药的，应当在本办法实施之日起两年内取得农药生产许可证。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

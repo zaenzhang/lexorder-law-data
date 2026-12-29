@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b33ad0ee713297a29f03753a",
+ "id": "cnlaw-e6ae88707575d5e20ec0dda5",
  "title": "中国民用航空应急管理规定",
  "shortName": "中国民用航空应急管理规定",
  "citationTitle": "《中国民用航空应急管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第10号",
  "publishedOn": "2016-03-17",
  "effectiveFrom": "2016-04-17",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-03/17/content_5726181.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/中国民用航空应急管理规定(2016-03-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%9B%BD%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282016-03-17%29.md",
- "header": [
-  "2016年3月17日 交通运输部令第10号公布",
-  "2016年4月17日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/中国民用航空应急管理规定/versions/2016-03-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%9B%BD%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2016-03-17.md",
+ "verification": "official",
+ "preamble": [
+  "(2016年3月17日交通运输部令第10号公布 自2016年4月17日起施行)"
  ],
  "articles": [
   {

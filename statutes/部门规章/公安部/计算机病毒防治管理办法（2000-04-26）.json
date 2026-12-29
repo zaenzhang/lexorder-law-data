@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b66516e9f71acba80c12e9ce",
+ "id": "cnlaw-44a95985d7576d9c475a91c4",
  "title": "计算机病毒防治管理办法",
  "shortName": "计算机病毒防治管理办法",
  "citationTitle": "《计算机病毒防治管理办法》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第51号",
  "publishedOn": "2000-04-26",
  "effectiveFrom": "2000-04-26",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712874.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/计算机病毒防治管理办法(2000-04-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%97%85%E6%AF%92%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282000-04-26%29.md",
- "header": [
-  "2000年4月26日 公安部令第51号发布 自发布之日施行"
+ "sourcePath": "corpus/部门规章/公安部/计算机病毒防治管理办法/versions/2000-04-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%97%85%E6%AF%92%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2000-04-26.md",
+ "verification": "official",
+ "preamble": [
+  "(2000年4月26日公安部令第51号发布 自发布之日起施行)"
  ],
  "articles": [
   {

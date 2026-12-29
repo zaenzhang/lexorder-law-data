@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-4fa438b2653fcd6101550d52",
+ "id": "cnlaw-5389c8c63ddfcb2ddcde26c9",
  "title": "农业机械事故处理办法",
  "shortName": "农业机械事故处理办法",
  "citationTitle": "《农业机械事故处理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2022-01-07",
  "effectiveFrom": "2011-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2011-03/01/content_5721354.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业机械事故处理办法(2022-01-07).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%9C%BA%E6%A2%B0%E4%BA%8B%E6%95%85%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95%282022-01-07%29.md",
- "header": [
-  "2011年1月12日 农业部令2011年第2号公布",
-  "2022年1月7日 农业农村部令2022年第1号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/农业机械事故处理办法/versions/2022-01-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%9C%BA%E6%A2%B0%E4%BA%8B%E6%95%85%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95/versions/2022-01-07.md",
+ "verification": "official",
+ "preamble": [
+  "（2011年1月12日农业部令2011年第2号公布　2022年1月7日农业农村部令2022年第1号修订）"
  ],
  "articles": [
   {
@@ -203,7 +206,7 @@
   {
    "number": 31,
    "label": "第三十一条",
-   "text": "第三十一条 逃逸农机事故肇事者未查获，农机事故受害一方当事人要求出具农机事故认定书的，农机安全监理机构应当在接到当事人的书面申请后10日内制作农机事故认定书，并送达当事人。农机事故认定书应当载明农机事故发生的时间、地点、受害人情况及调查得到的事实，有证据证明受害人有过错的，确定受害人的责任；无证据证明受害人有过错的，确定受害人无责任。",
+   "text": "第三十一条 逃逸农机事故肇事者未查获，农机事故受害一方当事人要求出具农机事故认定书的，农机安全监理机构应当在接到当事人的书面申请后10日内制作农机事故认定书，并送达当事人。农机事故认定书应当载明农机事故发生的时间、地点、受害人情况及调查得到的事实，有证据证明受害人有过错的，确定受害人的责任;无证据证明受害人有过错的，确定受害人无责任。",
    "chapter": "第四章 事故认定及复核"
   },
   {

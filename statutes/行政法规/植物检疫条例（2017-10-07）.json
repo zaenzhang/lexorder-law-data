@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGU0MDA0YjA5NzM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e4004b0973",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/植物检疫条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%A4%8D%E7%89%A9%E6%A3%80%E7%96%AB%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/植物检疫条例/versions/2017-10-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%A4%8D%E7%89%A9%E6%A3%80%E7%96%AB%E6%9D%A1%E4%BE%8B/versions/2017-10-07.md",
+ "verification": "official",
  "preamble": [
-  "植物检疫条例",
   "(1983年1月3日国务院发布　根据1992年5月13日《国务院关于修改〈植物检疫条例〉的决定》第一次修订　根据2017年10月7日《国务院关于修改部分行政法规的决定》第二次修订)"
  ],
  "articles": [

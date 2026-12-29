@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-616ab44e7eb3ccbf6945ae05",
+ "id": "cnlaw-b91950833765c91564c6e99d",
  "title": "外国籍船舶在中国领海、内水和港口使用国际海事卫星船舶地球站规定",
  "shortName": "外国籍船舶在中国领海、内水和港口使用国际海事卫星船舶地球站规定",
  "citationTitle": "《外国籍船舶在中国领海、内水和港口使用国际海事卫星船舶地球站规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "1993-08-18",
- "effectiveFrom": "1993-08-18",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1993-10-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1993-08/18/content_5717905.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/外国籍船舶在中国领海、内水和港口使用国际海事卫星船舶地球站规定(1993-08-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%A4%96%E5%9B%BD%E7%B1%8D%E8%88%B9%E8%88%B6%E5%9C%A8%E4%B8%AD%E5%9B%BD%E9%A2%86%E6%B5%B7%E3%80%81%E5%86%85%E6%B0%B4%E5%92%8C%E6%B8%AF%E5%8F%A3%E4%BD%BF%E7%94%A8%E5%9B%BD%E9%99%85%E6%B5%B7%E4%BA%8B%E5%8D%AB%E6%98%9F%E8%88%B9%E8%88%B6%E5%9C%B0%E7%90%83%E7%AB%99%E8%A7%84%E5%AE%9A%281993-08-18%29.md",
- "header": [
-  "1993年8月18日 交通部令1993年第4号公布",
-  "1993年10月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/外国籍船舶在中国领海、内水和港口使用国际海事卫星船舶地球站规定/versions/1993-08-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%A4%96%E5%9B%BD%E7%B1%8D%E8%88%B9%E8%88%B6%E5%9C%A8%E4%B8%AD%E5%9B%BD%E9%A2%86%E6%B5%B7%E3%80%81%E5%86%85%E6%B0%B4%E5%92%8C%E6%B8%AF%E5%8F%A3%E4%BD%BF%E7%94%A8%E5%9B%BD%E9%99%85%E6%B5%B7%E4%BA%8B%E5%8D%AB%E6%98%9F%E8%88%B9%E8%88%B6%E5%9C%B0%E7%90%83%E7%AB%99%E8%A7%84%E5%AE%9A/versions/1993-08-18.md",
+ "verification": "official",
+ "preamble": [
+  "(1993年8月18日交通部令1993年第4号公布 自1993年10月1日起施行)"
  ],
  "articles": [
   {

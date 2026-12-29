@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-cf2d225d18b205207cb51870",
+ "id": "cnlaw-b77500b9b7758392877df77c",
  "title": "交通运输突发事件应急管理规定",
  "shortName": "交通运输突发事件应急管理规定",
  "citationTitle": "《交通运输突发事件应急管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2011-11-14",
  "effectiveFrom": "2012-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2012/content_2131985.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/交通运输突发事件应急管理规定(2011-11-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E7%AA%81%E5%8F%91%E4%BA%8B%E4%BB%B6%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282011-11-14%29.md",
- "header": [
-  "2011年11月14日 交通运输部令第9号公布",
-  "2012年1月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/交通运输部/交通运输突发事件应急管理规定/versions/2011-11-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E7%AA%81%E5%8F%91%E4%BA%8B%E4%BB%B6%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2011-11-14.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

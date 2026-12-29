@@ -49,6 +49,12 @@ def strip_line(raw):
     return re.sub(r"^[#>\s　]+", "", raw).strip()
 
 
+def clean_heading(line):
+    """"第一章　总　　则" -> "第一章 总则"."""
+    m = re.match(rf"(第[{NUM}]+(?:分编|编|章|节))[ 　\t\xa0]*(.*)$", line)
+    return f"{m.group(1)} {CJK_GAP.sub('', SPACES.sub(' ', m.group(2)))}".strip()
+
+
 def heading_candidate(line):
     """(level, number, text) when the line has the form of a part (1) or sub-part (2) heading, else None.
 
@@ -156,7 +162,7 @@ def split_articles(lines):
     for i, (line, kind, data) in enumerate(events):
         if kind == "appendix": appendix.append(line); continue
         if kind == "head":
-            r = data; path[r] = re.sub(r"[ 　\t]+", " ", line); path[r + 1:] = [None] * (3 - r); continue
+            r = data; path[r] = clean_heading(line); path[r + 1:] = [None] * (3 - r); continue
         if i in marks:
             r, heading = marks[i]; path[r] = heading; path[r + 1:] = [None] * (3 - r); continue
         if kind == "article":

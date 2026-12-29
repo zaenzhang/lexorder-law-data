@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b5dfab6b690eac108be0ad0c",
+ "id": "cnlaw-b501263435f6efbace20bd1d",
  "title": "关于外商投资举办投资性公司的规定",
  "shortName": "关于外商投资举办投资性公司的规定",
  "citationTitle": "《关于外商投资举办投资性公司的规定》",
  "level": "部门规章",
  "issuer": "商务部",
+ "office": "商务部",
+ "docType": "部门规章",
  "publishedOn": "2015-10-28",
  "effectiveFrom": "2015-10-28",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2004-11/17/content_5712427.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/商务部/关于外商投资举办投资性公司的规定(2015-10-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%A4%96%E5%95%86%E6%8A%95%E8%B5%84%E4%B8%BE%E5%8A%9E%E6%8A%95%E8%B5%84%E6%80%A7%E5%85%AC%E5%8F%B8%E7%9A%84%E8%A7%84%E5%AE%9A%282015-10-28%29.md",
- "header": [
-  "2004年11月17日 商务部令第22号公布",
-  "2015年10月28日 《商务部关于修改部分规章和规范性文件的决定》修订"
+ "sourcePath": "corpus/部门规章/商务部/关于外商投资举办投资性公司的规定/versions/2015-10-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%A4%96%E5%95%86%E6%8A%95%E8%B5%84%E4%B8%BE%E5%8A%9E%E6%8A%95%E8%B5%84%E6%80%A7%E5%85%AC%E5%8F%B8%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2015-10-28.md",
+ "verification": "official",
+ "preamble": [
+  "（2004年11月17日商务部令第22号公布　根据2015年10月28日《商务部关于修改部分规章和规范性文件的决定》修订）"
  ],
  "articles": [
   {
@@ -73,7 +76,7 @@
   {
    "number": 11,
    "label": "第十一条",
-   "text": "第十一条 投资性公司从事货物进出口或者技术进出口的，应符合商务部《对外贸易经营者备案登记办法》的规定。\n投资性公司从事佣金代理、批发、零售和特许经营活动的，应符合商务部《外商投资商业领域管理办法》的相关规定，并依法变更相应的经营范围。"
+   "text": "第十一条 投资性公司从事货物进出口或者技术进出口的,应符合商务部《对外贸易经营者备案登记办法》的规定。\n投资性公司从事佣金代理、批发、零售和特许经营活动的，应符合商务部《外商投资商业领域管理办法》的相关规定，并依法变更相应的经营范围。"
   },
   {
    "number": 12,

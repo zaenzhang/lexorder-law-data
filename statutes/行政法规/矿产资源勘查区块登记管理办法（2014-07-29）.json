@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGU0M2YyMDA5ODQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e43f200984",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/矿产资源勘查区块登记管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%9F%BF%E4%BA%A7%E8%B5%84%E6%BA%90%E5%8B%98%E6%9F%A5%E5%8C%BA%E5%9D%97%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/矿产资源勘查区块登记管理办法/versions/2014-07-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%9F%BF%E4%BA%A7%E8%B5%84%E6%BA%90%E5%8B%98%E6%9F%A5%E5%8C%BA%E5%9D%97%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2014-07-29.md",
+ "verification": "official",
  "preamble": [
-  "矿产资源勘查区块登记管理办法",
   "(1998年2月12日中华人民共和国国务院令第240号发布　根据2014年7月29日《国务院关于修改部分行政法规的决定》修订)"
  ],
  "articles": [
@@ -226,7 +226,7 @@
   {
    "number": 41,
    "label": "第四十一条",
-   "text": "第四十一条 本办法自发布之日起施行。1987年4月29日国务院发布的《矿产资源勘查登记管理暂行办法》和1987年12月16日国务院批准、石油工业部发布的《石油及天然气勘查、开采登记管理暂行办法》同时废止。\n附录\n国务院地质矿产主管部门审批发证矿种目录\n1　煤　　　　　　　18　锌\n2　石油 19　铝\n3　油页岩 20　镍\n4　烃类天然气 21　钨\n5　二氧化碳气 22　锡\n6　煤成(层)气 23　锑\n7　地热 24　钼\n8　放射性矿产 25　稀土\n9　金 26　磷\n10　银 27　钾\n11　铂 28　硫\n12　锰 29　锶\n13　铬 30　金刚石\n14　钴 31　铌\n15　铁 32　钽\n16　铜 33　石棉\n17　铅 34　矿泉水"
+   "text": "第四十一条 本办法自发布之日起施行。1987年4月29日国务院发布的《矿产资源勘查登记管理暂行办法》和1987年12月16日国务院批准、石油工业部发布的《石油及天然气勘查、开采登记管理暂行办法》同时废止。\n附录\n国务院地质矿产主管部门审批发证矿种目录\n1　煤　　　　　　　18　锌\n2　石油            19　铝\n3　油页岩          20　镍\n4　烃类天然气      21　钨\n5　二氧化碳气      22　锡\n6　煤成(层)气       23　锑\n7　地热            24　钼\n8　放射性矿产      25　稀土\n9　金              26　磷\n10　银             27　钾\n11　铂             28　硫\n12　锰             29　锶\n13　铬             30　金刚石\n14　钴             31　铌\n15　铁             32　钽\n16　铜             33　石棉\n17　铅             34　矿泉水"
   }
  ]
 }

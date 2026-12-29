@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e96dec9d1e249b91986628a8",
+ "id": "cnlaw-d197f924d16e3b50c947ad64",
  "title": "监狱服刑人员行为规范",
  "shortName": "监狱服刑人员行为规范",
  "citationTitle": "《监狱服刑人员行为规范》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
+ "docNumber": "司法部令第88号",
  "publishedOn": "2004-03-19",
- "effectiveFrom": "2004-03-19",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "2004-05-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2004-03/19/content_5713711.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/监狱服刑人员行为规范(2004-03-19).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E7%9B%91%E7%8B%B1%E6%9C%8D%E5%88%91%E4%BA%BA%E5%91%98%E8%A1%8C%E4%B8%BA%E8%A7%84%E8%8C%83%282004-03-19%29.md",
- "header": [
-  "2004年3月19日 司法部令第88号发布",
-  "2004年5月1日 施行"
+ "sourcePath": "corpus/部门规章/司法部/监狱服刑人员行为规范/versions/2004-03-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E7%9B%91%E7%8B%B1%E6%9C%8D%E5%88%91%E4%BA%BA%E5%91%98%E8%A1%8C%E4%B8%BA%E8%A7%84%E8%8C%83/versions/2004-03-19.md",
+ "verification": "official",
+ "preamble": [
+  "（2004年3月19日司法部令第88号发布　自2004年5月1日起施行）"
  ],
  "articles": [
   {
@@ -53,7 +57,7 @@
   {
    "number": 6,
    "label": "第六条",
-   "text": "第六条 服刑期间严格遵守下列纪律：\n（一）不超越警戒线和规定区域、脱离监管擅自行动；\n（二）不私藏现金、刃具等违禁品；\n（三）不私自与外界人员接触，索取、借用、交换、传递钱物；\n（四）不在会见时私传信件、现金等物品；\n（五）不擅自使用绝缘、攀援、挖掘物品；\n（六）不偷窃、赌博；\n（七）不打架斗殴、自伤自残；\n（八）不拉帮结伙、欺压他人；\n（九）不传播犯罪手段、怂恿他人犯罪；\n（十）不习练、传播有害气功、邪教。",
+   "text": "第六条 服刑期间严格遵守下列纪律：\n(一)不超越警戒线和规定区域、脱离监管擅自行动；\n(二)不私藏现金、刃具等违禁品；\n(三)不私自与外界人员接触，索取、借用、交换、传递钱物；\n(四)不在会见时私传信件、现金等物品；\n(五)不擅自使用绝缘、攀援、挖掘物品；\n(六)不偷窃、赌博；\n(七)不打架斗殴、自伤自残；\n(八)不拉帮结伙、欺压他人；\n(九)不传播犯罪手段、怂恿他人犯罪；\n(十)不习练、传播有害气功、邪教。",
    "chapter": "第一章 基本规范"
   },
   {

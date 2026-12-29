@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY2M2RjZTAzNGQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf63dce034d",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国合伙企业法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%90%88%E4%BC%99%E4%BC%81%E4%B8%9A%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国合伙企业法/versions/2006-08-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%90%88%E4%BC%99%E4%BC%81%E4%B8%9A%E6%B3%95/versions/2006-08-27.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国合伙企业法",
   "（1997年2月23日第八届全国人民代表大会常务委员会第二十四次会议通过　2006年8月27日第十届全国人民代表大会常务委员会第二十三次会议修订）",
   "目　　录"
  ],
@@ -112,7 +112,7 @@
   {
    "number": 15,
    "label": "第十五条",
-   "text": "第十五条 合伙企业名称中应当标明\"普通合伙\"字样。",
+   "text": "第十五条 合伙企业名称中应当标明“普通合伙”字样。",
    "chapter": "第二章 普通合伙企业 / 第一节 合伙企业设立"
   },
   {
@@ -358,7 +358,7 @@
   {
    "number": 56,
    "label": "第五十六条",
-   "text": "第五十六条 特殊的普通合伙企业名称中应当标明\"特殊普通合伙\"字样。",
+   "text": "第五十六条 特殊的普通合伙企业名称中应当标明“特殊普通合伙”字样。",
    "chapter": "第二章 普通合伙企业 / 第六节 特殊的普通合伙企业"
   },
   {
@@ -394,7 +394,7 @@
   {
    "number": 62,
    "label": "第六十二条",
-   "text": "第六十二条 有限合伙企业名称中应当标明\"有限合伙\"字样。",
+   "text": "第六十二条 有限合伙企业名称中应当标明“有限合伙”字样。",
    "chapter": "第三章 有限合伙企业"
   },
   {
@@ -586,7 +586,7 @@
   {
    "number": 94,
    "label": "第九十四条",
-   "text": "第九十四条 违反本法规定，合伙企业未在其名称中标明\"普通合伙\"、\"特殊普通合伙\"或者\"有限合伙\"字样的，由企业登记机关责令限期改正，处以二千元以上一万元以下的罚款。",
+   "text": "第九十四条 违反本法规定，合伙企业未在其名称中标明“普通合伙”、“特殊普通合伙”或者“有限合伙”字样的，由企业登记机关责令限期改正，处以二千元以上一万元以下的罚款。",
    "chapter": "第五章 法律责任"
   },
   {

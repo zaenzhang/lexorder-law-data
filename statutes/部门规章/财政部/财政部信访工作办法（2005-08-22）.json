@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-490c48764e84620936d42254",
+ "id": "cnlaw-15a77661df797fc17495ce74",
  "title": "财政部信访工作办法",
  "shortName": "财政部信访工作办法",
  "citationTitle": "《财政部信访工作办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
+ "docNumber": "金人庆中华人民共和国财政部令第30号",
  "publishedOn": "2005-08-22",
  "effectiveFrom": "2005-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2005-08/22/content_5717168.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/财政部信访工作办法(2005-08-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E9%83%A8%E4%BF%A1%E8%AE%BF%E5%B7%A5%E4%BD%9C%E5%8A%9E%E6%B3%95%282005-08-22%29.md",
- "header": [
-  "2005年8月22日 财政部部长 金人庆中华人民共和国财政部令第30号公布",
-  "2005年10月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/财政部信访工作办法/versions/2005-08-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E9%83%A8%E4%BF%A1%E8%AE%BF%E5%B7%A5%E4%BD%9C%E5%8A%9E%E6%B3%95/versions/2005-08-22.md",
+ "verification": "official",
+ "preamble": [
+  "（2005-08-22财政部部长 金人庆中华人民共和国财政部令第30号公布　2005-10-01实施）"
  ],
  "articles": [
   {

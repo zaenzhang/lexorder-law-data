@@ -1,23 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0a613141383e5523f5aeca78",
+ "id": "cnlaw-f18102d56a3b55c0a3cb5549",
  "title": "存托凭证发行与交易管理办法（试行）",
  "shortName": "存托凭证发行与交易管理办法（试行）",
  "citationTitle": "《存托凭证发行与交易管理办法（试行）》",
  "level": "部门规章",
  "issuer": "中国证券监督管理委员会",
+ "office": "中国证券监督管理委员会",
+ "docType": "部门规章",
+ "docNumber": "证监会令第143号",
  "publishedOn": "2018-06-06",
  "effectiveFrom": "2018-06-06",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-02-17",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/16/content_5724581.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国证券监督管理委员会/存托凭证发行与交易管理办法（试行）(2018-06-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%88%B8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%91%98%E4%BC%9A/%E5%AD%98%E6%89%98%E5%87%AD%E8%AF%81%E5%8F%91%E8%A1%8C%E4%B8%8E%E4%BA%A4%E6%98%93%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%282018-06-06%29.md",
- "header": [
-  "2018年6月6日 证监会令第143号公布",
-  "2018年6月6日 施行"
+ "sourcePath": "corpus/部门规章/中国证券监督管理委员会/存托凭证发行与交易管理办法（试行）/versions/2018-06-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%88%B8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%91%98%E4%BC%9A/%E5%AD%98%E6%89%98%E5%87%AD%E8%AF%81%E5%8F%91%E8%A1%8C%E4%B8%8E%E4%BA%A4%E6%98%93%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2018-06-06.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年6月6日证监会令第143号公布 自2018年6月6日起施行）"
  ],
  "articles": [
   {
@@ -281,7 +287,7 @@
   {
    "number": 44,
    "label": "第四十四条",
-   "text": "第四十四条 合格境外机构投资者和人民币合格境外机构投资者投资存托凭证的比例限制按照有关管理规定执行，计算基础为境内上市的存托凭证。",
+   "text": "第四十四条 合格境外机构投资者和人民币合格境外机构投资者投资存托凭证的比例限制按照有关管理规定执行,计算基础为境内上市的存托凭证。",
    "chapter": "第六章 投资者保护"
   },
   {
@@ -380,5 +386,6 @@
    "text": "第六十条 本办法自公布之日起施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

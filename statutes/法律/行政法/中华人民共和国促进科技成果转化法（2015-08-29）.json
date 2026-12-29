@@ -13,15 +13,15 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY3ZTM1NDA4NDM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7e3540843",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国促进科技成果转化法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%BF%83%E8%BF%9B%E7%A7%91%E6%8A%80%E6%88%90%E6%9E%9C%E8%BD%AC%E5%8C%96%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国促进科技成果转化法/versions/2015-08-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%BF%83%E8%BF%9B%E7%A7%91%E6%8A%80%E6%88%90%E6%9E%9C%E8%BD%AC%E5%8C%96%E6%B3%95/versions/2015-08-29.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国促进科技成果转化法",
-  "（1996年5月15日第八届全国人民代表大会常务委员会第十九次会议通过　根据2015年8月29日第十二届全国人民代表大会常务委员会第十六次会议《关于修改\\<中华人民共和国促进科技成果转化法\\>的决定》修正）",
+  "（1996年5月15日第八届全国人民代表大会常务委员会第十九次会议通过　根据2015年8月29日第十二届全国人民代表大会常务委员会第十六次会议《关于修改〈中华人民共和国促进科技成果转化法〉的决定》修正）",
   "目　　录"
  ],
  "articles": [
@@ -328,8 +328,14 @@
   {
    "number": 51,
    "label": "第五十一条",
-   "text": "第五十一条 违反本法规定，职工未经单位允许，泄露本单位的技术秘密，或者擅自转让、变相转让职务科技成果的，参加科技成果转化的有关人员违反与本单位的协议，在离职、离休、退休后约定的期限内从事与原单位相同的科技成果转化活动，给本单位造成经济损失的，依法承担民事赔偿责任；构成犯罪的，依法追究刑事责任。\n第五十**二**条　本法自1996年10月1日起施行。",
+   "text": "第五十一条 违反本法规定，职工未经单位允许，泄露本单位的技术秘密，或者擅自转让、变相转让职务科技成果的，参加科技成果转化的有关人员违反与本单位的协议，在离职、离休、退休后约定的期限内从事与原单位相同的科技成果转化活动，给本单位造成经济损失的，依法承担民事赔偿责任；构成犯罪的，依法追究刑事责任。",
    "chapter": "第五章 法律责任"
+  },
+  {
+   "number": 52,
+   "label": "第五十二条",
+   "text": "第五十二条 本法自1996年10月1日起施行。",
+   "chapter": "第六章 附则"
   }
  ]
 }

@@ -1,25 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6b633a6c86f27c2de38c6970",
+ "id": "cnlaw-c7f3a245502570bdeb0a9aca",
  "title": "农药登记管理办法",
  "shortName": "农药登记管理办法",
  "citationTitle": "《农药登记管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2025-07-15",
- "effectiveFrom": "2017-08-01",
- "effectiveFromBasis": "stated",
+ "effectiveFrom": "2025-07-15",
+ "effectiveFromBasis": "publication",
+ "originalEffectiveFrom": "2017-08-01",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-01/07/content_5721293.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农药登记管理办法(2025-07-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282025-07-15%29.md",
- "header": [
-  "2017年6月21日 农业部令2017年第3号公布",
-  "2018年12月6日 农业农村部令2018年第2号",
-  "2022年1月7日 农业农村部令2022年第1号修订",
-  "2025年7月15日 农业农村部令2025年第3号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/农药登记管理办法/versions/2025-07-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2025-07-15.md",
+ "verification": "official",
+ "preamble": [
+  "（2017年6月21日农业部令2017年第3号公布，2018年12月6日农业农村部令2018年第2号、2022年1月7日农业农村部令2022年第1号修订、2025年7月15日农业农村部令2025年第3号修订）"
  ],
  "articles": [
   {
@@ -79,7 +81,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 农药产品的稀释倍数或者使用浓度，应当与施药技术相匹配。",
+   "text": "第十条 农药产品的稀释倍数或者使用浓度,应当与施药技术相匹配。",
    "chapter": "第二章 基本要求"
   },
   {
@@ -265,7 +267,7 @@
   {
    "number": 41,
    "label": "第四十一条",
-   "text": "第四十一条 有下列情形之一的，农业农村部或者省级农业农村部门不予受理农药登记申请；已经受理的，不予批准：\n（一）申请资料的真实性、完整性或者规范性不符合要求；\n（二）申请人不符合本办法第十三条规定的资格要求；\n（三）申请人被列入国家有关部门规定的严重失信单位名单并限制其取得行政许可；\n（四）申请登记农药属于国家有关部门明令禁止生产、经营、使用或者农业农村部依法不再新增登记的农药；\n（五）登记试验不符合《农药管理条例》第九条、第十条规定；\n（六）应当不予受理或者批准的其他情形。",
+   "text": "第四十一条 有下列情形之一的，农业农村部或者省级农业农村部门不予受理农药登记申请；已经受理的，不予批准：\n（一）申请资料的真实性、完整性或者规范性不符合要求；\n（二）申请人不符合本办法第十三条规定的资格要求；\n（三）申请人被列入国家有关部门规定的严重失信单位名单并限制其取得行政许可；\n（四）申请登记农药属于国家有关部门明令禁止生产、经营、使用或者农业农村部依法不再新增登记的农药；\n（五）登记试验不符合《农药管理条例》第九条、第十条规定;\n（六）应当不予受理或者批准的其他情形。",
    "chapter": "第七章 监督管理"
   },
   {

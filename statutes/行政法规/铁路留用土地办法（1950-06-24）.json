@@ -5,16 +5,19 @@
  "shortName": "铁路留用土地办法",
  "citationTitle": "《铁路留用土地办法》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1950-06-24",
  "effectiveFrom": "1950-06-24",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/铁路留用土地办法(1950-06-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%93%81%E8%B7%AF%E7%95%99%E7%94%A8%E5%9C%9F%E5%9C%B0%E5%8A%9E%E6%B3%95%281950-06-24%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/铁路留用土地办法/versions/1950-06-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%93%81%E8%B7%AF%E7%95%99%E7%94%A8%E5%9C%9F%E5%9C%B0%E5%8A%9E%E6%B3%95/versions/1950-06-24.md",
+ "verification": "unverified",
+ "preamble": [
   "1950年6月24日 中央人民政府政务院发布"
  ],
  "articles": [

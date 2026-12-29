@@ -1,31 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "flk-ff8081818a22132f018acf18bb7a223f",
+ "id": "lawrefbook-f558fc2326728deab7763125",
  "title": "最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释",
  "shortName": "最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释",
  "citationTitle": "《最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释》",
  "level": "司法解释",
- "office": "最高人民法院、最高人民检察院",
- "docType": "司法解释",
  "publishedOn": "2023-08-08",
  "effectiveFrom": "2023-08-15",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2026-03-30",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818a22132f018acf18bb7a223f&fileId=&type=&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E3%80%81%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E5%85%B3%E4%BA%8E%E5%8A%9E%E7%90%86%E7%8E%AF%E5%A2%83%E6%B1%A1%E6%9F%93%E5%88%91%E4%BA%8B%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "sourceId": "lawrefbook",
+ "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释（2023）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E3%80%81%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E5%85%B3%E4%BA%8E%E5%8A%9E%E7%90%86%E7%8E%AF%E5%A2%83%E6%B1%A1%E6%9F%93%E5%88%91%E4%BA%8B%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%882023%EF%BC%89.md",
+ "sourcePath": "司法解释/最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释(2023-08-08).md",
+ "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E3%80%81%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E5%85%B3%E4%BA%8E%E5%8A%9E%E7%90%86%E7%8E%AF%E5%A2%83%E6%B1%A1%E6%9F%93%E5%88%91%E4%BA%8B%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%282023-08-08%29.md",
+ "header": [
+  "2023年3月27日 最高人民法院审判委员会第1882次会议、2023年7月27日最高人民检察院第十四届检察委员会第十次会议通过",
+  "2023年8月15日 施行",
+  "法释〔2023〕7号"
+ ],
  "preamble": [
-  "最高人民法院　最高人民检察院",
-  "关于办理环境污染刑事案件适用法律",
-  "若干问题的解释",
-  "法释〔2023〕7号",
-  "（2023年3月27日最高人民法院审判委员会第1882次会议、2023年7月27日最高人民检察院第十四届检察委员会第十次会议通过，自2023年8月15日起施行）",
   "为依法惩治环境污染犯罪，根据《中华人民共和国刑法》、《中华人民共和国刑事诉讼法》、《中华人民共和国环境保护法》等法律的有关规定，现就办理此类刑事案件适用法律的若干问题解释如下："
  ],
  "articles": [
@@ -129,5 +125,6 @@
    "label": "第二十条",
    "text": "第二十条 本解释自2023年8月15日起施行。本解释施行后，《最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释》（法释〔2016〕29号）同时废止；之前发布的司法解释与本解释不一致的，以本解释为准。"
   }
- ]
+ ],
+ "validity": "已修改"
 }

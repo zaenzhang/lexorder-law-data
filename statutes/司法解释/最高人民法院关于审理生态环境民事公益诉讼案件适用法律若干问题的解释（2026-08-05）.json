@@ -12,24 +12,27 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181a0bc9b0a01a0cd86739c573a&fileId=&type=&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E6%B0%91%E4%BA%8B%E5%85%AC%E7%9B%8A%E8%AF%89%E8%AE%BC%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181a0bc9b0a01a0cd86739c573a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E6%B0%91%E4%BA%8B%E5%85%AC%E7%9B%8A%E8%AF%89%E8%AE%BC%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释/versions/2026-08-05.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E6%B0%91%E4%BA%8B%E5%85%AC%E7%9B%8A%E8%AF%89%E8%AE%BC%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A/versions/2026-08-05.md",
+ "textFrom": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E6%B0%91%E4%BA%8B%E5%85%AC%E7%9B%8A%E8%AF%89%E8%AE%BC%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%282026-08-05%29.md",
+ "verification": "unverified",
  "preamble": [
-  "最高人民法院",
-  "关于审理生态环境民事公益诉讼案件",
-  "适用法律若干问题的解释",
-  "（2014年12月8日最高人民法院审判委员会第1631次会议通过　根据2020年12月23日最高人民法院审判委员会第1823次会议通过的《最高人民法院关于修改〈最高人民法院关于人民法院民事调解工作若干问题的规定〉等十九件民事诉讼类司法解释的决定》第一次修正　根据2026年7月27日最高人民法院审判委员会第1980次会议通过的《最高人民法院关于修改〈最高人民法院关于审理船舶油污损害赔偿纠纷案件若干问题的规定〉等九件司法解释的决定》第二次修正　该修正自2026年8月15日起施行）",
   "为正确审理生态环境民事公益诉讼案件，根据《中华人民共和国生态环境法典》《中华人民共和国民法典》《中华人民共和国民事诉讼法》等法律的规定，结合审判实践，制定本解释。"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 法律规定的机关和有关组织依据民事诉讼法第五十八条、生态环境法典第一百四十七条等法律的规定，对已经损害社会公共利益或者具有损害社会公共利益重大风险的污染环境、破坏生态等行为提起诉讼，符合民事诉讼法第一百二十二条第二项、第三项、第四项规定的，人民法院应予受理。\n依照法律、法规的规定，在设区的市级以上人民政府民政部门登记的社会团体、基金会以及社会服务机构等，可以认定为生态环境法典第一百四十七条规定的社会组织。"
+   "text": "第一条 法律规定的机关和有关组织依据民事诉讼法第五十八条、生态环境法典第一百四十七条等法律的规定，对已经损害社会公共利益或者具有损害社会公共利益重大风险的污染环境、破坏生态等行为提起诉讼，符合民事诉讼法第一百二十二条第二项、第三项、第四项规定的，人民法院应予受理。"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 依照法律、法规的规定，在设区的市级以上人民政府民政部门登记的社会团体、基金会以及社会服务机构等，可以认定为生态环境法典第一百四十七条规定的社会组织。"
   },
   {
    "number": 3,

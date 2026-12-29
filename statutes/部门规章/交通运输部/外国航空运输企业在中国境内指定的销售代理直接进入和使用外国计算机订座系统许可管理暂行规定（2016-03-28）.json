@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-62d4425ca9566e3299c97de4",
+ "id": "cnlaw-71c45f0ae1ed91e319317f69",
  "title": "外国航空运输企业在中国境内指定的销售代理直接进入和使用外国计算机订座系统许可管理暂行规定",
  "shortName": "外国航空运输企业在中国境内指定的销售代理直接进入和使用外国计算机订座系统许可管理暂行规定",
  "citationTitle": "《外国航空运输企业在中国境内指定的销售代理直接进入和使用外国计算机订座系统许可管理暂行规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第22号",
  "publishedOn": "2016-03-28",
  "effectiveFrom": "2016-04-28",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-03/28/content_5718106.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/外国航空运输企业在中国境内指定的销售代理直接进入和使用外国计算机订座系统许可管理暂行规定(2016-03-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%A4%96%E5%9B%BD%E8%88%AA%E7%A9%BA%E8%BF%90%E8%BE%93%E4%BC%81%E4%B8%9A%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%A2%83%E5%86%85%E6%8C%87%E5%AE%9A%E7%9A%84%E9%94%80%E5%94%AE%E4%BB%A3%E7%90%86%E7%9B%B4%E6%8E%A5%E8%BF%9B%E5%85%A5%E5%92%8C%E4%BD%BF%E7%94%A8%E5%A4%96%E5%9B%BD%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%AE%A2%E5%BA%A7%E7%B3%BB%E7%BB%9F%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A%282016-03-28%29.md",
- "header": [
-  "2016年3月28日 交通运输部令第22号公布",
-  "2016年4月28日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/外国航空运输企业在中国境内指定的销售代理直接进入和使用外国计算机订座系统许可管理暂行规定/versions/2016-03-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%A4%96%E5%9B%BD%E8%88%AA%E7%A9%BA%E8%BF%90%E8%BE%93%E4%BC%81%E4%B8%9A%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%A2%83%E5%86%85%E6%8C%87%E5%AE%9A%E7%9A%84%E9%94%80%E5%94%AE%E4%BB%A3%E7%90%86%E7%9B%B4%E6%8E%A5%E8%BF%9B%E5%85%A5%E5%92%8C%E4%BD%BF%E7%94%A8%E5%A4%96%E5%9B%BD%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%AE%A2%E5%BA%A7%E7%B3%BB%E7%BB%9F%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A/versions/2016-03-28.md",
+ "verification": "official",
+ "preamble": [
+  "(2016年3月28日交通运输部令第22号公布 自2016年4月28日起施行)"
  ],
  "articles": [
   {

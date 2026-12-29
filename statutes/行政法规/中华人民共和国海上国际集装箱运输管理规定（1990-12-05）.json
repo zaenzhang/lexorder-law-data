@@ -5,18 +5,21 @@
  "shortName": "海上国际集装箱运输管理规定",
  "citationTitle": "《中华人民共和国海上国际集装箱运输管理规定》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1990-12-05",
  "effectiveFrom": "1990-12-05",
  "effectiveFromBasis": "stated",
  "effectiveTo": "1998-04-18",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/海上国际集装箱运输管理规定(1990-12-05).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%B5%B7%E4%B8%8A%E5%9B%BD%E9%99%85%E9%9B%86%E8%A3%85%E7%AE%B1%E8%BF%90%E8%BE%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%281990-12-05%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/中华人民共和国海上国际集装箱运输管理规定/versions/1990-12-05.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E4%B8%8A%E5%9B%BD%E9%99%85%E9%9B%86%E8%A3%85%E7%AE%B1%E8%BF%90%E8%BE%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1990-12-05.md",
+ "verification": "unverified",
+ "preamble": [
   "1990年12月5日 中华人民共和国国务院令第68号公布",
   "2002年1月1日 废止"
  ],
@@ -243,5 +246,6 @@
    "text": "第三十七条 本规定自发布之日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

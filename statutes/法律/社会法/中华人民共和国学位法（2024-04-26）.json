@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818d6a424b018f1a63b49a796a&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AD%A6%E4%BD%8D%E6%B3%95",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818d6a424b018f1a63b49a796a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国学位法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AD%A6%E4%BD%8D%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国学位法/versions/2024-04-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AD%A6%E4%BD%8D%E6%B3%95/versions/2024-04-26.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国学位法",
   "（2024年4月26日第十四届全国人民代表大会常务委员会第九次会议通过）",
   "目　　录"
  ],
@@ -29,31 +29,31 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范学位授予工作，保护学位申请人的合法权益，保障学位质量，培养担当民族复兴大任的时代新人，建设教育强国、科技强国、人才强国，服务全面建设社会主义现代化国家，根据宪法，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 国家实行学位制度。学位分为学士、硕士、博士，包括学术学位、专业学位等类型，按照学科门类、专业学位类别等授予。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 学位工作坚持中国共产党的领导，全面贯彻国家的教育方针，践行社会主义核心价值观，落实立德树人根本任务，遵循教育规律，坚持公平、公正、公开，坚持学术自由与学术规范相统一，促进创新发展，提高人才自主培养质量。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 拥护中国共产党的领导、拥护社会主义制度的中国公民，在高等学校、科学研究机构学习或者通过国家规定的其他方式接受教育，达到相应学业要求、学术水平或者专业水平的，可以依照本法规定申请相应学位。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 经审批取得相应学科、专业学位授予资格的高等学校、科学研究机构为学位授予单位，其授予学位的学科、专业为学位授予点。学位授予单位可以依照本法规定授予相应学位。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
@@ -275,25 +275,25 @@
    "number": 42,
    "label": "第四十二条",
    "text": "第四十二条 军队设立学位委员会。军队学位委员会依据本法负责管理军队院校和科学研究机构的学位工作。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 43,
    "label": "第四十三条",
    "text": "第四十三条 对在学术或者专门领域、在推进科学教育和文化交流合作方面做出突出贡献，或者对世界和平与人类发展有重大贡献的个人，可以授予名誉博士学位。\n取得博士学位授予资格的学位授予单位，经学位评定委员会审议通过，报国务院学位委员会批准后，可以向符合前款规定条件的个人授予名誉博士学位。\n名誉博士学位授予、撤销的具体办法由国务院学位委员会制定。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 44,
    "label": "第四十四条",
    "text": "第四十四条 学位授予单位对申请学位的境外个人，依照本法规定的学业要求、学术水平或者专业水平等条件和相关程序授予相应学位。\n学位授予单位在境外授予学位的，适用本法有关规定。\n境外教育机构在境内授予学位的，应当遵守中国有关法律法规的规定。\n对境外教育机构颁发的学位证书的承认，应当严格按照国家有关规定办理。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 45,
    "label": "第四十五条",
    "text": "第四十五条 本法自2025年1月1日起施行。《中华人民共和国学位条例》同时废止。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

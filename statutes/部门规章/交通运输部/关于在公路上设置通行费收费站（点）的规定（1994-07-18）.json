@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a0ae3a6ebd65054113dc01ff",
+ "id": "cnlaw-7a7d7249f07d9442f94d8c57",
  "title": "关于在公路上设置通行费收费站（点）的规定",
  "shortName": "关于在公路上设置通行费收费站（点）的规定",
  "citationTitle": "《关于在公路上设置通行费收费站（点）的规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "1994-07-18",
  "effectiveFrom": "1994-07-18",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1994-07/18/content_5726193.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/关于在公路上设置通行费收费站（点）的规定(1994-07-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%9C%A8%E5%85%AC%E8%B7%AF%E4%B8%8A%E8%AE%BE%E7%BD%AE%E9%80%9A%E8%A1%8C%E8%B4%B9%E6%94%B6%E8%B4%B9%E7%AB%99%EF%BC%88%E7%82%B9%EF%BC%89%E7%9A%84%E8%A7%84%E5%AE%9A%281994-07-18%29.md",
- "header": [
-  "1994年7月18日 交公路发〔1994〕686号公布",
-  "1994年7月18日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/关于在公路上设置通行费收费站（点）的规定/versions/1994-07-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%9C%A8%E5%85%AC%E8%B7%AF%E4%B8%8A%E8%AE%BE%E7%BD%AE%E9%80%9A%E8%A1%8C%E8%B4%B9%E6%94%B6%E8%B4%B9%E7%AB%99%EF%BC%88%E7%82%B9%EF%BC%89%E7%9A%84%E8%A7%84%E5%AE%9A/versions/1994-07-18.md",
+ "verification": "official",
+ "preamble": [
+  "(1994年7月18日交公路发〔1994〕686号公布 自1994年7月18日起施行)"
  ],
  "articles": [
   {

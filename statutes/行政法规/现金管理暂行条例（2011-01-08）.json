@@ -12,16 +12,15 @@
  "effectiveFromBasis": "inherited",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTRkOWZmMDIxMGM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f414d9ff0210c",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/现金管理暂行条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%8E%B0%E9%87%91%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/现金管理暂行条例/versions/2011-01-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%8E%B0%E9%87%91%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B/versions/2011-01-08.md",
+ "verification": "official",
  "preamble": [
-  "现金管理暂行条例",
-  "(1988年9月8日中华人民共和国国务院令第12号发布",
-  "根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》修订)"
+  "(1988年9月8日中华人民共和国国务院令第12号发布  根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》修订)"
  ],
  "articles": [
   {
@@ -105,7 +104,7 @@
   {
    "number": 14,
    "label": "第十四条",
-   "text": "第十四条 在开户银行开户的个体工商户、农村承包经营户异地采购所需货款，应当通过银行汇兑方式支付。因采购地点不固定，交通不便必须携带现金的，由开户银行根据实际需要，予以支付现金。\n未在开户银行开户的个体工商户、农村承包经营户异地采购所需货款，可以通过银行汇兑方式支付。凡加盖\"现金\"字样的结算凭证，汇入银行必须保证支付现金。",
+   "text": "第十四条 在开户银行开户的个体工商户、农村承包经营户异地采购所需货款，应当通过银行汇兑方式支付。因采购地点不固定，交通不便必须携带现金的，由开户银行根据实际需要，予以支付现金。\n未在开户银行开户的个体工商户、农村承包经营户异地采购所需货款，可以通过银行汇兑方式支付。凡加盖“现金”字样的结算凭证，汇入银行必须保证支付现金。",
    "chapter": "第二章 现金管理和监督"
   },
   {

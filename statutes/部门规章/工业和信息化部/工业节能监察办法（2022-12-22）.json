@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0a01636ea22bee6f165ea269",
+ "id": "cnlaw-1e565a70901a05c804867418",
  "title": "工业节能监察办法",
  "shortName": "工业节能监察办法",
  "citationTitle": "《工业节能监察办法》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "工业和信息化部令第58号",
  "publishedOn": "2022-12-22",
  "effectiveFrom": "2023-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202310/content_6909363.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/工业节能监察办法(2022-12-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E5%B7%A5%E4%B8%9A%E8%8A%82%E8%83%BD%E7%9B%91%E5%AF%9F%E5%8A%9E%E6%B3%95%282022-12-22%29.md",
- "header": [
-  "2022年12月22日 工业和信息化部令第58号公布",
-  "2023年2月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/工业节能监察办法/versions/2022-12-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E5%B7%A5%E4%B8%9A%E8%8A%82%E8%83%BD%E7%9B%91%E5%AF%9F%E5%8A%9E%E6%B3%95/versions/2022-12-22.md",
+ "verification": "official",
+ "preamble": [
+  "（2022年12月22日工业和信息化部令第58号公布，自2023年2月1日起施行。）"
  ],
  "articles": [
   {

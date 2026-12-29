@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-acaa8abd5119645745e7bc11",
+ "id": "cnlaw-e5877c3b8b2b394621dc3bfd",
  "title": "中华人民共和国海关《亚太贸易协定》项下进出口货物原产地管理办法",
  "shortName": "海关《亚太贸易协定》项下进出口货物原产地管理办法",
  "citationTitle": "《中华人民共和国海关《亚太贸易协定》项下进出口货物原产地管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2010-11-26",
  "effectiveFrom": "2009-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-11/26/content_5723486.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关《亚太贸易协定》项下进出口货物原产地管理办法(2010-11-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E3%80%8A%E4%BA%9A%E5%A4%AA%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E3%80%8B%E9%A1%B9%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%8E%9F%E4%BA%A7%E5%9C%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282010-11-26%29.md",
- "header": [
-  "2008年11月3日 海关总署令第177号发布",
-  "2010年11月26日 海关总署令第198号《海关总署关于修改部分规章的决定》修改"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关《亚太贸易协定》项下进出口货物原产地管理办法/versions/2010-11-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E3%80%8A%E4%BA%9A%E5%A4%AA%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E3%80%8B%E9%A1%B9%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%8E%9F%E4%BA%A7%E5%9C%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2010-11-26.md",
+ "verification": "unverified",
+ "preamble": [
+  "（2008年11月3日海关总署令第177号发布 根据2010年11月26日海关总署令第198号《海关总署关于修改部分规章的决定》修改）"
  ],
  "articles": [
   {
@@ -63,7 +66,7 @@
   {
    "number": 9,
    "label": "第九条",
-   "text": "第九条 在确定货物的原产地时，包装与其所装货物应当视为一个整体。与货物一起申报进口的包装按照《税则》应当单独归类的，其原产地单独认定。"
+   "text": "第九条 在确定货物的原产地时,包装与其所装货物应当视为一个整体。与货物一起申报进口的包装按照《税则》应当单独归类的，其原产地单独认定。"
   },
   {
    "number": 10,
@@ -128,7 +131,7 @@
   {
    "number": 22,
    "label": "第二十二条",
-   "text": "第二十二条 本办法自2009年1月1日起施行。2001年12月30日海关总署令第94号公布的《中华人民共和国海关关于〈亚洲及太平洋经济和社会理事会发展中国家成员国关于贸易谈判的第一协定〉项下进口货物原产地的暂行规定》同时废止。\n附件：\n1.亚太协定成员国名单.doc\n2.原产地证书样本.doc"
+   "text": "第二十二条 本办法自2009年1月1日起施行。2001年12月30日海关总署令第94号公布的《中华人民共和国海关关于〈亚洲及太平洋经济和社会理事会发展中国家成员国关于贸易谈判的第一协定〉项下进口货物原产地的暂行规定》同时废止。"
   }
  ]
 }

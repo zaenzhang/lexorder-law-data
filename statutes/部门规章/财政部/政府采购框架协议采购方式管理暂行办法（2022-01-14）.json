@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-16c762b6314260dd98d9e23f",
+ "id": "cnlaw-bac4119d50a6ad98171e3696",
  "title": "政府采购框架协议采购方式管理暂行办法",
  "shortName": "政府采购框架协议采购方式管理暂行办法",
  "citationTitle": "《政府采购框架协议采购方式管理暂行办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2022-01-14",
  "effectiveFrom": "2022-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5687507.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/政府采购框架协议采购方式管理暂行办法(2022-01-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E6%A1%86%E6%9E%B6%E5%8D%8F%E8%AE%AE%E9%87%87%E8%B4%AD%E6%96%B9%E5%BC%8F%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282022-01-14%29.md",
- "header": [
-  "2022年1月14日 财政部中华人民共和国财政部令第110号公布",
-  "2022年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/财政部/政府采购框架协议采购方式管理暂行办法/versions/2022-01-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E6%A1%86%E6%9E%B6%E5%8D%8F%E8%AE%AE%E9%87%87%E8%B4%AD%E6%96%B9%E5%BC%8F%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2022-01-14.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

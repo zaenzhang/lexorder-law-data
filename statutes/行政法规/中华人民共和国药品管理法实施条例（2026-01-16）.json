@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819c230ff2019c2b63faec40bf&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%8D%AF%E5%93%81%E7%AE%A1%E7%90%86%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/2026/issue_12546/202602/content_7057461.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国药品管理法实施条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%8D%AF%E5%93%81%E7%AE%A1%E7%90%86%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国药品管理法实施条例/versions/2026-01-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%8D%AF%E5%93%81%E7%AE%A1%E7%90%86%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B/versions/2026-01-16.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国药品管理法实施条例",
   "（2002年8月4日中华人民共和国国务院令第360号公布　根据2016年2月6日《国务院关于修改部分行政法规的决定》第一次修订　根据2019年3月2日《国务院关于修改部分行政法规的决定》第二次修订　根据2024年12月6日《国务院关于修改和废止部分行政法规的决定》第三次修订　2026年1月16日中华人民共和国国务院令第828号第四次修订）"
  ],
  "articles": [
@@ -27,31 +27,31 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 根据《中华人民共和国药品管理法》（以下简称药品管理法），制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 从事药品研制、生产、经营、使用和监督管理活动，应当坚持以人民健康为中心，遵循科学规律和伦理原则，全面防控风险。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 国家完善药品创新体系，支持以临床价值为导向的药品研制和创新，鼓励研究和创制新药，支持新药临床推广和使用；促进中药传承创新，充分发挥中药在预防、医疗和保健中的作用；促进仿制药研发创新，提升仿制药质量和疗效。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 县级以上人民政府承担药品监督管理职责的部门（以下称药品监督管理部门）负责药品监督管理工作。县级以上人民政府其他有关部门在各自职责范围内负责与药品有关的监督管理工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国务院工业和信息化主管部门、国务院商务主管部门等按照职责分工，根据国民经济和社会发展规划、药品产业发展情况制定国家药品生产、流通等行业发展相关规划和产业政策，推动药品产业结构调整和技术创新，提升产业链韧性和安全水平，促进药品产业高质量发展。国务院药品监督管理部门配合国务院工业和信息化主管部门、国务院商务主管部门等，执行国家药品行业发展相关规划和产业政策。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
@@ -549,13 +549,13 @@
    "number": 88,
    "label": "第八十八条",
    "text": "第八十八条 药品注册审评所需时间以及药物非临床安全性评价研究机构资格申请、药品生产许可申请、药品经营许可申请、医疗机构制剂许可申请审查中涉及的技术审核所需时间不计入药品监督管理部门实施行政许可的期限。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   },
   {
    "number": 89,
    "label": "第八十九条",
    "text": "第八十九条 本条例自2026年5月15日起施行。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   }
  ]
 }

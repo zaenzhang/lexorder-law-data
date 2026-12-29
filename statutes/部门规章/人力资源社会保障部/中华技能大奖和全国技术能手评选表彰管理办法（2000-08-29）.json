@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-bf8fefe9271362e7ab2962fd",
+ "id": "cnlaw-8de839854d03be7b543663c1",
  "title": "中华技能大奖和全国技术能手评选表彰管理办法",
  "shortName": "中华技能大奖和全国技术能手评选表彰管理办法",
  "citationTitle": "《中华技能大奖和全国技术能手评选表彰管理办法》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
+ "docNumber": "劳动保障部令第7号",
  "publishedOn": "2000-08-29",
  "effectiveFrom": "2000-08-29",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711290.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/中华技能大奖和全国技术能手评选表彰管理办法(2000-08-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E4%B8%AD%E5%8D%8E%E6%8A%80%E8%83%BD%E5%A4%A7%E5%A5%96%E5%92%8C%E5%85%A8%E5%9B%BD%E6%8A%80%E6%9C%AF%E8%83%BD%E6%89%8B%E8%AF%84%E9%80%89%E8%A1%A8%E5%BD%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282000-08-29%29.md",
- "header": [
-  "2000年8月29日 劳动保障部令第7号公布 自公布之日施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/中华技能大奖和全国技术能手评选表彰管理办法/versions/2000-08-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E4%B8%AD%E5%8D%8E%E6%8A%80%E8%83%BD%E5%A4%A7%E5%A5%96%E5%92%8C%E5%85%A8%E5%9B%BD%E6%8A%80%E6%9C%AF%E8%83%BD%E6%89%8B%E8%AF%84%E9%80%89%E8%A1%A8%E5%BD%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2000-08-29.md",
+ "verification": "official",
+ "preamble": [
+  "（2000年8月29日劳动保障部令第7号公布 自公布之日起施行）"
  ],
  "articles": [
   {

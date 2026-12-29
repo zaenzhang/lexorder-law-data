@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c1c87e5796a3461581c66202",
+ "id": "cnlaw-94bd2dec6fae01dd2caaee16",
  "title": "电信业务经营许可管理办法",
  "shortName": "电信业务经营许可管理办法",
  "citationTitle": "《电信业务经营许可管理办法》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国工业和信息化部令第42号",
  "publishedOn": "2017-07-03",
  "effectiveFrom": "2017-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722715.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/电信业务经营许可管理办法(2017-07-03).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E7%94%B5%E4%BF%A1%E4%B8%9A%E5%8A%A1%E7%BB%8F%E8%90%A5%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-07-03%29.md",
- "header": [
-  "2017年7月3日 中华人民共和国工业和信息化部令第42号公布",
-  "2017年9月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/电信业务经营许可管理办法/versions/2017-07-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E7%94%B5%E4%BF%A1%E4%B8%9A%E5%8A%A1%E7%BB%8F%E8%90%A5%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-07-03.md",
+ "verification": "official",
+ "preamble": [
+  "（2017年7月3日中华人民共和国工业和信息化部令第42号公布。自2017年9月1日起施行。）"
  ],
  "articles": [
   {
@@ -245,7 +249,7 @@
   {
    "number": 38,
    "label": "第三十八条",
-   "text": "第三十八条 电信管理机构发现电信业务经营者未按照本办法第三十五条的规定报告年报信息的，应当要求其限期报告。电信业务经营者未按照电信管理机构要求的期限报告年报信息的，由电信管理机构列入电信业务经营不良名单。\n依照前款规定列入电信业务经营不良名单的电信业务经营者，依照本办法规定履行报告年报信息义务的，经电信管理机构确认后移出。",
+   "text": "第三十八条 电信管理机构发现电信业务经营者未按照本办法第三十五条的规定报告年报信息的,应当要求其限期报告。电信业务经营者未按照电信管理机构要求的期限报告年报信息的，由电信管理机构列入电信业务经营不良名单。\n依照前款规定列入电信业务经营不良名单的电信业务经营者，依照本办法规定履行报告年报信息义务的，经电信管理机构确认后移出。",
    "chapter": "第七章 经营许可的监督检查"
   },
   {

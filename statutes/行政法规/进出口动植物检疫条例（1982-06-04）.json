@@ -5,16 +5,19 @@
  "shortName": "进出口动植物检疫条例",
  "citationTitle": "《进出口动植物检疫条例》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1982-06-04",
  "effectiveFrom": "1982-06-04",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/进出口动植物检疫条例(1982-06-04).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%8A%A8%E6%A4%8D%E7%89%A9%E6%A3%80%E7%96%AB%E6%9D%A1%E4%BE%8B%281982-06-04%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/进出口动植物检疫条例/versions/1982-06-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%8A%A8%E6%A4%8D%E7%89%A9%E6%A3%80%E7%96%AB%E6%9D%A1%E4%BE%8B/versions/1982-06-04.md",
+ "verification": "unverified",
+ "preamble": [
   "1982年6月4日 发布"
  ],
  "articles": [

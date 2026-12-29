@@ -7,6 +7,7 @@
  "level": "司法解释",
  "office": "最高人民法院",
  "docType": "司法解释",
+ "docNumber": "法释〔2023〕5号",
  "publishedOn": "2023-08-14",
  "effectiveFrom": "2023-09-01",
  "effectiveFromBasis": "stated",
@@ -14,16 +15,21 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818b288414018b4164e15676c3&fileId=&type=&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E4%BE%B5%E6%9D%83%E8%B4%A3%E4%BB%BB%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/408932.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E4%BE%B5%E6%9D%83%E8%B4%A3%E4%BB%BB%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释/versions/2023-08-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E4%BE%B5%E6%9D%83%E8%B4%A3%E4%BB%BB%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A/versions/2023-08-14.md",
+ "verification": "official",
  "preamble": [
-  "最高人民法院关于审理生态环境侵权责任",
-  "纠纷案件适用法律若干问题的解释",
+  "《最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释》已于2023年6月5日由最高人民法院审判委员会第1890次会议通过，现予公布，自2023年9月1日起施行。",
+  "最高人民法院",
+  "2023年8月14日",
   "法释〔2023〕5号",
+  "最高人民法院",
+  "关于审理生态环境侵权责任纠纷案件",
+  "适用法律若干问题的解释",
   "（2023年6月5日最高人民法院审判委员会第1890次会议通过，自2023年9月1日起施行）",
   "为正确审理生态环境侵权责任纠纷案件，依法保护当事人合法权益，根据《中华人民共和国民法典》《中华人民共和国民事诉讼法》《中华人民共和国环境保护法》等法律的规定，结合审判实践，制定本解释。"
  ],
@@ -126,7 +132,7 @@
   {
    "number": 20,
    "label": "第二十条",
-   "text": "第二十条 被侵权人起诉第三人承担责任的，人民法院应当向被侵权人释明是否同时起诉侵权人。被侵权人不起诉侵权人的，人民法院应当根据民事诉讼法第五十九的规定通知侵权人参加诉讼。\n被侵权人仅请求第三人承担责任，侵权人对损害的发生也有过错的，人民法院应当判令第三人承担与其过错相适应的责任。"
+   "text": "第二十条 被侵权人起诉第三人承担责任的，人民法院应当向被侵权人释明是否同时起诉侵权人。被侵权人不起诉侵权人的，人民法院应当根据民事诉讼法第五十九条的规定通知侵权人参加诉讼。\n被侵权人仅请求第三人承担责任，侵权人对损害的发生也有过错的，人民法院应当判令第三人承担与其过错相适应的责任。"
   },
   {
    "number": 21,

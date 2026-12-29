@@ -12,45 +12,43 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818a1cb709018a6dbc91b6301d&fileId=&type=&title=%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%A9%E7%BB%8F%E5%8A%9E%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/2023/issue_10706/202309/content_6904867.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/社会保险经办条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%A9%E7%BB%8F%E5%8A%9E%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "社会保险经办条例"
- ],
+ "sourcePath": "corpus/行政法规/社会保险经办条例/versions/2023-08-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%A9%E7%BB%8F%E5%8A%9E%E6%9D%A1%E4%BE%8B/versions/2023-08-16.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范社会保险经办，优化社会保险服务，保障社会保险基金安全，维护用人单位和个人的合法权益，促进社会公平，根据《中华人民共和国社会保险法》，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 经办基本养老保险、基本医疗保险、工伤保险、失业保险、生育保险等国家规定的社会保险，适用本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 社会保险经办工作坚持中国共产党的领导，坚持以人民为中心，遵循合法、便民、及时、公开、安全的原则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国务院人力资源社会保障行政部门主管全国基本养老保险、工伤保险、失业保险等社会保险经办工作。国务院医疗保障行政部门主管全国基本医疗保险、生育保险等社会保险经办工作。\n县级以上地方人民政府人力资源社会保障行政部门按照统筹层次主管基本养老保险、工伤保险、失业保险等社会保险经办工作。县级以上地方人民政府医疗保障行政部门按照统筹层次主管基本医疗保险、生育保险等社会保险经办工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国务院人力资源社会保障行政部门、医疗保障行政部门以及其他有关部门按照各自职责，密切配合、相互协作，共同做好社会保险经办工作。\n县级以上地方人民政府应当加强对本行政区域社会保险经办工作的领导，加强社会保险经办能力建设，为社会保险经办工作提供保障。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
@@ -380,25 +378,25 @@
    "number": 60,
    "label": "第六十条",
    "text": "第六十条 本条例所称社会保险经办机构，是指人力资源社会保障行政部门所属的经办基本养老保险、工伤保险、失业保险等社会保险的机构和医疗保障行政部门所属的经办基本医疗保险、生育保险等社会保险的机构。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 61,
    "label": "第六十一条",
    "text": "第六十一条 本条例所称社会保险服务机构，是指与社会保险经办机构签订服务协议，提供社会保险服务的医疗机构、药品经营单位、辅助器具配置机构、失业保险委托培训机构等机构。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 62,
    "label": "第六十二条",
    "text": "第六十二条 社会保障卡加载金融功能，有条件的地方可以扩大社会保障卡的应用范围，提升民生服务效能。医保电子凭证可以根据需要，加载相关服务功能。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 63,
    "label": "第六十三条",
    "text": "第六十三条 本条例自2023年12月1日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

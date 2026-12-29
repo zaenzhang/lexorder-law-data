@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-649eb490cab786ff511c00ab",
+ "id": "cnlaw-3f61aaaf296ea26d7d419e9a",
  "title": "邮件快件包装管理办法",
  "shortName": "邮件快件包装管理办法",
  "citationTitle": "《邮件快件包装管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第1号",
  "publishedOn": "2021-02-08",
  "effectiveFrom": "2021-03-12",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-02/08/content_5711513.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/邮件快件包装管理办法(2021-02-08).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%82%AE%E4%BB%B6%E5%BF%AB%E4%BB%B6%E5%8C%85%E8%A3%85%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282021-02-08%29.md",
- "header": [
-  "2021年2月8日 交通运输部令第1号公布",
-  "2021年3月12日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/邮件快件包装管理办法/versions/2021-02-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%82%AE%E4%BB%B6%E5%BF%AB%E4%BB%B6%E5%8C%85%E8%A3%85%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-02-08.md",
+ "verification": "official",
+ "preamble": [
+  "(2021年2月8日交通运输部令第1号公布 自2021年3月12日起施行)"
  ],
  "articles": [
   {

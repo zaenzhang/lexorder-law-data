@@ -1,24 +1,31 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-00b0eecdb3389132dcc02417",
+ "id": "cnlaw-d2f890223fd70d618ca06aa7",
  "title": "财政票据管理办法",
  "shortName": "财政票据管理办法",
  "citationTitle": "《财政票据管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国财政部令第104号",
  "publishedOn": "2020-12-03",
  "effectiveFrom": "2013-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://tfs.mof.gov.cn/caizhengbuling/202012/t20201208_3633455.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/财政票据管理办法(2020-12-03).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E7%A5%A8%E6%8D%AE%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282020-12-03%29.md",
- "header": [
-  "2012年10月22日 财政部令第70号公布",
-  "2020年12月3日 《财政部关于修改<财政票据管理办法>的决定》修改",
-  "2021年1月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/财政票据管理办法/versions/2020-12-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E7%A5%A8%E6%8D%AE%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2020-12-03.md",
+ "verification": "official",
+ "preamble": [
+  "中华人民共和国财政部令第104号",
+  "《财政部关于修改<财政票据管理办法>的决定》已经2020年11月26日第二次部务会议审议通过，现予公布，自2021年1月1日起施行。",
+  "部长 刘昆",
+  "2020年12月3日",
+  "（2012年10月22日财政部令第70号公布 根据2020年12月3日《财政部关于修改<财政票据管理办法>的决定》修改）"
  ],
  "articles": [
   {

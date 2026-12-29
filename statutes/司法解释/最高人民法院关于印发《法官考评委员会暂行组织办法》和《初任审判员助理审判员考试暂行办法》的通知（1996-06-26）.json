@@ -12,18 +12,19 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ2MDA1MjMwZDAxNjAwNTgxYTAwNjA0YTM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=402881e46005230d01600581a00604a3",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于印发《法官考评委员会暂行组织办法》和《初任审判员助理审判员考试暂行办法》的通知.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%8D%B0%E5%8F%91%E3%80%8A%E6%B3%95%E5%AE%98%E8%80%83%E8%AF%84%E5%A7%94%E5%91%98%E4%BC%9A%E6%9A%82%E8%A1%8C%E7%BB%84%E7%BB%87%E5%8A%9E%E6%B3%95%E3%80%8B%E5%92%8C%E3%80%8A%E5%88%9D%E4%BB%BB%E5%AE%A1%E5%88%A4%E5%91%98%E5%8A%A9%E7%90%86%E5%AE%A1%E5%88%A4%E5%91%98%E8%80%83%E8%AF%95%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%E3%80%8B%E7%9A%84%E9%80%9A%E7%9F%A5.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于印发《法官考评委员会暂行组织办法》和《初任审判员助理审判员考试暂行办法》的通知/versions/1996-06-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%8D%B0%E5%8F%91%E3%80%8A%E6%B3%95%E5%AE%98%E8%80%83%E8%AF%84%E5%A7%94%E5%91%98%E4%BC%9A%E6%9A%82%E8%A1%8C%E7%BB%84%E7%BB%87%E5%8A%9E%E6%B3%95%E3%80%8B%E5%92%8C%E3%80%8A%E5%88%9D%E4%BB%BB%E5%AE%A1%E5%88%A4%E5%91%98%E5%8A%A9%E7%90%86%E5%AE%A1%E5%88%A4%E5%91%98%E8%80%83%E8%AF%95%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%E3%80%8B%E7%9A%84%E9%80%9A%E7%9F%A5/versions/1996-06-26.md",
+ "verification": "unverified",
  "preamble": [
   "最高人民法院",
   "关于印发《法官考评委员会暂行组织办法》",
   "和《初任审判员助理审判员考试",
   "暂行办法》的通知",
-  "1996年6月26日 法发〔1996〕20号",
+  "1996年6月26日      法发〔1996〕20号",
   "各省、自治区、直辖市高级人民法院，解放军军事法院：",
   "根据《中华人民共和国法官法》的有关规定，制定了《法官考评委员会暂行组织办法》和《初任审判员、助理审判员考试暂行办法》，现印发给你们，请认真贯彻执行。",
   "附：",
@@ -34,25 +35,25 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 根据《中华人民共和国法官法》的有关规定，制定本办法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 法官考评委员会是人民法院依法设置的指导对法官的培训、考核、评议工作的机构。\n最高人民法院法官考评委员会是初任审判员、助理审判员全国统一考试的主管机构。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 最高人民法院、地方各级人民法院和军事法院等专门人民法院分别设立法官考评委员会。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 法官考评委员会履行以下职责：\n（一）审查对法官的理论、业务培训规划，指导法官培训工作；\n（二）审查本院法官年度考核方案，指导考核工作；\n（三）依据法官等级编制、评定、晋升的有关规定，履行职责；\n（四）最高人民法院法官考评委员会组织初任审判员、助理审判员的全国统一考试工作。\n地方各级人民法院、专门人民法院法官考评委员会协助最高人民法院法官考评委员会负责本地区的考试工作。\n（五）其他应当由法官考评委员会议定的事项。",
-   "chapter": "第二章 职 责"
+   "chapter": "第二章 职责"
   },
   {
    "number": 5,
@@ -100,13 +101,13 @@
    "number": 12,
    "label": "第十二条",
    "text": "第十二条 本办法由最高人民法院负责解释。",
-   "chapter": "第四章 附 则"
+   "chapter": "第四章 附则"
   },
   {
    "number": 13,
    "label": "第十三条",
    "text": "第十三条 本办法自颁布之日起施行。\n初任审判员、助理审判员考试暂行办法",
-   "chapter": "第四章 附 则"
+   "chapter": "第四章 附则"
   }
  ],
  "appendix": [

@@ -1,26 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f0cc37a333e6a8dc5d7fd3ee",
+ "id": "cnlaw-16da2eebded1105d90c28977",
  "title": "中华人民共和国海员外派管理规定",
  "shortName": "海员外派管理规定",
  "citationTitle": "《中华人民共和国海员外派管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2023-09-20",
  "effectiveFrom": "2011-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202509/content_7042953.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/海员外派管理规定(2023-09-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B5%B7%E5%91%98%E5%A4%96%E6%B4%BE%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282023-09-20%29.md",
- "header": [
-  "2011年3月7日 交通运输部发布",
-  "2016年4月11日 《交通运输部关于修改〈中华人民共和国海员外派管理规定〉的决定》第一次修正",
-  "2019年11月28日 《交通运输部关于修改〈中华人民共和国海员外派管理规定〉的决定》第二次修正",
-  "2021年8月11日 《交通运输部关于修改〈中华人民共和国海员外派管理规定〉的决定》第三次修正",
-  "2023年9月20日 《交通运输部关于修改〈中华人民共和国海员外派管理规定〉的决定》第四次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/中华人民共和国海员外派管理规定/versions/2023-09-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%91%98%E5%A4%96%E6%B4%BE%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2023-09-20.md",
+ "verification": "official",
+ "preamble": [
+  "（2011年3月7日交通运输部发布 根据2016年4月11日《交通运输部关于修改〈中华人民共和国海员外派管理规定〉的决定》第一次修正 根据2019年11月28日《交通运输部关于修改〈中华人民共和国海员外派管理规定〉的决定》第二次修正 根据2021年8月11日《交通运输部关于修改〈中华人民共和国海员外派管理规定〉的决定》第三次修正 根据2023年9月20日《交通运输部关于修改〈中华人民共和国海员外派管理规定〉的决定》第四次修正）"
  ],
  "articles": [
   {

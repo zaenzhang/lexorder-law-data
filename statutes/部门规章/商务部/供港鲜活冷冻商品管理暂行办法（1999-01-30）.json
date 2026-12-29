@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-54aebca79c3a8c0708cd01a3",
+ "id": "cnlaw-1d0ab51dfdbb67640bbbc855",
  "title": "供港鲜活冷冻商品管理暂行办法",
  "shortName": "供港鲜活冷冻商品管理暂行办法",
  "citationTitle": "《供港鲜活冷冻商品管理暂行办法》",
@@ -12,15 +12,15 @@
  "effectiveFrom": "1999-01-30",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_824cdf5ec4034e2c880b582bcb0e167c.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-01/30/content_5712357.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/供港鲜活冷冻商品管理暂行办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BE%9B%E6%B8%AF%E9%B2%9C%E6%B4%BB%E5%86%B7%E5%86%BB%E5%95%86%E5%93%81%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/部门规章/商务部/供港鲜活冷冻商品管理暂行办法/versions/1999-01-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E4%BE%9B%E6%B8%AF%E9%B2%9C%E6%B4%BB%E5%86%B7%E5%86%BB%E5%95%86%E5%93%81%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/1999-01-30.md",
+ "verification": "official",
  "preamble": [
-  "(1999年1月30日对外贸易经济合作部〔1999〕外经贸管发第66号公布　自1999年1月30日起施行)"
+  "（1999年1月30日对外贸易经济合作部〔1999〕外经贸管发第66号公布　自1999年1月30日起施行）"
  ],
  "articles": [
   {
@@ -68,7 +68,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 为避免市场、货源、运输等发生变化而影响供应，外经贸部将根据各地配额的完成情况和货源情况，对配额实行动态调整。如遇突发性事件并明显影响市场供应，外经贸部将对相关商品的配额总量进行调整。",
+   "text": "第八条 为避免市场、货源、运输等发生变化而影响供应，外经贸部将根据各地配额的完成情况和货源情况，对配额实行动态调整。\n如遇突发性事件并明显影响市场供应，外经贸部将对相关商品的配额总量进行调整。",
    "chapter": "第二章 配额总量的确定、下达及调整"
   },
   {
@@ -207,31 +207,32 @@
    "number": 31,
    "label": "第三十一条",
    "text": "第三十一条 目前国内牲畜饲养水平及集约化经营水平基本达到国外同类水平，而且已能充分满足香港市场的需要，外经贸部原则上不再审批新的对港出口鲜活冷冻商品的合资企业。对在本文实施前未经外经贸部批准的合资生产场（厂），也不再受理补报申请。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   },
   {
    "number": 32,
    "label": "第三十二条",
    "text": "第三十二条 外经贸部已批准的外商投资企业，其出口的产品必须是自产产品。外商投资企业的出口数量不得超过外经贸部核定的出口规模。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   },
   {
    "number": 33,
    "label": "第三十三条",
    "text": "第三十三条 广州特办根据本办法制定、修改相应商品的月度配额或日配额管理规定，并报外经贸部备案。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   },
   {
    "number": 34,
    "label": "第三十四条",
    "text": "第三十四条 本办法由外经贸部负责解释。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   },
   {
    "number": 35,
    "label": "第三十五条",
    "text": "第三十五条 本办法自公布之日起执行，以前的有关管理规定与本办法不符之处，以本办法为准。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "有效"
 }

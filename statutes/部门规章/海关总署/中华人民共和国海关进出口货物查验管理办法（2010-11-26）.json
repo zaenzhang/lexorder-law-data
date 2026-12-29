@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-3d5401f4629492253bb4966f",
+ "id": "cnlaw-bfef06cc3d568c9fed4b650d",
  "title": "中华人民共和国海关进出口货物查验管理办法",
  "shortName": "海关进出口货物查验管理办法",
  "citationTitle": "《中华人民共和国海关进出口货物查验管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2010-11-26",
  "effectiveFrom": "2006-02-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-11/26/content_5723358.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关进出口货物查验管理办法(2010-11-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E6%9F%A5%E9%AA%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282010-11-26%29.md",
- "header": [
-  "2005年12月28日 海关总署令第138号公布",
-  "2010年11月26日 海关总署令第198号《海关总署关于修改部分规章的决定》修改"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关进出口货物查验管理办法/versions/2010-11-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E6%9F%A5%E9%AA%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2010-11-26.md",
+ "verification": "official",
+ "preamble": [
+  "（2005年12月28日海关总署令第138号公布 根据2010年11月26日海关总署令第198号《海关总署关于修改部分规章的决定》修改)"
  ],
  "articles": [
   {

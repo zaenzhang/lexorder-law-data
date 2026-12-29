@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b29baaa4d1c0875faceebf01",
+ "id": "cnlaw-3b1acfa2a9bc0fe525e46287",
  "title": "中华人民共和国国际船舶保安规则",
  "shortName": "国际船舶保安规则",
  "citationTitle": "《中华人民共和国国际船舶保安规则》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2019-06-03",
  "effectiveFrom": "2007-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2019-06/03/content_5727527.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/国际船舶保安规则(2019-06-03).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%9B%BD%E9%99%85%E8%88%B9%E8%88%B6%E4%BF%9D%E5%AE%89%E8%A7%84%E5%88%99%282019-06-03%29.md",
- "header": [
-  "2007年3月26日 交通部令2007年第2号发布",
-  "2019年6月3日 《交通运输部关于修改〈中华人民共和国国际船舶保安规则〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/中华人民共和国国际船舶保安规则/versions/2019-06-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E9%99%85%E8%88%B9%E8%88%B6%E4%BF%9D%E5%AE%89%E8%A7%84%E5%88%99/versions/2019-06-03.md",
+ "verification": "official",
+ "preamble": [
+  "(2007年3月26日交通部令2007年第2号发布 根据2019年6月3日《交通运输部关于修改〈中华人民共和国国际船舶保安规则〉的决定》修正)"
  ],
  "articles": [
   {

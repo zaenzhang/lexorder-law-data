@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOThiZDAxNmY0MjRjNGM1ZTA0ODg%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f424c4c5e0488",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/专职守护押运人员枪支使用管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%93%E8%81%8C%E5%AE%88%E6%8A%A4%E6%8A%BC%E8%BF%90%E4%BA%BA%E5%91%98%E6%9E%AA%E6%94%AF%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/专职守护押运人员枪支使用管理条例/versions/2002-07-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%93%E8%81%8C%E5%AE%88%E6%8A%A4%E6%8A%BC%E8%BF%90%E4%BA%BA%E5%91%98%E6%9E%AA%E6%94%AF%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2002-07-27.md",
+ "verification": "official",
  "preamble": [
-  "专职守护押运人员枪支使用管理条例",
   "(2002年7月27日中华人民共和国国务院令第356号公布　自公布之日起施行)"
  ],
  "articles": [

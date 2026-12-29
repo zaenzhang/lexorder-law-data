@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b524782e2d0f4681a1473532",
+ "id": "cnlaw-9aac707a1431d76226bca29d",
  "title": "高层民用建筑消防安全管理规定",
  "shortName": "高层民用建筑消防安全管理规定",
  "citationTitle": "《高层民用建筑消防安全管理规定》",
  "level": "部门规章",
  "issuer": "应急管理部",
+ "office": "应急管理部",
+ "docType": "部门规章",
  "publishedOn": "2021-06-21",
  "effectiveFrom": "2021-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5633450.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/应急管理部/高层民用建筑消防安全管理规定(2021-06-21).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E9%AB%98%E5%B1%82%E6%B0%91%E7%94%A8%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-06-21%29.md",
- "header": [
-  "2021年6月21日 应急管理部令第5号公布",
-  "2021年8月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/应急管理部/高层民用建筑消防安全管理规定/versions/2021-06-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E9%AB%98%E5%B1%82%E6%B0%91%E7%94%A8%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-06-21.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

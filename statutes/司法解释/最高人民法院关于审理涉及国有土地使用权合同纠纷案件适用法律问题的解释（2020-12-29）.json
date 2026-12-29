@@ -12,12 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3OTlkZjQwMDAxNzliMDlkN2ZiNDE4MWU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181799df4000179b09d7fb4181e",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于审理涉及国有土地使用权合同纠纷案件适用法律问题的解释（2020）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E6%B6%89%E5%8F%8A%E5%9B%BD%E6%9C%89%E5%9C%9F%E5%9C%B0%E4%BD%BF%E7%94%A8%E6%9D%83%E5%90%88%E5%90%8C%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%882020%EF%BC%89.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于审理涉及国有土地使用权合同纠纷案件适用法律问题的解释/versions/2020-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E6%B6%89%E5%8F%8A%E5%9B%BD%E6%9C%89%E5%9C%9F%E5%9C%B0%E4%BD%BF%E7%94%A8%E6%9D%83%E5%90%88%E5%90%8C%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A/versions/2020-12-29.md",
+ "verification": "unverified",
  "preamble": [
   "最高人民法院",
   "关于审理涉及国有土地使用权合同纠纷案件",
@@ -173,7 +174,7 @@
   {
    "number": 25,
    "label": "第二十五条",
-   "text": "第二十五条 本解释自2005年8月1日起施行；施行后受理的第一审案件适用本解释。\n本解释施行前最高人民法院发布的司法解释与本解释不一致的，以本解释为准。\nPAGE\n126",
+   "text": "第二十五条 本解释自2005年8月1日起施行；施行后受理的第一审案件适用本解释。\n本解释施行前最高人民法院发布的司法解释与本解释不一致的，以本解释为准。",
    "chapter": "四、其他"
   }
  ]

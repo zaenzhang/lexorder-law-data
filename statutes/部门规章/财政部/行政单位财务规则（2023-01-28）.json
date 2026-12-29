@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-310a64968b0ef49d49e6d9ad",
+ "id": "cnlaw-87033e2dc8cc814b598ad579",
  "title": "行政单位财务规则",
  "shortName": "行政单位财务规则",
  "citationTitle": "《行政单位财务规则》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2023-01-28",
  "effectiveFrom": "2023-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2023/content_5750626.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/行政单位财务规则(2023-01-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%A1%8C%E6%94%BF%E5%8D%95%E4%BD%8D%E8%B4%A2%E5%8A%A1%E8%A7%84%E5%88%99%282023-01-28%29.md",
- "header": [
-  "2023年1月28日 中华人民共和国财政部令第113号公布",
-  "2023年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/财政部/行政单位财务规则/versions/2023-01-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%A1%8C%E6%94%BF%E5%8D%95%E4%BD%8D%E8%B4%A2%E5%8A%A1%E8%A7%84%E5%88%99/versions/2023-01-28.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -311,20 +311,20 @@
   {
    "number": 49,
    "label": "第四十九条",
-   "text": "第四十九条 行政单位应当加强对暂存款项的管理，不得将应当纳入单位收入管理的款项列入暂存款项；对各种暂存款项应当及时清理、结算，不得长期挂账。",
+   "text": "第四十九条 行政单位应当加强对暂存款项的管理，不得将应当纳入单位收入管理的款项列入暂存款项；对各种暂存款项应当及时清理、结算，不得长期挂账。\n划转撤并的财务处理",
    "chapter": "第七章 负债管理"
   },
   {
    "number": 50,
    "label": "第五十条",
    "text": "第五十条 行政单位划转撤并的财务处理，应当在财政部门、主管预算单位等部门的监督指导下进行。\n划转撤并的行政单位应当对单位的财产、债权、债务等进行全面清理，编制财产目录和债权、债务清单，提出财产作价依据和债权、债务处理办法，做好资产和负债的移交、接收、划转和管理工作，并妥善处理各项遗留问题。",
-   "chapter": "第八章 行政单位划转撤并的财务处理"
+   "chapter": "第八章 行政单位"
   },
   {
    "number": 51,
    "label": "第五十一条",
    "text": "第五十一条 划转撤并的行政单位的资产和负债经主管预算单位审核并上报财政部门和有关部门批准后，分别按照下列规定处理：\n（一）转为事业单位和改变隶属关系的行政单位，其资产和负债无偿移交，并相应调整、划转经费指标。\n（二）转为企业的行政单位，其资产按照有关规定进行评估作价并扣除负债后，转作企业的国有资本。\n（三）撤销的行政单位，其全部资产和负债由财政部门或者财政部门授权的单位处理。\n（四）合并的行政单位，其全部资产和负债移交接收单位或者新组建单位，并相应划转经费指标；合并后多余的资产，由财政部门或者财政部门授权的单位处理。\n（五）分立的行政单位，其资产和负债按照有关规定移交分立后的行政单位，并相应划转经费指标。",
-   "chapter": "第八章 行政单位划转撤并的财务处理"
+   "chapter": "第八章 行政单位"
   },
   {
    "number": 52,

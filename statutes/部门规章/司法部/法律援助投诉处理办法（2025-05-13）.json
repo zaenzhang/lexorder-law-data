@@ -1,28 +1,32 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-fc9c8ed89da73be83eee2a74",
+ "id": "cnlaw-09d4ca4b0e4534b34fa5a9ad",
  "title": "法律援助投诉处理办法",
  "shortName": "法律援助投诉处理办法",
  "citationTitle": "《法律援助投诉处理办法》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
  "publishedOn": "2025-05-13",
  "effectiveFrom": "2025-06-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2025/issue_12126/202506/content_7029668.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/法律援助投诉处理办法(2025-05-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E6%B3%95%E5%BE%8B%E6%8F%B4%E5%8A%A9%E6%8A%95%E8%AF%89%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95%282025-05-13%29.md",
- "header": [
-  "2025年5月13日 司法部令第149号公布"
+ "sourcePath": "corpus/部门规章/司法部/法律援助投诉处理办法/versions/2025-05-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E6%B3%95%E5%BE%8B%E6%8F%B4%E5%8A%A9%E6%8A%95%E8%AF%89%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95/versions/2025-05-13.md",
+ "verification": "official",
+ "preamble": [
+  "（2025年4月30日经司法部部务会议审议通过　2025年5月13日司法部令第149号公布　自2025年6月15日起施行）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为规范法律援助投诉处理工作，加强对法律援助工作的指导监督，维护投诉人和被投诉人合法权益，根据《中华人民共和国法律援助法》《中华人民共和国律师法》《法律援助条例》等有关法律、行政法规，制定本办法。",
+   "text": "第一条 为规范法律援助投诉处理工作，加强对法律援助工作的指导监督，维护投诉人和被投诉人合法权益，根据《中华人民共和国法律援助法》、《中华人民共和国律师法》、《法律援助条例》等有关法律、行政法规，制定本办法。",
    "chapter": "第一章 总则"
   },
   {

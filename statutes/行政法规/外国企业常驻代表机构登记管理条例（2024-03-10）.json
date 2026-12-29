@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819c46fdc3019cd19068731f64&fileId=&type=&title=%E5%A4%96%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B8%B8%E9%A9%BB%E4%BB%A3%E8%A1%A8%E6%9C%BA%E6%9E%84%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819c46fdc3019cd19068731f64",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/外国企业常驻代表机构登记管理条例（2024）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%96%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B8%B8%E9%A9%BB%E4%BB%A3%E8%A1%A8%E6%9C%BA%E6%9E%84%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%EF%BC%882024%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/外国企业常驻代表机构登记管理条例/versions/2024-03-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%96%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B8%B8%E9%A9%BB%E4%BB%A3%E8%A1%A8%E6%9C%BA%E6%9E%84%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2024-03-10.md",
+ "verification": "official",
  "preamble": [
-  "外国企业常驻代表机构登记管理条例",
   "（2010年11月19日中华人民共和国国务院令第584号公布　根据2013年7月18日《国务院关于废止和修改部分行政法规的决定》第一次修订　根据2018年9月18日《国务院关于修改部分行政法规的决定》第二次修订　根据2024年3月10日《国务院关于修改和废止部分行政法规的决定》第三次修订）"
  ],
  "articles": [
@@ -27,49 +27,49 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范外国企业常驻代表机构的设立及其业务活动，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本条例所称外国企业常驻代表机构（以下简称代表机构），是指外国企业依照本条例规定，在中国境内设立的从事与该外国企业业务有关的非营利性活动的办事机构。代表机构不具有法人资格。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 代表机构应当遵守中国法律，不得损害中国国家安全和社会公共利益。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 代表机构设立、变更、终止，应当依照本条例规定办理登记。\n外国企业申请办理代表机构登记，应当对申请文件、材料的真实性负责。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 省、自治区、直辖市人民政府市场监督管理部门是代表机构的登记和管理机关（以下简称登记机关）。\n登记机关应当与其他有关部门建立信息共享机制，相互提供有关代表机构的信息。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 代表机构应当于每年3月1日至6月30日向登记机关提交年度报告。年度报告的内容包括外国企业的合法存续情况、代表机构的业务活动开展情况及其经会计师事务所审计的费用收支情况等相关情况。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 代表机构应当依法设置会计账簿，真实记载外国企业经费拨付和代表机构费用收支情况，并置于代表机构驻在场所。\n代表机构不得使用其他企业、组织或者个人的账户。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
    "label": "第八条",
    "text": "第八条 外国企业委派的首席代表、代表以及代表机构的工作人员应当遵守法律、行政法规关于出入境、居留、就业、纳税、外汇登记等规定；违反规定的，由有关部门依照法律、行政法规的相关规定予以处理。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 9,
@@ -273,25 +273,25 @@
    "number": 42,
    "label": "第四十二条",
    "text": "第四十二条 本条例所称外国企业，是指依照外国法律在中国境外设立的营利性组织。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 43,
    "label": "第四十三条",
    "text": "第四十三条 代表机构登记的收费项目依照国务院财政部门、价格主管部门的有关规定执行，代表机构登记的收费标准依照国务院价格主管部门、财政部门的有关规定执行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 44,
    "label": "第四十四条",
    "text": "第四十四条 香港特别行政区、澳门特别行政区和台湾地区企业在中国境内设立代表机构的，参照本条例规定进行登记管理。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 45,
    "label": "第四十五条",
    "text": "第四十五条 本条例自2011年3月1日起施行。1983年3月5日经国务院批准，1983年3月15日原国家工商行政管理局发布的《关于外国企业常驻代表机构登记管理办法》同时废止。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

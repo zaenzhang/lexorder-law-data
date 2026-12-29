@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-d36d92d5054f05b82fd9b649",
+ "title": "最高人民法院关于对破产案件的债务人未被执行的财产均应中止执行问题的批复",
+ "shortName": "最高人民法院关于对破产案件的债务人未被执行的财产均应中止执行问题的批复",
+ "citationTitle": "《最高人民法院关于对破产案件的债务人未被执行的财产均应中止执行问题的批复》",
+ "level": "司法解释",
+ "office": "最高人民法院",
+ "docType": "司法解释",
+ "docNumber": "法复〔1993〕9号",
+ "publishedOn": "1993-09-17",
+ "effectiveFrom": "1993-09-17",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/df89269894d7df7bf48da3fe407676.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于对破产案件的债务人未被执行的财产均应中止执行问题的批复/versions/1993-09-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AF%B9%E7%A0%B4%E4%BA%A7%E6%A1%88%E4%BB%B6%E7%9A%84%E5%80%BA%E5%8A%A1%E4%BA%BA%E6%9C%AA%E8%A2%AB%E6%89%A7%E8%A1%8C%E7%9A%84%E8%B4%A2%E4%BA%A7%E5%9D%87%E5%BA%94%E4%B8%AD%E6%AD%A2%E6%89%A7%E8%A1%8C%E9%97%AE%E9%A2%98%E7%9A%84%E6%89%B9%E5%A4%8D/versions/1993-09-17.md",
+ "verification": "official",
+ "paragraphs": [
+  "最高人民法院",
+  "关于对破产案件的债务人未被执行的财产",
+  "均应中止执行问题的批复",
+  "法复〔1993〕9号",
+  "四川省高级人民法院：",
+  "你院川高法执（1993）字第 4号《关于执行案件已冻结的款能否再作为破产财产清偿的请示报告》收悉，经研究，答复如下：",
+  "根据《中华人民共和国企业破产法（试行）》关于“人民法院受理破产案件后，对债务人财产的其他民事执行程序均应中止”的规定，以破产案件的债务人为被执行人的执行案件，执行法院虽对该债务人的财产已决定采取或者已经采取了冻结、扣留、查封或扣押等措施的，仍属于未执行财产，均应当依法中止执行。",
+  "执行程序中止后，该执行案件的债权人，可凭生效的法律文书向受理破产案件的人民法院申报债权。如果受理破产案件的人民法院裁定宣告债务人（被执行人）破产，被中止执行的财产应当作为破产财产；如果破产案件审理终结，债务人不被宣告破产，被中止的执行程序可恢复进行。",
+  "1993年9月17日"
+ ]
+}

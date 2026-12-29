@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e0047c68eeed2e0fc8b5f086",
+ "id": "cnlaw-00ef9d049ef9add5f92ffaa4",
  "title": "民政部立法工作规定",
  "shortName": "民政部立法工作规定",
  "citationTitle": "《民政部立法工作规定》",
  "level": "部门规章",
  "issuer": "民政部",
+ "office": "民政部",
+ "docType": "部门规章",
+ "docNumber": "民政部令第51号",
  "publishedOn": "2014-01-09",
  "effectiveFrom": "2014-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2014-01/09/content_5713320.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/民政部/民政部立法工作规定(2014-01-09).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E6%B0%91%E6%94%BF%E9%83%A8%E7%AB%8B%E6%B3%95%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A%282014-01-09%29.md",
- "header": [
-  "2014年1月9日 民政部令第51号公布",
-  "2014年3月1日 施行"
+ "sourcePath": "corpus/部门规章/民政部/民政部立法工作规定/versions/2014-01-09.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E6%B0%91%E6%94%BF%E9%83%A8%E7%AB%8B%E6%B3%95%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A/versions/2014-01-09.md",
+ "verification": "official",
+ "preamble": [
+  "(2014年1月9日民政部令第51号公布 自2014年3月1日起施行)"
  ],
  "articles": [
   {

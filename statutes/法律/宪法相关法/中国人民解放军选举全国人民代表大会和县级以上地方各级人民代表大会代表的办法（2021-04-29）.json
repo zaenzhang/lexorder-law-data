@@ -13,15 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3YWIyMmUwYzAxN2FiZDUxZmRhMTA1NGE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081817ab22e0c017abd51fda1054a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中国人民解放军选举全国人民代表大会和县级以上地方各级人民代表大会代表的办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E9%80%89%E4%B8%BE%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%92%8C%E5%8E%BF%E7%BA%A7%E4%BB%A5%E4%B8%8A%E5%9C%B0%E6%96%B9%E5%90%84%E7%BA%A7%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E4%BB%A3%E8%A1%A8%E7%9A%84%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中国人民解放军选举全国人民代表大会和县级以上地方各级人民代表大会代表的办法/versions/2021-04-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E9%80%89%E4%B8%BE%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%92%8C%E5%8E%BF%E7%BA%A7%E4%BB%A5%E4%B8%8A%E5%9C%B0%E6%96%B9%E5%90%84%E7%BA%A7%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E4%BB%A3%E8%A1%A8%E7%9A%84%E5%8A%9E%E6%B3%95/versions/2021-04-29.md",
+ "verification": "official",
  "preamble": [
-  "中国人民解放军选举全国人民代表大会和",
-  "县级以上地方各级人民代表大会代表的办法",
   "（1981年6月10日第五届全国人民代表大会常务委员会第十九次会议通过　1996年10月29日第八届全国人民代表大会常务委员会第二十二次会议修订　根据2012年6月30日第十一届全国人民代表大会常务委员会第二十七次会议《关于修改〈中国人民解放军选举全国人民代表大会和县级以上地方各级人民代表大会代表的办法〉的决定》第一次修正　根据2021年4月29日第十三届全国人民代表大会常务委员会第二十八次会议《关于修改〈中国人民解放军选举全国人民代表大会和县级以上地方各级人民代表大会代表的办法〉的决定》第二次修正）",
   "目　　录"
  ],
@@ -30,43 +29,43 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 根据《中华人民共和国宪法》和《中华人民共和国全国人民代表大会和地方各级人民代表大会选举法》的有关规定，制定本办法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 人民解放军军人和参加军队选举的其他人员依照本办法选举全国人民代表大会和县级以上地方各级人民代表大会代表。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 人民解放军及人民解放军团级以上单位设立选举委员会。\n人民解放军选举委员会领导全军的选举工作，其他各级选举委员会主持本单位的选举工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 连和其他基层单位的军人委员会，主持本单位的选举工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 人民解放军军人、文职人员，军队管理的离休、退休人员和其他人员，参加军队选举。\n驻军的驻地距离当地居民的居住地较远，随军家属参加地方选举有困难的，经选举委员会或者军人委员会批准，可以参加军队选举。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 驻地方工厂、铁路、水运、科研等单位的军代表，在地方院校学习的军队人员，可以参加地方选举。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 本办法第五条所列人员，凡年满十八周岁，不分民族、种族、性别、职业、家庭出身、宗教信仰、教育程度、财产状况、居住期限，都具有选民资格，享有选举权和被选举权。\n依照法律被剥夺政治权利的人没有选举权和被选举权。\n精神病患者不能行使选举权利的，经选举委员会确认，不参加选举。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -258,13 +257,13 @@
    "number": 39,
    "label": "第三十九条",
    "text": "第三十九条 人民解放军的选举经费，由军费开支。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 40,
    "label": "第四十条",
    "text": "第四十条 人民武装警察部队选举全国人民代表大会和县级以上地方各级人民代表大会代表，适用本办法。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   }
  ]
 }

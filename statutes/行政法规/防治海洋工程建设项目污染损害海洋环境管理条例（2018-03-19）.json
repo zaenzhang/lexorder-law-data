@@ -12,15 +12,14 @@
  "effectiveFromBasis": "inherited",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOTc4NDAxNmY0MWQ1M2VmZDAwYjc%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f41d53efd00b7",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/防治海洋工程建设项目污染损害海洋环境管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%98%B2%E6%B2%BB%E6%B5%B7%E6%B4%8B%E5%B7%A5%E7%A8%8B%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E6%B1%A1%E6%9F%93%E6%8D%9F%E5%AE%B3%E6%B5%B7%E6%B4%8B%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/防治海洋工程建设项目污染损害海洋环境管理条例/versions/2018-03-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%98%B2%E6%B2%BB%E6%B5%B7%E6%B4%8B%E5%B7%A5%E7%A8%8B%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E6%B1%A1%E6%9F%93%E6%8D%9F%E5%AE%B3%E6%B5%B7%E6%B4%8B%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2018-03-19.md",
+ "verification": "official",
  "preamble": [
-  "防治海洋工程建设项目",
-  "污染损害海洋环境管理条例",
   "(2006年9月19日中华人民共和国国务院令第475号公布　根据2017年3月1日《国务院关于修改和废止部分行政法规的决定》第一次修订　根据2018年3月19日《国务院关于修改和废止部分行政法规的决定》第二次修订)"
  ],
  "articles": [
@@ -231,7 +230,7 @@
   {
    "number": 35,
    "label": "第三十五条",
-   "text": "第三十五条 海洋工程排污费全额纳入财政预算，实行\"收支两条线\"管理，并全部专项用于海洋环境污染防治。具体办法由国务院财政部门会同国家海洋主管部门制定。",
+   "text": "第三十五条 海洋工程排污费全额纳入财政预算，实行“收支两条线”管理，并全部专项用于海洋环境污染防治。具体办法由国务院财政部门会同国家海洋主管部门制定。",
    "chapter": "第四章 污染物排放管理"
   },
   {

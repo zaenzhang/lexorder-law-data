@@ -12,12 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3Yjk2OTcxYzAxN2I5YmJiYjgyOTEzZWE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081817b96971c017b9bbbb82913ea",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于审理使用人脸识别技术处理个人信息相关民事案件适用法律若干问题的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E4%BD%BF%E7%94%A8%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB%E6%8A%80%E6%9C%AF%E5%A4%84%E7%90%86%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E7%9B%B8%E5%85%B3%E6%B0%91%E4%BA%8B%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于审理使用人脸识别技术处理个人信息相关民事案件适用法律若干问题的规定/versions/2021-07-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E4%BD%BF%E7%94%A8%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB%E6%8A%80%E6%9C%AF%E5%A4%84%E7%90%86%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E7%9B%B8%E5%85%B3%E6%B0%91%E4%BA%8B%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2021-07-27.md",
+ "verification": "unverified",
  "preamble": [
   "最高人民法院",
   "关于审理使用人脸识别技术处理个人信息",
@@ -30,7 +31,7 @@
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 因信息处理者违反法律、行政法规的规定或者双方的约定使用人脸识别技术处理人脸信息、处理基于人脸识别技术生成的人脸信息所引起的民事案件，适用本规定。\n人脸信息的处理包括人脸信息的收集、存储、使用、加工、传输、提供、公开等。\n本规定所称人脸信息属于民法典第一千零三十四条规定的\"生物识别信息\"。"
+   "text": "第一条 因信息处理者违反法律、行政法规的规定或者双方的约定使用人脸识别技术处理人脸信息、处理基于人脸识别技术生成的人脸信息所引起的民事案件，适用本规定。\n人脸信息的处理包括人脸信息的收集、存储、使用、加工、传输、提供、公开等。\n本规定所称人脸信息属于民法典第一千零三十四条规定的“生物识别信息”。"
   },
   {
    "number": 2,
@@ -50,7 +51,7 @@
   {
    "number": 5,
    "label": "第五条",
-   "text": "第五条\n有下列情形之一，信息处理者主张其不承担民事责任的，人民法院依法予以支持：\n（一）为应对突发公共卫生事件，或者紧急情况下为保护自然人的生命健康和财产安全所必需而处理人脸信息的；\n（二）为维护公共安全，依据国家有关规定在公共场所使用人脸识别技术的；\n（三）为公共利益实施新闻报道、舆论监督等行为在合理的范围内处理人脸信息的；\n（四）在自然人或者其监护人同意的范围内合理处理人脸信息的；\n（五）符合法律、行政法规规定的其他情形。"
+   "text": "第五条 有下列情形之一，信息处理者主张其不承担民事责任的，人民法院依法予以支持：\n（一）为应对突发公共卫生事件，或者紧急情况下为保护自然人的生命健康和财产安全所必需而处理人脸信息的；\n（二）为维护公共安全，依据国家有关规定在公共场所使用人脸识别技术的；\n（三）为公共利益实施新闻报道、舆论监督等行为在合理的范围内处理人脸信息的；\n（四）在自然人或者其监护人同意的范围内合理处理人脸信息的；\n（五）符合法律、行政法规规定的其他情形。"
   },
   {
    "number": 6,

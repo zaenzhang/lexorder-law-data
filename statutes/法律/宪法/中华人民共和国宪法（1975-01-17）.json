@@ -1,27 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-496ea3108be93deda4a7e0c7",
+ "id": "cnlaw-de744137aec534cbd5a2224e",
  "title": "中华人民共和国宪法",
  "shortName": "宪法",
  "citationTitle": "《中华人民共和国宪法》",
  "level": "法律",
  "branch": "宪法",
+ "office": "全国人民代表大会",
+ "docType": "宪法",
  "publishedOn": "1975-01-17",
  "effectiveFrom": "1975-01-17",
  "effectiveFromBasis": "publication",
  "effectiveTo": "1978-03-05",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://news.12371.cn/2015/03/18/ARTI1426666984513758.shtml",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "宪法/宪法(1975-01-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E5%AE%AA%E6%B3%95/%E5%AE%AA%E6%B3%95%281975-01-17%29.md",
- "header": [
-  "1975年1月17日 第四届全国人民代表大会第一次会议通过"
- ],
+ "sourcePath": "corpus/宪法/中华人民共和国宪法/versions/1975-01-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%AE%AA%E6%B3%95/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95/versions/1975-01-17.md",
+ "verification": "official",
  "preamble": [
-  "序言",
+  "（1975年1月17日中华人民共和国第四届全国人民代表大会第一次会议通过）",
+  "序 言",
   "中华人民共和国的成立，标志着中国人民经过一百多年的英勇奋斗，终于在中国共产党领导下，用人民革命战争推翻了帝国主义、封建主义和官僚资本主义的反动统治，取得了新民主主义革命的伟大胜利，开始了社会主义革命和无产阶级专政的新的历史阶段。",
   "二十多年来，我国各族人民在中国共产党领导下，乘胜前进，取得了社会主义革命和社会主义建设的伟大胜利，取得了无产阶级文化大革命的伟大胜利，巩固和加强了无产阶级专政。",
   "社会主义社会是一个相当长的历史阶段。在这个历史阶段中，始终存在着阶级、阶级矛盾和阶级斗争，存在着社会主义同资本主义两条道路的斗争，存在着资本主义复辟的危险性，存在着帝国主义、社会帝国主义进行颠覆和侵略的威胁。这些矛盾，只能靠无产阶级专政下继续革命的理论和实践来解决。",
@@ -212,5 +214,6 @@
    "text": "第三十条 国旗是五星红旗。\n国徽，中间是五星照耀下的天安门，周围是谷穗和齿轮。\n首都是北京。",
    "chapter": "第四章 国旗、国徽、首都"
   }
- ]
+ ],
+ "validity": "已修改"
 }

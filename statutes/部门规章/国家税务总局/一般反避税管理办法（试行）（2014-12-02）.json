@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-55e03c9eb4d817fd002cbab0",
+ "id": "cnlaw-5053390cc47b92cbc055410c",
  "title": "一般反避税管理办法（试行）",
  "shortName": "一般反避税管理办法（试行）",
  "citationTitle": "《一般反避税管理办法（试行）》",
  "level": "部门规章",
  "issuer": "国家税务总局",
+ "office": "国家税务总局",
+ "docType": "部门规章",
  "publishedOn": "2014-12-02",
  "effectiveFrom": "2015-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2015/content_2818460.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家税务总局/一般反避税管理办法（试行）(2014-12-02).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8A%A1%E6%80%BB%E5%B1%80/%E4%B8%80%E8%88%AC%E5%8F%8D%E9%81%BF%E7%A8%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%282014-12-02%29.md",
- "header": [
-  "2014年12月2日 国家税务总局令第32号公布",
-  "2015年2月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/国家税务总局/一般反避税管理办法（试行）/versions/2014-12-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8A%A1%E6%80%BB%E5%B1%80/%E4%B8%80%E8%88%AC%E5%8F%8D%E9%81%BF%E7%A8%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2014-12-02.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

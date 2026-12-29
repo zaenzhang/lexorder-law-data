@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-52986d53f9c9d26accdc0a18",
+ "id": "cnlaw-20cefb1757fd893119f33cbd",
  "title": "普通高等学校理事会规程（试行）",
  "shortName": "普通高等学校理事会规程（试行）",
  "citationTitle": "《普通高等学校理事会规程（试行）》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2014-07-16",
  "effectiveFrom": "2014-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2014/content_2786842.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/普通高等学校理事会规程（试行）(2014-07-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%99%AE%E9%80%9A%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E7%90%86%E4%BA%8B%E4%BC%9A%E8%A7%84%E7%A8%8B%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%282014-07-16%29.md",
- "header": [
-  "2014年7月16日 中华人民共和国教育部令第37号公布",
-  "2014年9月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/普通高等学校理事会规程（试行）/versions/2014-07-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%99%AE%E9%80%9A%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E7%90%86%E4%BA%8B%E4%BC%9A%E8%A7%84%E7%A8%8B%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2014-07-16.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

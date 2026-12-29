@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOTc4NDAxNmY0MjQ5OTVjYzA0ODI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f424995cc0482",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/乳品质量安全监督管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B9%B3%E5%93%81%E8%B4%A8%E9%87%8F%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/乳品质量安全监督管理条例/versions/2008-10-09.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B9%B3%E5%93%81%E8%B4%A8%E9%87%8F%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2008-10-09.md",
+ "verification": "official",
  "preamble": [
-  "乳品质量安全监督管理条例",
   "(2008年10月6日国务院第28次常务会议通过　2008年10月9日中华人民共和国国务院令第536号公布　自公布之日起施行)"
  ],
  "articles": [
@@ -218,7 +218,7 @@
   {
    "number": 33,
    "label": "第三十三条",
-   "text": "第三十三条 乳制品的包装应当有标签。标签应当如实标明产品名称、规格、净含量、生产日期，成分或者配料表，生产企业的名称、地址、联系方式，保质期，产品标准代号，贮存条件，所使用的食品添加剂的化学通用名称，食品生产许可证编号，法律、行政法规或者乳品质量安全国家标准规定必须标明的其他事项。\n使用奶粉、黄油、乳清粉等原料加工的液态奶，应当在包装上注明；使用复原乳作为原料生产液态奶的，应当标明\"复原乳\"字样，并在产品配料中如实标明复原乳所含原料及比例。\n婴幼儿奶粉标签还应当标明主要营养成分及其含量，详细说明使用方法和注意事项。",
+   "text": "第三十三条 乳制品的包装应当有标签。标签应当如实标明产品名称、规格、净含量、生产日期，成分或者配料表，生产企业的名称、地址、联系方式，保质期，产品标准代号，贮存条件，所使用的食品添加剂的化学通用名称，食品生产许可证编号，法律、行政法规或者乳品质量安全国家标准规定必须标明的其他事项。\n使用奶粉、黄油、乳清粉等原料加工的液态奶，应当在包装上注明；使用复原乳作为原料生产液态奶的，应当标明“复原乳”字样，并在产品配料中如实标明复原乳所含原料及比例。\n婴幼儿奶粉标签还应当标明主要营养成分及其含量，详细说明使用方法和注意事项。",
    "chapter": "第四章 乳制品生产"
   },
   {

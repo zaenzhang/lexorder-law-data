@@ -1,23 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-36cb0c1de04a746bd797db14",
+ "id": "cnlaw-85197df9e5f62ec917a88989",
  "title": "农作物种子标签和使用说明管理办法",
  "shortName": "农作物种子标签和使用说明管理办法",
  "citationTitle": "《农作物种子标签和使用说明管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2017-01-01",
  "effectiveFrom": "2017-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-01/01/content_5721390.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农作物种子标签和使用说明管理办法(2017-01-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BD%9C%E7%89%A9%E7%A7%8D%E5%AD%90%E6%A0%87%E7%AD%BE%E5%92%8C%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-01-01%29.md",
- "header": [
-  "2017年1月1日 农业部令2016年第6号"
- ],
+ "sourcePath": "corpus/部门规章/农业农村部/农作物种子标签和使用说明管理办法/versions/2017-01-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BD%9C%E7%89%A9%E7%A7%8D%E5%AD%90%E6%A0%87%E7%AD%BE%E5%92%8C%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-01-01.md",
+ "verification": "official",
  "preamble": [
   "（农业部令2016年第6号）"
  ],
@@ -169,7 +170,7 @@
   {
    "number": 25,
    "label": "第二十五条",
-   "text": "第二十五条 标注文字除注册商标外，应当使用国家语言工作委员会公布的现行规范化汉字。标注的文字、符号、数字的字体高度不得小于1.8毫米。同时标注的汉语拼音或者外文的，字体应当小于或者等于相应的汉字字体。信息代码不得小于2平方厘米。\n品种名称应放在显著位置，字号不得小于标签标注的其它文字。",
+   "text": "第二十五条 标注文字除注册商标外，应当使用国家语言文字工作委员会公布的现行规范化汉字。标注的文字、符号、数字的字体高度不得小于1.8毫米。同时标注的汉语拼音或者外文的，字体应当小于或者等于相应的汉字字体。信息代码不得小于2平方厘米。\n品种名称应放在显著位置，字号不得小于标签标注的其它文字。",
    "chapter": "第四章 制作要求"
   },
   {

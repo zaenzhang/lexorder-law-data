@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b37df2fea7ff25037d535bfa",
+ "id": "cnlaw-be9695d53efc72e5620c455b",
  "title": "民用航空危险品运输管理规定",
  "shortName": "民用航空危险品运输管理规定",
  "citationTitle": "《民用航空危险品运输管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2024-01-18",
  "effectiveFrom": "2024-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202407/content_6960842.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/民用航空危险品运输管理规定(2024-01-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%8D%B1%E9%99%A9%E5%93%81%E8%BF%90%E8%BE%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282024-01-18%29.md",
- "header": [
-  "2024年1月18日 交通运输部令2024年第4号公布",
-  "2024年7月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/民用航空危险品运输管理规定/versions/2024-01-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%8D%B1%E9%99%A9%E5%93%81%E8%BF%90%E8%BE%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2024-01-18.md",
+ "verification": "official",
+ "preamble": [
+  "(2024年1月18日交通运输部令2024年第4号公布 自2024年7月1日起施行)"
  ],
  "articles": [
   {
@@ -473,7 +476,7 @@
   {
    "number": 76,
    "label": "第七十六条",
-   "text": "第七十六条 托运人或者托运人代理人有下列行为之一的，由民航地区管理局处2万元以上10万元以下的罚款；构成犯罪的，依法追究刑事责任：\n（一）违反本规定第二章，托运禁止航空运输的危险品的；\n（二）违反本规定第二章，托运限制航空运输的危险品未满足相关法律、法规、规章或者《技术细则》要求的。",
+   "text": "第七十六条 托运人或者托运人代理人有下列行为之一的，由民航地区管理局处2万元以上10万元以下的罚款；构成犯罪的，依法追究刑事责任:\n（一）违反本规定第二章，托运禁止航空运输的危险品的；\n（二）违反本规定第二章，托运限制航空运输的危险品未满足相关法律、法规、规章或者《技术细则》要求的。",
    "chapter": "第十章 法律责任"
   },
   {

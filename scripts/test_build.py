@@ -9,6 +9,7 @@ import json, os, sys, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import cn_law_files  # noqa: E402
 from cn_text import heading_candidate, leaked_headings, split_articles  # noqa: E402
 
 REPO = os.path.dirname(HERE)
@@ -256,6 +257,64 @@ GOLDEN = {
         ("十、相关民事争议的一并审理", "第一百三十七条"), ("十一、规范性文件的一并审查", "第一百四十五条"), ("十二、执行", "第一百五十二条"),
         ("十三、附则", "第一百六十二条")],
 }
+
+
+# lean-cn-law/cn-law-files: 中央单位政府集中采购管理实施办法 (2007), excerpt with its generated source line
+PROCUREMENT = """\
+---
+文献编号: "CN-GFXW-中央单位政府集中采购管理实施办法"
+名称: "中央单位政府集中采购管理实施办法"
+类别: "规范性文件"
+版本编号: "CN-GFXW-中央单位政府集中采购管理实施办法@2007-01-10"
+版本: "2007-01-10"
+来源: "https://www.mof.gov.cn/example.htm"
+获取方式: "官方原文"
+---
+
+# 中央单位政府集中采购管理实施办法
+
+> [官方原文](<https://www.mof.gov.cn/example.htm>) <!-- source -->
+
+## 第一章 总则
+
+### 第一条
+
+为了加强中央单位政府集中采购管理，制定本办法。
+
+### 第二条
+
+中央单位实施纳入政府集中采购范围的采购活动，适用本办法。
+
+<!-- 待核：原因 -->
+政府集中采购范围，按照国务院公布的目录及标准执行。
+"""
+
+
+class CnLawFiles(unittest.TestCase):
+    def test_heading_style_articles(self):
+        fm, body = cn_law_files.front_matter(PROCUREMENT)
+        preamble, articles, appendix = split_articles(cn_law_files.body_lines(body, fm["名称"]))
+        self.assertEqual((preamble, appendix), ([], []))
+        self.assertEqual([a["label"] for a in articles], ["第一条", "第二条"])
+        self.assertEqual(articles[0]["text"], "第一条 为了加强中央单位政府集中采购管理，制定本办法。")
+        self.assertTrue(articles[1]["text"].endswith("\n政府集中采购范围，按照国务院公布的目录及标准执行。"))
+        self.assertEqual(articles[1]["chapter"], "第一章 总则")
+        self.assertEqual(cn_law_files.official_url(fm), "https://www.mof.gov.cn/example.htm")
+
+    def test_identity(self):
+        flk = "2c909fdd678bf17901678bf800a708a7"
+        self.assertEqual(cn_law_files.identity({"上游编号": flk}), ("flk-" + flk, flk))
+        self.assertEqual(cn_law_files.identity({"上游编号": "flk-" + flk}), ("flk-" + flk, flk))
+        self.assertEqual(cn_law_files.identity({"来源": f"https://flk.npc.gov.cn/detail?id={flk}"}), ("flk-" + flk, flk))
+        uid, database = cn_law_files.identity({"版本编号": "CN-BMGZ-例@2020-01-01"})
+        self.assertTrue(uid.startswith("cnlaw-")); self.assertIsNone(database)
+
+    def test_word_list_numbers(self):
+        lines = ["第一章 总则"] + [f"{n}.   第{n}项内容" for n in range(1, 13)]
+        reference = "".join(f"第{cn_law_files.to_cn(n)}条内容" for n in range(1, 13))
+        fixed = cn_law_files.renumbered(lines, reference)
+        self.assertEqual(fixed[12], "第十二条　第12项内容")
+        self.assertIsNone(cn_law_files.renumbered(lines, "没有条号"))  # an ordinary list stays a list
 
 
 class GoldenHeadings(unittest.TestCase):

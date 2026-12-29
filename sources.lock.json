@@ -2,12 +2,23 @@
  "schemaVersion": 1,
  "sources": [
   {
+   "id": "cn-law-files",
+   "repository": "https://github.com/lean-cn-law/cn-law-files",
+   "commit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+   "commitDate": "2026-12-29",
+   "license": "未声明",
+   "use": "法律法规主来源：宪法、法律、行政法规、监察法规、司法解释、部门规章、地方性法规、地方政府规章、规范性文件",
+   "paths": [
+    "corpus"
+   ]
+  },
+  {
    "id": "china-laws",
    "repository": "https://github.com/whthomas/china-laws",
    "commit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
    "commitDate": "2026-12-09",
    "license": "MIT",
-   "use": "国家法律法规数据库（flk.npc.gov.cn）全量同步，另含发改委、商务部规章"
+   "use": "国家法律法规数据库（flk.npc.gov.cn）的时效、施行和废止日期；补主来源没有的文件"
   },
   {
    "id": "lawrefbook",
@@ -15,7 +26,7 @@
    "commit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
    "commitDate": "2026-11-18",
    "license": "未声明",
-   "use": "部门规章、典型案例，以及国家库副本之外的补充"
+   "use": "补主来源没有的历史版本和部门规章；典型案例"
   },
   {
    "id": "laws-data",

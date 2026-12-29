@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff54ab801a0ae6c81b32b4a&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A0%87%E5%87%86%E5%8C%96%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff54ab801a0ae6c81b32b4a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国标准化法实施条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A0%87%E5%87%86%E5%8C%96%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国标准化法实施条例/versions/2026-01-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A0%87%E5%87%86%E5%8C%96%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B/versions/2026-01-30.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国标准化法实施条例",
   "（1990年4月6日中华人民共和国国务院令第53号发布　根据2024年3月10日《国务院关于修改和废止部分行政法规的决定》第一次修订　根据2026年1月30日《国务院关于修改和废止部分行政法规的决定》第二次修订）"
  ],
  "articles": [
@@ -27,25 +27,25 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 根据《中华人民共和国标准化法》（以下简称《标准化法》）的规定，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 对下列需要统一的技术要求，应当制定标准：\n（一）工业产品的品种、规格、质量、等级或者安全、卫生要求；\n（二）工业产品的设计、生产、试验、检验、包装、储存、运输、使用的方法或者生产、储存、运输过程中的安全、卫生要求；\n（三）有关环境保护的各项技术要求和检验方法；\n（四）建设工程的勘察、设计、施工、验收的技术要求和方法；\n（五）有关工业生产、工程建设和环境保护的技术术语、符号、代号、制图方法、互换配合要求；\n（六）农业（含林业、牧业、渔业，下同）产品（含种子、种苗、种畜、种禽，下同）的品种、规格、质量、等级、检验、包装、储存、运输以及生产技术、管理技术的要求；\n（七）信息、能源、资源、交通运输的技术要求。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 国家有计划地发展标准化事业。标准化工作应当纳入各级国民经济和社会发展计划。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国家鼓励采用国际标准和国外先进标准，积极参与制定国际标准。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
@@ -255,19 +255,19 @@
    "number": 39,
    "label": "第三十九条",
    "text": "第三十九条 军用标准化管理条例，由国务院、中央军委另行制定。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 40,
    "label": "第四十条",
    "text": "第四十条 工程建设标准化管理规定，由国务院工程建设主管部门依据《标准化法》和本条例的有关规定另行制定，报国务院批准后实施。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 41,
    "label": "第四十一条",
    "text": "第四十一条 本条例自发布之日起施行。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   }
  ]
 }

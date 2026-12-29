@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e5a09b01dbc7acebb456e015",
+ "id": "cnlaw-3b90215d41a126fca4afcb0a",
  "title": "水产苗种管理办法",
  "shortName": "水产苗种管理办法",
  "citationTitle": "《水产苗种管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2005-01-05",
  "effectiveFrom": "2005-04-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2005-04/01/content_5721350.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/水产苗种管理办法(2005-01-05).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E4%BA%A7%E8%8B%97%E7%A7%8D%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282005-01-05%29.md",
- "header": [
-  "2001年12月10日 农业部令第4号发布，自发布之日起实施",
-  "2005年1月5日 农业部令第46号修订",
-  "2005年4月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/水产苗种管理办法/versions/2005-01-05.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E4%BA%A7%E8%8B%97%E7%A7%8D%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2005-01-05.md",
+ "verification": "official",
+ "preamble": [
+  "（2001年12月10日农业部令第4号发布，自发布之日起实施；根据2005年1月5日农业部令第46号修订，自2005年4月1日起施行）"
  ],
  "articles": [
   {

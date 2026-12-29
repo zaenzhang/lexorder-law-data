@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY1YjBkNjAwYzM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5b0d600c3",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国外交特权与豁免条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E4%BA%A4%E7%89%B9%E6%9D%83%E4%B8%8E%E8%B1%81%E5%85%8D%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/法律/中华人民共和国外交特权与豁免条例/versions/1986-09-05.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E4%BA%A4%E7%89%B9%E6%9D%83%E4%B8%8E%E8%B1%81%E5%85%8D%E6%9D%A1%E4%BE%8B/versions/1986-09-05.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国外交特权与豁免条例",
   "（1986年9月5日第六届全国人民代表大会常务委员会第十七次会议通过）"
  ],
  "articles": [
@@ -32,7 +32,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 使馆外交人员原则上应当是具有派遣国国籍的人。如果委派中国或者第三国国籍的人为使馆外交人员，必须征得中国主管机关的同意，中国主管机关可以随时撤销此项同意。"
+   "text": "第二条 使馆外交人员原则上应当是具有派遣国国籍的人。如果委派中国或者第三国国籍的人为使馆外交人员，必须征得中国主管机关的同意。中国主管机关可以随时撤销此项同意。"
   },
   {
    "number": 3,
@@ -162,7 +162,7 @@
   {
    "number": 28,
    "label": "第二十八条",
-   "text": "第二十八条 本条例中下列用语的含义是：\n（一）\"使馆馆长\"是指派遣国委派担任此项职位的大使、公使、代办以及其他同等级别的人；\n（二）\"使馆人员\"是指使馆馆长和使馆工作人员；\n（三）\"使馆工作人员\"是指使馆外交人员、行政技术人员和服务人员；\n（四）\"使馆外交人员\"是指具有外交官衔的使馆工作人员；\n（五）\"外交代表\"是指使馆馆长或者使馆外交人员；\n（六）\"使馆行政技术人员\"是指从事行政和技术工作的使馆工作人员；\n（七）\"使馆服务人员\"是指从事服务工作的使馆工作人员；\n（八）\"私人服务员\"是指使馆人员私人雇用的人员；\n（九）\"使馆馆舍\"是指使馆使用和使馆馆长官邸的建筑物及其附属的土地。"
+   "text": "第二十八条 本条例中下列用语的含义是：\n（一）“使馆馆长”是指派遣国委派担任此项职位的大使、公使、代办以及其他同等级别的人；\n（二）“使馆人员”是指使馆馆长和使馆工作人员；\n（三）“使馆工作人员”是指使馆外交人员、行政技术人员和服务人员；\n（四）“使馆外交人员”是指具有外交官衔的使馆工作人员；\n（五）“外交代表”是指使馆馆长或者使馆外交人员；\n（六）“使馆行政技术人员”是指从事行政和技术工作的使馆工作人员；\n（七）“使馆服务人员”是指从事服务工作的使馆工作人员；\n（八）“私人服务员”是指使馆人员私人雇用的人员；\n（九）“使馆馆舍”是指使馆使用和使馆馆长官邸的建筑物及其附属的土地。"
   },
   {
    "number": 29,

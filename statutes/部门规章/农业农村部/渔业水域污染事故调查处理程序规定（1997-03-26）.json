@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f041e9ee7ffc40dcc7b09034",
+ "id": "cnlaw-38d6c7e5921aa40e795637ca",
  "title": "渔业水域污染事故调查处理程序规定",
  "shortName": "渔业水域污染事故调查处理程序规定",
  "citationTitle": "《渔业水域污染事故调查处理程序规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "农业部令第13号",
  "publishedOn": "1997-03-26",
  "effectiveFrom": "1997-03-26",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1997-03/26/content_5721423.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/渔业水域污染事故调查处理程序规定(1997-03-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E4%B8%9A%E6%B0%B4%E5%9F%9F%E6%B1%A1%E6%9F%93%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E5%A4%84%E7%90%86%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A%281997-03-26%29.md",
- "header": [
-  "1997年3月26日 农业部令第13号公布",
-  "1997年3月26日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/渔业水域污染事故调查处理程序规定/versions/1997-03-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E4%B8%9A%E6%B0%B4%E5%9F%9F%E6%B1%A1%E6%9F%93%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E5%A4%84%E7%90%86%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A/versions/1997-03-26.md",
+ "verification": "official",
+ "preamble": [
+  "（1997年3月26日农业部令第13号公布 自1997年3月26日施行）"
  ],
  "articles": [
   {

@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d9dd85671325af7804b10ff4",
+ "id": "cnlaw-d6a185a0e1b166f2aa408b6d",
  "title": "通信行政处罚程序规定",
  "shortName": "通信行政处罚程序规定",
  "citationTitle": "《通信行政处罚程序规定》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
  "publishedOn": "2015-08-28",
  "effectiveFrom": "2015-08-28",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722725.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/通信行政处罚程序规定(2015-08-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E9%80%9A%E4%BF%A1%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A%282015-08-28%29.md",
- "header": [
-  "2007年12月20日 广电总局、信息产业部令第56号公布",
-  "2008年1月31日 施行",
-  "2015年8月28日 国家新闻出版广电总局令第3号公布的《关于修订部分规章和规范性文件的决定》修订"
+ "sourcePath": "corpus/部门规章/工业和信息化部/通信行政处罚程序规定/versions/2015-08-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E9%80%9A%E4%BF%A1%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A/versions/2015-08-28.md",
+ "verification": "official",
+ "preamble": [
+  "（2007年12月20日广电总局、信息产业部令第56号公布。自2008年1月31日起施行。根据2015年8月28日国家新闻出版广电总局令第3号公布的《关于修订部分规章和规范性文件的决定》修订。）"
  ],
  "articles": [
   {

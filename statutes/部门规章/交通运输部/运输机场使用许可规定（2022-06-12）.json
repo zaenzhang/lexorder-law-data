@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-56dabb64c37affbc175b1ab5",
+ "id": "cnlaw-ef66bdcb85a459ee21d3aca0",
  "title": "运输机场使用许可规定",
  "shortName": "运输机场使用许可规定",
  "citationTitle": "《运输机场使用许可规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2022-06-12",
  "effectiveFrom": "2019-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-06/30/content_5717874.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/运输机场使用许可规定(2022-06-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%BF%90%E8%BE%93%E6%9C%BA%E5%9C%BA%E4%BD%BF%E7%94%A8%E8%AE%B8%E5%8F%AF%E8%A7%84%E5%AE%9A%282022-06-12%29.md",
- "header": [
-  "2018年8月31日 交通运输部令第14号公布",
-  "2019年10月21日 交通运输部《关于修改〈运输机场使用许可规定〉的决定》第一次修正",
-  "2022年6月12日 交通运输部《关于修改〈运输机场使用许可规定〉的决定》第二次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/运输机场使用许可规定/versions/2022-06-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%BF%90%E8%BE%93%E6%9C%BA%E5%9C%BA%E4%BD%BF%E7%94%A8%E8%AE%B8%E5%8F%AF%E8%A7%84%E5%AE%9A/versions/2022-06-12.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年8月31日交通运输部令第14号公布　根据2019年10月21日交通运输部《关于修改〈运输机场使用许可规定〉的决定》第一次修正 根据2022年6月12日交通运输部《关于修改〈运输机场使用许可规定〉的决定》第二次修正）"
  ],
  "articles": [
   {

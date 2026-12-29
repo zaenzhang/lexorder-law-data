@@ -5,18 +5,22 @@
  "shortName": "石油、天然气管道保护条例",
  "citationTitle": "《石油、天然气管道保护条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
+ "docNumber": "中华人民共和国国务院令第33号",
  "publishedOn": "1989-03-12",
  "effectiveFrom": "1989-03-12",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2001-08-02",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.hubei.gov.cn/gbhis/1989/1989-8.pdf",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/石油、天然气管道保护条例(1989-03-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%9F%B3%E6%B2%B9%E3%80%81%E5%A4%A9%E7%84%B6%E6%B0%94%E7%AE%A1%E9%81%93%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B%281989-03-12%29.md",
- "header": [
-  "1989年3月12日 中华人民共和国国务院令第33号发布"
- ],
+ "sourcePath": "corpus/行政法规/石油、天然气管道保护条例/versions/1989-03-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%9F%B3%E6%B2%B9%E3%80%81%E5%A4%A9%E7%84%B6%E6%B0%94%E7%AE%A1%E9%81%93%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B/versions/1989-03-12.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -87,7 +91,7 @@
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 禁止任何单位和个人从事下列危及管道及其附属设施安全的行为：\n（一）在管道中心线两侧及附属设施场区外各五十米范围内，开山、爆破、燃放爆竹和修筑大型工程；\n（二）在管道中心线两测各五米范围内，取土、挖搪、采石、盖房、建温室、垒家畜棚圈和修筑其他建筑物；\n（三）在管道中心线两侧各五米范围内种植深根植物。",
+   "text": "第十二条 禁止任何单位和个人从事下列危及管道及其附属设施安全的行为：\n（一）在管道中心线两侧及附属设施场区外各五十米范围内，开山、爆破、燃放爆竹和修筑大型工程；\n（二）在管道中心线两侧各五米范围内，取土、挖塘、采石、盖房、建温室、垒家畜棚圈和修筑其他建筑物；\n（三）在管道中心线两侧各五米范围内种植深根植物。",
    "chapter": "第二章 安全保护"
   },
   {
@@ -204,5 +208,6 @@
    "text": "第三十一条 本条例自发布之日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

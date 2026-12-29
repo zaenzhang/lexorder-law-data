@@ -5,16 +5,19 @@
  "shortName": "人民警察使用武器和警械的规定",
  "citationTitle": "《人民警察使用武器和警械的规定》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1980-07-15",
  "effectiveFrom": "1980-07-15",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/人民警察使用武器和警械的规定(1980-07-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E4%BD%BF%E7%94%A8%E6%AD%A6%E5%99%A8%E5%92%8C%E8%AD%A6%E6%A2%B0%E7%9A%84%E8%A7%84%E5%AE%9A%281980-07-15%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/人民警察使用武器和警械的规定/versions/1980-07-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E4%BD%BF%E7%94%A8%E6%AD%A6%E5%99%A8%E5%92%8C%E8%AD%A6%E6%A2%B0%E7%9A%84%E8%A7%84%E5%AE%9A/versions/1980-07-15.md",
+ "verification": "unverified",
+ "preamble": [
   "1980年7月15日 公安部发布"
  ],
  "articles": [

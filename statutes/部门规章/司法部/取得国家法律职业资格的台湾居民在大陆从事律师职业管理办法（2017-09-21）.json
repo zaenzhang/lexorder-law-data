@@ -1,24 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-152ae24c4477a2a287821774",
+ "id": "cnlaw-e7dc3f205620a63142f6e1ec",
  "title": "取得国家法律职业资格的台湾居民在大陆从事律师职业管理办法",
  "shortName": "取得国家法律职业资格的台湾居民在大陆从事律师职业管理办法",
  "citationTitle": "《取得国家法律职业资格的台湾居民在大陆从事律师职业管理办法》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
  "publishedOn": "2017-09-21",
  "effectiveFrom": "2017-09-21",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "2009-01-01",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2008-12/21/content_5713672.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/取得国家法律职业资格的台湾居民在大陆从事律师职业管理办法(2017-09-21).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%8F%96%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%B3%95%E5%BE%8B%E8%81%8C%E4%B8%9A%E8%B5%84%E6%A0%BC%E7%9A%84%E5%8F%B0%E6%B9%BE%E5%B1%85%E6%B0%91%E5%9C%A8%E5%A4%A7%E9%99%86%E4%BB%8E%E4%BA%8B%E5%BE%8B%E5%B8%88%E8%81%8C%E4%B8%9A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-09-21%29.md",
- "header": [
-  "2008年12月21日 司法部令第115号发布",
-  "2017年9月21日 《司法部关于修改〈取得国家法律职业资格的台湾居民在大陆从事律师职业管理办法〉的决定》修正"
+ "sourcePath": "corpus/部门规章/司法部/取得国家法律职业资格的台湾居民在大陆从事律师职业管理办法/versions/2017-09-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%8F%96%E5%BE%97%E5%9B%BD%E5%AE%B6%E6%B3%95%E5%BE%8B%E8%81%8C%E4%B8%9A%E8%B5%84%E6%A0%BC%E7%9A%84%E5%8F%B0%E6%B9%BE%E5%B1%85%E6%B0%91%E5%9C%A8%E5%A4%A7%E9%99%86%E4%BB%8E%E4%BA%8B%E5%BE%8B%E5%B8%88%E8%81%8C%E4%B8%9A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-09-21.md",
+ "verification": "official",
+ "preamble": [
+  "(2008年12月21日司法部令第115号发布　根据2017年9月21日《司法部关于修改〈取得国家法律职业资格的台湾居民在大陆从事律师职业管理办法〉的决定》修正)"
  ],
  "articles": [
   {

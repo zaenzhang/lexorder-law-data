@@ -12,15 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTM3MDBiNzFkNTk%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413700b71d59",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国民用核设施安全监督管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E7%94%A8%E6%A0%B8%E8%AE%BE%E6%96%BD%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国民用核设施安全监督管理条例/versions/1986-10-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E7%94%A8%E6%A0%B8%E8%AE%BE%E6%96%BD%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/1986-10-29.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国民用核设施",
-  "安全监督管理条例",
   "(1986年10月29日国务院发布　自发布之日起施行)"
  ],
  "articles": [
@@ -165,7 +164,7 @@
   {
    "number": 24,
    "label": "第二十四条",
-   "text": "第二十四条 本条例中下列用语的含义是：\n(一)\"核设施\"是指本条例第二条中所列出的各项民用核设施。\n(二)\"核设施安全许可证件\"是指为了进行与核设施有关的选址定点、建造、调试、运行和退役等特定活动，由国家核安全局颁发的书面批准文件。\n(三)\"营运单位\"是指申请或持有核设施安全许可证，可以经营和运行核设施的组织。\n(四)\"核设施主管部门\"是指对核设施营运单位负有领导责任的国务院和省、自治区、直辖市人民政府的有关行政机关。\n(五)\"核事故\"是指核设施内的核燃料、放射性产物、废料或运入运出核设施的核材料所发生的放射性、毒害性、爆炸性或其他危害性事故，或一系列事故。",
+   "text": "第二十四条 本条例中下列用语的含义是：\n(一)“核设施”是指本条例第二条中所列出的各项民用核设施。\n(二)“核设施安全许可证件”是指为了进行与核设施有关的选址定点、建造、调试、运行和退役等特定活动，由国家核安全局颁发的书面批准文件。\n(三)“营运单位”是指申请或持有核设施安全许可证，可以经营和运行核设施的组织。\n(四)“核设施主管部门”是指对核设施营运单位负有领导责任的国务院和省、自治区、直辖市人民政府的有关行政机关。\n(五)“核事故”是指核设施内的核燃料、放射性产物、废料或运入运出核设施的核材料所发生的放射性、毒害性、爆炸性或其他危害性事故，或一系列事故。",
    "chapter": "第六章 附则"
   },
   {

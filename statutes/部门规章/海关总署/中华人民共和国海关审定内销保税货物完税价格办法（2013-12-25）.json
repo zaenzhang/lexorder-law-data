@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f667a636415b62cb5fbfccaf",
+ "id": "cnlaw-2fde6e6718584d0704d1ce80",
  "title": "中华人民共和国海关审定内销保税货物完税价格办法",
  "shortName": "海关审定内销保税货物完税价格办法",
  "citationTitle": "《中华人民共和国海关审定内销保税货物完税价格办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第211号",
  "publishedOn": "2013-12-25",
  "effectiveFrom": "2014-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2013-12/25/content_5723387.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关审定内销保税货物完税价格办法(2013-12-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E5%AE%A1%E5%AE%9A%E5%86%85%E9%94%80%E4%BF%9D%E7%A8%8E%E8%B4%A7%E7%89%A9%E5%AE%8C%E7%A8%8E%E4%BB%B7%E6%A0%BC%E5%8A%9E%E6%B3%95%282013-12-25%29.md",
- "header": [
-  "2013年12月25日 海关总署令第211号公布",
-  "2014年2月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关审定内销保税货物完税价格办法/versions/2013-12-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E5%AE%A1%E5%AE%9A%E5%86%85%E9%94%80%E4%BF%9D%E7%A8%8E%E8%B4%A7%E7%89%A9%E5%AE%8C%E7%A8%8E%E4%BB%B7%E6%A0%BC%E5%8A%9E%E6%B3%95/versions/2013-12-25.md",
+ "verification": "official",
+ "preamble": [
+  "（2013年12月25日海关总署令第211号公布，自2014年2月1日起施行）"
  ],
  "articles": [
   {

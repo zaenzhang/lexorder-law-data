@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-78ac90d61d8c498682686f9a",
+ "id": "cnlaw-757436f7eee6a51636cf100e",
  "title": "中华人民共和国海关《海峡两岸经济合作框架协议》项下进出口货物原产地管理办法",
  "shortName": "海关《海峡两岸经济合作框架协议》项下进出口货物原产地管理办法",
  "citationTitle": "《中华人民共和国海关《海峡两岸经济合作框架协议》项下进出口货物原产地管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第200号",
  "publishedOn": "2010-12-29",
  "effectiveFrom": "2011-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-12/29/content_5723438.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关《海峡两岸经济合作框架协议》项下进出口货物原产地管理办法(2010-12-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E3%80%8A%E6%B5%B7%E5%B3%A1%E4%B8%A4%E5%B2%B8%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E6%A1%86%E6%9E%B6%E5%8D%8F%E8%AE%AE%E3%80%8B%E9%A1%B9%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%8E%9F%E4%BA%A7%E5%9C%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282010-12-29%29.md",
- "header": [
-  "2010年12月29日 海关总署令第200号发布",
-  "2011年1月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关《海峡两岸经济合作框架协议》项下进出口货物原产地管理办法/versions/2010-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E3%80%8A%E6%B5%B7%E5%B3%A1%E4%B8%A4%E5%B2%B8%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E6%A1%86%E6%9E%B6%E5%8D%8F%E8%AE%AE%E3%80%8B%E9%A1%B9%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%8E%9F%E4%BA%A7%E5%9C%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2010-12-29.md",
+ "verification": "official",
+ "preamble": [
+  "（2010年12月29日海关总署令第200号发布 自2011年1月1日起施行）"
  ],
  "articles": [
   {

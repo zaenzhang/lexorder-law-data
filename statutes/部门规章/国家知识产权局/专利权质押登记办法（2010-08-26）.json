@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-bae230838299a650e9f0bf08",
+ "id": "cnlaw-9f738293b8aa30068a3c2c33",
  "title": "专利权质押登记办法",
  "shortName": "专利权质押登记办法",
  "citationTitle": "《专利权质押登记办法》",
  "level": "部门规章",
  "issuer": "国家知识产权局",
+ "office": "国家知识产权局",
+ "docType": "部门规章",
  "publishedOn": "2010-08-26",
  "effectiveFrom": "2010-10-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2021-11-15",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2010/content_1758225.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家知识产权局/专利权质押登记办法(2010-08-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80/%E4%B8%93%E5%88%A9%E6%9D%83%E8%B4%A8%E6%8A%BC%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95%282010-08-26%29.md",
- "header": [
-  "2010年8月26日 国家知识产权局令第56号公布",
-  "2010年10月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/国家知识产权局/专利权质押登记办法/versions/2010-08-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80/%E4%B8%93%E5%88%A9%E6%9D%83%E8%B4%A8%E6%8A%BC%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95/versions/2010-08-26.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -128,7 +130,8 @@
   {
    "number": 22,
    "label": "第二十二条",
-   "text": "第二十二条 本办法自2010年10月1日起施行。1996年9月19日中华人民共和国专利局令第八号发布的《专利权质押合同登记管理暂行办法》同时废止。"
+   "text": "第二十二条 本办法自2010年10月1日起施行。1996年9月19日中华人民共和国专利局令第8号发布的《专利权质押合同登记管理暂行办法》同时废止。"
   }
- ]
+ ],
+ "validity": "已修改"
 }

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d78c15472546889380f1f680",
+ "id": "cnlaw-c3e432fab242dca212b8e75f",
  "title": "船舶无线电台执照核发办法",
  "shortName": "船舶无线电台执照核发办法",
  "citationTitle": "《船舶无线电台执照核发办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "1989-02-10",
  "effectiveFrom": "1989-02-10",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1991-10/10/content_5718086.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/船舶无线电台执照核发办法(1989-02-10).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E6%97%A0%E7%BA%BF%E7%94%B5%E5%8F%B0%E6%89%A7%E7%85%A7%E6%A0%B8%E5%8F%91%E5%8A%9E%E6%B3%95%281989-02-10%29.md",
- "header": [
-  "1989年2月10日 （89）交无委字75号发布",
-  "1989年2月10日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/船舶无线电台执照核发办法/versions/1989-02-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E6%97%A0%E7%BA%BF%E7%94%B5%E5%8F%B0%E6%89%A7%E7%85%A7%E6%A0%B8%E5%8F%91%E5%8A%9E%E6%B3%95/versions/1989-02-10.md",
+ "verification": "official",
+ "preamble": [
+  "(1989年2月10日（89）交无委字75号发布 自1989年2月10日起施行)"
  ],
  "articles": [
   {

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-15b9e34eda9561dc2358fa18",
+ "id": "cnlaw-1384e315578d1f28b21ecfb8",
  "title": "长江干流桥区航标设置及维护管理规定",
  "shortName": "长江干流桥区航标设置及维护管理规定",
  "citationTitle": "《长江干流桥区航标设置及维护管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "1996-03-14",
  "effectiveFrom": "1996-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1996-04/14/content_5717909.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/长江干流桥区航标设置及维护管理规定(1996-03-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%95%BF%E6%B1%9F%E5%B9%B2%E6%B5%81%E6%A1%A5%E5%8C%BA%E8%88%AA%E6%A0%87%E8%AE%BE%E7%BD%AE%E5%8F%8A%E7%BB%B4%E6%8A%A4%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%281996-03-14%29.md",
- "header": [
-  "1996年3月14日 交通部交基发〔1996〕489号公布",
-  "1996年9月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/长江干流桥区航标设置及维护管理规定/versions/1996-03-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%95%BF%E6%B1%9F%E5%B9%B2%E6%B5%81%E6%A1%A5%E5%8C%BA%E8%88%AA%E6%A0%87%E8%AE%BE%E7%BD%AE%E5%8F%8A%E7%BB%B4%E6%8A%A4%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1996-03-14.md",
+ "verification": "official",
+ "preamble": [
+  "(1996年3月14日交通部交基发〔1996〕489号公布 自1996年9月1日起施行)"
  ],
  "articles": [
   {

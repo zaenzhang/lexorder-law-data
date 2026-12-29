@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f828b89e62aa706a69b61278",
+ "id": "cnlaw-f078c68a6dcd8a6879441846",
  "title": "拖拉机和联合收割机驾驶证管理规定",
  "shortName": "拖拉机和联合收割机驾驶证管理规定",
  "citationTitle": "《拖拉机和联合收割机驾驶证管理规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2018-01-15",
  "effectiveFrom": "2018-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-01/15/content_5721301.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/拖拉机和联合收割机驾驶证管理规定(2018-01-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%8B%96%E6%8B%89%E6%9C%BA%E5%92%8C%E8%81%94%E5%90%88%E6%94%B6%E5%89%B2%E6%9C%BA%E9%A9%BE%E9%A9%B6%E8%AF%81%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282018-01-15%29.md",
- "header": [
-  "2018年1月15日 农业部令2018年第1号公布",
-  "2018年6月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/拖拉机和联合收割机驾驶证管理规定/versions/2018-01-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%8B%96%E6%8B%89%E6%9C%BA%E5%92%8C%E8%81%94%E5%90%88%E6%94%B6%E5%89%B2%E6%9C%BA%E9%A9%BE%E9%A9%B6%E8%AF%81%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2018-01-15.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年1月15日农业部令2018年第1号公布 自2018年6月1日起施行）"
  ],
  "articles": [
   {

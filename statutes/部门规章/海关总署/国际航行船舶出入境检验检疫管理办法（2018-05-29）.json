@@ -1,25 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8ac57641552af01e4c03d213",
+ "id": "cnlaw-669f32e6610e45cdbce1f050",
  "title": "国际航行船舶出入境检验检疫管理办法",
  "shortName": "国际航行船舶出入境检验检疫管理办法",
  "citationTitle": "《国际航行船舶出入境检验检疫管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2018-05-29",
  "effectiveFrom": "2003-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-05/29/content_5723420.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/国际航行船舶出入境检验检疫管理办法(2018-05-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E5%9B%BD%E9%99%85%E8%88%AA%E8%A1%8C%E8%88%B9%E8%88%B6%E5%87%BA%E5%85%A5%E5%A2%83%E6%A3%80%E9%AA%8C%E6%A3%80%E7%96%AB%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282018-05-29%29.md",
- "header": [
-  "2002年12月31日 国家质量监督检验检疫总局令第38号公布",
-  "2018年3月6日 国家质量监督检验检疫总局令第196号《国家质量监督检验检疫总局关于废止和修改部分规章的决定》第一次修正",
-  "2018年4月28日 海关总署令第238号《海关总署关于修改部分规章的决定》第二次修正",
-  "2018年5月29日 海关总署第240号令《海关总署关于修改部分规章的决定》第三次修正"
+ "sourcePath": "corpus/部门规章/海关总署/国际航行船舶出入境检验检疫管理办法/versions/2018-05-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E5%9B%BD%E9%99%85%E8%88%AA%E8%A1%8C%E8%88%B9%E8%88%B6%E5%87%BA%E5%85%A5%E5%A2%83%E6%A3%80%E9%AA%8C%E6%A3%80%E7%96%AB%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2018-05-29.md",
+ "verification": "official",
+ "preamble": [
+  "（2002年12月31日国家质量监督检验检疫总局令第38号公布　根据2018年3月6日国家质量监督检验检疫总局令第196号《国家质量监督检验检疫总局关于废止和修改部分规章的决定》第一次修正　根据2018年4月28日海关总署令第238号《海关总署关于修改部分规章的决定》第二次修正　根据2018年5月29日海关总署第240号令《海关总署关于修改部分规章的决定》第三次修正）"
  ],
  "articles": [
   {

@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-2ce71c68dab79ff3f84e3c0f",
+ "id": "cnlaw-ed74ffeb465454d58879ad24",
  "title": "信息技术产品国家通用语言文字使用管理规定",
  "shortName": "信息技术产品国家通用语言文字使用管理规定",
  "citationTitle": "《信息技术产品国家通用语言文字使用管理规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2023-01-03",
  "effectiveFrom": "2023-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2023/content_5741255.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/信息技术产品国家通用语言文字使用管理规定(2023-01-03).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E4%BA%A7%E5%93%81%E5%9B%BD%E5%AE%B6%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282023-01-03%29.md",
- "header": [
-  "2023年1月3日 中华人民共和国教育部令第54号公布",
-  "2023年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/信息技术产品国家通用语言文字使用管理规定/versions/2023-01-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E4%BA%A7%E5%93%81%E5%9B%BD%E5%AE%B6%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2023-01-03.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为规范信息技术产品国家通用语言文字使用，保障信息化条件下语言生活和谐健康发展，根据《中华人民共和国国家通用语言文字法》《中华人民共和国标准化法》《中华人民共和国产品质量法》《出版管理条例》《互联网信息服务管理办法》等法律、行政法规，制定本规定。"
+   "text": "第一条 为规范信息技术产品国家通用语言文字使用，保障信息化条件下语言生活和谐健康发展，根据《中华人民共和国国家通用语言文字法》、《中华人民共和国标准化法》、《中华人民共和国产品质量法》、《出版管理条例》、《互联网信息服务管理办法》等法律、行政法规，制定本规定。"
   },
   {
    "number": 2,
@@ -103,7 +103,7 @@
   {
    "number": 17,
    "label": "第十七条",
-   "text": "第十七条 基础软件处理国家通用语言文字违反本规定第五条的，由国务院语言文字工作部门会同有关主管部门督促软件生产方限期改正。拒不改正的，由主管部门依据《中华人民共和国标准化法》《中华人民共和国产品质量法》等法律法规予以处理。"
+   "text": "第十七条 基础软件处理国家通用语言文字违反本规定第五条的，由国务院语言文字工作部门会同有关主管部门督促软件生产方限期改正。拒不改正的，由主管部门依据《中华人民共和国标准化法》、《中华人民共和国产品质量法》等法律法规予以处理。"
   },
   {
    "number": 18,

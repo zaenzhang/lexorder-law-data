@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c3b0456e873dfd69711b912a",
+ "id": "cnlaw-ef11e613f42090984fe144ec",
  "title": "中华人民共和国海关进出口货物集中申报管理办法",
  "shortName": "海关进出口货物集中申报管理办法",
  "citationTitle": "《中华人民共和国海关进出口货物集中申报管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2018-11-23",
  "effectiveFrom": "2008-05-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-11/23/content_5723353.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关进出口货物集中申报管理办法(2018-11-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E9%9B%86%E4%B8%AD%E7%94%B3%E6%8A%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282018-11-23%29.md",
- "header": [
-  "2008年1月24日 海关总署令第169号发布",
-  "2014年3月13日 海关总署令第218号《海关总署关于修改部分规章的决定》第一次修改",
-  "2018年11月23日 海关总署令第243号《海关总署关于修改部分规章的决定》第二次修改"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关进出口货物集中申报管理办法/versions/2018-11-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E9%9B%86%E4%B8%AD%E7%94%B3%E6%8A%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2018-11-23.md",
+ "verification": "unverified",
+ "preamble": [
+  "（2008年1月24日海关总署令第169号发布 根据2014年3月13日海关总署令第218号《海关总署关于修改部分规章的决定》第一次修改 根据2018年11月23日海关总署令第243号《海关总署关于修改部分规章的决定》第二次修改）"
  ],
  "articles": [
   {

@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d64d6a1dddd2f96ce00b1715",
+ "id": "cnlaw-d20c7fbf86b554da312493cb",
  "title": "中华人民共和国海关注册登记和备案企业信用管理办法",
  "shortName": "海关注册登记和备案企业信用管理办法",
  "citationTitle": "《中华人民共和国海关注册登记和备案企业信用管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第251号",
  "publishedOn": "2021-09-13",
  "effectiveFrom": "2021-11-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-09/06/content_5723371.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关注册登记和备案企业信用管理办法(2021-09-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E6%B3%A8%E5%86%8C%E7%99%BB%E8%AE%B0%E5%92%8C%E5%A4%87%E6%A1%88%E4%BC%81%E4%B8%9A%E4%BF%A1%E7%94%A8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282021-09-13%29.md",
- "header": [
-  "2021年9月13日 海关总署令第251号公布",
-  "2021年11月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关注册登记和备案企业信用管理办法/versions/2021-09-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E6%B3%A8%E5%86%8C%E7%99%BB%E8%AE%B0%E5%92%8C%E5%A4%87%E6%A1%88%E4%BC%81%E4%B8%9A%E4%BF%A1%E7%94%A8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-09-13.md",
+ "verification": "official",
+ "preamble": [
+  "（2021年9月13日海关总署令第251号公布 自2021年11月1日起施行）"
  ],
  "articles": [
   {

@@ -7,26 +7,27 @@
  "level": "司法解释",
  "office": "最高人民法院",
  "docType": "司法解释",
+ "docNumber": "法释〔2013〕19号",
  "publishedOn": "2013-07-26",
  "effectiveFrom": "2013-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ1ZmZiYmU0MTAxNWZmYzQ2OWExMTA4OWE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/5614.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于人民法院办理自赔案件程序的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%8A%9E%E7%90%86%E8%87%AA%E8%B5%94%E6%A1%88%E4%BB%B6%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于人民法院办理自赔案件程序的规定/versions/2013-07-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%8A%9E%E7%90%86%E8%87%AA%E8%B5%94%E6%A1%88%E4%BB%B6%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2013-07-26.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国最高人民法院",
-  "公 告",
-  "最高人民法院《关于人民法院办理自赔案件程序的规定》已于2013年4月1日由最高人民法院审判委员会第1573次会议通过，现予公布，自2013年9月1日起施行。",
+  "《最高人民法院关于人民法院办理自赔案件程序的规定》已于2013年4月1日由最高人民法院审判委员会第1573次会议通过，现予公布，自2013年9月1日起施行。",
+  "最高人民法院",
   "2013年7月26日",
+  "法释〔2013〕19号",
   "最高人民法院",
   "关于人民法院办理自赔案件程序的规定",
-  "法释〔2013〕19号",
-  "（2013年4月1日最高人民法院审判委员会第1573次会议通过　2013年7月26日最高人民法院公告公布　自2013年9月1日起施行）",
+  "（2013年4月1日最高人民法院审判委员会第1573次会议通过）",
   "根据《中华人民共和国国家赔偿法》，结合人民法院国家赔偿工作实际，对人民法院办理自赔案件的程序作如下规定："
  ],
  "articles": [
@@ -88,7 +89,7 @@
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 人民法院应当自收到赔偿申请之日起两个月内作出是否赔偿的决定，并制作国家赔偿决定书。\n申请人向人民法院申请委托鉴定、评估的，鉴定、评估期间不计入办理期限。"
+   "text": "第十二条 人民法院应当自收到赔偿申请之日起两个月内作出是否赔偿的决定,并制作国家赔偿决定书。\n申请人向人民法院申请委托鉴定、评估的，鉴定、评估期间不计入办理期限。"
   },
   {
    "number": 13,

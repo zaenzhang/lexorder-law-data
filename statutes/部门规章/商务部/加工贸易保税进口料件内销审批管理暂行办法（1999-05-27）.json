@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-74507f69a81bbab3ea9b987b",
+ "id": "cnlaw-b07cb2c70d36999937004392",
  "title": "加工贸易保税进口料件内销审批管理暂行办法",
  "shortName": "加工贸易保税进口料件内销审批管理暂行办法",
  "citationTitle": "《加工贸易保税进口料件内销审批管理暂行办法》",
@@ -12,15 +12,15 @@
  "effectiveFrom": "1999-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_480986b67f504f5a82728ae5b45238d2.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/1999-05/27/content_5712340.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/加工贸易保税进口料件内销审批管理暂行办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E4%BF%9D%E7%A8%8E%E8%BF%9B%E5%8F%A3%E6%96%99%E4%BB%B6%E5%86%85%E9%94%80%E5%AE%A1%E6%89%B9%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/部门规章/商务部/加工贸易保税进口料件内销审批管理暂行办法/versions/1999-05-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E4%BF%9D%E7%A8%8E%E8%BF%9B%E5%8F%A3%E6%96%99%E4%BB%B6%E5%86%85%E9%94%80%E5%AE%A1%E6%89%B9%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/1999-05-27.md",
+ "verification": "official",
  "preamble": [
-  "(1999年5月27日对外贸易经济合作部外经贸管发〔1999〕315号公布　自1999年6月1日起施行)"
+  "（1999年5月27日对外贸易经济合作部外经贸管发〔1999〕315号公布　自1999年6月1日起施行）"
  ],
  "articles": [
   {
@@ -93,5 +93,6 @@
    "label": "第十四条",
    "text": "第十四条 本办法自1999年6月1日起执行。"
   }
- ]
+ ],
+ "validity": "有效"
 }

@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-66d8440795b25f8064e6f620",
+ "title": "最高人民法院关于财产保险单能否用于抵押的复函",
+ "shortName": "最高人民法院关于财产保险单能否用于抵押的复函",
+ "citationTitle": "《最高人民法院关于财产保险单能否用于抵押的复函》",
+ "level": "司法解释",
+ "office": "最高人民法院",
+ "docType": "司法解释",
+ "docNumber": "法函〔1992〕47号",
+ "publishedOn": "1992-04-02",
+ "effectiveFrom": "1992-04-02",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/fd2879e8f9a960da1b9b8e4e65b22e.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于财产保险单能否用于抵押的复函/versions/1992-04-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E8%B4%A2%E4%BA%A7%E4%BF%9D%E9%99%A9%E5%8D%95%E8%83%BD%E5%90%A6%E7%94%A8%E4%BA%8E%E6%8A%B5%E6%8A%BC%E7%9A%84%E5%A4%8D%E5%87%BD/versions/1992-04-02.md",
+ "verification": "official",
+ "paragraphs": [
+  "最高人民法院",
+  "关于财产保险单能否用于抵押的复函",
+  "法函〔1992〕47号",
+  "江西省高级人民法院：",
+  "你院赣法经〔1991〕6号《关于保险单能否抵押的请示》收悉。经商中国人民银行和中国人民保险公司，答复如下：",
+  "依照《中华人民共和国民法通则》第八十九条第（二）项的规定，抵押物应当是特定的、可以折价或变卖的财产。财产保险单是保险人与被保险人订立保险合同的书面证明，并不是有价证券，也不是可以折价或者变卖的财产。因此，财产保险单不能用于抵押。",
+  "1992年4月2日"
+ ]
+}

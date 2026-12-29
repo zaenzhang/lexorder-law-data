@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c217577b4f461358391a1bbd",
+ "id": "cnlaw-9ad789d2101b6cca3fdd687d",
  "title": "省级行政区域界线联合检查实施办法",
  "shortName": "省级行政区域界线联合检查实施办法",
  "citationTitle": "《省级行政区域界线联合检查实施办法》",
  "level": "部门规章",
  "issuer": "民政部",
+ "office": "民政部",
+ "docType": "部门规章",
+ "docNumber": "民政部令第28号",
  "publishedOn": "2005-06-28",
  "effectiveFrom": "2005-06-28",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2005-06/28/content_5713131.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/民政部/省级行政区域界线联合检查实施办法(2005-06-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E7%9C%81%E7%BA%A7%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%9F%9F%E7%95%8C%E7%BA%BF%E8%81%94%E5%90%88%E6%A3%80%E6%9F%A5%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282005-06-28%29.md",
- "header": [
-  "2005年6月28日 民政部令第28号公布 自公布之日施行"
+ "sourcePath": "corpus/部门规章/民政部/省级行政区域界线联合检查实施办法/versions/2005-06-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E7%9C%81%E7%BA%A7%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%9F%9F%E7%95%8C%E7%BA%BF%E8%81%94%E5%90%88%E6%A3%80%E6%9F%A5%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2005-06-28.md",
+ "verification": "official",
+ "preamble": [
+  "(2005年6月28日民政部令第28号公布 自公布之日起施行)"
  ],
  "articles": [
   {
@@ -27,7 +32,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 本办法所称省级行政区域界线联合检查（以下简称“联检”），是指毗邻的省、自治区、直辖市人民政府联合组织对已勘定的省级行政区域界线管理情况进行检查，并对发现问题进行处理的一项法定工作制度。"
+   "text": "第二条 本办法所称省级行政区域界线联合检查（以下简称“联检”）,是指毗邻的省、自治区、直辖市人民政府联合组织对已勘定的省级行政区域界线管理情况进行检查，并对发现问题进行处理的一项法定工作制度。"
   },
   {
    "number": 3,

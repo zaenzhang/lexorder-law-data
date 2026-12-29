@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5961da0f3589746e9e8b5209",
+ "id": "cnlaw-9d7dd48d60442f3c440f388b",
  "title": "房屋建筑和市政基础设施工程质量监督管理规定",
  "shortName": "房屋建筑和市政基础设施工程质量监督管理规定",
  "citationTitle": "《房屋建筑和市政基础设施工程质量监督管理规定》",
  "level": "部门规章",
  "issuer": "住房和城乡建设部",
+ "office": "住房和城乡建设部",
+ "docType": "部门规章",
  "publishedOn": "2010-08-01",
  "effectiveFrom": "2010-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2010/content_1765289.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/住房和城乡建设部/房屋建筑和市政基础设施工程质量监督管理规定(2010-08-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E6%88%BF%E5%B1%8B%E5%BB%BA%E7%AD%91%E5%92%8C%E5%B8%82%E6%94%BF%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282010-08-01%29.md",
- "header": [
-  "2010年8月1日 中华人民共和国住房和城乡建设部令第5号发布",
-  "2010年9月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/住房和城乡建设部/房屋建筑和市政基础设施工程质量监督管理规定/versions/2010-08-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E6%88%BF%E5%B1%8B%E5%BB%BA%E7%AD%91%E5%92%8C%E5%B8%82%E6%94%BF%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2010-08-01.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -78,7 +78,7 @@
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 监督机构应当具备下列条件：\n（一）具有符合本规定第十三条规定的监督人员。人员数量由县级以上地方人民政府建设主管部门根据实际需要确定。监督人员应当占监督机构总人数的75%以上；\n（二）有固定的工作场所和满足工程质量监督检查工作需要的仪器、设备和工具等；\n（三）有健全的质量监督工作制度，具备与质量监督工作相适应的信息化管理条件。"
+   "text": "第十二条 监督机构应当具备下列条件：\n（一）具有符合本规定第十三条规定的监督人员。人员数量由县级以上地方人民政府建设主管部门根据实际需要确定。监督人员应当占监督机构总人数的75%以上。\n（二）有固定的工作场所和满足工程质量监督检查工作需要的仪器、设备和工具等。\n（三）有健全的质量监督工作制度，具备与质量监督工作相适应的信息化管理条件。"
   },
   {
    "number": 13,

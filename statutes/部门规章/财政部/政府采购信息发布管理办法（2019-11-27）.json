@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f0467a25e3d55ad1a800a6ff",
+ "id": "cnlaw-c2562bcc6e355ebb627f3694",
  "title": "政府采购信息发布管理办法",
  "shortName": "政府采购信息发布管理办法",
  "citationTitle": "《政府采购信息发布管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2019-11-27",
  "effectiveFrom": "2020-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5581073.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/政府采购信息发布管理办法(2019-11-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E4%BF%A1%E6%81%AF%E5%8F%91%E5%B8%83%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282019-11-27%29.md",
- "header": [
-  "2019年11月27日 财政部中华人民共和国财政部令第101号公布",
-  "2020年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/财政部/政府采购信息发布管理办法/versions/2019-11-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E4%BF%A1%E6%81%AF%E5%8F%91%E5%B8%83%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-11-27.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了规范政府采购信息发布行为，提高政府采购透明度，根据《中华人民共和国政府采购法》《中华人民共和国政府采购法实施条例》等有关法律、行政法规，制定本办法。"
+   "text": "第一条 为了规范政府采购信息发布行为，提高政府采购透明度，根据《中华人民共和国政府采购法》、《中华人民共和国政府采购法实施条例》等有关法律、行政法规，制定本办法。"
   },
   {
    "number": 2,
@@ -108,7 +108,7 @@
   {
    "number": 18,
    "label": "第十八条",
-   "text": "第十八条 财政部门及其工作人员在政府采购信息发布活动中存在懒政怠政、滥用职权、玩忽职守、徇私舞弊等违法违纪行为的，依照《中华人民共和国政府采购法》《中华人民共和国公务员法》《中华人民共和国监察法》《中华人民共和国政府采购法实施条例》等国家有关规定追究相应责任；涉嫌犯罪的，依法移送有关国家机关处理。"
+   "text": "第十八条 财政部门及其工作人员在政府采购信息发布活动中存在懒政怠政、滥用职权、玩忽职守、徇私舞弊等违法违纪行为的，依照《中华人民共和国政府采购法》、《中华人民共和国公务员法》、《中华人民共和国监察法》、《中华人民共和国政府采购法实施条例》等国家有关规定追究相应责任；涉嫌犯罪的，依法移送有关国家机关处理。"
   },
   {
    "number": 19,

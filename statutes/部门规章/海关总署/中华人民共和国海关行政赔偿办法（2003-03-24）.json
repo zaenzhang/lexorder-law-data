@@ -1,23 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-41102d78239cab1a2265c64d",
+ "id": "cnlaw-ca00e34ca6a4bbec1b528e7b",
  "title": "中华人民共和国海关行政赔偿办法",
  "shortName": "海关行政赔偿办法",
  "citationTitle": "《中华人民共和国海关行政赔偿办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第101号",
  "publishedOn": "2003-03-24",
  "effectiveFrom": "2003-05-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-10-28",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2003-03/24/content_5723334.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关行政赔偿办法(2003-03-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E8%A1%8C%E6%94%BF%E8%B5%94%E5%81%BF%E5%8A%9E%E6%B3%95%282003-03-24%29.md",
- "header": [
-  "2003年3月24日 海关总署令第101号发布",
-  "2003年5月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关行政赔偿办法/versions/2003-03-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E8%A1%8C%E6%94%BF%E8%B5%94%E5%81%BF%E5%8A%9E%E6%B3%95/versions/2003-03-24.md",
+ "verification": "official",
+ "preamble": [
+  "（2003年3月24日海关总署令第101号发布 自2003年5月1日起施行）"
  ],
  "articles": [
   {
@@ -416,5 +422,6 @@
    "text": "第六十六条 本办法自2003年5月1日起施行，《中华人民共和国海关关于查验货物、物品造成损坏的赔偿办法》（〔87〕署货字650号）、《海关总署关于转发〈国务院办公厅关于实施中华人民共和国国家赔偿法的通知〉的通知》（署法〔1995〕57号）同时废止。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

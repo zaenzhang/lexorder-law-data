@@ -5,16 +5,19 @@
  "shortName": "外国侨民出入及居留暂行规则",
  "citationTitle": "《外国侨民出入及居留暂行规则》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1951-11-28",
  "effectiveFrom": "1951-11-28",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/外国侨民出入及居留暂行规则(1951-11-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%96%E5%9B%BD%E4%BE%A8%E6%B0%91%E5%87%BA%E5%85%A5%E5%8F%8A%E5%B1%85%E7%95%99%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99%281951-11-28%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/外国侨民出入及居留暂行规则/versions/1951-11-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%96%E5%9B%BD%E4%BE%A8%E6%B0%91%E5%87%BA%E5%85%A5%E5%8F%8A%E5%B1%85%E7%95%99%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99/versions/1951-11-28.md",
+ "verification": "unverified",
+ "preamble": [
   "1951年11月28日 发布"
  ],
  "articles": [

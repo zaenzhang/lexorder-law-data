@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c6969a69582b040f91363561",
+ "id": "cnlaw-74c752f96af7bbdb41f52cc1",
  "title": "中华人民共和国海关《中华人民共和国政府和新加坡共和国政府自由贸易协定》项下进出口货物原产地管理办法",
  "shortName": "海关《中华人民共和国政府和新加坡共和国政府自由贸易协定》项下进出口货物原产地管理办法",
  "citationTitle": "《中华人民共和国海关《中华人民共和国政府和新加坡共和国政府自由贸易协定》项下进出口货物原产地管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2011-10-19",
  "effectiveFrom": "2009-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2011-10/19/content_5723444.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关《政府和新加坡共和国政府自由贸易协定》项下进出口货物原产地管理办法(2011-10-19).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E3%80%8A%E6%94%BF%E5%BA%9C%E5%92%8C%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%85%B1%E5%92%8C%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%87%AA%E7%94%B1%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E3%80%8B%E9%A1%B9%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%8E%9F%E4%BA%A7%E5%9C%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282011-10-19%29.md",
- "header": [
-  "2008年12月26日 海关总署令第178号公布",
-  "2011年10月19日 海关总署令第203号《海关总署关于修改〈中华人民共和国海关《中华人民共和国政府和新加坡共和国政府自由贸易协定》项下进出口货物原产地管理办法〉的决定》修改"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关《中华人民共和国政府和新加坡共和国政府自由贸易协定》项下进出口货物原产地管理办法/versions/2011-10-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%92%8C%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%85%B1%E5%92%8C%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%87%AA%E7%94%B1%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E3%80%8B%E9%A1%B9%E4%B8%8B%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%8E%9F%E4%BA%A7%E5%9C%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2011-10-19.md",
+ "verification": "unverified",
+ "preamble": [
+  "（2008年12月26日海关总署令第178号公布 根据2011年10月19日海关总署令第203号《海关总署关于修改〈中华人民共和国海关《中华人民共和国政府和新加坡共和国政府自由贸易协定》项下进出口货物原产地管理办法〉的决定》修改）"
  ],
  "articles": [
   {
@@ -173,7 +176,7 @@
   {
    "number": 31,
    "label": "第三十一条",
-   "text": "第三十一条 本办法自2009年1月1日起施行。\n附件：1.新加坡原产地证书（样本）.doc\n2.《中华人民共和国政府和新加坡共和国政府自由贸易协定》项下进口货物原产资格申明.doc\n3.中国原产地证书格式（样本）.doc"
+   "text": "第三十一条 本办法自2009年1月1日起施行。"
   }
  ]
 }

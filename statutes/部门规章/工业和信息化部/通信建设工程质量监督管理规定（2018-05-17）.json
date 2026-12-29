@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d7411d2a4773fbba8a781bba",
+ "id": "cnlaw-060ea4ca35459087852fc5fb",
  "title": "通信建设工程质量监督管理规定",
  "shortName": "通信建设工程质量监督管理规定",
  "citationTitle": "《通信建设工程质量监督管理规定》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国工业和信息化部令第47号",
  "publishedOn": "2018-05-17",
  "effectiveFrom": "2018-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722714.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/通信建设工程质量监督管理规定(2018-05-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E9%80%9A%E4%BF%A1%E5%BB%BA%E8%AE%BE%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282018-05-17%29.md",
- "header": [
-  "2018年5月17日 中华人民共和国工业和信息化部令第47号公布",
-  "2018年7月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/通信建设工程质量监督管理规定/versions/2018-05-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E9%80%9A%E4%BF%A1%E5%BB%BA%E8%AE%BE%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2018-05-17.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年5月17日中华人民共和国工业和信息化部令第47号公布。自2018年7月1日起施行。）"
  ],
  "articles": [
   {
@@ -185,7 +189,7 @@
   {
    "number": 28,
    "label": "第二十八条",
-   "text": "第二十八条 工程质量责任主体有下列情形之一的，责令改正，可以处一万元以上三万元以下罚款：\n（一）违反本规定第二十条的规定，未按要求对影响工程质量的问题进行整改的；\n（二）违反本规定第二十七条的规定，不配合通信建设工程质量监督检查的；\n（三）通过质监管理平台提交虚假材料的。\n建设单位未依法办理通信建设工程质量监督申报或竣工验收备案手续的，依据《建设工程质量管理条例》第五十六条规定予以处罚。",
+   "text": "第二十八条 工程质量责任主体有下列情形之一的，责令改正，可以处一万元以上三万元以下罚款：\n（一）违反本规定第二十条的规定，未按要求对影响工程质量的问题进行整改的;\n（二）违反本规定第二十七条的规定，不配合通信建设工程质量监督检查的；\n（三）通过质监管理平台提交虚假材料的。\n建设单位未依法办理通信建设工程质量监督申报或竣工验收备案手续的，依据《建设工程质量管理条例》第五十六条规定予以处罚。",
    "chapter": "第四章 法律责任"
   },
   {

@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3YjYzYjY3OTAxN2I3YWY3NDQ5MTM0YTM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5595920.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/医疗器械监督管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/医疗器械监督管理条例/versions/2021-02-09.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2021-02-09.md",
+ "verification": "official",
  "preamble": [
-  "医疗器械监督管理条例",
   "（2000年1月4日中华人民共和国国务院令第276号公布　2014年2月12日国务院第39次常务会议修订通过　根据2017年5月4日《国务院关于修改〈医疗器械监督管理条例〉的决定》修订　2020年12月21日国务院第119次常务会议修订通过）"
  ],
  "articles": [

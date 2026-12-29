@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-9c60e4a6937d98db9e9ae7bb",
+ "title": "最高人民法院关于案件级别管辖几个问题的批复",
+ "shortName": "最高人民法院关于案件级别管辖几个问题的批复",
+ "citationTitle": "《最高人民法院关于案件级别管辖几个问题的批复》",
+ "level": "司法解释",
+ "office": "最高人民法院",
+ "docType": "司法解释",
+ "docNumber": "法复〔1996〕5号",
+ "publishedOn": "1996-05-07",
+ "effectiveFrom": "1996-05-07",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/8aa09ac8ce9e25f617bee5c94ca99c.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于案件级别管辖几个问题的批复/versions/1996-05-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E6%A1%88%E4%BB%B6%E7%BA%A7%E5%88%AB%E7%AE%A1%E8%BE%96%E5%87%A0%E4%B8%AA%E9%97%AE%E9%A2%98%E7%9A%84%E6%89%B9%E5%A4%8D/versions/1996-05-07.md",
+ "verification": "official",
+ "paragraphs": [
+  "最高人民法院",
+  "关于案件级别管辖几个问题的批复",
+  "法复〔1996〕5号",
+  "山东省高级人民法院：",
+  "你院鲁高法函〔1994〕37号请示及鲁高法函〔1995〕74号请示均已收悉。经研究，答复如下：",
+  "一、在当事人双方或一方全部没有履行合同义务的情况下，发生纠纷提起诉讼，如当事人在诉讼请求中明确要求全部履行合同的，应以合同总金额加上其他请求金额作为诉讼标的金额，并据以确定级别管辖；如当事人在诉讼请求中要求解除合同的，应以其具体的诉讼请求金额来确定诉讼标的金额，并据以确定级别管辖。",
+  "二、当事人在诉讼中增加诉讼请求从而加大诉讼标的金额，致使诉讼标的金额超过受诉法院级别管辖权限的，一般不再变动。但是当事人故意规避有关级别管辖等规定的除外。",
+  "三、按照级别管辖规定应当由上级人民法院管辖的案件，上级人民法院交由下级人民法院审理的，该下级人民法院不得再交其下级人民法院审理。",
+  "1996年5月7日"
+ ]
+}

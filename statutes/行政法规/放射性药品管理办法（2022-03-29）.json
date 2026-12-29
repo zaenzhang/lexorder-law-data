@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE4MGUwYTVkMDAxODExZTE0OTNiMzEyN2E%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff80818180e0a5d001811e1493b3127a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/放射性药品管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%94%BE%E5%B0%84%E6%80%A7%E8%8D%AF%E5%93%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/放射性药品管理办法/versions/2022-03-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%94%BE%E5%B0%84%E6%80%A7%E8%8D%AF%E5%93%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2022-03-29.md",
+ "verification": "official",
  "preamble": [
-  "放射性药品管理办法",
   "（1989年1月13日中华人民共和国国务院令第25号发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第一次修订　根据2017年3月1日《国务院关于修改和废止部分行政法规的决定》第二次修订　根据2022年3月29日《国务院关于修改和废止部分行政法规的决定》第三次修订）"
  ],
  "articles": [
@@ -29,25 +29,25 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了加强放射性药品的管理，根据《中华人民共和国药品管理法》（以下称《药品管理法》）的规定，制定本办法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 放射性药品是指用于临床诊断或者治疗的放射性核素制剂或者其标记药物。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 凡在中华人民共和国领域内进行放射性药品的研究、生产、经营、运输、使用、检验、监督管理的单位和个人都必须遵守本办法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国务院药品监督管理部门负责全国放射性药品监督管理工作。国务院国防科技工业主管部门依据职责负责与放射性药品有关的管理工作。国务院环境保护主管部门负责与放射性药品有关的辐射安全与防护的监督管理工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
@@ -185,13 +185,13 @@
    "number": 27,
    "label": "第二十七条",
    "text": "第二十七条 对违反本办法规定的单位或者个人，由县以上药品监督管理、卫生行政部门，按照《药品管理法》和有关法规的规定处罚。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 28,
    "label": "第二十八条",
    "text": "第二十八条 本办法自发布之日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

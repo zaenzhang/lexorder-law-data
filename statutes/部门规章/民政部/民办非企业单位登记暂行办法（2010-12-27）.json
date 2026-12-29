@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b898b88119c89640198c1409",
+ "id": "cnlaw-42397036311922b813c338f0",
  "title": "民办非企业单位登记暂行办法",
  "shortName": "民办非企业单位登记暂行办法",
  "citationTitle": "《民办非企业单位登记暂行办法》",
  "level": "部门规章",
  "issuer": "民政部",
+ "office": "民政部",
+ "docType": "部门规章",
  "publishedOn": "2010-12-27",
  "effectiveFrom": "2010-12-27",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1999-12/28/content_5713153.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/民政部/民办非企业单位登记暂行办法(2010-12-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E6%B0%91%E5%8A%9E%E9%9D%9E%E4%BC%81%E4%B8%9A%E5%8D%95%E4%BD%8D%E7%99%BB%E8%AE%B0%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282010-12-27%29.md",
- "header": [
-  "1999年12月28日 中华人民共和国民政部令第18号发布 自发布之日施行",
-  "2010年12月27日 《民政部关于废止、修改部分规章的决定》修订"
+ "sourcePath": "corpus/部门规章/民政部/民办非企业单位登记暂行办法/versions/2010-12-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E6%B0%91%E5%8A%9E%E9%9D%9E%E4%BC%81%E4%B8%9A%E5%8D%95%E4%BD%8D%E7%99%BB%E8%AE%B0%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2010-12-27.md",
+ "verification": "official",
+ "preamble": [
+  "(1999年12月28日中华人民共和国民政部令第18号发布 自发布之日起施行 根据2010年12月27日《民政部关于废止、修改部分规章的决定》修订)"
  ],
  "articles": [
   {

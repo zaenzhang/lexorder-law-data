@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6d1d1b2b5b5c3d72836d2529",
+ "id": "cnlaw-55cdbbfd6c3dca61d2a56c87",
  "title": "财政监督检查案件移送办法",
  "shortName": "财政监督检查案件移送办法",
  "citationTitle": "《财政监督检查案件移送办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2008-12-16",
  "effectiveFrom": "2008-12-16",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2008-12/16/content_5717175.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/财政监督检查案件移送办法(2008-12-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E7%9B%91%E7%9D%A3%E6%A3%80%E6%9F%A5%E6%A1%88%E4%BB%B6%E7%A7%BB%E9%80%81%E5%8A%9E%E6%B3%95%282008-12-16%29.md",
- "header": [
-  "2008年12月16日 财政部财政部令第53号公布",
-  "2009年2月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/财政监督检查案件移送办法/versions/2008-12-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E7%9B%91%E7%9D%A3%E6%A3%80%E6%9F%A5%E6%A1%88%E4%BB%B6%E7%A7%BB%E9%80%81%E5%8A%9E%E6%B3%95/versions/2008-12-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2008-12-16财政部财政部令第53号公布　2009-02-01实施）"
  ],
  "articles": [
   {

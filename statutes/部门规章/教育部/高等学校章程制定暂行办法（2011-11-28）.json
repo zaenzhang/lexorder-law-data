@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1adee00513c2e0a75f98665d",
+ "id": "cnlaw-114e10a70138797dccdfc899",
  "title": "高等学校章程制定暂行办法",
  "shortName": "高等学校章程制定暂行办法",
  "citationTitle": "《高等学校章程制定暂行办法》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2011-11-28",
  "effectiveFrom": "2012-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2012/content_2161723.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/高等学校章程制定暂行办法(2011-11-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E7%AB%A0%E7%A8%8B%E5%88%B6%E5%AE%9A%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282011-11-28%29.md",
- "header": [
-  "2011年11月28日 中华人民共和国教育部令第31号公布",
-  "2012年1月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/高等学校章程制定暂行办法/versions/2011-11-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E7%AB%A0%E7%A8%8B%E5%88%B6%E5%AE%9A%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2011-11-28.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -161,7 +161,7 @@
   {
    "number": 24,
    "label": "第二十四条",
-   "text": "第二十四条 章程报送核准应当提交以下材料：\n（一） 核准申请书；\n（二） 章程核准稿；\n（三） 对章程制定程序和主要内容的说明。",
+   "text": "第二十四条 章程报送核准应当提交以下材料：\n（一）核准申请书；\n（二）章程核准稿；\n（三）对章程制定程序和主要内容的说明。",
    "chapter": "第四章 章程核准与监督"
   },
   {
@@ -173,7 +173,7 @@
   {
    "number": 26,
    "label": "第二十六条",
-   "text": "第二十六条 核准机关应当自收到核准申请2个月内完成初步审查。涉及对核准稿条款、文字进行修改的，核准机关应当及时与学校进行沟通，提出修改意见。\n有下列情形之一的，核准机关可以提出时限，要求学校修改后，重新申请核准：\n（一） 违反法律、法规的；\n（二） 超越高等学校职权的；\n（三） 章程核准委员会未予通过或者提出重大修改意见的；\n（四） 违反本办法相关规定的；\n（五） 核准期间发现学校内部存在重大分歧的；\n（六） 有其他不宜核准情形的。",
+   "text": "第二十六条 核准机关应当自收到核准申请2个月内完成初步审查。涉及对核准稿条款、文字进行修改的，核准机关应当及时与学校进行沟通，提出修改意见。\n有下列情形之一的，核准机关可以提出时限，要求学校修改后，重新申请核准：\n（一）违反法律、法规的；\n（二）超越高等学校职权的；\n（三）章程核准委员会未予通过或者提出重大修改意见的；\n（四）违反本办法相关规定的；\n（五）核准期间发现学校内部存在重大分歧的；\n（六）有其他不宜核准情形的。",
    "chapter": "第四章 章程核准与监督"
   },
   {

@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e3b76b37267338d123c175d8",
+ "id": "cnlaw-4277d33d2588d1f34c031a00",
  "title": "中华人民共和国海关对国际航行船舶船员自用和船舶备用烟、酒的管理规定",
  "shortName": "海关对国际航行船舶船员自用和船舶备用烟、酒的管理规定",
  "citationTitle": "《中华人民共和国海关对国际航行船舶船员自用和船舶备用烟、酒的管理规定》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第2号",
  "publishedOn": "1988-10-27",
- "effectiveFrom": "1988-10-27",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1988-12-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1988-10/27/content_5723340.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关对国际航行船舶船员自用和船舶备用烟、酒的管理规定(1988-10-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E5%AF%B9%E5%9B%BD%E9%99%85%E8%88%AA%E8%A1%8C%E8%88%B9%E8%88%B6%E8%88%B9%E5%91%98%E8%87%AA%E7%94%A8%E5%92%8C%E8%88%B9%E8%88%B6%E5%A4%87%E7%94%A8%E7%83%9F%E3%80%81%E9%85%92%E7%9A%84%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%281988-10-27%29.md",
- "header": [
-  "1988年10月27日 海关总署令第2号发布",
-  "1988年12月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关对国际航行船舶船员自用和船舶备用烟、酒的管理规定/versions/1988-10-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E5%AF%B9%E5%9B%BD%E9%99%85%E8%88%AA%E8%A1%8C%E8%88%B9%E8%88%B6%E8%88%B9%E5%91%98%E8%87%AA%E7%94%A8%E5%92%8C%E8%88%B9%E8%88%B6%E5%A4%87%E7%94%A8%E7%83%9F%E3%80%81%E9%85%92%E7%9A%84%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1988-10-27.md",
+ "verification": "unverified",
+ "preamble": [
+  "（1988年10月27日海关总署令第2号发布 自1988年12月1日起施行）"
  ],
  "articles": [
   {

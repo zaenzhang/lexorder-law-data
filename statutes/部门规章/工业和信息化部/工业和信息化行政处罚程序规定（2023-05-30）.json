@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-baee4eb6a5333e72e50a12f6",
+ "id": "cnlaw-d4728a15dec98526c62947b4",
  "title": "工业和信息化行政处罚程序规定",
  "shortName": "工业和信息化行政处罚程序规定",
  "citationTitle": "《工业和信息化行政处罚程序规定》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "工业和信息化部令第63号",
  "publishedOn": "2023-05-30",
  "effectiveFrom": "2023-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202310/content_6909362.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/工业和信息化行政处罚程序规定(2023-05-30).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A%282023-05-30%29.md",
- "header": [
-  "2023年5月30日 工业和信息化部令第63号公布",
-  "2023年9月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/工业和信息化行政处罚程序规定/versions/2023-05-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A/versions/2023-05-30.md",
+ "verification": "official",
+ "preamble": [
+  "（2023年5月30日工业和信息化部令第63号公布，自2023年9月1日起施行。）"
  ],
  "articles": [
   {

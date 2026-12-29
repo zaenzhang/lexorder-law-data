@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY1ZGNhZjAxYmQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5dcaf01bd",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国戒严法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%88%92%E4%B8%A5%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国戒严法/versions/1996-03-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%88%92%E4%B8%A5%E6%B3%95/versions/1996-03-01.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国戒严法",
   "（1996年3月1日第八届全国人民代表大会常务委员会第十八次会议通过）",
   "目　　录"
  ],
@@ -130,7 +130,7 @@
   {
    "number": 18,
    "label": "第十八条",
-   "text": "第十八条 **　**戒严期间，对戒严地区的下列单位、场所，采取措施，加强警卫：\n（一）首脑机关；\n（二）军事机关和重要军事设施；\n（三）外国驻华使领馆、国际组织驻华代表机构和国宾下榻处；\n（四）广播电台、电视台、国家通讯社等重要新闻单位及其重要设施；\n（五）与国计民生有重大关系的公用企业和公共设施；\n（六）机场、火车站和港口；\n（七）监狱、劳教场所、看守所；\n（八）其他需要加强警卫的单位和场所。",
+   "text": "第十八条 戒严期间，对戒严地区的下列单位、场所，采取措施，加强警卫：\n（一）首脑机关；\n（二）军事机关和重要军事设施；\n（三）外国驻华使领馆、国际组织驻华代表机构和国宾下榻处；\n（四）广播电台、电视台、国家通讯社等重要新闻单位及其重要设施；\n（五）与国计民生有重大关系的公用企业和公共设施；\n（六）机场、火车站和港口；\n（七）监狱、劳教场所、看守所；\n（八）其他需要加强警卫的单位和场所。",
    "chapter": "第三章 实施戒严的措施"
   },
   {

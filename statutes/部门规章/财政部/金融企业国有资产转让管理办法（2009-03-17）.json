@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6c120f8a18b31c5e683a4c57",
+ "id": "cnlaw-b52d5d2c41cad2b1c6751789",
  "title": "金融企业国有资产转让管理办法",
  "shortName": "金融企业国有资产转让管理办法",
  "citationTitle": "《金融企业国有资产转让管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2009-03-17",
  "effectiveFrom": "2009-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2009-03/17/content_5717176.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/金融企业国有资产转让管理办法(2009-03-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E9%87%91%E8%9E%8D%E4%BC%81%E4%B8%9A%E5%9B%BD%E6%9C%89%E8%B5%84%E4%BA%A7%E8%BD%AC%E8%AE%A9%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282009-03-17%29.md",
- "header": [
-  "2009年3月17日 财政部财政部令第54号公布",
-  "2009年5月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/金融企业国有资产转让管理办法/versions/2009-03-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E9%87%91%E8%9E%8D%E4%BC%81%E4%B8%9A%E5%9B%BD%E6%9C%89%E8%B5%84%E4%BA%A7%E8%BD%AC%E8%AE%A9%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2009-03-17.md",
+ "verification": "official",
+ "preamble": [
+  "（2009-03-17财政部财政部令第54号公布　2009-05-01实施）"
  ],
  "articles": [
   {

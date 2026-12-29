@@ -1,26 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b7766c2a42279f4f600423e8",
+ "id": "cnlaw-ea189093e4474047606237fa",
  "title": "同业拆借管理办法",
  "shortName": "同业拆借管理办法",
  "citationTitle": "《同业拆借管理办法》",
  "level": "部门规章",
  "issuer": "中国人民银行",
+ "office": "中国人民银行",
+ "docType": "部门规章",
  "publishedOn": "2007-07-03",
  "effectiveFrom": "2007-08-06",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2008/content_923049.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国人民银行/同业拆借管理办法(2007-07-03).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E5%90%8C%E4%B8%9A%E6%8B%86%E5%80%9F%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282007-07-03%29.md",
- "header": [
-  "2007年8月6日 施行"
- ],
- "preamble": [
-  "同业拆借管理办法 （2007年7月3日中国人民银行令〔2007〕第3号发布 自2007年8月6日起施行）"
- ],
+ "sourcePath": "corpus/部门规章/中国人民银行/同业拆借管理办法/versions/2007-07-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E5%90%8C%E4%B8%9A%E6%8B%86%E5%80%9F%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2007-07-03.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -61,7 +59,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 申请进入同业拆借市场的金融机构应当具备以下条件：\n（一）在中华人民共和国境内依法设立；\n（二）有健全的同业拆借交易组织机构、风险管理制度和内部控制制度；\n（三）有专门从事同业拆借交易的人员；\n（四）主要监管指标符合中国人民银行和有关监管部门的规定；\n（五）最近二年未因违法、违规行为受到中国人民银行和有关监管部门处罚；\n（六）最近二年未出现资不抵债情况；\n（七）中国人民银行规定的其他条件。",
+   "text": "第七条 申请进入同业拆借市场的金融机构应当具备以下条件：\n（一）在中华人民共和国境内依法设立；\n（二）有健全的同业拆借交易组织机构、风险管理制度和内部控制制度；\n（三）有专门从事同业拆借交易的人员；\n（四）主要监管指标符合中国人民银行和有关监管部门的规定；\n（五）最近2年未因违法、违规行为受到中国人民银行和有关监管部门处罚；\n（六）最近2年未出现资不抵债情况；\n（七）中国人民银行规定的其他条件。",
    "chapter": "第二章 市场准入管理"
   },
   {
@@ -97,7 +95,7 @@
   {
    "number": 13,
    "label": "第十三条",
-   "text": "第十三条 中国人民银行及其分支机构自发布金融机构退出同业拆借市场公告之日起两年之内不再受理该金融机构进入同业拆借市场的申请。",
+   "text": "第十三条 中国人民银行及其分支机构自发布金融机构退出同业拆借市场公告之日起2年之内不再受理该金融机构进入同业拆借市场的申请。",
    "chapter": "第二章 市场准入管理"
   },
   {

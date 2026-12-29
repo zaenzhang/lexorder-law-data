@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5aeac2fb6af7a922b1587a08",
+ "id": "cnlaw-c799c635805c4cfc9cf24426",
  "title": "中华人民共和国船舶登记办法",
  "shortName": "船舶登记办法",
  "citationTitle": "《中华人民共和国船舶登记办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2016-12-13",
  "effectiveFrom": "2017-02-10",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-12/13/content_5717928.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/船舶登记办法(2016-12-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95%282016-12-13%29.md",
- "header": [
-  "2016年12月13日 交通运输部令2016年第85号公布",
-  "2017年2月10日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/中华人民共和国船舶登记办法/versions/2016-12-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%88%B9%E8%88%B6%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95/versions/2016-12-13.md",
+ "verification": "official",
+ "preamble": [
+  "(2016年12月13日交通运输部令2016年第85号公布 自2017年2月10日起施行)"
  ],
  "articles": [
   {

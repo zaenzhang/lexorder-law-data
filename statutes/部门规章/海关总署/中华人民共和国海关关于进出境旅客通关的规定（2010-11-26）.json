@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-4fb89c0ec07a997137c4405a",
+ "id": "cnlaw-a475b2ef550c6bd5267ac774",
  "title": "中华人民共和国海关关于进出境旅客通关的规定",
  "shortName": "海关关于进出境旅客通关的规定",
  "citationTitle": "《中华人民共和国海关关于进出境旅客通关的规定》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2010-11-26",
  "effectiveFrom": "2010-11-26",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-11/26/content_5723483.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关关于进出境旅客通关的规定(2010-11-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E5%85%B3%E4%BA%8E%E8%BF%9B%E5%87%BA%E5%A2%83%E6%97%85%E5%AE%A2%E9%80%9A%E5%85%B3%E7%9A%84%E8%A7%84%E5%AE%9A%282010-11-26%29.md",
- "header": [
-  "1995年12月25日 海关总署令第55号发布",
-  "2010年11月26日 海关总署令第198号《海关总署关于修改部分规章的决定》修改"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关关于进出境旅客通关的规定/versions/2010-11-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E5%85%B3%E4%BA%8E%E8%BF%9B%E5%87%BA%E5%A2%83%E6%97%85%E5%AE%A2%E9%80%9A%E5%85%B3%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2010-11-26.md",
+ "verification": "official",
+ "preamble": [
+  "（1995年12月25日海关总署令第55号发布 根据2010年11月26日海关总署令第198号《海关总署关于修改部分规章的决定》修改）"
  ],
  "articles": [
   {

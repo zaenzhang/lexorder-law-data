@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-16adeb7ae63465f8d8cc1a68",
+ "id": "cnlaw-c89c68e15e2df84d00d52a73",
  "title": "火灾事故调查规定",
  "shortName": "火灾事故调查规定",
  "citationTitle": "《火灾事故调查规定》",
  "level": "部门规章",
  "issuer": "应急管理部",
+ "office": "应急管理部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第121号",
  "publishedOn": "2012-07-17",
- "effectiveFrom": "2009-05-01",
+ "effectiveFrom": "2012-11-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2012-07/17/content_5712813.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/应急管理部/火灾事故调查规定(2012-07-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E7%81%AB%E7%81%BE%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E8%A7%84%E5%AE%9A%282012-07-17%29.md",
- "header": [
-  "2012年7月17日 公安部令第121号发布",
-  "2012年11月1日 施行"
+ "sourcePath": "corpus/部门规章/应急管理部/火灾事故调查规定/versions/2012-07-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E7%81%AB%E7%81%BE%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E8%A7%84%E5%AE%9A/versions/2012-07-17.md",
+ "verification": "official",
+ "preamble": [
+  "(2012年7月17日公安部令第121号发布 自2012年11月1日起施行)"
  ],
  "articles": [
   {

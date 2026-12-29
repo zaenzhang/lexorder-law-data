@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7a9f4dac7eb19c5692e6a230",
+ "id": "cnlaw-c417f10aa7232bd9b2f592cd",
  "title": "农村土地经营权流转管理办法",
  "shortName": "农村土地经营权流转管理办法",
  "citationTitle": "《农村土地经营权流转管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2021-01-26",
  "effectiveFrom": "2021-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5600084.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农村土地经营权流转管理办法(2021-01-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E6%9D%91%E5%9C%9F%E5%9C%B0%E7%BB%8F%E8%90%A5%E6%9D%83%E6%B5%81%E8%BD%AC%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282021-01-26%29.md",
- "header": [
-  "2021年1月26日 农业农村部令2021年第1号公布",
-  "2021年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/农业农村部/农村土地经营权流转管理办法/versions/2021-01-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E6%9D%91%E5%9C%9F%E5%9C%B0%E7%BB%8F%E8%90%A5%E6%9D%83%E6%B5%81%E8%BD%AC%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-01-26.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -59,7 +59,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 土地经营权流转收益归承包方所有，任何组织和个人不得擅自截留、扣缴。",
+   "text": "第七条 土地经营权流转收益归承包方所有,任何组织和个人不得擅自截留、扣缴。",
    "chapter": "第二章 流转当事人"
   },
   {

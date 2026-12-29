@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-baea430917a314790ba1c6da",
+ "id": "cnlaw-74f36e550b73faf2dfaf02d3",
  "title": "汉语作为外语教学能力认定办法",
  "shortName": "汉语作为外语教学能力认定办法",
  "citationTitle": "《汉语作为外语教学能力认定办法》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
+ "docNumber": "教育部令第19号",
  "publishedOn": "2004-08-23",
  "effectiveFrom": "2004-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2004-08/23/content_5713372.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/汉语作为外语教学能力认定办法(2004-08-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%B1%89%E8%AF%AD%E4%BD%9C%E4%B8%BA%E5%A4%96%E8%AF%AD%E6%95%99%E5%AD%A6%E8%83%BD%E5%8A%9B%E8%AE%A4%E5%AE%9A%E5%8A%9E%E6%B3%95%282004-08-23%29.md",
- "header": [
-  "2004年8月23日 教育部令第19号公布",
-  "2004年10月1日 施行"
+ "sourcePath": "corpus/部门规章/教育部/汉语作为外语教学能力认定办法/versions/2004-08-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%B1%89%E8%AF%AD%E4%BD%9C%E4%B8%BA%E5%A4%96%E8%AF%AD%E6%95%99%E5%AD%A6%E8%83%BD%E5%8A%9B%E8%AE%A4%E5%AE%9A%E5%8A%9E%E6%B3%95/versions/2004-08-23.md",
+ "verification": "official",
+ "preamble": [
+  "（2004年8月23日教育部令第19号公布　自2004年10月1日起施行）"
  ],
  "articles": [
   {

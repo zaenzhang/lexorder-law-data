@@ -5,6 +5,8 @@
  "shortName": "著作权集体管理条例",
  "citationTitle": "《著作权集体管理条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "2011-01-08",
  "effectiveFrom": "2011-01-08",
  "effectiveFromBasis": "publication",
@@ -12,14 +14,15 @@
  "effectiveTo": "2013-12-07",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1030",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/著作权集体管理条例(2011-01-08).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%91%97%E4%BD%9C%E6%9D%83%E9%9B%86%E4%BD%93%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%282011-01-08%29.md",
- "header": [
-  "2004年12月28日 中华人民共和国国务院令第429号公布",
-  "2011年1月8日 《国务院关于废止和修改部分行政法规的决定》第一次修订"
+ "sourcePath": "corpus/行政法规/著作权集体管理条例/versions/2011-01-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%91%97%E4%BD%9C%E6%9D%83%E9%9B%86%E4%BD%93%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2011-01-08.md",
+ "verification": "official",
+ "preamble": [
+  "(2004年12月28日中华人民共和国国务院令第429号公布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》修订)"
  ],
  "articles": [
   {
@@ -310,5 +313,6 @@
    "text": "第四十八条 本条例自2005年3月1日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

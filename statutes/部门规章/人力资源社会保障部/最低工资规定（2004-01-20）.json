@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-219209abe8792c64501eee73",
+ "id": "cnlaw-24f17bbb9e051d26ac25d32d",
  "title": "最低工资规定",
  "shortName": "最低工资规定",
  "citationTitle": "《最低工资规定》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
+ "docNumber": "劳动保障部令第21号",
  "publishedOn": "2004-01-20",
  "effectiveFrom": "2004-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711292.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/最低工资规定(2004-01-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E6%9C%80%E4%BD%8E%E5%B7%A5%E8%B5%84%E8%A7%84%E5%AE%9A%282004-01-20%29.md",
- "header": [
-  "2004年1月20日 劳动保障部令第21号公布",
-  "2004年3月1日 施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/最低工资规定/versions/2004-01-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E6%9C%80%E4%BD%8E%E5%B7%A5%E8%B5%84%E8%A7%84%E5%AE%9A/versions/2004-01-20.md",
+ "verification": "official",
+ "preamble": [
+  "（2004年1月20日劳动保障部令第21号公布 自2004年3月1日起施行）"
  ],
  "articles": [
   {

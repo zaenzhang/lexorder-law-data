@@ -1,26 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c9179b21ff8d367c94092508",
+ "id": "cnlaw-f39b60b0d4b6a5f5c58713b4",
  "title": "古生物化石保护条例实施办法",
  "shortName": "古生物化石保护条例实施办法",
  "citationTitle": "《古生物化石保护条例实施办法》",
  "level": "部门规章",
  "issuer": "自然资源部",
+ "office": "自然资源部",
+ "docType": "部门规章",
  "publishedOn": "2019-07-16",
  "effectiveFrom": "2013-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2019-08/14/content_5711423.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/自然资源部/古生物化石保护条例实施办法(2019-07-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E5%8F%A4%E7%94%9F%E7%89%A9%E5%8C%96%E7%9F%B3%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282019-07-16%29.md",
- "header": [
-  "2012年12月27日 国土资源部令第57号公布",
-  "2013年3月1日 施行",
-  "2015年5月6日 国土资源部第2次部务会议《国土资源部关于修改〈地质灾害危险性评估单位资质管理办法〉等5部规章的决定》第一次修正",
-  "2016年1月5日 国土资源部第1次部务会议《国土资源部关于修改和废止部分规章的决定》第二次修正",
-  "2019年7月16日 自然资源部第2次部务会议《自然资源部关于第一批废止修改的部门规章的决定》第三次修正"
+ "sourcePath": "corpus/部门规章/自然资源部/古生物化石保护条例实施办法/versions/2019-07-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E5%8F%A4%E7%94%9F%E7%89%A9%E5%8C%96%E7%9F%B3%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2019-07-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2012年12月27日国土资源部令第57号公布 自2013年3月1日起施行 根据2015年5月6日国土资源部第2次部务会议《国土资源部关于修改〈地质灾害危险性评估单位资质管理办法〉等5部规章的决定》第一次修正 根据2016年1月5日国土资源部第1次部务会议《国土资源部关于修改和废止部分规章的决定》第二次修正 根据2019年7月16日自然资源部第2次部务会议《自然资源部关于第一批废止修改的部门规章的决定》第三次修正）"
  ],
  "articles": [
   {
@@ -362,7 +362,7 @@
   {
    "number": 57,
    "label": "第五十七条",
-   "text": "第五十七条 古生物化石专家违反法律法规和本办法的规定，开展评审、鉴定、评估等工作，违背职业道德、危害国家利益的，不得担任国家古生物化石专家委员会或者省级古生物化石专家委员会的委员；构成犯罪的，依法追究刑事责任。",
+   "text": "第五十七条 古生物化石专家违反法律法规和本办法的规定，开展评审、鉴定、评估等工作，违背职业道德、危害国家利益的,不得担任国家古生物化石专家委员会或者省级古生物化石专家委员会的委员；构成犯罪的，依法追究刑事责任。",
    "chapter": "第六章 法律责任"
   },
   {

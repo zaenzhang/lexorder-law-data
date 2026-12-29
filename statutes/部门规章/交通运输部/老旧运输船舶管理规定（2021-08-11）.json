@@ -1,26 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a3e553277ec9e5bb8ef1bcd8",
+ "id": "cnlaw-984387093911b7f9ae6db9c3",
  "title": "老旧运输船舶管理规定",
  "shortName": "老旧运输船舶管理规定",
  "citationTitle": "《老旧运输船舶管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-08-11",
  "effectiveFrom": "2006-08-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-08/11/content_5711518.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/老旧运输船舶管理规定(2021-08-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%80%81%E6%97%A7%E8%BF%90%E8%BE%93%E8%88%B9%E8%88%B6%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-08-11%29.md",
- "header": [
-  "2006年7月5日 交通部令第8号发布",
-  "2009年11月30日 《交通运输部关于修改〈老旧运输船舶管理规定〉的决定》第一次修正",
-  "2014年9月5日 《交通运输部关于修改〈老旧运输船舶管理规定〉的决定》第二次修正",
-  "2017年5月23日 《交通运输部关于修改〈老旧运输船舶管理规定〉的决定》第三次修正",
-  "2021年8月11日 《交通运输部关于修改〈老旧运输船舶管理规定〉的决定》第四次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/老旧运输船舶管理规定/versions/2021-08-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%80%81%E6%97%A7%E8%BF%90%E8%BE%93%E8%88%B9%E8%88%B6%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-08-11.md",
+ "verification": "official",
+ "preamble": [
+  "(2006年7月5日交通部令第8号发布 根据2009年11月30日《交通运输部关于修改〈老旧运输船舶管理规定〉的决定》第一次修正 根据2014年9月5日《交通运输部关于修改〈老旧运输船舶管理规定〉的决定》第二次修正 根据2017年5月23日《交通运输部关于修改〈老旧运输船舶管理规定〉的决定》第三次修正 根据2021年8月11日《交通运输部关于修改〈老旧运输船舶管理规定〉的决定》第四次修正)"
  ],
  "articles": [
   {

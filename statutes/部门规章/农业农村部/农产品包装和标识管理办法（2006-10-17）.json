@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-740a3e39dc365ad170b9d498",
+ "id": "cnlaw-27b7725f478aace7edd2c2bf",
  "title": "农产品包装和标识管理办法",
  "shortName": "农产品包装和标识管理办法",
  "citationTitle": "《农产品包装和标识管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "农业部令第70号",
  "publishedOn": "2006-10-17",
  "effectiveFrom": "2006-11-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2006-10/17/content_5721326.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农产品包装和标识管理办法(2006-10-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BA%A7%E5%93%81%E5%8C%85%E8%A3%85%E5%92%8C%E6%A0%87%E8%AF%86%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282006-10-17%29.md",
- "header": [
-  "2006年10月17日 农业部令第70号公布",
-  "2006年11月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/农产品包装和标识管理办法/versions/2006-10-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BA%A7%E5%93%81%E5%8C%85%E8%A3%85%E5%92%8C%E6%A0%87%E8%AF%86%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2006-10-17.md",
+ "verification": "official",
+ "preamble": [
+  "（2006年10月17日农业部令第70号公布 自2006年11月1日起施行）"
  ],
  "articles": [
   {

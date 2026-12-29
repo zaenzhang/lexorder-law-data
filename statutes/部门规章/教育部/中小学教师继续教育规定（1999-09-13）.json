@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8117794962c96e9502d96ddf",
+ "id": "cnlaw-9b7b5a5456ce82589a6e765a",
  "title": "中小学教师继续教育规定",
  "shortName": "中小学教师继续教育规定",
  "citationTitle": "《中小学教师继续教育规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国教育部令第7号",
  "publishedOn": "1999-09-13",
  "effectiveFrom": "1999-09-13",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1999-09/13/content_5713365.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/中小学教师继续教育规定(1999-09-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E7%BB%A7%E7%BB%AD%E6%95%99%E8%82%B2%E8%A7%84%E5%AE%9A%281999-09-13%29.md",
- "header": [
-  "1999年9月13日 中华人民共和国教育部令第7号公布",
-  "1999年9月13日 施行"
+ "sourcePath": "corpus/部门规章/教育部/中小学教师继续教育规定/versions/1999-09-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E7%BB%A7%E7%BB%AD%E6%95%99%E8%82%B2%E8%A7%84%E5%AE%9A/versions/1999-09-13.md",
+ "verification": "official",
+ "preamble": [
+  "（1999年9月13日中华人民共和国教育部令第7号公布　自1999年9月13日起施行）"
  ],
  "articles": [
   {

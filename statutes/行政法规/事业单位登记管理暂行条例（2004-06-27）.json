@@ -12,15 +12,15 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGYxNGEzNDBjZjU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2004/content_62852.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/事业单位登记管理暂行条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/事业单位登记管理暂行条例/versions/2004-06-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B/versions/2004-06-27.md",
+ "verification": "official",
  "preamble": [
-  "事业单位登记管理暂行条例",
-  "(1998年10月25日中华人民共和国国务院令第252号发布　根据2004年6月27日《国务院关于修改〈事业单位登记管理暂行条例〉的决定》修订)"
+  "（1998年10月25日中华人民共和国国务院令第252号发布　根据2004年6月27日《国务院关于修改〈事业单位登记管理暂行条例〉的决定》修订）"
  ],
  "articles": [
   {

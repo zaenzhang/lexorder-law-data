@@ -1,28 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8291dd8bd703950cbcebf22b",
+ "id": "cnlaw-66640d3a0fb5a702d0a32eac",
  "title": "港口经营管理规定",
  "shortName": "港口经营管理规定",
  "citationTitle": "《港口经营管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2020-12-20",
  "effectiveFrom": "2010-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2020-12/20/content_5727476.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/港口经营管理规定(2020-12-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B8%AF%E5%8F%A3%E7%BB%8F%E8%90%A5%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282020-12-20%29.md",
- "header": [
-  "2009年11月6日 交通运输部令第13号发布",
-  "2014年12月23日 《交通运输部关于修改〈港口经营管理规定〉的决定》第一次修正",
-  "2016年4月19日 《交通运输部关于修改〈港口经营管理规定〉的决定》第二次修正",
-  "2018年7月31日 《交通运输部关于修改〈港口经营管理规定〉的决定》第三次修正",
-  "2019年4月9日 《交通运输部关于修改〈港口经营管理规定〉的决定》第四次修正",
-  "2019年11月28日 《交通运输部关于修改〈港口经营管理规定〉的决定》第五次修正",
-  "2020年12月20日 《交通运输部关于修改〈港口经营管理规定〉的决定》第六次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/港口经营管理规定/versions/2020-12-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B8%AF%E5%8F%A3%E7%BB%8F%E8%90%A5%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2020-12-20.md",
+ "verification": "official",
+ "preamble": [
+  "(2009年11月6日交通运输部令第13号发布 根据2014年12月23日《交通运输部关于修改〈港口经营管理规定〉的决定》第一次修正 根据2016年4月19日《交通运输部关于修改〈港口经营管理规定〉的决定》第二次修正 根据2018年7月31日《交通运输部关于修改〈港口经营管理规定〉的决定》第三次修正 根据2019年4月9日《交通运输部关于修改〈港口经营管理规定〉的决定》第四次修正 根据2019年11月28日《交通运输部关于修改〈港口经营管理规定〉的决定》第五次修正 根据2020年12月20日《交通运输部关于修改〈港口经营管理规定〉的决定》第六次修正)"
  ],
  "articles": [
   {

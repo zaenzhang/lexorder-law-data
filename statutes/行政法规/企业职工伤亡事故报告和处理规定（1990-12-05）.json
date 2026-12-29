@@ -5,16 +5,19 @@
  "shortName": "企业职工伤亡事故报告和处理规定",
  "citationTitle": "《企业职工伤亡事故报告和处理规定》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1990-12-05",
  "effectiveFrom": "1990-12-05",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/企业职工伤亡事故报告和处理规定(1990-12-05).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BC%81%E4%B8%9A%E8%81%8C%E5%B7%A5%E4%BC%A4%E4%BA%A1%E4%BA%8B%E6%95%85%E6%8A%A5%E5%91%8A%E5%92%8C%E5%A4%84%E7%90%86%E8%A7%84%E5%AE%9A%281990-12-05%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/企业职工伤亡事故报告和处理规定/versions/1990-12-05.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BC%81%E4%B8%9A%E8%81%8C%E5%B7%A5%E4%BC%A4%E4%BA%A1%E4%BA%8B%E6%95%85%E6%8A%A5%E5%91%8A%E5%92%8C%E5%A4%84%E7%90%86%E8%A7%84%E5%AE%9A/versions/1990-12-05.md",
+ "verification": "unverified",
+ "preamble": [
   "1990年12月5日 中华人民共和国国务院令第75号公布"
  ],
  "articles": [

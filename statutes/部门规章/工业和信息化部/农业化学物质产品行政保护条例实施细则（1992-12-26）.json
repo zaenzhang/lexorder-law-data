@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-3c0666c6142743a05a6528b6",
+ "id": "cnlaw-76f9cb6b6e35582498d197fc",
  "title": "农业化学物质产品行政保护条例实施细则",
  "shortName": "农业化学物质产品行政保护条例实施细则",
  "citationTitle": "《农业化学物质产品行政保护条例实施细则》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国化学工业部令第8号",
  "publishedOn": "1992-12-26",
- "effectiveFrom": "1992-12-26",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1993-01-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722692.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/农业化学物质产品行政保护条例实施细则(1992-12-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E5%86%9C%E4%B8%9A%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E4%BA%A7%E5%93%81%E8%A1%8C%E6%94%BF%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99%281992-12-26%29.md",
- "header": [
-  "1992年12月26日 中华人民共和国化学工业部令第8号发布",
-  "1993年1月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/农业化学物质产品行政保护条例实施细则/versions/1992-12-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E5%86%9C%E4%B8%9A%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E4%BA%A7%E5%93%81%E8%A1%8C%E6%94%BF%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99/versions/1992-12-26.md",
+ "verification": "official",
+ "preamble": [
+  "（1992年12月26日中华人民共和国化学工业部令第8号发布，自1993年1月1日起施行）"
  ],
  "articles": [
   {

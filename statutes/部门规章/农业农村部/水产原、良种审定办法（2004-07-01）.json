@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6546f7ec6ef8128fef5a1f3d",
+ "id": "cnlaw-ca819d954cde1fc12e159021",
  "title": "水产原、良种审定办法",
  "shortName": "水产原、良种审定办法",
  "citationTitle": "《水产原、良种审定办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2004-07-01",
  "effectiveFrom": "2004-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2004-07/01/content_5721352.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/水产原、良种审定办法(2004-07-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E4%BA%A7%E5%8E%9F%E3%80%81%E8%89%AF%E7%A7%8D%E5%AE%A1%E5%AE%9A%E5%8A%9E%E6%B3%95%282004-07-01%29.md",
- "header": [
-  "1998年3月2日 农业部发布，自发布之日起实施",
-  "2004年7月1日 农业部令第38号公布的《关于修订农业行政许可规章和规范性文件的决定》修改"
+ "sourcePath": "corpus/部门规章/农业农村部/水产原、良种审定办法/versions/2004-07-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E4%BA%A7%E5%8E%9F%E3%80%81%E8%89%AF%E7%A7%8D%E5%AE%A1%E5%AE%9A%E5%8A%9E%E6%B3%95/versions/2004-07-01.md",
+ "verification": "official",
+ "preamble": [
+  "（1998年3月2日农业部发布，自发布之日起实施；根据2004年7月1日农业部令第38号公布的《关于修订农业行政许可规章和规范性文件的决定》修改）"
  ],
  "articles": [
   {

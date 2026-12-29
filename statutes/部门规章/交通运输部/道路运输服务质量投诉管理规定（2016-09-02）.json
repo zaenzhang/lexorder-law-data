@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-03429c6ac0b3033243ad82c9",
+ "id": "cnlaw-9581c06c01b5b5c3846e525e",
  "title": "道路运输服务质量投诉管理规定",
  "shortName": "道路运输服务质量投诉管理规定",
  "citationTitle": "《道路运输服务质量投诉管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2016-09-02",
  "effectiveFrom": "2000-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-09/02/content_5726190.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/道路运输服务质量投诉管理规定(2016-09-02).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%81%93%E8%B7%AF%E8%BF%90%E8%BE%93%E6%9C%8D%E5%8A%A1%E8%B4%A8%E9%87%8F%E6%8A%95%E8%AF%89%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282016-09-02%29.md",
- "header": [
-  "1999年10月11日 交通部令交公路发(1999)535号发布",
-  "2016年9月2日 《交通运输部关于修改〈道路运输服务质量投诉管理规定〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/道路运输服务质量投诉管理规定/versions/2016-09-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%81%93%E8%B7%AF%E8%BF%90%E8%BE%93%E6%9C%8D%E5%8A%A1%E8%B4%A8%E9%87%8F%E6%8A%95%E8%AF%89%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2016-09-02.md",
+ "verification": "official",
+ "preamble": [
+  "(1999年10月11日交通部令交公路发(1999)535号发布 根据2016年9月2日《交通运输部关于修改〈道路运输服务质量投诉管理规定〉的决定》修正)"
  ],
  "articles": [
   {

@@ -12,58 +12,55 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3NzdkMDdjNTAxNzdiZTg5NDFiMDQwODQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5591403.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/医疗保障基金使用监督管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E5%9F%BA%E9%87%91%E4%BD%BF%E7%94%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "医疗保障基金使用监督管理条例",
-  "(2020年12月9日国务院第117次常务会议通过　2021年1月15日中华人民共和国国务院令第735号公布　自2021年5月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/医疗保障基金使用监督管理条例/versions/2021-01-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E5%9F%BA%E9%87%91%E4%BD%BF%E7%94%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2021-01-15.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了加强医疗保障基金使用监督管理，保障基金安全，促进基金有效使用，维护公民医疗保障合法权益，根据《中华人民共和国社会保险法》和其他有关法律规定，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本条例适用于中华人民共和国境内基本医疗保险（含生育保险）基金、医疗救助基金等医疗保障基金使用及其监督管理。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 医疗保障基金使用坚持以人民健康为中心，保障水平与经济社会发展水平相适应，遵循合法、安全、公开、便民的原则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 医疗保障基金使用监督管理实行政府监管、社会监督、行业自律和个人守信相结合。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 县级以上人民政府应当加强对医疗保障基金使用监督管理工作的领导，建立健全医疗保障基金使用监督管理机制和基金监督管理执法体制，加强医疗保障基金使用监督管理能力建设，为医疗保障基金使用监督管理工作提供保障。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国务院医疗保障行政部门主管全国的医疗保障基金使用监督管理工作。国务院其他有关部门在各自职责范围内负责有关的医疗保障基金使用监督管理工作。\n县级以上地方人民政府医疗保障行政部门负责本行政区域的医疗保障基金使用监督管理工作。县级以上地方人民政府其他有关部门在各自职责范围内负责有关的医疗保障基金使用监督管理工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 国家鼓励和支持新闻媒体开展医疗保障法律、法规和医疗保障知识的公益宣传，并对医疗保障基金使用行为进行舆论监督。有关医疗保障的宣传报道应当真实、公正。\n县级以上人民政府及其医疗保障等行政部门应当通过书面征求意见、召开座谈会等方式，听取人大代表、政协委员、参保人员代表等对医疗保障基金使用的意见，畅通社会监督渠道，鼓励和支持社会各方面参与对医疗保障基金使用的监督。\n医疗机构、药品经营单位（以下统称医药机构）等单位和医药卫生行业协会应当加强行业自律，规范医药服务行为，促进行业规范和自我约束，引导依法、合理使用医疗保障基金。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -315,13 +312,13 @@
    "number": 49,
    "label": "第四十九条",
    "text": "第四十九条 职工大额医疗费用补助、公务员医疗补助等医疗保障资金使用的监督管理，参照本条例执行。\n居民大病保险资金的使用按照国家有关规定执行，医疗保障行政部门应当加强监督。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   },
   {
    "number": 50,
    "label": "第五十条",
    "text": "第五十条 本条例自2021年5月1日起施行。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   }
  ]
 }

@@ -1,23 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5c8f3bbdceb7d232fe7cae79",
+ "id": "cnlaw-41645b21fa290eb14239e5e4",
  "title": "银行办理结售汇业务管理办法",
  "shortName": "银行办理结售汇业务管理办法",
  "citationTitle": "《银行办理结售汇业务管理办法》",
  "level": "部门规章",
  "issuer": "中国人民银行",
+ "office": "中国人民银行",
+ "docType": "部门规章",
  "publishedOn": "2014-06-22",
  "effectiveFrom": "2014-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2014/content_2745931.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国人民银行/银行办理结售汇业务管理办法(2014-06-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E9%93%B6%E8%A1%8C%E5%8A%9E%E7%90%86%E7%BB%93%E5%94%AE%E6%B1%87%E4%B8%9A%E5%8A%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282014-06-22%29.md",
- "header": [
-  "2014年8月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/中国人民银行/银行办理结售汇业务管理办法/versions/2014-06-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E9%93%B6%E8%A1%8C%E5%8A%9E%E7%90%86%E7%BB%93%E5%94%AE%E6%B1%87%E4%B8%9A%E5%8A%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2014-06-22.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

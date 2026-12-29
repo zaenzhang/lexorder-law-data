@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-94209cb7a656ce520e4f90a4",
+ "id": "cnlaw-de2ef64c2f94a4c9ad752649",
  "title": "铁路旅客车票实名制管理办法",
  "shortName": "铁路旅客车票实名制管理办法",
  "citationTitle": "《铁路旅客车票实名制管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2022-11-18",
  "effectiveFrom": "2023-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2023/content_5745295.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/铁路旅客车票实名制管理办法(2022-11-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%93%81%E8%B7%AF%E6%97%85%E5%AE%A2%E8%BD%A6%E7%A5%A8%E5%AE%9E%E5%90%8D%E5%88%B6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282022-11-18%29.md",
- "header": [
-  "2022年11月18日 交通运输部令2022年第39号公布",
-  "2023年1月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/交通运输部/铁路旅客车票实名制管理办法/versions/2022-11-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%93%81%E8%B7%AF%E6%97%85%E5%AE%A2%E8%BD%A6%E7%A5%A8%E5%AE%9E%E5%90%8D%E5%88%B6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2022-11-18.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了保障铁路旅客生命财产安全，维护旅客运输秩序，根据《中华人民共和国反恐怖主义法》《铁路安全管理条例》等法律、行政法规，制定本办法。",
+   "text": "第一条 为了保障铁路旅客生命财产安全，维护旅客运输秩序，根据《中华人民共和国反恐怖主义法》、《铁路安全管理条例》等法律、行政法规，制定本办法。",
    "chapter": "第一章 总则"
   },
   {

@@ -12,14 +12,14 @@
  "effectiveFromBasis": "publication",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOThiZDAxNmY0MjViYzkzMjA1NmQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f425bc932056d",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国学位条例暂行实施办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AD%A6%E4%BD%8D%E6%9D%A1%E4%BE%8B%E6%9A%82%E8%A1%8C%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国学位条例暂行实施办法/versions/1981-05-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AD%A6%E4%BD%8D%E6%9D%A1%E4%BE%8B%E6%9A%82%E8%A1%8C%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/1981-05-20.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国学位条例暂行实施办法",
   "(国务院学位委员会制定　1981年5月20日国务院批准)"
  ],
  "articles": [
@@ -111,7 +111,7 @@
   {
    "number": 18,
    "label": "第十八条",
-   "text": "第十八条 学位授予单位的学位评定委员会根据国务院批准的授予学位的权限，分别履行以下职责：\n(一) 审查通过接受申请硕士学位和博士学位的人员名单；\n(二)\n确定硕士学位的考试科目、门数和博士学位基础理论课和专业课的考试范围，审批主考人和论文答辩委员会成员名单；\n(三) 通过学士学位获得者的名单；\n(四) 作出授予硕士学位的决定；\n(五) 审批申请博士学位人员免除部分或全部课程考试的名单；\n(六) 作出授予博士学位的决定；\n(七) 通过授予名誉博士学位的人员名单；\n(八) 作出撤销违反规定而授予学位的决定；\n(九) 研究和处理授予学位的争议和其他事项。"
+   "text": "第十八条 学位授予单位的学位评定委员会根据国务院批准的授予学位的权限，分别履行以下职责：\n(一) 审查通过接受申请硕士学位和博士学位的人员名单；\n(二) 确定硕士学位的考试科目、门数和博士学位基础理论课和专业课的考试范围，审批主考人和论文答辩委员会成员名单；\n(三) 通过学士学位获得者的名单；\n(四) 作出授予硕士学位的决定；\n(五) 审批申请博士学位人员免除部分或全部课程考试的名单；\n(六) 作出授予博士学位的决定；\n(七) 通过授予名誉博士学位的人员名单；\n(八) 作出撤销违反规定而授予学位的决定；\n(九) 研究和处理授予学位的争议和其他事项。"
   },
   {
    "number": 19,

@@ -12,52 +12,52 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181971b86bf0197ca7d3a3a3774&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A4%8D%E7%89%A9%E6%96%B0%E5%93%81%E7%A7%8D%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/2025/issue_12046/202505/content_7023973.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国植物新品种保护条例（2025）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A4%8D%E7%89%A9%E6%96%B0%E5%93%81%E7%A7%8D%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B%EF%BC%882025%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国植物新品种保护条例/versions/2025-04-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A4%8D%E7%89%A9%E6%96%B0%E5%93%81%E7%A7%8D%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B/versions/2025-04-29.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国植物新品种保护条例",
-  "（1997年3月20日中华人民共和国国务院令第213号公布　根据2013年1月31日《国务院关于修改〈中华人民共和国植物新品种保护条例〉的决定》第一次修订　根据2014年7月29日《国务院关于修改部分行政法规的决定》第二次修订　2025年4月29日中华人民共和国国务院令第807号第三次修订）"
+  "（1997年3月20日中华人民共和国国务院令第213号公布　根据2013年1月3 1日《国务院关于修改〈中华人民共和国植物新品种保护条例〉的决定》第一次修订　根据2014年7月29日《国务院关于修改部分行政法规的决定》第二次修订　2025年4月29日中华人民共和国国务院令第807号第三次修订）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了保护植物新品种权，鼓励培育和推广应用植物新品种，促进农业、林草业的发展，根据《中华人民共和国种子法》，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本条例所称植物新品种，是指经过人工选育或者对发现的野生植物加以改良，具备新颖性、特异性、一致性、稳定性和适当命名的植物品种。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 植物新品种保护工作应当坚持中国共产党的领导，贯彻党和国家知识产权战略部署，促进育种创新，推动种业高质量发展。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国务院农业农村、林业草原主管部门按照职责分工负责全国植物新品种保护工作，开展植物新品种权申请的受理和审查，并对符合本条例规定的植物新品种授予植物新品种权（以下称品种权）；健全植物新品种测试体系，完善繁殖材料保藏管理，加强植物新品种保护宣传培训和相关技术研究。\n县级以上地方人民政府农业农村、林业草原主管部门依照各自职责，负责本行政区域内的植物新品种保护工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 对在植物新品种培育和推广应用等工作中做出突出贡献的单位和个人，按照国家有关规定给予表彰和奖励。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 生产、经营和推广被授予品种权的植物新品种（以下称授权品种），应当符合有关种子管理的法律法规的规定。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
@@ -309,13 +309,13 @@
    "number": 48,
    "label": "第四十八条",
    "text": "第四十八条 本条例下列用语的含义是：\n（一）繁殖材料是指可用于繁殖的植物整株或者部分，包括籽粒、果实、根、茎、苗、芽、叶、花等；\n（二）收获材料是指经过种植后获得的植物整株或者部分。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 49,
    "label": "第四十九条",
    "text": "第四十九条 本条例自2025年6月1日起施行。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   }
  ]
 }

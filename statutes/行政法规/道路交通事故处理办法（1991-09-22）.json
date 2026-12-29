@@ -5,16 +5,19 @@
  "shortName": "道路交通事故处理办法",
  "citationTitle": "《道路交通事故处理办法》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1991-09-22",
  "effectiveFrom": "1991-09-22",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/道路交通事故处理办法(1991-09-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95%281991-09-22%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/道路交通事故处理办法/versions/1991-09-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95/versions/1991-09-22.md",
+ "verification": "unverified",
+ "preamble": [
   "1991年9月22日 中华人民共和国国务院令第89号公布"
  ],
  "articles": [

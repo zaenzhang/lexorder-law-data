@@ -1,29 +1,33 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-496ff60a167a445ca24178c5",
+ "id": "cnlaw-9714992b0633345963e4c20a",
  "title": "入河排污口监督管理办法",
  "shortName": "入河排污口监督管理办法",
  "citationTitle": "《入河排污口监督管理办法》",
  "level": "部门规章",
  "issuer": "生态环境部",
+ "office": "生态环境部",
+ "docType": "部门规章",
  "publishedOn": "2024-10-16",
  "effectiveFrom": "2025-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11746/202412/content_6991659.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/生态环境部/入河排污口监督管理办法(2024-10-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E5%85%A5%E6%B2%B3%E6%8E%92%E6%B1%A1%E5%8F%A3%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282024-10-16%29.md",
- "header": [
-  "2024年10月16日 生态环境部令第35号公布",
-  "2025年1月1日 施行"
+ "sourcePath": "corpus/部门规章/生态环境部/入河排污口监督管理办法/versions/2024-10-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E5%85%A5%E6%B2%B3%E6%8E%92%E6%B1%A1%E5%8F%A3%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2024-10-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2024年7月10日经生态环境部2024年第3次部务会议审议通过　2024年10月16日生态环境部令第35号公布　自2025年1月1日起施行）",
+  "目　　录"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了加强入河排污口监督管理，控制入河污染物排放，保护和改善水生态环境，根据《中华人民共和国水污染防治法》《中华人民共和国水法》等法律和国务院相关规定，制定本办法。",
+   "text": "第一条 为了加强入河排污口监督管理，控制入河污染物排放，保护和改善水生态环境，根据《中华人民共和国水污染防治法》、《中华人民共和国水法》等法律和国务院相关规定，制定本办法。",
    "chapter": "第一章 总则"
   },
   {
@@ -125,7 +129,7 @@
   {
    "number": 18,
    "label": "第十八条",
-   "text": "第十八条 有下列情形之一的，禁止设置入河排污口：\n（一）在饮用水水源保护区内；\n（二）在风景名胜区水体、重要渔业水体和其他具有特殊经济文化价值的水体的保护区内；\n（三）不符合法律、行政法规规定的其他情形。\n对流域水生态环境质量不达标的水功能区，除城镇污水处理厂等重要民生工程的入河排污口外，严格控制入河排污口设置。",
+   "text": "第十八条 有下列情形之一的，禁止设置入河排污口：\n（一）在饮用水水源保护区内；\n（二）在风景名胜区水体、重要渔业水体和其他具有特殊经济文化价值的水体的保护区内新建；\n（三）不符合法律、行政法规规定的其他情形。\n对流域水生态环境质量不达标的水功能区，除城镇污水处理厂等重要民生工程的入河排污口外，严格控制入河排污口设置。",
    "chapter": "第二章 设置管理"
   },
   {

@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTRmMjViMzIxNTI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f414f25b32152",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/电力设施保护条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%94%B5%E5%8A%9B%E8%AE%BE%E6%96%BD%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/电力设施保护条例/versions/2011-01-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%94%B5%E5%8A%9B%E8%AE%BE%E6%96%BD%E4%BF%9D%E6%8A%A4%E6%9D%A1%E4%BE%8B/versions/2011-01-08.md",
+ "verification": "official",
  "preamble": [
-  "电力设施保护条例",
   "(1987年9月15日国务院发布　根据1998年1月7日《国务院关于修改〈电力设施保护条例〉的决定》第一次修订　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第二次修订)"
  ],
  "articles": [
@@ -80,7 +80,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 电力线路保护区：\n(一)架空电力线路保护区：导线边线向外侧水平延伸并垂直于地面所形成的两平行面内的区域，在一般地区各级电压导线的边线延伸距离如下：\n1---10千伏 5米\n35---110千伏 10米\n154---330千伏 15米\n500千伏 20米\n在厂矿、城镇等人口密集地区，架空电力线路保护区的区域可略小于上述规定。但各级电压导线边线延伸的距离，不应小于导线边线在最大计算弧垂及最大计算风偏后的水平距离和风偏后距建筑物的安全距离之和。\n(二)电力电缆线路保护区：地下电缆为电缆线路地面标桩两侧各0.75米所形成的两平行线内的区域；海底电缆一般为线路两侧各2海里(港内为两侧各100米)，江河电缆一般不小于线路两侧各100米(中、小河流一般不小于各50米)所形成的两平行线内的水域。",
+   "text": "第十条 电力线路保护区：\n(一)架空电力线路保护区：导线边线向外侧水平延伸并垂直于地面所形成的两平行面内的区域，在一般地区各级电压导线的边线延伸距离如下：\n1—10千伏       5米\n35—110千伏     10米\n154—330千伏    15米\n500千伏         20米\n在厂矿、城镇等人口密集地区，架空电力线路保护区的区域可略小于上述规定。但各级电压导线边线延伸的距离，不应小于导线边线在最大计算弧垂及最大计算风偏后的水平距离和风偏后距建筑物的安全距离之和。\n(二)电力电缆线路保护区：地下电缆为电缆线路地面标桩两侧各0.75米所形成的两平行线内的区域；海底电缆一般为线路两侧各2海里(港内为两侧各100米)，江河电缆一般不小于线路两侧各100米(中、小河流一般不小于各50米)所形成的两平行线内的水域。",
    "chapter": "第二章 电力设施的保护范围和保护区"
   },
   {

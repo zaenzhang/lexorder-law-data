@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b2f3ee49e90e099e710d0c60",
+ "id": "cnlaw-80f3851d68a93f101be87c67",
  "title": "应急管理行政执法人员依法履职管理规定",
  "shortName": "应急管理行政执法人员依法履职管理规定",
  "citationTitle": "《应急管理行政执法人员依法履职管理规定》",
  "level": "部门规章",
  "issuer": "应急管理部",
+ "office": "应急管理部",
+ "docType": "部门规章",
  "publishedOn": "2022-10-13",
  "effectiveFrom": "2022-12-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5734811.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/应急管理部/应急管理行政执法人员依法履职管理规定(2022-10-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E4%BA%BA%E5%91%98%E4%BE%9D%E6%B3%95%E5%B1%A5%E8%81%8C%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282022-10-13%29.md",
- "header": [
-  "2022年10月13日 应急管理部令第9号公布",
-  "2022年12月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/应急管理部/应急管理行政执法人员依法履职管理规定/versions/2022-10-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E4%BA%BA%E5%91%98%E4%BE%9D%E6%B3%95%E5%B1%A5%E8%81%8C%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2022-10-13.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了全面贯彻落实行政执法责任制和问责制，监督和保障应急管理行政执法人员依法履职尽责，激励新时代新担当新作为，根据《中华人民共和国公务员法》《中华人民共和国安全生产法》等法律法规和有关文件规定，制定本规定。"
+   "text": "第一条 为了全面贯彻落实行政执法责任制和问责制，监督和保障应急管理行政执法人员依法履职尽责，激励新时代新担当新作为，根据《中华人民共和国公务员法》、《中华人民共和国安全生产法》等法律法规和有关文件规定，制定本规定。"
   },
   {
    "number": 2,

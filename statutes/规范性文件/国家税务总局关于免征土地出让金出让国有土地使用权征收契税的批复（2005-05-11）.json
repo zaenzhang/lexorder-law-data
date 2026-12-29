@@ -1,0 +1,27 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-f777a4a1065535de0617997f",
+ "title": "国家税务总局关于免征土地出让金出让国有土地使用权征收契税的批复",
+ "shortName": "国家税务总局关于免征土地出让金出让国有土地使用权征收契税的批复",
+ "citationTitle": "《国家税务总局关于免征土地出让金出让国有土地使用权征收契税的批复》",
+ "level": "规范性文件",
+ "office": "国家税务总局",
+ "docType": "规范性文件",
+ "docNumber": "国税函〔2005〕436号",
+ "publishedOn": "2005-05-11",
+ "effectiveFrom": "2005-05-11",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "https://jiangsu.chinatax.gov.cn/art/2005/5/11/art_23636_4436.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/规范性文件/国家税务总局关于免征土地出让金出让国有土地使用权征收契税的批复/versions/2005-05-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A7%84%E8%8C%83%E6%80%A7%E6%96%87%E4%BB%B6/%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8A%A1%E6%80%BB%E5%B1%80%E5%85%B3%E4%BA%8E%E5%85%8D%E5%BE%81%E5%9C%9F%E5%9C%B0%E5%87%BA%E8%AE%A9%E9%87%91%E5%87%BA%E8%AE%A9%E5%9B%BD%E6%9C%89%E5%9C%9F%E5%9C%B0%E4%BD%BF%E7%94%A8%E6%9D%83%E5%BE%81%E6%94%B6%E5%A5%91%E7%A8%8E%E7%9A%84%E6%89%B9%E5%A4%8D/versions/2005-05-11.md",
+ "verification": "official",
+ "paragraphs": [
+  "北京市地方税务局：",
+  "你局《关于对政府以零地价方式出让国有土地使用权征收契税问题的请示》（京地税地〔2005〕166号）收悉，批复如下：",
+  "根据《中华人民共和国契税暂行条例》及其细则的有关规定，对承受国有土地使用权所应支付的土地出让金，要计征契税。不得因减免土地出让金，而减免契税。"
+ ]
+}

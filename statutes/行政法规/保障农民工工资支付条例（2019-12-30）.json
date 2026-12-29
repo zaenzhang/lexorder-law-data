@@ -12,15 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3NzRjN2EzZDAxNzc2YzQxNjc0MzE1YjI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808081774c7a3d01776c41674315b2",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/保障农民工工资支付条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BF%9D%E9%9A%9C%E5%86%9C%E6%B0%91%E5%B7%A5%E5%B7%A5%E8%B5%84%E6%94%AF%E4%BB%98%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "保障农民工工资支付条例"
- ],
+ "sourcePath": "corpus/行政法规/保障农民工工资支付条例/versions/2019-12-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BF%9D%E9%9A%9C%E5%86%9C%E6%B0%91%E5%B7%A5%E5%B7%A5%E8%B5%84%E6%94%AF%E4%BB%98%E6%9D%A1%E4%BE%8B/versions/2019-12-30.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -295,7 +293,7 @@
   {
    "number": 46,
    "label": "第四十六条",
-   "text": "第四十六条 人力资源社会保障行政部门、相关行业工程建设主管部门和其他有关部门应当按照\"谁执法谁普法\"普法责任制的要求，通过以案释法等多种形式，加大对保障农民工工资支付相关法律法规的普及宣传。",
+   "text": "第四十六条 人力资源社会保障行政部门、相关行业工程建设主管部门和其他有关部门应当按照“谁执法谁普法”普法责任制的要求，通过以案释法等多种形式，加大对保障农民工工资支付相关法律法规的普及宣传。",
    "chapter": "第五章 监督检查"
   },
   {

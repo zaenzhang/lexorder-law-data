@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-087c82537df51ba715c2253f",
+ "id": "cnlaw-ab053d2252a3608b30073efa",
  "title": "进出口商品抽查检验管理办法",
  "shortName": "进出口商品抽查检验管理办法",
  "citationTitle": "《进出口商品抽查检验管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2018-04-28",
  "effectiveFrom": "2003-02-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-04/28/content_5723396.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/进出口商品抽查检验管理办法(2018-04-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%95%86%E5%93%81%E6%8A%BD%E6%9F%A5%E6%A3%80%E9%AA%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282018-04-28%29.md",
- "header": [
-  "2002年12月31日 国家质量监督检验检疫总局令第39号公布",
-  "2018年4月28日 海关总署令第238号《海关总署关于修改部分规章的决定》第一次修正"
+ "sourcePath": "corpus/部门规章/海关总署/进出口商品抽查检验管理办法/versions/2018-04-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%95%86%E5%93%81%E6%8A%BD%E6%9F%A5%E6%A3%80%E9%AA%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2018-04-28.md",
+ "verification": "official",
+ "preamble": [
+  "（2002年12月31日国家质量监督检验检疫总局令第39号公布　根据2018年4月28日海关总署令第238号《海关总署关于修改部分规章的决定》第一次修正）"
  ],
  "articles": [
   {

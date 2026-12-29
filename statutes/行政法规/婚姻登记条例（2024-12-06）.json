@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819c230fa1019c2d0fca094b09&fileId=&type=&title=%E5%A9%9A%E5%A7%BB%E7%99%BB%E8%AE%B0%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819c230fa1019c2d0fca094b09",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/婚姻登记条例（2024）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A9%9A%E5%A7%BB%E7%99%BB%E8%AE%B0%E6%9D%A1%E4%BE%8B%EF%BC%882024%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/婚姻登记条例/versions/2024-12-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A9%9A%E5%A7%BB%E7%99%BB%E8%AE%B0%E6%9D%A1%E4%BE%8B/versions/2024-12-06.md",
+ "verification": "official",
  "preamble": [
-  "婚姻登记条例",
   "（2003年8月8日中华人民共和国国务院令第387号公布　根据2024年12月6日《国务院关于修改和废止部分行政法规的决定》修订）"
  ],
  "articles": [
@@ -29,19 +29,19 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范婚姻登记工作，保障婚姻自由、一夫一妻、男女平等的婚姻制度的实施，保护婚姻当事人的合法权益，根据《中华人民共和国民法典》（以下简称民法典），制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 内地居民办理婚姻登记的机关是县级人民政府民政部门或者乡（镇）人民政府，省、自治区、直辖市人民政府可以按照便民原则确定农村居民办理婚姻登记的具体机关。\n中国公民同外国人，内地居民同香港特别行政区居民（以下简称香港居民）、澳门特别行政区居民（以下简称澳门居民）、台湾地区居民（以下简称台湾居民）、华侨办理婚姻登记的机关是省、自治区、直辖市人民政府民政部门或者省、自治区、直辖市人民政府民政部门确定的机关。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 婚姻登记机关的婚姻登记员应当接受婚姻登记业务培训，经考核合格，方可从事婚姻登记工作。\n婚姻登记机关办理婚姻登记，除按收费标准向当事人收取工本费外，不得收取其他费用或者附加其他义务。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
@@ -131,31 +131,31 @@
    "number": 18,
    "label": "第十八条",
    "text": "第十八条 婚姻登记机关及其婚姻登记员有下列行为之一的，对直接负责的主管人员和其他直接责任人员依法给予行政处分：\n（一）为不符合婚姻登记条件的当事人办理婚姻登记的；\n（二）玩忽职守造成婚姻登记档案损失的；\n（三）办理婚姻登记或者补发结婚证、离婚证超过收费标准收取费用的。\n违反前款第（三）项规定收取的费用，应当退还当事人。",
-   "chapter": "第五章 罚 则"
+   "chapter": "第五章 罚则"
   },
   {
    "number": 19,
    "label": "第十九条",
    "text": "第十九条 中华人民共和国驻外使（领）馆可以依照本条例的有关规定，为男女双方均居住于驻在国的中国公民办理婚姻登记。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 20,
    "label": "第二十条",
    "text": "第二十条 本条例规定的婚姻登记证由国务院民政部门规定式样并监制。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 21,
    "label": "第二十一条",
    "text": "第二十一条 当事人办理婚姻登记或者补领结婚证、离婚证应当交纳工本费。工本费的收费标准由国务院价格主管部门会同国务院财政部门规定并公布。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 22,
    "label": "第二十二条",
    "text": "第二十二条 本条例自2003年10月1日起施行。1994年1月12日国务院批准、1994年2月1日民政部发布的《婚姻登记管理条例》同时废止。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   }
  ]
 }

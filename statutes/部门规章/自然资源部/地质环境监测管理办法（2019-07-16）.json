@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9a1f86feb7a31debba919b9f",
+ "id": "cnlaw-9143a28968725ebaa7388688",
  "title": "地质环境监测管理办法",
  "shortName": "地质环境监测管理办法",
  "citationTitle": "《地质环境监测管理办法》",
  "level": "部门规章",
  "issuer": "自然资源部",
+ "office": "自然资源部",
+ "docType": "部门规章",
  "publishedOn": "2019-07-16",
  "effectiveFrom": "2014-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2019-08/14/content_5711401.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/自然资源部/地质环境监测管理办法(2019-07-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E5%9C%B0%E8%B4%A8%E7%8E%AF%E5%A2%83%E7%9B%91%E6%B5%8B%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282019-07-16%29.md",
- "header": [
-  "2014年4月29日 国土资源部第59号令公布",
-  "2019年7月16日 自然资源部第2次部务会议《自然资源部关于第一批废止和修改的部门规章的决定》修正"
+ "sourcePath": "corpus/部门规章/自然资源部/地质环境监测管理办法/versions/2019-07-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E5%9C%B0%E8%B4%A8%E7%8E%AF%E5%A2%83%E7%9B%91%E6%B5%8B%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-07-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2014年4月29日国土资源部第59号令公布根据2019年7月16日自然资源部第2次部务会议《自然资源部关于第一批废止和修改的部门规章的决定》修正）"
  ],
  "articles": [
   {
@@ -158,7 +161,7 @@
   {
    "number": 28,
    "label": "第二十八条",
-   "text": "第二十八条 县级以上人民政府自然资源主管部门及其工作人员违反本办法规定，给国家和人民生命财产造成损失，有下列情形之一的，对直接负责的主管人员和其他直接责任人员依法给予处分：\n（一）未依照本办法的规定编制和实施地质环境监测规划的；\n（二）未依照本办法的规定组织建设地质环境监测网络的；\n（三）未依照本办法的规定对从事地质环境监测活动的技术人员进行岗位培训的；\n（四）未依照本办法的规定及时组织地质环境应急调查或者公布地质环境预警预报信息的；\n（五）其他不依法履行地质环境监测管理职责的行为。"
+   "text": "第二十八条 县级以上人民政府自然资源主管部门及其工作人员违反本办法规定，给国家和人民生命财产造成损失，有下列情形之一的，对直接负责的主管人员和其他直接责任人员依法给予处分：\n（一）未依照本办法的规定编制和实施地质环境监测规划的；\n（二）未依照本办法的规定组织建设地质环境监测网络的；\n（三）未依照本办法的规定对从事地质环境监测活动的技术人员进行岗位培训的;\n（四）未依照本办法的规定及时组织地质环境应急调查或者公布地质环境预警预报信息的；\n（五）其他不依法履行地质环境监测管理职责的行为。"
   },
   {
    "number": 29,

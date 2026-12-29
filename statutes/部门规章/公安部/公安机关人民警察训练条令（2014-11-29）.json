@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-60aee24192dfa58a7bfd5bd1",
+ "id": "cnlaw-56e9837a88b3903604557c7b",
  "title": "公安机关人民警察训练条令",
  "shortName": "公安机关人民警察训练条令",
  "citationTitle": "《公安机关人民警察训练条令》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第134号",
  "publishedOn": "2014-11-29",
  "effectiveFrom": "2015-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712903.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/公安机关人民警察训练条令(2014-11-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E8%AE%AD%E7%BB%83%E6%9D%A1%E4%BB%A4%282014-11-29%29.md",
- "header": [
-  "2014年11月29日 公安部令第134号发布",
-  "2015年1月1日 施行"
+ "sourcePath": "corpus/部门规章/公安部/公安机关人民警察训练条令/versions/2014-11-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E8%AE%AD%E7%BB%83%E6%9D%A1%E4%BB%A4/versions/2014-11-29.md",
+ "verification": "official",
+ "preamble": [
+  "(2014年11月29日公安部令第134号发布自2015年1月1日起施行)"
  ],
  "articles": [
   {

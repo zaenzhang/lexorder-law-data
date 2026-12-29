@@ -6,18 +6,21 @@
  "citationTitle": "《中华人民共和国行政监察法》",
  "level": "法律",
  "branch": "行政法",
+ "office": "全国人民代表大会常务委员会",
+ "docType": "法律",
  "publishedOn": "1997-05-09",
  "effectiveFrom": "1997-05-09",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2010-06-25",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法/行政监察法(1997-05-09).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95/%E8%A1%8C%E6%94%BF%E7%9B%91%E5%AF%9F%E6%B3%95%281997-05-09%29.md",
- "header": [
+ "sourcePath": "corpus/法律/中华人民共和国行政监察法/versions/1997-05-09.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E7%9B%91%E5%AF%9F%E6%B3%95/versions/1997-05-09.md",
+ "verification": "unverified",
+ "preamble": [
   "1997年5月9日 第八届全国人民代表大会常务委员会第二十五次会议通过",
   "1997年5月9日 中华人民共和国主席令第八十五号公布 自公布之日施行"
  ],
@@ -310,5 +313,6 @@
    "text": "第四十八条 本法自公布之日起施行。1990年12月9日国务院发布的《中华人民共和国行政监察条例》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

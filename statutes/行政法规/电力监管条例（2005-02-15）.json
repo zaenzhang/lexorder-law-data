@@ -12,16 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTFhMWU2YjE3MzE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2005/content_63157.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/电力监管条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%94%B5%E5%8A%9B%E7%9B%91%E7%AE%A1%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "电力监管条例",
-  "(2005年2月2日国务院第80次常务会议通过　2005年2月15日中华人民共和国国务院令第432号公布　自2005年5月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/电力监管条例/versions/2005-02-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%94%B5%E5%8A%9B%E7%9B%91%E7%AE%A1%E6%9D%A1%E4%BE%8B/versions/2005-02-15.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -200,7 +197,7 @@
   {
    "number": 30,
    "label": "第三十条",
-   "text": "第三十条\n违反规定未取得电力业务许可证擅自经营电力业务的，由电力监管机构责令改正，没收违法所得，可以并处违法所得5倍以下的罚款；构成犯罪的，依法追究刑事责任。",
+   "text": "第三十条 违反规定未取得电力业务许可证擅自经营电力业务的，由电力监管机构责令改正，没收违法所得，可以并处违法所得5倍以下的罚款；构成犯罪的，依法追究刑事责任。",
    "chapter": "第五章 法律责任"
   },
   {

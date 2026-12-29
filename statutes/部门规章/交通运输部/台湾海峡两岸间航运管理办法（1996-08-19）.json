@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7f1f6e65afadb10db58d99c2",
+ "id": "cnlaw-dd43f1f02b8aedd8202c1df9",
  "title": "台湾海峡两岸间航运管理办法",
  "shortName": "台湾海峡两岸间航运管理办法",
  "citationTitle": "《台湾海峡两岸间航运管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第6号",
  "publishedOn": "1996-08-19",
  "effectiveFrom": "1996-08-20",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1996-08/19/content_5717902.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/台湾海峡两岸间航运管理办法(1996-08-19).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%8F%B0%E6%B9%BE%E6%B5%B7%E5%B3%A1%E4%B8%A4%E5%B2%B8%E9%97%B4%E8%88%AA%E8%BF%90%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%281996-08-19%29.md",
- "header": [
-  "1996年8月19日 交通运输部令第6号公布",
-  "1996年8月20日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/台湾海峡两岸间航运管理办法/versions/1996-08-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%8F%B0%E6%B9%BE%E6%B5%B7%E5%B3%A1%E4%B8%A4%E5%B2%B8%E9%97%B4%E8%88%AA%E8%BF%90%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1996-08-19.md",
+ "verification": "official",
+ "preamble": [
+  "(1996年8月19日交通运输部令第6号公布 自1996年8月20日起施行)"
  ],
  "articles": [
   {

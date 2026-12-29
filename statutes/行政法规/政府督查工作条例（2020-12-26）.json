@@ -12,15 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3NzdkMDdjNTAxNzc4NTMwMjNmNDBiMDU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5578528.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/政府督查工作条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%94%BF%E5%BA%9C%E7%9D%A3%E6%9F%A5%E5%B7%A5%E4%BD%9C%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "政府督查工作条例"
- ],
+ "sourcePath": "corpus/行政法规/政府督查工作条例/versions/2020-12-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%94%BF%E5%BA%9C%E7%9D%A3%E6%9F%A5%E5%B7%A5%E4%BD%9C%E6%9D%A1%E4%BE%8B/versions/2020-12-26.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -80,7 +78,7 @@
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 政府督查可以采取以下方式：\n（一）要求督查对象自查、说明情况；\n（二）听取督查对象汇报；\n（三）开展检查、访谈、暗访；\n（四）组织座谈、听证、统计、评估；\n（五）调阅、复制与督查事项有关的资料；\n（六）通过信函、电话、媒体等渠道收集线索；\n（七）约谈督查对象负责人或者相关责任人；\n（八）运用现代信息技术手段开展\"互联网+督查\"。"
+   "text": "第十二条 政府督查可以采取以下方式：\n（一）要求督查对象自查、说明情况；\n（二）听取督查对象汇报；\n（三）开展检查、访谈、暗访；\n（四）组织座谈、听证、统计、评估；\n（五）调阅、复制与督查事项有关的资料；\n（六）通过信函、电话、媒体等渠道收集线索；\n（七）约谈督查对象负责人或者相关责任人；\n（八）运用现代信息技术手段开展“互联网+督查”。"
   },
   {
    "number": 13,

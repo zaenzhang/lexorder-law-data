@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-cde6e3802d5a921d42305139",
+ "id": "cnlaw-b536531e36ea14e188cd05cb",
  "title": "公安机关执法质量考核评议规定",
  "shortName": "公安机关执法质量考核评议规定",
  "citationTitle": "《公安机关执法质量考核评议规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
  "publishedOn": "2016-01-14",
  "effectiveFrom": "2016-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2016/content_5067922.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/公安机关执法质量考核评议规定(2016-01-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%89%A7%E6%B3%95%E8%B4%A8%E9%87%8F%E8%80%83%E6%A0%B8%E8%AF%84%E8%AE%AE%E8%A7%84%E5%AE%9A%282016-01-14%29.md",
- "header": [
-  "2016年1月14日 公安部令第137号发布",
-  "2016年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/公安部/公安机关执法质量考核评议规定/versions/2016-01-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%89%A7%E6%B3%95%E8%B4%A8%E9%87%8F%E8%80%83%E6%A0%B8%E8%AF%84%E8%AE%AE%E8%A7%84%E5%AE%9A/versions/2016-01-14.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

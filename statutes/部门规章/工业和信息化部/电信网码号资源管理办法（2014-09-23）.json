@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9ef8aff1840ac73efad30431",
+ "id": "cnlaw-6ce24b15a65ceda84ae118c2",
  "title": "电信网码号资源管理办法",
  "shortName": "电信网码号资源管理办法",
  "citationTitle": "《电信网码号资源管理办法》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
  "publishedOn": "2014-09-23",
  "effectiveFrom": "2003-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722731.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/电信网码号资源管理办法(2014-09-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E7%94%B5%E4%BF%A1%E7%BD%91%E7%A0%81%E5%8F%B7%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282014-09-23%29.md",
- "header": [
-  "2003年1月29日 中华人民共和国信息产业部令第28号公布",
-  "2003年3月1日 施行",
-  "2014年9月23日 中华人民共和国工业和信息化部令第28号公布的《工业和信息化部关于废止和修改部分规章的决定》修正"
+ "sourcePath": "corpus/部门规章/工业和信息化部/电信网码号资源管理办法/versions/2014-09-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E7%94%B5%E4%BF%A1%E7%BD%91%E7%A0%81%E5%8F%B7%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2014-09-23.md",
+ "verification": "unverified",
+ "preamble": [
+  "（2003年1月29日中华人民共和国信息产业部令第28号公布。2003年3月1日起施行。根据2014年9月23日中华人民共和国工业和信息化部令第28号公布的《工业和信息化部关于废止和修改部分规章的决定》修正。）"
  ],
  "articles": [
   {
@@ -30,7 +32,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 在中华人民共和国境内管理和使用电信网码号资源（以下简称码号资源），应当遵守本办法。\n本办法所称码号资源，是指由数字、符号组成的用于实现电信功能的用户编号和网络编号。",
+   "text": "第二条 在中华人民共和国境内管理和使用电信网码号资源（以下简称码号资源），应当遵守本办法。\n本办法所称码号资源,是指由数字、符号组成的用于实现电信功能的用户编号和网络编号。",
    "chapter": "第一章 总则"
   },
   {
@@ -288,7 +290,7 @@
   {
    "number": 45,
    "label": "第四十五条",
-   "text": "第四十五条 本办法自2003年3月1日起施行。信息产业部2000年4月25日发布的《电信网码号资源管理暂行办法》（信息产业部令第1号）同时废止。\n附件：电信网码号资源分类管理目录.doc",
+   "text": "第四十五条 本办法自2003年3月1日起施行。信息产业部2000年4月25日发布的《电信网码号资源管理暂行办法》（信息产业部令第1号）同时废止。",
    "chapter": "第六章 附则"
   }
  ]

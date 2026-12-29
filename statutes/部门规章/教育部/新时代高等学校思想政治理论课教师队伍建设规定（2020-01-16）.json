@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9e325a4f4807abb163146238",
+ "id": "cnlaw-13b7d6d343c78929caadcd8b",
  "title": "新时代高等学校思想政治理论课教师队伍建设规定",
  "shortName": "新时代高等学校思想政治理论课教师队伍建设规定",
  "citationTitle": "《新时代高等学校思想政治理论课教师队伍建设规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2020-01-16",
  "effectiveFrom": "2020-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5509718.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/新时代高等学校思想政治理论课教师队伍建设规定(2020-01-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%96%B0%E6%97%B6%E4%BB%A3%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%80%9D%E6%83%B3%E6%94%BF%E6%B2%BB%E7%90%86%E8%AE%BA%E8%AF%BE%E6%95%99%E5%B8%88%E9%98%9F%E4%BC%8D%E5%BB%BA%E8%AE%BE%E8%A7%84%E5%AE%9A%282020-01-16%29.md",
- "header": [
-  "2020年1月16日 中华人民共和国教育部令第46号公布",
-  "2020年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/新时代高等学校思想政治理论课教师队伍建设规定/versions/2020-01-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%96%B0%E6%97%B6%E4%BB%A3%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%80%9D%E6%83%B3%E6%94%BF%E6%B2%BB%E7%90%86%E8%AE%BA%E8%AF%BE%E6%95%99%E5%B8%88%E9%98%9F%E4%BC%8D%E5%BB%BA%E8%AE%BE%E8%A7%84%E5%AE%9A/versions/2020-01-16.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -59,7 +59,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 高等学校应当配齐建强思政课专职教师队伍，建设专职为主、专兼结合、数量充足、素质优良的思政课教师队伍。\n高等学校应当根据全日制在校生总数，严格按照师生比不低于1:350的比例核定专职思政课教师岗位。公办高等学校要在编制内配足，且不得挪作他用。",
+   "text": "第七条 高等学校应当配齐建强思政课专职教师队伍，建设专职为主、专兼结合、数量充足、素质优良的思政课教师队伍。\n高等学校应当根据全日制在校生总数，严格按照师生比不低于1∶350的比例核定专职思政课教师岗位。公办高等学校要在编制内配足，且不得挪作他用。",
    "chapter": "第三章 配备与选聘"
   },
   {

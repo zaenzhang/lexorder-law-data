@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e852bb5bf750b6e30ff615e9",
+ "id": "cnlaw-934dace4df6d635dffa4fa09",
  "title": "社会组织登记管理机关行政处罚程序规定",
  "shortName": "社会组织登记管理机关行政处罚程序规定",
  "citationTitle": "《社会组织登记管理机关行政处罚程序规定》",
  "level": "部门规章",
  "issuer": "民政部",
+ "office": "民政部",
+ "docType": "部门规章",
  "publishedOn": "2021-09-14",
  "effectiveFrom": "2021-10-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5659518.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/民政部/社会组织登记管理机关行政处罚程序规定(2021-09-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E7%A4%BE%E4%BC%9A%E7%BB%84%E7%BB%87%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9C%BA%E5%85%B3%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A%282021-09-14%29.md",
- "header": [
-  "2021年9月14日 民政部令第68号公布",
-  "2021年10月15日 施行"
- ],
+ "sourcePath": "corpus/部门规章/民政部/社会组织登记管理机关行政处罚程序规定/versions/2021-09-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E7%A4%BE%E4%BC%9A%E7%BB%84%E7%BB%87%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9C%BA%E5%85%B3%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A/versions/2021-09-14.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

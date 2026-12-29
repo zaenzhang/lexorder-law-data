@@ -1,23 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a389e8b54560b9a3352f5fcd",
+ "id": "cnlaw-793ce6297b01410e4eb64561",
  "title": "基金会信息公布办法",
  "shortName": "基金会信息公布办法",
  "citationTitle": "《基金会信息公布办法》",
  "level": "部门规章",
  "issuer": "民政部",
+ "office": "民政部",
+ "docType": "部门规章",
  "publishedOn": "2006-01-12",
  "effectiveFrom": "2006-01-12",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2007/content_521667.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/民政部/基金会信息公布办法(2006-01-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E5%9F%BA%E9%87%91%E4%BC%9A%E4%BF%A1%E6%81%AF%E5%85%AC%E5%B8%83%E5%8A%9E%E6%B3%95%282006-01-12%29.md",
- "header": [
-  "2006年1月12日 民政部令第31号公布 自公布之日施行"
- ],
+ "sourcePath": "corpus/部门规章/民政部/基金会信息公布办法/versions/2006-01-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E5%9F%BA%E9%87%91%E4%BC%9A%E4%BF%A1%E6%81%AF%E5%85%AC%E5%B8%83%E5%8A%9E%E6%B3%95/versions/2006-01-12.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

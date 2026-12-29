@@ -1,24 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6fa7bcbf1992baf37fb53c22",
+ "id": "cnlaw-5a6f26f759b60da936f8239c",
  "title": "单用途商业预付卡管理办法（试行）",
  "shortName": "单用途商业预付卡管理办法（试行）",
  "citationTitle": "《单用途商业预付卡管理办法（试行）》",
  "level": "部门规章",
  "issuer": "商务部",
+ "office": "商务部",
+ "docType": "部门规章",
  "publishedOn": "2016-08-18",
  "effectiveFrom": "2016-08-18",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "2012-11-01",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2012-09/21/content_5712346.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/商务部/单用途商业预付卡管理办法（试行）(2016-08-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%8D%95%E7%94%A8%E9%80%94%E5%95%86%E4%B8%9A%E9%A2%84%E4%BB%98%E5%8D%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%282016-08-18%29.md",
- "header": [
-  "2012年9月21日 商务部令第9号公布",
-  "2016年8月18日 商务部第2号令修订"
+ "sourcePath": "corpus/部门规章/商务部/单用途商业预付卡管理办法（试行）/versions/2016-08-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%8D%95%E7%94%A8%E9%80%94%E5%95%86%E4%B8%9A%E9%A2%84%E4%BB%98%E5%8D%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2016-08-18.md",
+ "verification": "unverified",
+ "preamble": [
+  "(2012年9月21日商务部令第9号公布　根据2016年8月18日商务部第2号令修订)"
  ],
  "articles": [
   {

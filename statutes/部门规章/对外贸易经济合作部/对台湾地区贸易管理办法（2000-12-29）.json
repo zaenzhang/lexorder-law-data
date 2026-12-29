@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-5ea8a28cf7997756c62bf9d5",
+ "id": "cnlaw-29dbce6379655588df7e6e88",
  "title": "对台湾地区贸易管理办法",
  "shortName": "对台湾地区贸易管理办法",
  "citationTitle": "《对台湾地区贸易管理办法》",
@@ -12,15 +12,15 @@
  "effectiveFrom": "2000-12-29",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_3343a0f7ab0c4e179c9c595a0e37ebd6.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/2000-12/29/content_5712414.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/对台湾地区贸易管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AF%B9%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E8%B4%B8%E6%98%93%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/部门规章/对外贸易经济合作部/对台湾地区贸易管理办法/versions/2000-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AF%B9%E5%A4%96%E8%B4%B8%E6%98%93%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E9%83%A8/%E5%AF%B9%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E8%B4%B8%E6%98%93%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2000-12-29.md",
+ "verification": "official",
  "preamble": [
-  "(2000年12月29日对外贸易经济合作部令2000年第9号公布　自2000年12月29日起施行)"
+  "（2000年12月29日对外贸易经济合作部令2000年第9号公布　自2000年12月29日起施行）"
  ],
  "articles": [
   {
@@ -41,7 +41,7 @@
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 中华人民共和国对外贸易经济合作部是对台贸易的主管机关。有关省、自治区和直辖市人民政府对外经济贸易主管部门负责管理本行政区域内的对台贸易工作。"
+   "text": "第四条 中华人民共和国对外贸易经济合作部是对台贸易的主管机关。\n有关省、自治区和直辖市人民政府对外经济贸易主管部门负责管理本行政区域内的对台贸易工作。"
   },
   {
    "number": 5,
@@ -98,5 +98,6 @@
    "label": "第十五条",
    "text": "第十五条 本办法自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "有效"
 }

@@ -12,63 +12,61 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181927f09310192c2ec90a67250&fileId=&type=&title=%E5%9F%8E%E5%B8%82%E5%85%AC%E5%85%B1%E4%BA%A4%E9%80%9A%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11686/202411/content_6985160.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/城市公共交通条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9F%8E%E5%B8%82%E5%85%AC%E5%85%B1%E4%BA%A4%E9%80%9A%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "城市公共交通条例"
- ],
+ "sourcePath": "corpus/行政法规/城市公共交通条例/versions/2024-10-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9F%8E%E5%B8%82%E5%85%AC%E5%85%B1%E4%BA%A4%E9%80%9A%E6%9D%A1%E4%BE%8B/versions/2024-10-17.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了推动城市公共交通高质量发展，提升城市公共交通服务水平，保障城市公共交通安全，更好满足公众基本出行需求，促进城市现代化建设，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本条例所称城市公共交通，是指在城市人民政府确定的区域内，利用公共汽电车、城市轨道交通车辆等公共交通工具和有关系统、设施，按照核定的线路、站点、时间、票价等运营，为公众提供基本出行服务。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 国家实施城市公共交通优先发展战略，综合采取规划、土地、财政、金融等方面措施，保障城市公共交通发展，增强城市公共交通竞争力和吸引力。\n国家鼓励、引导公众优先选择公共交通作为机动化出行方式。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 城市公共交通工作应当坚持中国共产党的领导，坚持以人民为中心，坚持城市公共交通公益属性，落实城市公共交通优先发展战略，构建安全、便捷、高效、绿色、经济的城市公共交通体系。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 城市人民政府是发展城市公共交通的责任主体。\n城市人民政府应当加强对城市公共交通工作的组织领导，落实城市公共交通发展保障措施，强化对城市公共交通安全的监督管理，统筹研究和协调解决城市公共交通工作中的重大问题。\n国务院城市公共交通主管部门及其他有关部门和省、自治区人民政府应当加强对城市公共交通工作的指导。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 城市人民政府应当根据城市功能定位、规模、空间布局、发展目标、公众出行需求等实际情况和特点，与城市土地和空间使用相协调，统筹各种交通方式，科学确定城市公共交通发展目标和发展模式，推动提升城市公共交通在机动化出行中的分担比例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 承担城市公共交通运营服务的企业（以下简称城市公共交通企业）由城市人民政府或者其城市公共交通主管部门依法确定。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
    "label": "第八条",
    "text": "第八条 国家鼓励和支持新技术、新能源、新装备在城市公共交通系统中的推广应用，提高城市公共交通信息化、智能化水平，推动城市公共交通绿色低碳转型，提升运营效率和管理水平。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 9,
@@ -338,19 +336,19 @@
    "number": 53,
    "label": "第五十三条",
    "text": "第五十三条 用于公共交通服务的城市轮渡，参照本条例的有关规定执行。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 54,
    "label": "第五十四条",
    "text": "第五十四条 城市人民政府根据城乡融合和区域协调发展需要，统筹推进城乡之间、区域之间公共交通一体化发展。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 55,
    "label": "第五十五条",
    "text": "第五十五条 本条例自2024年12月1日起施行。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   }
  ]
 }

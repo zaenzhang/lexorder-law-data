@@ -12,15 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGVhYTYwZjBiMDM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40eaa60f0b03",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国外国籍船舶航行长江水域管理规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E5%9B%BD%E7%B1%8D%E8%88%B9%E8%88%B6%E8%88%AA%E8%A1%8C%E9%95%BF%E6%B1%9F%E6%B0%B4%E5%9F%9F%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国外国籍船舶航行长江水域管理规定/versions/2019-03-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E5%9B%BD%E7%B1%8D%E8%88%B9%E8%88%B6%E8%88%AA%E8%A1%8C%E9%95%BF%E6%B1%9F%E6%B0%B4%E5%9F%9F%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2019-03-02.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国外国籍",
-  "船舶航行长江水域管理规定",
   "(1983年4月9日国务院批准　1983年4月20日交通部发布　1986年2月6日国务院批准修订　1986年3月1日交通部发布　1992年6月6日国务院批准第二次修订　1992年7月25日交通部发布　1997年5月26日国务院批准第三次修订　根据2019年3月2日《国务院关于修改部分行政法规的决定》第四次修订)"
  ],
  "articles": [
@@ -72,7 +71,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 船舶在长江水域及其港口航行、停泊，白天应当在前桅顶部悬挂中华人民共和国国旗，船尾悬挂船籍国国旗，有引航员在船时应当加挂\"H\"旗。进出港口或在港内移泊，应当加挂船名呼号旗和其他规定的信号。"
+   "text": "第十条 船舶在长江水域及其港口航行、停泊，白天应当在前桅顶部悬挂中华人民共和国国旗，船尾悬挂船籍国国旗，有引航员在船时应当加挂“H”旗。进出港口或在港内移泊，应当加挂船名呼号旗和其他规定的信号。"
   },
   {
    "number": 11,

@@ -1,25 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9494f86c7ca7711d242fa0db",
+ "id": "cnlaw-651fba964f4f49b8baac2c61",
  "title": "注册会计师全国统一考试办法",
  "shortName": "注册会计师全国统一考试办法",
  "citationTitle": "《注册会计师全国统一考试办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2009-03-23",
  "effectiveFrom": "2009-03-23",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2014-04-23",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2009-03/23/content_5717177.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/注册会计师全国统一考试办法(2009-03-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%B3%A8%E5%86%8C%E4%BC%9A%E8%AE%A1%E5%B8%88%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E8%80%83%E8%AF%95%E5%8A%9E%E6%B3%95%282009-03-23%29.md",
- "header": [
-  "2009年3月23日 财政部财政部令第55号公布",
-  "2009年3月23日 施行"
+ "sourcePath": "corpus/部门规章/财政部/注册会计师全国统一考试办法/versions/2009-03-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%B3%A8%E5%86%8C%E4%BC%9A%E8%AE%A1%E5%B8%88%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E8%80%83%E8%AF%95%E5%8A%9E%E6%B3%95/versions/2009-03-23.md",
+ "verification": "official",
+ "preamble": [
+  "（2009-03-23财政部财政部令第55号公布　2009-03-23实施）"
  ],
  "articles": [
   {
@@ -107,5 +110,6 @@
    "label": "第十七条",
    "text": "第十七条 本办法自公布之日起施行。 2001年 8月1日财政部发布的《注册会计师全国统一考试办法》（财会[2001]1053号）同时废止。\n本办法公布前，已经参加注册会计师全国统一考试并取得2005年度至2008年度任一考试科目合格成绩的考生，以及已经获准免试或者豁免注册会计师全国统一考试部分考试科目的考生，参加2009年注册会计师全国统一考试的办法，由财政部另行规定。\n2009.3.23"
   }
- ]
+ ],
+ "validity": "已修改"
 }

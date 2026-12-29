@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-67769270950bdcba467d932f",
+ "id": "cnlaw-bff1f641d216f70616155763",
  "title": "畜禽养殖场备案管理办法",
  "shortName": "畜禽养殖场备案管理办法",
  "citationTitle": "《畜禽养殖场备案管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2025-07-11",
  "effectiveFrom": "2025-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2025/issue_12246/202508/content_7038013.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/畜禽养殖场备案管理办法(2025-07-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E7%95%9C%E7%A6%BD%E5%85%BB%E6%AE%96%E5%9C%BA%E5%A4%87%E6%A1%88%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282025-07-11%29.md",
- "header": [
-  "2025年7月11日 农业农村部令2025年第2号公布",
-  "2025年9月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/畜禽养殖场备案管理办法/versions/2025-07-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E7%95%9C%E7%A6%BD%E5%85%BB%E6%AE%96%E5%9C%BA%E5%A4%87%E6%A1%88%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2025-07-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2025年6月11日经农业农村部第6次常务会议审议通过　2025年7月11日农业农村部令2025年第2号公布　自2025年9月1日起施行）"
  ],
  "articles": [
   {

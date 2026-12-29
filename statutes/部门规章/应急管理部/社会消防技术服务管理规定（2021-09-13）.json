@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-ad55673baa2279541c160dc4",
+ "id": "cnlaw-0c282d2a5beb0a3838df35ad",
  "title": "社会消防技术服务管理规定",
  "shortName": "社会消防技术服务管理规定",
  "citationTitle": "《社会消防技术服务管理规定》",
  "level": "部门规章",
  "issuer": "应急管理部",
+ "office": "应急管理部",
+ "docType": "部门规章",
  "publishedOn": "2021-09-13",
  "effectiveFrom": "2021-11-09",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5659522.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/应急管理部/社会消防技术服务管理规定(2021-09-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E7%A4%BE%E4%BC%9A%E6%B6%88%E9%98%B2%E6%8A%80%E6%9C%AF%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-09-13%29.md",
- "header": [
-  "2021年9月13日 应急管理部令第7号公布",
-  "2021年11月9日 施行"
- ],
+ "sourcePath": "corpus/部门规章/应急管理部/社会消防技术服务管理规定/versions/2021-09-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E7%A4%BE%E4%BC%9A%E6%B6%88%E9%98%B2%E6%8A%80%E6%9C%AF%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-09-13.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

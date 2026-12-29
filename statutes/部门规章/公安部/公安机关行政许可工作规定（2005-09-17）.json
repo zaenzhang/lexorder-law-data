@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6daf58c61725f8d2632d9955",
+ "id": "cnlaw-da67479734136ffa51aa6444",
  "title": "公安机关行政许可工作规定",
  "shortName": "公安机关行政许可工作规定",
  "citationTitle": "《公安机关行政许可工作规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第80号",
  "publishedOn": "2005-09-17",
- "effectiveFrom": "2005-09-17",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "2005-12-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712919.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/公安机关行政许可工作规定(2005-09-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A%282005-09-17%29.md",
- "header": [
-  "2005年9月17日 公安部令第80号发布",
-  "2005年12月1日 施行"
+ "sourcePath": "corpus/部门规章/公安部/公安机关行政许可工作规定/versions/2005-09-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A/versions/2005-09-17.md",
+ "verification": "official",
+ "preamble": [
+  "(2005年9月17日公安部令第80号发布 自2005年12月1日起施行)"
  ],
  "articles": [
   {

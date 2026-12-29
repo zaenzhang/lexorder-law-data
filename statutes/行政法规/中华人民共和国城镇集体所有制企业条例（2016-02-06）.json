@@ -12,14 +12,14 @@
  "effectiveFromBasis": "inherited",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGQ3M2JmYzA2YjE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40d73bfc06b1",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国城镇集体所有制企业条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9F%8E%E9%95%87%E9%9B%86%E4%BD%93%E6%89%80%E6%9C%89%E5%88%B6%E4%BC%81%E4%B8%9A%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国城镇集体所有制企业条例/versions/2016-02-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9F%8E%E9%95%87%E9%9B%86%E4%BD%93%E6%89%80%E6%9C%89%E5%88%B6%E4%BC%81%E4%B8%9A%E6%9D%A1%E4%BE%8B/versions/2016-02-06.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国城镇集体所有制企业条例",
   "(1991年9月9日中华人民共和国国务院令第88号发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第一次修订　根据2016年2月6日《国务院关于修改部分行政法规的决定》第二次修订)"
  ],
  "articles": [

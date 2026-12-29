@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-77b088fbe6b7ecaf1c126208",
+ "id": "cnlaw-f35cd57f58c085532bf67ffc",
  "title": "中华人民共和国船舶交通管理系统安全监督管理规则",
  "shortName": "船舶交通管理系统安全监督管理规则",
  "citationTitle": "《中华人民共和国船舶交通管理系统安全监督管理规则》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通部令第8号",
  "publishedOn": "1997-09-15",
  "effectiveFrom": "1998-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1995-07/15/content_5717919.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/船舶交通管理系统安全监督管理规则(1997-09-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E4%BA%A4%E9%80%9A%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%88%99%281997-09-15%29.md",
- "header": [
-  "1997年9月15日 交通部令第8号公布",
-  "1998年1月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/中华人民共和国船舶交通管理系统安全监督管理规则/versions/1997-09-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%88%B9%E8%88%B6%E4%BA%A4%E9%80%9A%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%88%99/versions/1997-09-15.md",
+ "verification": "official",
+ "preamble": [
+  "(1997年9月15日交通部令第8号公布 自1998年1月1日起施行)"
  ],
  "articles": [
   {

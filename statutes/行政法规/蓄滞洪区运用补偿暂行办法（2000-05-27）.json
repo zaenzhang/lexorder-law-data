@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTEzMmI1MTE1Nzk%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41132b511579",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/蓄滞洪区运用补偿暂行办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%93%84%E6%BB%9E%E6%B4%AA%E5%8C%BA%E8%BF%90%E7%94%A8%E8%A1%A5%E5%81%BF%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/蓄滞洪区运用补偿暂行办法/versions/2000-05-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%93%84%E6%BB%9E%E6%B4%AA%E5%8C%BA%E8%BF%90%E7%94%A8%E8%A1%A5%E5%81%BF%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2000-05-27.md",
+ "verification": "official",
  "preamble": [
-  "蓄滞洪区运用补偿暂行办法",
   "(2000年5月23日国务院第28次常务会议通过　2000年5月27日中华人民共和国国务院令第286号发布　自发布之日起施行)"
  ],
  "articles": [
@@ -92,7 +92,7 @@
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 蓄滞洪区运用后，按照下列标准给予补偿：\n(一)农作物、专业养殖和经济林，分别按照蓄滞洪前三年平均年产值的50%---70%、40%---50%、40%---50%补偿，具体补偿标准由蓄滞洪区所在地的省级人民政府根据蓄滞洪后的实际水毁情况在上述规定的幅度内确定。\n(二)住房，按照水毁损失的70%补偿。\n(三)家庭农业生产机械和役畜以及家庭主要耐用消费品，按照水毁损失的50%补偿。但是，家庭农业生产机械和役畜以及家庭主要耐用消费品的登记总价值在2000元以下的，按照水毁损失的100%补偿；水毁损失超过2000元不足4000元的，按照2000元补偿。",
+   "text": "第十二条 蓄滞洪区运用后，按照下列标准给予补偿：\n(一)农作物、专业养殖和经济林，分别按照蓄滞洪前三年平均年产值的50%—70%、40%—50%、40%—50%补偿，具体补偿标准由蓄滞洪区所在地的省级人民政府根据蓄滞洪后的实际水毁情况在上述规定的幅度内确定。\n(二)住房，按照水毁损失的70%补偿。\n(三)家庭农业生产机械和役畜以及家庭主要耐用消费品，按照水毁损失的50%补偿。但是，家庭农业生产机械和役畜以及家庭主要耐用消费品的登记总价值在2000元以下的，按照水毁损失的100%补偿；水毁损失超过2000元不足4000元的，按照2000元补偿。",
    "chapter": "第二章 补偿对象、范围和标准"
   },
   {

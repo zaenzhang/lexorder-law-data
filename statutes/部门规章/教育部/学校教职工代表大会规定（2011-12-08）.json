@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a18333a2d39b808289587dbf",
+ "id": "cnlaw-e91277a64d060d54179d6817",
  "title": "学校教职工代表大会规定",
  "shortName": "学校教职工代表大会规定",
  "citationTitle": "《学校教职工代表大会规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2011-12-08",
  "effectiveFrom": "2012-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2012/content_2161724.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/学校教职工代表大会规定(2011-12-08).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E5%AD%A6%E6%A0%A1%E6%95%99%E8%81%8C%E5%B7%A5%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E8%A7%84%E5%AE%9A%282011-12-08%29.md",
- "header": [
-  "2011年12月8日 中华人民共和国教育部令第32号公布",
-  "2012年1月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/学校教职工代表大会规定/versions/2011-12-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E5%AD%A6%E6%A0%A1%E6%95%99%E8%81%8C%E5%B7%A5%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E8%A7%84%E5%AE%9A/versions/2011-12-08.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

@@ -12,16 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTIwMmZlYzE4YmY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2013/content_2541881.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/畜禽规模养殖污染防治条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%95%9C%E7%A6%BD%E8%A7%84%E6%A8%A1%E5%85%BB%E6%AE%96%E6%B1%A1%E6%9F%93%E9%98%B2%E6%B2%BB%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "畜禽规模养殖污染防治条例",
-  "(2013年10月8日国务院第26次常务会议通过　2013年11月11日中华人民共和国国务院令第643号公布　自2014年1月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/畜禽规模养殖污染防治条例/versions/2013-11-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%95%9C%E7%A6%BD%E8%A7%84%E6%A8%A1%E5%85%BB%E6%AE%96%E6%B1%A1%E6%9F%93%E9%98%B2%E6%B2%BB%E6%9D%A1%E4%BE%8B/versions/2013-11-11.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -86,7 +83,7 @@
   {
    "number": 11,
    "label": "第十一条",
-   "text": "第十一条 禁止在下列区域内建设畜禽养殖场、养殖小区：\n(一)饮用水水源保护区，风景名胜区；\n(二)自然保护区的核心区和缓冲区；\n(三)城镇居民区、文化教育科学研究区等人口集中区域；\n(四)法律、法规规定的其他禁止养殖区域。",
+   "text": "第十一条 禁止在下列区域内建设畜禽养殖场、养殖小区：\n（一）饮用水水源保护区，风景名胜区；\n（二）自然保护区的核心区和缓冲区；\n（三）城镇居民区、文化教育科学研究区等人口集中区域；\n（四）法律、法规规定的其他禁止养殖区域。",
    "chapter": "第二章 预防"
   },
   {
@@ -260,7 +257,7 @@
   {
    "number": 40,
    "label": "第四十条",
-   "text": "第四十条 违反本条例规定，有下列行为之一的，由县级以上地方人民政府环境保护主管部门责令停止违法行为，限期采取治理措施消除污染，依照《中华人民共和国水污染防治法》、《中华人民共和国固体废物污染环境防治法》的有关规定予以处罚：\n(一)将畜禽养殖废弃物用作肥料，超出土地消纳能力，造成环境污染的；\n(二)从事畜禽养殖活动或者畜禽养殖废弃物处理活动，未采取有效措施，导致畜禽养殖废弃物渗出、泄漏的。",
+   "text": "第四十条 违反本条例规定，有下列行为之一的，由县级以上地方人民政府环境保护主管部门责令停止违法行为，限期采取治理措施消除污染，依照《中华人民共和国水污染防治法》、《中华人民共和国固体废物污染环境防治法》的有关规定予以处罚：\n（一）将畜禽养殖废弃物用作肥料，超出土地消纳能力，造成环境污染的；\n（二）从事畜禽养殖活动或者畜禽养殖废弃物处理活动，未采取有效措施，导致畜禽养殖废弃物渗出、泄漏的。",
    "chapter": "第五章 法律责任"
   },
   {

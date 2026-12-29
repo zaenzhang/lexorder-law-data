@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY1YzdjZTAxM2I%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c7ce013b",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国领事特权与豁免条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%A2%86%E4%BA%8B%E7%89%B9%E6%9D%83%E4%B8%8E%E8%B1%81%E5%85%8D%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/法律/中华人民共和国领事特权与豁免条例/versions/1990-10-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%A2%86%E4%BA%8B%E7%89%B9%E6%9D%83%E4%B8%8E%E8%B1%81%E5%85%8D%E6%9D%A1%E4%BE%8B/versions/1990-10-30.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国领事特权与豁免条例",
   "（1990年10月30日第七届全国人民代表大会常务委员会第十六次会议通过）"
  ],
  "articles": [
@@ -122,7 +122,7 @@
   {
    "number": 20,
    "label": "第二十条",
-   "text": "第二十条 领馆和领馆成员携带自用的枪支、子弹人出境，必须经中国政府批准，并且按照中国政府的有关规定办理。"
+   "text": "第二十条 领馆和领馆成员携带自用的枪支、子弹入出境，必须经中国政府批准，并且按照中国政府的有关规定办理。"
   },
   {
    "number": 21,
@@ -162,7 +162,7 @@
   {
    "number": 28,
    "label": "第二十八条",
-   "text": "第二十八条 本条例中下列用语的含义是：\n（一）\"领馆\"是指总领事馆、领事馆、副领事馆或者领事代理处；\n（二）\"领区\"是指为领馆执行领事职务而设定的区域；\n（三）\"领馆馆长\"是指派遣国委派领导领馆的总领事、领事、副领事或者领事代理人；\n（四）\"领事官员\"是指总领事、副总领事、领事、副领事、领事随员或者领事代理人；\n（五）\"领馆行政技术人员\"是指从事领馆行政或者技术工作的人员；\n（六）\"领馆服务人员\"是指从事领馆服务工作的人员；\n（七）\"领馆成员\"是指领事官员、领馆行政技术人员和领馆服务人员：\n（八）\"私人服务人员\"是指领馆成员私人雇用的服务人员；\n（九）\"领馆馆舍\"是指专供领馆使用的建筑物或者部分建筑物及其附属的土地。"
+   "text": "第二十八条 本条例中下列用语的含义是：\n（一）“领馆”是指总领事馆、领事馆、副领事馆或者领事代理处；\n（二）“领区”是指为领馆执行领事职务而设定的区域；\n（三）“领馆馆长”是指派遣国委派领导领馆的总领事、领事、副领事或者领事代理人；\n（四）“领事官员”是指总领事、副总领事、领事、副领事、领事随员或者领事代理人；\n（五）“领馆行政技术人员”是指从事领馆行政或者技术工作的人员；\n（六）“领馆服务人员”是指从事领馆服务工作的人员；\n（七）“领馆成员”是指领事官员、领馆行政技术人员和领馆服务人员；\n（八）“私人服务人员”是指领馆成员私人雇用的服务人员；\n（九）“领馆馆舍”是指专供领馆使用的建筑物或者部分建筑物及其附属的土地。"
   },
   {
    "number": 29,

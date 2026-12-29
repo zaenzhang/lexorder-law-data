@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-44ce17afd9e4b11eca622baf",
+ "id": "cnlaw-1da4a9ee5c2c1c922076d985",
  "title": "吸毒检测程序规定",
  "shortName": "吸毒检测程序规定",
  "citationTitle": "《吸毒检测程序规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
  "publishedOn": "2016-12-16",
  "effectiveFrom": "2010-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712888.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/吸毒检测程序规定(2016-12-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%90%B8%E6%AF%92%E6%A3%80%E6%B5%8B%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A%282016-12-16%29.md",
- "header": [
-  "2009年9月27日 公安部令第110号发布",
-  "2016年12月16日 公安部令第141号修正"
+ "sourcePath": "corpus/部门规章/公安部/吸毒检测程序规定/versions/2016-12-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%90%B8%E6%AF%92%E6%A3%80%E6%B5%8B%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A/versions/2016-12-16.md",
+ "verification": "official",
+ "preamble": [
+  "(2009年9月27日公安部令第110号发布 根据2016年12月16日公安部令第141号修正)"
  ],
  "articles": [
   {

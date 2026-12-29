@@ -1,23 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c21c61d80af50a81f5c188f7",
+ "id": "cnlaw-1bd56cb20e61bd60cdb4e255",
  "title": "人民警察警徽使用管理规定",
  "shortName": "人民警察警徽使用管理规定",
  "citationTitle": "《人民警察警徽使用管理规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
  "publishedOn": "2000-03-27",
  "effectiveFrom": "2000-03-27",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2000/content_60293.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/人民警察警徽使用管理规定(2000-03-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E8%AD%A6%E5%BE%BD%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282000-03-27%29.md",
- "header": [
-  "2000年3月27日 公安部令第48号发布 自发布之日施行"
- ],
+ "sourcePath": "corpus/部门规章/公安部/人民警察警徽使用管理规定/versions/2000-03-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E8%AD%A6%E5%BE%BD%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2000-03-27.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -37,7 +38,7 @@
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 警徽及其图案的使用范围：\n（一）授衔、授装、宣誓、阅警等重大仪式；\n（二）人民警察机关及其事业单位的重要建筑物、会场主席台；\n（三）人民警察机关颁发的奖状、荣誉章、证书、证件；\n（四）人民警察报刊、图书及其他出版物；\n（五）警服、警帽、警用交通工具、标志等物品。\n除前款规定的情形外，使用警徽及其图案应当经地（市）级以上人民警察机关批准。"
+   "text": "第四条 警徽及其图案的使用范围：\n(一)授衔、授装、宣誓、阅警等重大仪式；\n(二)人民警察机关及其事业单位的重要建筑物、会场主席台；\n(三)人民警察机关颁发的奖状、荣誉章、证书、证件；\n(四)人民警察报刊、图书及其他出版物；\n(五)警服、警帽、警用交通工具、标志等物品。\n除前款规定的情形外，使用警徽及其图案应当经地(市)级以上人民警察机关批准。"
   },
   {
    "number": 5,
@@ -47,7 +48,7 @@
   {
    "number": 6,
    "label": "第六条",
-   "text": "第六条 警徽及其图案不得用于：\n（一）商标、商业广告；\n（二）日常生活的陈设布置；\n（三）私人婚、丧、庆、悼活动；\n（四）娱乐活动；\n（五）其他有碍于警徽庄严的场合或者物品。"
+   "text": "第六条 警徽及其图案不得用于：\n(一)商标、商业广告；\n(二)日常生活的陈设布置；\n(三)私人婚、丧、庆、悼活动；\n(四)娱乐活动；\n(五)其他有碍于警徽庄严的场合或者物品。"
   },
   {
    "number": 7,

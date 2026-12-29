@@ -5,18 +5,21 @@
  "shortName": "进出口商品检验法实施条例",
  "citationTitle": "《进出口商品检验法实施条例》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1992-10-23",
  "effectiveFrom": "1992-10-23",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2019-03-02",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/进出口商品检验法实施条例(1992-10-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%95%86%E5%93%81%E6%A3%80%E9%AA%8C%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B%281992-10-23%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/进出口商品检验法实施条例/versions/1992-10-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%95%86%E5%93%81%E6%A3%80%E9%AA%8C%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B/versions/1992-10-23.md",
+ "verification": "unverified",
+ "preamble": [
   "1992年10月23日 中华人民共和国国家进出口商品检验局令第5号公布"
  ],
  "articles": [
@@ -386,5 +389,6 @@
    "text": "第六十一条 本条例自发布之日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

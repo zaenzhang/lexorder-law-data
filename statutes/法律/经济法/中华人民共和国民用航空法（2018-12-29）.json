@@ -15,14 +15,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjEzNWY0NjAxNmYyMTAxNWVmNTE3NjU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f21015ef51765",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国民用航空法（2018）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E6%B3%95%EF%BC%882018%EF%BC%89.md",
+ "sourcePath": "corpus/法律/中华人民共和国民用航空法/versions/2018-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E6%B3%95/versions/2018-12-29.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国民用航空法",
   "（1995年10月30日第八届全国人民代表大会常务委员会第十六次会议通过　根据2009年8月27日第十一届全国人民代表大会常务委员会第十次会议《关于修改部分法律的决定》第一次修正　根据2015年4月24日第十二届全国人民代表大会常务委员会第十四次会议《关于修改〈中华人民共和国计量法〉等五部法律的决定》第二次修正　根据2016年11月7日第十二届全国人民代表大会常务委员会第二十四次会议《关于修改〈中华人民共和国对外贸易法〉等十二部法律的决定》第三次修正　根据2017年11月4日第十二届全国人民代表大会常务委员会第三十次会议《关于修改〈中华人民共和国会计法〉等十一部法律的决定》第四次修正　根据2018年12月29日第十三届全国人民代表大会常务委员会第七次会议《关于修改〈中华人民共和国劳动法〉等七部法律的决定》第五次修正）",
   "目　　录"
  ],
@@ -708,7 +708,7 @@
   {
    "number": 114,
    "label": "第一百一十四条",
-   "text": "第一百一十四条 托运人应当填写航空货运单正本一式三份，连同货物交给承运人。\n航空货运单第一份注明\"交承运人\"，由托运人签字、盖章；第二份注明\"交收货人\"，由托运人和承运人签字、盖章；第三份由承运人在接受货物后签字、盖章，交给托运人。\n承运人根据托运人的请求填写航空货运单的，在没有相反证据的情况下，应当视为代托运人填写。",
+   "text": "第一百一十四条 托运人应当填写航空货运单正本一式三份，连同货物交给承运人。\n航空货运单第一份注明“交承运人”，由托运人签字、盖章；第二份注明“交收货人”，由托运人和承运人签字、盖章；第三份由承运人在接受货物后签字、盖章，交给托运人。\n承运人根据托运人的请求填写航空货运单的，在没有相反证据的情况下，应当视为代托运人填写。",
    "chapter": "第九章 公共航空运输 / 第二节 运输凭证"
   },
   {

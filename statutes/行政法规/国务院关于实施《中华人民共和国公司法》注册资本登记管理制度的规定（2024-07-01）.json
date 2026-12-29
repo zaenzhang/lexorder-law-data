@@ -12,12 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181907350630190dd6d975c6c01&fileId=&type=&title=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%9E%E6%96%BD%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%AC%E5%8F%B8%E6%B3%95%E3%80%8B%E6%B3%A8%E5%86%8C%E8%B5%84%E6%9C%AC%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6%E7%9A%84%E8%A7%84%E5%AE%9A",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181907350630190dd6d975c6c01",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/国务院关于实施《中华人民共和国公司法》注册资本登记管理制度的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%9E%E6%96%BD%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%AC%E5%8F%B8%E6%B3%95%E3%80%8B%E6%B3%A8%E5%86%8C%E8%B5%84%E6%9C%AC%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/国务院关于实施《中华人民共和国公司法》注册资本登记管理制度的规定/versions/2024-07-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%9E%E6%96%BD%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%AC%E5%8F%B8%E6%B3%95%E3%80%8B%E6%B3%A8%E5%86%8C%E8%B5%84%E6%9C%AC%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2024-07-01.md",
+ "verification": "unverified",
  "preamble": [
   "国务院关于实施《中华人民共和国公司法》",
   "注册资本登记管理制度的规定"

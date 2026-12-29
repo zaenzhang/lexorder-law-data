@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-21b181161a65d48d97547ddc",
+ "id": "cnlaw-5ff96b22801cc49cef2c1700",
  "title": "道路运输车辆燃料消耗量检测和监督管理办法",
  "shortName": "道路运输车辆燃料消耗量检测和监督管理办法",
  "citationTitle": "《道路运输车辆燃料消耗量检测和监督管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第11号",
  "publishedOn": "2009-06-26",
  "effectiveFrom": "2009-11-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2009-06/26/content_5718098.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/道路运输车辆燃料消耗量检测和监督管理办法(2009-06-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%81%93%E8%B7%AF%E8%BF%90%E8%BE%93%E8%BD%A6%E8%BE%86%E7%87%83%E6%96%99%E6%B6%88%E8%80%97%E9%87%8F%E6%A3%80%E6%B5%8B%E5%92%8C%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282009-06-26%29.md",
- "header": [
-  "2009年6月26日 交通运输部令第11号公布",
-  "2009年11月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/道路运输车辆燃料消耗量检测和监督管理办法/versions/2009-06-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%81%93%E8%B7%AF%E8%BF%90%E8%BE%93%E8%BD%A6%E8%BE%86%E7%87%83%E6%96%99%E6%B6%88%E8%80%97%E9%87%8F%E6%A3%80%E6%B5%8B%E5%92%8C%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2009-06-26.md",
+ "verification": "official",
+ "preamble": [
+  "(2009年6月26日交通运输部令第11号公布 自2009年11月1日起施行)"
  ],
  "articles": [
   {
@@ -29,7 +33,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 道路运输车辆燃料消耗量检测和监督管理适用本办法。\n本办法所称道路运输车辆，是指拟进入道路运输市场从事道路旅客运输、货物运输经营活动，以汽油或者柴油为单一燃料的国产和进口车辆。",
+   "text": "第二条 道路运输车辆燃料消耗量检测和监督管理适用本办法。\n本办法所称道路运输车辆，是指拟进入道路运输市场从事道路旅客运输、货物运输经营活动,以汽油或者柴油为单一燃料的国产和进口车辆。",
    "chapter": "第一章 总则"
   },
   {

@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e93aa14298ea9aacf9d5e460",
+ "id": "cnlaw-84472a5ce79283a8893f6e4f",
  "title": "建筑工程设计招标投标管理办法",
  "shortName": "建筑工程设计招标投标管理办法",
  "citationTitle": "《建筑工程设计招标投标管理办法》",
  "level": "部门规章",
  "issuer": "住房和城乡建设部",
+ "office": "住房和城乡建设部",
+ "docType": "部门规章",
  "publishedOn": "2017-01-24",
  "effectiveFrom": "2017-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2017/content_5230272.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/住房和城乡建设部/建筑工程设计招标投标管理办法(2017-01-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E5%BB%BA%E7%AD%91%E5%B7%A5%E7%A8%8B%E8%AE%BE%E8%AE%A1%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-01-24%29.md",
- "header": [
-  "2017年1月24日 中华人民共和国住房和城乡建设部令第33号发布",
-  "2017年5月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/住房和城乡建设部/建筑工程设计招标投标管理办法/versions/2017-01-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E5%BB%BA%E7%AD%91%E5%B7%A5%E7%A8%8B%E8%AE%BE%E8%AE%A1%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-01-24.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -103,7 +103,7 @@
   {
    "number": 17,
    "label": "第十七条",
-   "text": "第十七条 有下列情形之一的，评标委员会应当否决其投标：\n（一）投标文件未按招标文件要求经投标人盖章和单位负责人签字；\n（二）投标联合体没有提交共同投标协议；\n（三）投标人不符合国家或者招标文件规定的资格条件；\n（四）同一投标人提交两个以上不同的投标文件或者投标报价，但招标文件要求提交备选投标的除外；\n（五）投标文件没有对招标文件的实质性要求和条件作出响应；\n（六）投标人有串通投标、弄虚作假、行贿等违法行为；\n（七）法律法规规定的其他应当否决投标的情形。"
+   "text": "第十七条 有下列情形之一的，评标委员会应当否决其投标：\n（一）投标文件未按招标文件要求经投标人盖章和单位负责人签字；\n（二）投标联合体没有提交共同投标协议；\n（三）投标人不符合国家或者招标文件规定的资格条件；\n（四）同一投标人提交2个以上不同的投标文件或者投标报价，但招标文件要求提交备选投标的除外；\n（五）投标文件没有对招标文件的实质性要求和条件作出响应；\n（六）投标人有串通投标、弄虚作假、行贿等违法行为；\n（七）法律法规规定的其他应当否决投标的情形。"
   },
   {
    "number": 18,

@@ -15,15 +15,15 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY4MTA1MDA4ZTM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf8105008e3",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国节约能源法（2016）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%8A%82%E7%BA%A6%E8%83%BD%E6%BA%90%E6%B3%95%EF%BC%882016%EF%BC%89.md",
+ "sourcePath": "corpus/法律/中华人民共和国节约能源法/versions/2016-07-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%8A%82%E7%BA%A6%E8%83%BD%E6%BA%90%E6%B3%95/versions/2016-07-02.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国节约能源法",
-  "（1997年11月1日第八届全国人民代表大会常务委员会第二十八次会议通过　2007年10月28日第十届全国人民代表大会常务委员会第三十次会议修订　根据2016年7月2日第十二届全国人民代表大会常务委员会第二十一次会议《关于修改\\<中华人民共和国节约能源法\\>等六部法律的决定》修正）",
+  "（1997年11月1日第八届全国人民代表大会常务委员会第二十八次会议通过　2007年10月28日第十届全国人民代表大会常务委员会第三十次会议修订　根据2016年7月2日第十二届全国人民代表大会常务委员会第二十一次会议《关于修改〈中华人民共和国节约能源法〉等六部法律的决定》修正）",
   "目　　录"
  ],
  "articles": [
@@ -336,7 +336,7 @@
   {
    "number": 52,
    "label": "第五十二条",
-   "text": "第五十二条 国家加强对重点用能单位的节能管理。\n下列用能单位为重点用能单位:\n（一）年综合能源消费总量一万吨标准煤以上的用能单位；\n（二）国务院有关部门或者省、自治区、直辖市人民政府管理节能工作的部门指定的年综合能源消费总量五千吨以上不满一万吨标准煤的用能单位。\n重点用能单位节能管理办法，由国务院管理节能工作的部门会同国务院有关部门制定。",
+   "text": "第五十二条 国家加强对重点用能单位的节能管理。\n下列用能单位为重点用能单位：\n（一）年综合能源消费总量一万吨标准煤以上的用能单位；\n（二）国务院有关部门或者省、自治区、直辖市人民政府管理节能工作的部门指定的年综合能源消费总量五千吨以上不满一万吨标准煤的用能单位。\n重点用能单位节能管理办法，由国务院管理节能工作的部门会同国务院有关部门制定。",
    "chapter": "第三章 合理使用与节约能源 / 第六节 重点用能单位节能"
   },
   {

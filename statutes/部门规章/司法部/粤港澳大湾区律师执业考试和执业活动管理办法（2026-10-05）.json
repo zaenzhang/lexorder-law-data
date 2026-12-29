@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0bac5d64f7a7cdd6a3e1613b",
+ "id": "cnlaw-56253045b1cd8b517ce6a65d",
  "title": "粤港澳大湾区律师执业考试和执业活动管理办法",
  "shortName": "粤港澳大湾区律师执业考试和执业活动管理办法",
  "citationTitle": "《粤港澳大湾区律师执业考试和执业活动管理办法》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
+ "docNumber": "司法部令第151号",
  "publishedOn": "2026-10-05",
  "effectiveFrom": "2026-10-05",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202610/content_7084527.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/粤港澳大湾区律师执业考试和执业活动管理办法(2026-10-05).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E7%B2%A4%E6%B8%AF%E6%BE%B3%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%BE%8B%E5%B8%88%E6%89%A7%E4%B8%9A%E8%80%83%E8%AF%95%E5%92%8C%E6%89%A7%E4%B8%9A%E6%B4%BB%E5%8A%A8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282026-10-05%29.md",
- "header": [
-  "2026年10月5日 司法部令第151号公布"
+ "sourcePath": "corpus/部门规章/司法部/粤港澳大湾区律师执业考试和执业活动管理办法/versions/2026-10-05.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E7%B2%A4%E6%B8%AF%E6%BE%B3%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%BE%8B%E5%B8%88%E6%89%A7%E4%B8%9A%E8%80%83%E8%AF%95%E5%92%8C%E6%89%A7%E4%B8%9A%E6%B4%BB%E5%8A%A8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2026-10-05.md",
+ "verification": "official",
+ "preamble": [
+  "（2026年10月5日司法部令第151号公布）"
  ],
  "articles": [
   {

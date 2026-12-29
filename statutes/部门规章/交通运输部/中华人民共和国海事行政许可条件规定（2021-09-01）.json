@@ -1,26 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-ff044a6391f7a1c0413074f4",
+ "id": "cnlaw-4e089cf59fb52c5ee1c5ec61",
  "title": "中华人民共和国海事行政许可条件规定",
  "shortName": "海事行政许可条件规定",
  "citationTitle": "《中华人民共和国海事行政许可条件规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-09-01",
  "effectiveFrom": "2015-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-09/01/content_5711534.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/海事行政许可条件规定(2021-09-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B5%B7%E4%BA%8B%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E6%9D%A1%E4%BB%B6%E8%A7%84%E5%AE%9A%282021-09-01%29.md",
- "header": [
-  "2015年5月29日 交通运输部令2015年第7号发布",
-  "2016年9月2日 《交通运输部关于修改〈中华人民共和国海事行政许可条件规定〉的决定》第一次修正",
-  "2017年5月23日 《交通运输部关于修改〈中华人民共和国海事行政许可条件规定〉的决定》第二次修正",
-  "2018年10月20日 《交通运输部关于修改〈中华人民共和国海事行政许可条件规定〉的决定》第三次修正",
-  "2021年9月1日 《交通运输部关于修改〈中华人民共和国海事行政许可条件规定〉的决定》第四次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/中华人民共和国海事行政许可条件规定/versions/2021-09-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E4%BA%8B%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E6%9D%A1%E4%BB%B6%E8%A7%84%E5%AE%9A/versions/2021-09-01.md",
+ "verification": "official",
+ "preamble": [
+  "(2015年5月29日交通运输部令2015年第7号发布 根据2016年9月2日《交通运输部关于修改〈中华人民共和国海事行政许可条件规定〉的决定》第一次修正 根据2017年5月23日《交通运输部关于修改〈中华人民共和国海事行政许可条件规定〉的决定》第二次修正 根据2018年10月20日《交通运输部关于修改〈中华人民共和国海事行政许可条件规定〉的决定》第三次修正 根据2021年9月1日《交通运输部关于修改〈中华人民共和国海事行政许可条件规定〉的决定》第四次修正)"
  ],
  "articles": [
   {

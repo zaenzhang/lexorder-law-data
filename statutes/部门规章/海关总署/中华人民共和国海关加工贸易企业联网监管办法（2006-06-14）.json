@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-faf0871481bc9aae5b7768eb",
+ "id": "cnlaw-6bf7270004b30f05a78833b9",
  "title": "中华人民共和国海关加工贸易企业联网监管办法",
  "shortName": "海关加工贸易企业联网监管办法",
  "citationTitle": "《中华人民共和国海关加工贸易企业联网监管办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第150号",
  "publishedOn": "2006-06-14",
  "effectiveFrom": "2006-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2006-06/14/content_5723470.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关加工贸易企业联网监管办法(2006-06-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E4%BC%81%E4%B8%9A%E8%81%94%E7%BD%91%E7%9B%91%E7%AE%A1%E5%8A%9E%E6%B3%95%282006-06-14%29.md",
- "header": [
-  "2006年6月14日 海关总署令第150号公布",
-  "2006年8月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关加工贸易企业联网监管办法/versions/2006-06-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E4%BC%81%E4%B8%9A%E8%81%94%E7%BD%91%E7%9B%91%E7%AE%A1%E5%8A%9E%E6%B3%95/versions/2006-06-14.md",
+ "verification": "official",
+ "preamble": [
+  "（2006年6月14日海关总署令第150号公布 自2006年8月1日起施行）"
  ],
  "articles": [
   {

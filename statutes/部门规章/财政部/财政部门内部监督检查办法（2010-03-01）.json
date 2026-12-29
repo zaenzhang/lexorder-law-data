@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-42731671f91a112d8def5d37",
+ "id": "cnlaw-23548157b84eea13bd2032b0",
  "title": "财政部门内部监督检查办法",
  "shortName": "财政部门内部监督检查办法",
  "citationTitle": "《财政部门内部监督检查办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
+ "docNumber": "财政部中华人民共和国财政部令第58号",
  "publishedOn": "2010-03-01",
  "effectiveFrom": "2010-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-03/01/content_5717223.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/财政部门内部监督检查办法(2010-03-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E9%83%A8%E9%97%A8%E5%86%85%E9%83%A8%E7%9B%91%E7%9D%A3%E6%A3%80%E6%9F%A5%E5%8A%9E%E6%B3%95%282010-03-01%29.md",
- "header": [
-  "2010年3月1日 财政部中华人民共和国财政部令第58号公布",
-  "2010年3月1日 实施"
+ "sourcePath": "corpus/部门规章/财政部/财政部门内部监督检查办法/versions/2010-03-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E9%83%A8%E9%97%A8%E5%86%85%E9%83%A8%E7%9B%91%E7%9D%A3%E6%A3%80%E6%9F%A5%E5%8A%9E%E6%B3%95/versions/2010-03-01.md",
+ "verification": "official",
+ "preamble": [
+  "（2010年3月1日财政部中华人民共和国财政部令第58号公布　2010年3月1日实施）"
  ],
  "articles": [
   {

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-e9908e1e756d1569278c9b9f",
+ "id": "cnlaw-6ff991545ae67cd01bd15456",
  "title": "关于反倾销产品范围调整程序的暂行规则",
  "shortName": "关于反倾销产品范围调整程序的暂行规则",
  "citationTitle": "《关于反倾销产品范围调整程序的暂行规则》",
@@ -8,19 +8,20 @@
  "issuer": "对外贸易经济合作部",
  "office": "对外贸易经济合作部",
  "docType": "部门规章",
+ "docNumber": "对外贸易经济合作部令第37号",
  "publishedOn": "2002-12-13",
  "effectiveFrom": "2002-12-13",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_2de9a36e29df4d15bb8920f04b5ae136.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/2002-12/13/content_5712651.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/关于反倾销产品范围调整程序的暂行规则.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%B3%E4%BA%8E%E5%8F%8D%E5%80%BE%E9%94%80%E4%BA%A7%E5%93%81%E8%8C%83%E5%9B%B4%E8%B0%83%E6%95%B4%E7%A8%8B%E5%BA%8F%E7%9A%84%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99.md",
+ "sourcePath": "corpus/部门规章/对外贸易经济合作部/关于反倾销产品范围调整程序的暂行规则/versions/2002-12-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AF%B9%E5%A4%96%E8%B4%B8%E6%98%93%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%8F%8D%E5%80%BE%E9%94%80%E4%BA%A7%E5%93%81%E8%8C%83%E5%9B%B4%E8%B0%83%E6%95%B4%E7%A8%8B%E5%BA%8F%E7%9A%84%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99/versions/2002-12-13.md",
+ "verification": "official",
  "preamble": [
-  "(2002年12月13日对外贸易经济合作部令第37号公布　自2003年1月13日施行)"
+  "（2002年12月13日对外贸易经济合作部令第37号公布　自2003年1月13日施行）"
  ],
  "articles": [
   {
@@ -41,7 +42,7 @@
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 外经贸部反倾销公告产品范围的调整程序按本规则进行。反倾销公告产品范围的调整程序包括申请程序和外经贸部受理申请、调查、决定及公告程序。"
+   "text": "第四条 外经贸部反倾销公告产品范围的调整程序按本规则进行。\n反倾销公告产品范围的调整程序包括申请程序和外经贸部受理申请、调查、决定及公告程序。"
   },
   {
    "number": 5,
@@ -73,5 +74,6 @@
    "label": "第十条",
    "text": "第十条 本规则自发布之日起第30天实施。"
   }
- ]
+ ],
+ "validity": "有效"
 }

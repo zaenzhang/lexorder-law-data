@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjEzNWY0NjAxNmYyMGU0Mzk2YTE2ZmI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f20e4396a16fb",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国公务员法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%AC%E5%8A%A1%E5%91%98%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国公务员法/versions/2018-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%AC%E5%8A%A1%E5%91%98%E6%B3%95/versions/2018-12-29.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国公务员法",
   "（2005年4月27日第十届全国人民代表大会常务委员会第十五次会议通过　根据2017年9月1日第十二届全国人民代表大会常务委员会第二十九次会议《关于修改〈中华人民共和国法官法〉等八部法律的决定》修正　2018年12月29日第十三届全国人民代表大会常务委员会第七次会议修订）",
   "目　　录"
  ],
@@ -46,7 +46,7 @@
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 公务员制度坚持中国共产党领导，坚持以马克思列宁主义、毛泽东思想、邓小平理论、\"三个代表\"重要思想、科学发展观、习近平新时代中国特色社会主义思想为指导，贯彻社会主义初级阶段的基本路线，贯彻新时代中国共产党的组织路线，坚持党管干部原则。",
+   "text": "第四条 公务员制度坚持中国共产党领导，坚持以马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想为指导，贯彻社会主义初级阶段的基本路线，贯彻新时代中国共产党的组织路线，坚持党管干部原则。",
    "chapter": "第一章 总则"
   },
   {
@@ -442,7 +442,7 @@
   {
    "number": 70,
    "label": "第七十条",
-   "text": "第七十条 国有企业、高等院校和科研院所以及其他不参照本法管理的事业单位中从事公务的人员,可以调入机关担任领导职务或者四级调研员以上及其他相当层次的职级。\n调任人选应当具备本法第十三条规定的条件和拟任职位所要求的资格条件，并不得有本法第二十六条规定的情形。调任机关应当根据上述规定，对调任人选进行严格考察，并按照管理权限审批，必要时可以对调任人选进行考试。",
+   "text": "第七十条 国有企业、高等院校和科研院所以及其他不参照本法管理的事业单位中从事公务的人员，可以调入机关担任领导职务或者四级调研员以上及其他相当层次的职级。\n调任人选应当具备本法第十三条规定的条件和拟任职位所要求的资格条件，并不得有本法第二十六条规定的情形。调任机关应当根据上述规定，对调任人选进行严格考察，并按照管理权限审批，必要时可以对调任人选进行考试。",
    "chapter": "第十一章 交流与回避"
   },
   {

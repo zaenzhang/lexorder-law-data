@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e98a4ce4daa96c0e5d65182e",
+ "id": "cnlaw-11752d7fd9544b65608d47e6",
  "title": "进口饲料和饲料添加剂登记管理办法",
  "shortName": "进口饲料和饲料添加剂登记管理办法",
  "citationTitle": "《进口饲料和饲料添加剂登记管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2017-11-30",
  "effectiveFrom": "2014-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2014-01/13/content_5721415.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/进口饲料和饲料添加剂登记管理办法(2017-11-30).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E8%BF%9B%E5%8F%A3%E9%A5%B2%E6%96%99%E5%92%8C%E9%A5%B2%E6%96%99%E6%B7%BB%E5%8A%A0%E5%89%82%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-11-30%29.md",
- "header": [
-  "2014年1月13日 农业部令2014年第2号公布",
-  "2016年5月30日 农业部令2016年第3号",
-  "2017年11月30日 农业部令2017年第8号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/进口饲料和饲料添加剂登记管理办法/versions/2017-11-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E8%BF%9B%E5%8F%A3%E9%A5%B2%E6%96%99%E5%92%8C%E9%A5%B2%E6%96%99%E6%B7%BB%E5%8A%A0%E5%89%82%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-11-30.md",
+ "verification": "official",
+ "preamble": [
+  "(2014年1月13日农业部令2014年第2号公布，2016年5月30日农业部令2016年第3号、2017年11月30日农业部令2017年第8号修订)"
  ],
  "articles": [
   {

@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-96b50eb6c51bbbe3ea7f4bf0",
+ "id": "cnlaw-e03c77b646ade4823f4d604b",
  "title": "农业植物新品种权侵权案件处理规定",
  "shortName": "农业植物新品种权侵权案件处理规定",
  "citationTitle": "《农业植物新品种权侵权案件处理规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "农业部令第24号",
  "publishedOn": "2002-12-30",
  "effectiveFrom": "2002-12-30",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2003-02/01/content_5721396.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业植物新品种权侵权案件处理规定(2002-12-30).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%A4%8D%E7%89%A9%E6%96%B0%E5%93%81%E7%A7%8D%E6%9D%83%E4%BE%B5%E6%9D%83%E6%A1%88%E4%BB%B6%E5%A4%84%E7%90%86%E8%A7%84%E5%AE%9A%282002-12-30%29.md",
- "header": [
-  "2002年12月30日 ，农业部令第24号"
+ "sourcePath": "corpus/部门规章/农业农村部/农业植物新品种权侵权案件处理规定/versions/2002-12-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%A4%8D%E7%89%A9%E6%96%B0%E5%93%81%E7%A7%8D%E6%9D%83%E4%BE%B5%E6%9D%83%E6%A1%88%E4%BB%B6%E5%A4%84%E7%90%86%E8%A7%84%E5%AE%9A/versions/2002-12-30.md",
+ "verification": "official",
+ "preamble": [
+  "（2002年12月30日，农业部令第24号）"
  ],
  "articles": [
   {

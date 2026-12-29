@@ -1,0 +1,29 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-983fb8f3f0418c85fc414212",
+ "title": "国家税务总局关于明确残疾人所得征免个人所得税范围的批复",
+ "shortName": "国家税务总局关于明确残疾人所得征免个人所得税范围的批复",
+ "citationTitle": "《国家税务总局关于明确残疾人所得征免个人所得税范围的批复》",
+ "level": "规范性文件",
+ "office": "国家税务总局",
+ "docType": "规范性文件",
+ "docNumber": "国税函〔1999〕329号",
+ "publishedOn": "1999-05-21",
+ "effectiveFrom": "1999-05-21",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "https://jiangsu.chinatax.gov.cn/art/1999/5/21/art_23636_5079.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/规范性文件/国家税务总局关于明确残疾人所得征免个人所得税范围的批复/versions/1999-05-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A7%84%E8%8C%83%E6%80%A7%E6%96%87%E4%BB%B6/%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8A%A1%E6%80%BB%E5%B1%80%E5%85%B3%E4%BA%8E%E6%98%8E%E7%A1%AE%E6%AE%8B%E7%96%BE%E4%BA%BA%E6%89%80%E5%BE%97%E5%BE%81%E5%85%8D%E4%B8%AA%E4%BA%BA%E6%89%80%E5%BE%97%E7%A8%8E%E8%8C%83%E5%9B%B4%E7%9A%84%E6%89%B9%E5%A4%8D/versions/1999-05-21.md",
+ "verification": "official",
+ "paragraphs": [
+  "国税函〔1999〕329号",
+  "河南省地方税务局：",
+  "你局《关于如何确定残疾人所得征免个人所得税的范围的请示》（豫地税函〔1999〕67号）收悉。经研究，现批复如下：",
+  "根据《中华人民共和国个人所得税法》（以下简称税法）第五条第一款及其实施条例第十六条的规定，经省级人民政府批准可减征个人所得税的残疾、孤老人员和烈属的所得仅限于劳动所得，具体所得项目为：工资、薪金所得；个体工商户的生产经营所得；对企事业单位的承包经营、承租经营所得；劳务报酬所得；稿酬所得；特许权使用费所得。",
+  "税法第二条所列的其他各项所得，不属减征照顾的范围。"
+ ]
+}

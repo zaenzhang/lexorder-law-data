@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-6404695ff1970dca41b339e2",
+ "title": "最高人民法院关于逾期付款违约金应当依据何种标准计算问题的批复",
+ "shortName": "最高人民法院关于逾期付款违约金应当依据何种标准计算问题的批复",
+ "citationTitle": "《最高人民法院关于逾期付款违约金应当依据何种标准计算问题的批复》",
+ "level": "司法解释",
+ "office": "最高人民法院",
+ "docType": "司法解释",
+ "docNumber": "法复〔1996〕7号",
+ "publishedOn": "1996-05-16",
+ "effectiveFrom": "1996-05-16",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/3ebb941c4313a00ba732a09ef4b60c.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于逾期付款违约金应当依据何种标准计算问题的批复/versions/1996-05-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E9%80%BE%E6%9C%9F%E4%BB%98%E6%AC%BE%E8%BF%9D%E7%BA%A6%E9%87%91%E5%BA%94%E5%BD%93%E4%BE%9D%E6%8D%AE%E4%BD%95%E7%A7%8D%E6%A0%87%E5%87%86%E8%AE%A1%E7%AE%97%E9%97%AE%E9%A2%98%E7%9A%84%E6%89%B9%E5%A4%8D/versions/1996-05-16.md",
+ "verification": "official",
+ "paragraphs": [
+  "最高人民法院",
+  "关于逾期付款违约金应当依据何种标准计算问题的批复",
+  "法复〔1996〕7号",
+  "黑龙江省高级人民法院：",
+  "你院黑高法〔1996〕16号请示收悉。经研究，答复如下：",
+  "本院曾于 1994年3月12日以法函〔1994〕10号复函你院：经济合同法及其有关条例中规定的逾期付款的违约金，应按逾期付款金额每日万分之三计算。该复函内容与实际情况现已不相适应。参照中国人民银行银发〔1994〕256号通知印发的修订后的《异地托收承付结算办法》和《异地托收承付结算会计核算手续》的有关规定，逾期付款违约金，应当按照逾期付款金额每日万分之五计算。但本批复下发前发生的逾期付款行为，其违约金的计算标准，则仍应按照本院〔1994〕10号复函处理。",
+  "1996年5月16日"
+ ]
+}

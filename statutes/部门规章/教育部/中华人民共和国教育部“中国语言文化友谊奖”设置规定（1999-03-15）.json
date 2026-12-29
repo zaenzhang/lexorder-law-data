@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9d3a7826abe94190873f6de3",
+ "id": "cnlaw-ce6d2a66c1b52e0438f13e5a",
  "title": "中华人民共和国教育部“中国语言文化友谊奖”设置规定",
  "shortName": "教育部“中国语言文化友谊奖”设置规定",
  "citationTitle": "《中华人民共和国教育部“中国语言文化友谊奖”设置规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国教育部令第2号",
  "publishedOn": "1999-03-15",
  "effectiveFrom": "1999-03-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1999-03/15/content_5713363.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/教育部“中国语言文化友谊奖”设置规定(1999-03-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%95%99%E8%82%B2%E9%83%A8%E2%80%9C%E4%B8%AD%E5%9B%BD%E8%AF%AD%E8%A8%80%E6%96%87%E5%8C%96%E5%8F%8B%E8%B0%8A%E5%A5%96%E2%80%9D%E8%AE%BE%E7%BD%AE%E8%A7%84%E5%AE%9A%281999-03-15%29.md",
- "header": [
-  "1999年3月15日 中华人民共和国教育部令第2号公布",
-  "1999年3月15日 施行"
+ "sourcePath": "corpus/部门规章/教育部/中华人民共和国教育部“中国语言文化友谊奖”设置规定/versions/1999-03-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%95%99%E8%82%B2%E9%83%A8%E2%80%9C%E4%B8%AD%E5%9B%BD%E8%AF%AD%E8%A8%80%E6%96%87%E5%8C%96%E5%8F%8B%E8%B0%8A%E5%A5%96%E2%80%9D%E8%AE%BE%E7%BD%AE%E8%A7%84%E5%AE%9A/versions/1999-03-15.md",
+ "verification": "official",
+ "preamble": [
+  "（1999年3月15日中华人民共和国教育部令第2号公布　自1999年3月15日起施行）"
  ],
  "articles": [
   {

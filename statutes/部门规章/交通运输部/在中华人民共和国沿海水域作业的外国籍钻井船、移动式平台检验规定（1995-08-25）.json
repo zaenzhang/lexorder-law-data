@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-2f43cd45037a89a304aedd2b",
+ "id": "cnlaw-5b4a246d1b8c7c7f5e6ab646",
  "title": "在中华人民共和国沿海水域作业的外国籍钻井船、移动式平台检验规定",
  "shortName": "在中华人民共和国沿海水域作业的外国籍钻井船、移动式平台检验规定",
  "citationTitle": "《在中华人民共和国沿海水域作业的外国籍钻井船、移动式平台检验规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "1995-08-25",
- "effectiveFrom": "1995-08-25",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1995-10-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1995-08/25/content_5717908.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/在中华人民共和国沿海水域作业的外国籍钻井船、移动式平台检验规定(1995-08-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%9C%A8%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B2%BF%E6%B5%B7%E6%B0%B4%E5%9F%9F%E4%BD%9C%E4%B8%9A%E7%9A%84%E5%A4%96%E5%9B%BD%E7%B1%8D%E9%92%BB%E4%BA%95%E8%88%B9%E3%80%81%E7%A7%BB%E5%8A%A8%E5%BC%8F%E5%B9%B3%E5%8F%B0%E6%A3%80%E9%AA%8C%E8%A7%84%E5%AE%9A%281995-08-25%29.md",
- "header": [
-  "1995年8月25日 交通部令1995年第3号公布",
-  "1995年10月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/在中华人民共和国沿海水域作业的外国籍钻井船、移动式平台检验规定/versions/1995-08-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%9C%A8%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B2%BF%E6%B5%B7%E6%B0%B4%E5%9F%9F%E4%BD%9C%E4%B8%9A%E7%9A%84%E5%A4%96%E5%9B%BD%E7%B1%8D%E9%92%BB%E4%BA%95%E8%88%B9%E3%80%81%E7%A7%BB%E5%8A%A8%E5%BC%8F%E5%B9%B3%E5%8F%B0%E6%A3%80%E9%AA%8C%E8%A7%84%E5%AE%9A/versions/1995-08-25.md",
+ "verification": "official",
+ "preamble": [
+  "(1995年8月25日交通部令1995年第3号公布 自1995年10月1日起施行)"
  ],
  "articles": [
   {

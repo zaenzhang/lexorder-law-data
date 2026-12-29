@@ -10,17 +10,20 @@
  "publishedOn": "2003-12-25",
  "effectiveFrom": "2004-04-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2017-02-20",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ1ZmZiYmU0MTAxNWZmYmY4MWRiZTAzMDQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=402881e45ffbbe41015ffbf81dbe0304",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于适用《中华人民共和国婚姻法》若干问题的解释（二）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A9%9A%E5%A7%BB%E6%B3%95%E3%80%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E4%BA%8C%EF%BC%89.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于适用《中华人民共和国婚姻法》若干问题的解释（二）/versions/2003-12-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A9%9A%E5%A7%BB%E6%B3%95%E3%80%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E4%BA%8C%EF%BC%89/versions/2003-12-25.md",
+ "verification": "unverified",
  "preamble": [
   "中华人民共和国最高人民法院",
-  "公 告",
+  "公    告",
   "《最高人民法院关于适用〈中华人民共和国婚姻法〉若干问题的解释（二）》已于2003年12月4日由最高人民法院审判委员会第1299次会议通过。现予公布，自2004年4月1日起施行。",
   "2003年12月25日",
   "最高人民法院",
@@ -34,7 +37,7 @@
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 当事人起诉请求解除同居关系的，人民法院不予受理。但当事人请求解除的同居关系，属于婚姻法第三条、第三十二条、第四十六条规定的\"有配偶者与他人同居\"的，人民法院应当受理并依法予以解除。\n当事人因同居期间财产分割或者子女抚养纠纷提起诉讼的，人民法院应当受理。"
+   "text": "第一条 当事人起诉请求解除同居关系的，人民法院不予受理。但当事人请求解除的同居关系，属于婚姻法第三条、第三十二条、第四十六条规定的“有配偶者与他人同居”的，人民法院应当受理并依法予以解除。\n当事人因同居期间财产分割或者子女抚养纠纷提起诉讼的，人民法院应当受理。"
   },
   {
    "number": 2,
@@ -84,12 +87,12 @@
   {
    "number": 11,
    "label": "第十一条",
-   "text": "第十一条 婚姻关系存续期间，下列财产属于婚姻法第十七条规定的\"其他应当归共同所有的财产\"：\n（一）一方以个人财产投资取得的收益；\n（二）男女双方实际取得或者应当取得的住房补贴、住房公积金；\n（三）男女双方实际取得或者应当取得的养老保险金、破产安置补偿费。"
+   "text": "第十一条 婚姻关系存续期间，下列财产属于婚姻法第十七条规定的“其他应当归共同所有的财产”：\n（一）一方以个人财产投资取得的收益；\n（二）男女双方实际取得或者应当取得的住房补贴、住房公积金；\n（三）男女双方实际取得或者应当取得的养老保险金、破产安置补偿费。"
   },
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 婚姻法第十七条第三项规定的\"知识产权的收益\"，是指婚姻关系存续期间，实际取得或者已经明确可以取得的财产性收益。"
+   "text": "第十二条 婚姻法第十七条第三项规定的“知识产权的收益”，是指婚姻关系存续期间，实际取得或者已经明确可以取得的财产性收益。"
   },
   {
    "number": 13,

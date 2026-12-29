@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-30687cf9a6fee15483e06872",
+ "id": "cnlaw-2c9c021e8a78a1f333709042",
  "title": "公证执业活动投诉处理办法",
  "shortName": "公证执业活动投诉处理办法",
  "citationTitle": "《公证执业活动投诉处理办法》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
  "publishedOn": "2021-11-30",
  "effectiveFrom": "2022-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5678085.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/公证执业活动投诉处理办法(2021-11-30).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%85%AC%E8%AF%81%E6%89%A7%E4%B8%9A%E6%B4%BB%E5%8A%A8%E6%8A%95%E8%AF%89%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95%282021-11-30%29.md",
- "header": [
-  "2021年11月30日 司法部令第147号公布",
-  "2022年1月1日 施行"
+ "sourcePath": "corpus/部门规章/司法部/公证执业活动投诉处理办法/versions/2021-11-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%85%AC%E8%AF%81%E6%89%A7%E4%B8%9A%E6%B4%BB%E5%8A%A8%E6%8A%95%E8%AF%89%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-11-30.md",
+ "verification": "official",
+ "preamble": [
+  "（2021年11月30日司法部令第147号公布）"
  ],
  "articles": [
   {
@@ -101,7 +104,7 @@
   {
    "number": 14,
    "label": "第十四条",
-   "text": "第十四条 投诉处理机关收到投诉材料后，应当及时登记，并进行审查。\n其他司法行政机关收到投诉材料的，应当及时转送投诉处理机关，并书面告知投诉人。",
+   "text": "第十四条 投诉处理机关收到投诉材料后，应当及时登记，并进行审查。其他司法行政机关收到投诉材料的，应当及时转送投诉处理机关，并书面告知投诉人。",
    "chapter": "第二章 投诉受理"
   },
   {

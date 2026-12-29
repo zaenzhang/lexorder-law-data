@@ -1,28 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-131b9c133393721f0a310cb2",
+ "id": "cnlaw-368e308a2782bd38b023791e",
  "title": "中华人民共和国海关进出口货物征税管理办法",
  "shortName": "海关进出口货物征税管理办法",
  "citationTitle": "《中华人民共和国海关进出口货物征税管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2018-05-29",
  "effectiveFrom": "2005-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "effectiveTo": "2024-12-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-05/29/content_5723383.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关进出口货物征税管理办法(2018-05-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%BE%81%E7%A8%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282018-05-29%29.md",
- "header": [
-  "2005年1月4日 海关总署令第124号发布",
-  "2010年11月26日 海关总署令第198号《海关总署关于修改部分规章的决定》第一次修正",
-  "2014年3月13日 海关总署令第218号《海关总署关于修改部分规章的决定》第二次修正",
-  "2017年12月20日 海关总署令第235号公布的《海关总署关于修改部分规章的决定》第三次修正",
-  "2018年5月29日 海关总署第240号令《海关总署关于修改部分规章的决定》第四次修正"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关进出口货物征税管理办法/versions/2018-05-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%BE%81%E7%A8%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2018-05-29.md",
+ "verification": "official",
+ "preamble": [
+  "（2005年1月4日海关总署令第124号发布 根据2010年11月26日海关总署令第198号《海关总署关于修改部分规章的决定》第一次修正　根据2014年3月13日海关总署令第218号《海关总署关于修改部分规章的决定》第二次修正　根据2017年12月20日海关总署令第235号公布的《海关总署关于修改部分规章的决定》第三次修正 根据2018年5月29日海关总署第240号令《海关总署关于修改部分规章的决定》第四次修正）"
  ],
  "articles": [
   {
@@ -529,5 +529,6 @@
    "text": "第八十四条 本办法自2005年3月1日起施行。1986年9月30日由中华人民共和国海关总署发布的《海关征税管理办法》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

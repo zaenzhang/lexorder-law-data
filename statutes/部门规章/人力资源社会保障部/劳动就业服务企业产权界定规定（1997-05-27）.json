@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c4005d788ac81bf562b5f24f",
+ "id": "cnlaw-ea5da4dfe419a64d094d1f61",
  "title": "劳动就业服务企业产权界定规定",
  "shortName": "劳动就业服务企业产权界定规定",
  "citationTitle": "《劳动就业服务企业产权界定规定》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
  "publishedOn": "1997-05-27",
  "effectiveFrom": "1997-05-27",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711282.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/劳动就业服务企业产权界定规定(1997-05-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%8A%B3%E5%8A%A8%E5%B0%B1%E4%B8%9A%E6%9C%8D%E5%8A%A1%E4%BC%81%E4%B8%9A%E4%BA%A7%E6%9D%83%E7%95%8C%E5%AE%9A%E8%A7%84%E5%AE%9A%281997-05-27%29.md",
- "header": [
-  "1997年5月27日 劳部发〔1997〕181号公布 自公布之日施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/劳动就业服务企业产权界定规定/versions/1997-05-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%8A%B3%E5%8A%A8%E5%B0%B1%E4%B8%9A%E6%9C%8D%E5%8A%A1%E4%BC%81%E4%B8%9A%E4%BA%A7%E6%9D%83%E7%95%8C%E5%AE%9A%E8%A7%84%E5%AE%9A/versions/1997-05-27.md",
+ "verification": "official",
+ "preamble": [
+  "（1997年5月27日劳部发〔1997〕181号公布 自公布之日起施行）"
  ],
  "articles": [
   {

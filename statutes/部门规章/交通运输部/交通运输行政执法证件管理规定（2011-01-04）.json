@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-67524b534b531090bea54ef3",
+ "id": "cnlaw-6543fc26b21c45f6315685da",
  "title": "交通运输行政执法证件管理规定",
  "shortName": "交通运输行政执法证件管理规定",
  "citationTitle": "《交通运输行政执法证件管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第1号",
  "publishedOn": "2011-01-04",
  "effectiveFrom": "2011-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2011-01/04/content_5717925.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/交通运输行政执法证件管理规定(2011-01-04).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E8%AF%81%E4%BB%B6%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282011-01-04%29.md",
- "header": [
-  "2011年1月4日 交通运输部令第1号公布",
-  "2011年3月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/交通运输行政执法证件管理规定/versions/2011-01-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E8%AF%81%E4%BB%B6%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2011-01-04.md",
+ "verification": "official",
+ "preamble": [
+  "(2011年1月4日交通运输部令第1号公布 自2011年3月1日起施行)"
  ],
  "articles": [
   {
@@ -185,7 +189,7 @@
   {
    "number": 28,
    "label": "第二十八条",
-   "text": "第二十八条 交通运输行政执法人员执法工作考核分为以下四个等次：\n（一）优秀：工作实绩突出，精通法律与业务，执法行为文明规范，职业道德良好，风纪严明，执法无差错；\n（二）合格：能够完成工作任务，熟悉或者比较熟悉法律、业务知识，执法行为规范，职业道德良好，遵章守纪，无故意或者过失引起的执法错案；\n（三）基本合格：基本能够完成工作任务，了解一般法律、业务知识，执法行为基本规范，具有一定职业操守，无故意或者重大过失引起的执法错案；\n（四）不合格：法律、业务素质差，难以胜任执法工作；因故意或者重大过失引起执法错案。",
+   "text": "第二十八条 交通运输行政执法人员执法工作考核分为以下四个等次：\n（一）优秀：工作实绩突出，精通法律与业务，执法行为文明规范，职业道德良好，风纪严明，执法无差错；\n（二）合格：能够完成工作任务，熟悉或者比较熟悉法律、业务知识，执法行为规范，职业道德良好，遵章守纪，无故意或者过失引起的执法错案；\n（三）基本合格：基本能够完成工作任务，了解一般法律、业务知识，执法行为基本规范，具有一定职业操守，无故意或者重大过失引起的执法错案；\n（四）不合格：法律、业务素质差，难以胜任执法工作;因故意或者重大过失引起执法错案。",
    "chapter": "第四章 监督检查与责任追究"
   },
   {

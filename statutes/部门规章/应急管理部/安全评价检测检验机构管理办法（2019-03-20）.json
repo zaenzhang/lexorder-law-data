@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e4cd6d6a1435d48ab2bb48fe",
+ "id": "cnlaw-babb070fc36b19de7e0383c9",
  "title": "安全评价检测检验机构管理办法",
  "shortName": "安全评价检测检验机构管理办法",
  "citationTitle": "《安全评价检测检验机构管理办法》",
  "level": "部门规章",
  "issuer": "应急管理部",
+ "office": "应急管理部",
+ "docType": "部门规章",
+ "docNumber": "应急管理部令第1号",
  "publishedOn": "2019-03-20",
  "effectiveFrom": "2019-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2019-03/20/content_5712863.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/应急管理部/安全评价检测检验机构管理办法(2019-03-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E5%AE%89%E5%85%A8%E8%AF%84%E4%BB%B7%E6%A3%80%E6%B5%8B%E6%A3%80%E9%AA%8C%E6%9C%BA%E6%9E%84%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282019-03-20%29.md",
- "header": [
-  "2019年3月20日 应急管理部令第1号公布",
-  "2019年5月1日 施行"
+ "sourcePath": "corpus/部门规章/应急管理部/安全评价检测检验机构管理办法/versions/2019-03-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8/%E5%AE%89%E5%85%A8%E8%AF%84%E4%BB%B7%E6%A3%80%E6%B5%8B%E6%A3%80%E9%AA%8C%E6%9C%BA%E6%9E%84%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-03-20.md",
+ "verification": "official",
+ "preamble": [
+  "（2019年3月20日应急管理部令第1号公布，自2019年5月1日起施行）"
  ],
  "articles": [
   {
@@ -209,7 +213,7 @@
   {
    "number": 32,
    "label": "第三十二条",
-   "text": "第三十二条 本办法自2019年5月1日起施行。原国家安全生产监督管理总局2007年1月31日公布、2015年5月29日修改的《安全生产检测检验机构管理规定》（原国家安全生产监督管理总局令第12号），2009年7月1日公布、2013年8月29日、2015年5月29日修改的《安全评价机构管理规定》（原国家安全生产监督管理总局令第22号）同时废止。\n附件1：安全评价机构业务范围与专职安全评价师专业能力配备标准\n附件2：安全评价机构信息公开表（样式）\n附件3：安全生产检测检验机构信息公开表（样式）\n附件4：安全评价检测检验机构从业告知书（样式）\n附件1：\n安全评价机构业务范围与专职安全评价师专业能力配备标准\n备注：1.安全评价师专业能力与学科基础专业对照表另行制定。\n2.安全生产检测检验资质认可业务范围以矿山井下特种设备目录为准。\n附件2：\n安全评价机构信息公开表\n附件3：\n安全生产检测检验机构信息公开表\n附件4：\n安全评价检测检验机构从业告知书",
+   "text": "第三十二条 本办法自2019年5月1日起施行。原国家安全生产监督管理总局2007年1月31日公布、2015年5月29日修改的《安全生产检测检验机构管理规定》（原国家安全生产监督管理总局令第12号），2009年7月1日公布、2013年8月29日、2015年5月29日修改的《安全评价机构管理规定》（原国家安全生产监督管理总局令第22号）同时废止。\n附件1：安全评价机构业务范围与专职安全评价师专业能力配备标准\n附件2：安全评价机构信息公开表（样式）\n附件3：安全生产检测检验机构信息公开表（样式）\n附件4：安全评价检测检验机构从业告知书（样式）\n附件1：\n安全评价机构业务范围与专职安全评价师专业能力配备标准\n<table>\n<tr><td>业务范围</td><td>专职安全评价师专业能力配备标准</td></tr>\n<tr><td>煤炭开采业</td><td>安全、机械、电气、采矿、通风、矿建、地质各1名及以上。</td></tr>\n<tr><td>金属、非金属矿及其他矿采选业</td><td>安全、机械、电气、采矿、通风、地质、水工结构各1名及以上。</td></tr>\n<tr><td>陆地石油和天然气开采业</td><td>安全、机械、电气、采油、储运各1名及以上。</td></tr>\n<tr><td>陆上油气管道运输业</td><td>油气储运2名及以上，设备、仪表、电气、防腐、安全各1名及以上。</td></tr>\n<tr><td>石油加工业，化学原料、化学品及医药制造业</td><td>化工工艺、化工机械、电气、安全各2名及以上，自动化1名及以上。</td></tr>\n<tr><td>烟花爆竹制造业</td><td>火炸药（爆炸技术）、机械、电气、安全各1名及以上。</td></tr>\n<tr><td>金属冶炼</td><td>安全、机械、电气、冶金、有色金属各1名及以上。</td></tr>\n</table>\n备注：1.安全评价师专业能力与学科基础专业对照表另行制定。\n2.安全生产检测检验资质认可业务范围以矿山井下特种设备目录为准。\n附件2：\n安全评价机构信息公开表\n<table>\n<tr><td>机构名称</td><td colspan=\"3\"></td></tr>\n<tr><td colspan=\"2\">统一社会信用代码/注册号</td><td colspan=\"2\"></td></tr>\n<tr><td>办公地址</td><td></td><td>邮政编码</td><td></td></tr>\n<tr><td>机构信息公开网址</td><td></td><td>法定代表人</td><td></td></tr>\n<tr><td>联系人</td><td></td><td>联系电话</td><td></td></tr>\n<tr><td>专职技术负责人</td><td></td><td>过程控制负责人</td><td></td></tr>\n<tr><td>资质证书编号</td><td></td><td>发证日期</td><td></td></tr>\n<tr><td>资质证书批准部门</td><td></td><td>有效日期</td><td></td></tr>\n<tr><td colspan=\"4\">业务范围</td></tr>\n<tr><td colspan=\"4\">　<br>　</td></tr>\n</table>\n<table>\n<tr><td colspan=\"6\">本机构的安全评价师</td></tr>\n<tr><td>姓名</td><td>专业</td><td>证书号码</td><td>姓名</td><td>专业</td><td>证书号码</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n</table>\n<table>\n<tr><td colspan=\"4\">机构违法受处罚信息（初次申请不填写）</td></tr>\n<tr><td>违法事实</td><td>处罚决定</td><td>处罚时间</td><td>执法机关</td></tr>\n<tr><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td></tr>\n</table>\n附件3：\n安全生产检测检验机构信息公开表\n<table>\n<tr><td>机构名称</td><td colspan=\"3\"></td></tr>\n<tr><td colspan=\"2\">统一社会信用代码/注册号</td><td colspan=\"2\"></td></tr>\n<tr><td>通信地址</td><td></td><td>邮政编码</td><td></td></tr>\n<tr><td>实验室地址</td><td></td><td>邮政编码</td><td></td></tr>\n<tr><td>机构信息公开网址</td><td></td><td>法定代表人</td><td></td></tr>\n<tr><td>机构联系人</td><td></td><td>联系电话</td><td></td></tr>\n<tr><td>主持检测检验工作负责人</td><td></td><td>技术负责人</td><td></td></tr>\n<tr><td>资质证书编号</td><td></td><td>发证日期</td><td></td></tr>\n<tr><td>资质证书批准部门</td><td></td><td>有效日期</td><td></td></tr>\n</table>\n<table>\n<tr><td colspan=\"7\">批准的业务范围</td></tr>\n<tr><td rowspan=\"2\">序号</td><td rowspan=\"2\">被检对象</td><td colspan=\"2\">项目/参数</td><td rowspan=\"2\">依据标准编号及名称</td><td rowspan=\"2\">限制范围</td><td rowspan=\"2\">说明</td></tr>\n<tr><td>序号</td><td>名称</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n</table>\n<table>\n<tr><td colspan=\"3\">批准的授权签字人及授权签字领域</td></tr>\n<tr><td>序号</td><td>姓名</td><td>授权签字领域</td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n</table>\n<table>\n<tr><td colspan=\"4\">机构违法受处罚信息（初次申请不填写）</td></tr>\n<tr><td>违法事实</td><td>处罚决定</td><td>处罚时间</td><td>执法机关</td></tr>\n<tr><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td></tr>\n</table>\n附件4：\n安全评价检测检验机构从业告知书\n＿＿＿＿＿＿＿＿＿＿＿＿：\n我单位承接了＿＿＿＿＿＿＿＿＿＿　□安全评价/□安全生产检测检验项目，拟于近期开展技术服务活动，现按照规定将有关信息告知如下。\n<table>\n<tr><td>机构名称</td><td colspan=\"5\"></td></tr>\n<tr><td>机构资质证书编号</td><td></td><td colspan=\"2\">机构信息公开网址</td><td colspan=\"2\"></td></tr>\n<tr><td>办公地址</td><td colspan=\"3\"></td><td>邮政编码</td><td></td></tr>\n<tr><td>法定代表人</td><td></td><td>联系人</td><td></td><td>联系电话</td><td></td></tr>\n<tr><td>项目名称</td><td colspan=\"5\"></td></tr>\n<tr><td>项目地址</td><td colspan=\"5\"></td></tr>\n<tr><td>项目所属行业</td><td colspan=\"5\"></td></tr>\n<tr><td>项目组长</td><td colspan=\"2\"></td><td>联系电话</td><td colspan=\"2\"></td></tr>\n<tr><td>技术服务期限</td><td colspan=\"5\"></td></tr>\n<tr><td>计划现场勘验（检测检验）时间</td><td colspan=\"5\"></td></tr>\n</table>\n<table>\n<tr><td colspan=\"3\">项目组成员、专业及工作任务（安全评价机构填写）</td></tr>\n<tr><td>姓名</td><td>专业</td><td>工作任务</td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n</table>\n<table>\n<tr><td colspan=\"2\">现场检测检验人员（安全生产检测检验机构填写）</td></tr>\n<tr><td>姓名</td><td>检测检验项目</td></tr>\n<tr><td></td><td></td></tr>\n<tr><td></td><td></td></tr>\n</table>\n机构（盖章）：\n年　　月　　日",
    "chapter": "第六章 附则"
   }
  ]

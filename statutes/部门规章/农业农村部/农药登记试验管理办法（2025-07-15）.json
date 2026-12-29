@@ -1,25 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-88850d683f382384e9c79c46",
+ "id": "cnlaw-aff0d8481975ad229fce105c",
  "title": "农药登记试验管理办法",
  "shortName": "农药登记试验管理办法",
  "citationTitle": "《农药登记试验管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2025-07-15",
- "effectiveFrom": "2017-08-01",
- "effectiveFromBasis": "stated",
+ "effectiveFrom": "2025-07-15",
+ "effectiveFromBasis": "publication",
+ "originalEffectiveFrom": "2017-08-01",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-01/07/content_5721294.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农药登记试验管理办法(2025-07-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E7%99%BB%E8%AE%B0%E8%AF%95%E9%AA%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282025-07-15%29.md",
- "header": [
-  "2017年6月21日 农业部令2017年第6号公布",
-  "2018年12月6日 农业农村部令2018年第2号",
-  "2022年1月7日 农业农村部令2022年第1号修订",
-  "2025年7月15日 农业农村部令2025年第3号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/农药登记试验管理办法/versions/2025-07-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E7%99%BB%E8%AE%B0%E8%AF%95%E9%AA%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2025-07-15.md",
+ "verification": "official",
+ "preamble": [
+  "（2017年6月21日农业部令2017年第6号公布，2018年12月6日农业农村部令2018年第2号、2022年1月7日农业农村部令2022年第1号修订、2025年7月15日农业农村部令2025年第3号修订）"
  ],
  "articles": [
   {
@@ -175,7 +177,7 @@
   {
    "number": 26,
    "label": "第二十六条",
-   "text": "第二十六条 省级农业农村部门、农业农村部对农药登记试验单位和登记试验过程进行监督检查，重点检查以下内容：\n（一）试验单位资质条件变化情况；\n（二）重要试验设备、设施情况；\n（三）试验地点、试验项目等备案信息是否相符；\n（四）试验过程是否遵循法定的技术准则和方法；\n（五）登记试验安全风险及其防范措施的落实情况；\n（六）其他不符合农药登记试验质量管理规范要求或者影响登记试验质量的情况。\n省级农业农村部门按照每年不少于百分之二十的比例，组织对辖区内农药登记试验单位进行检查。农业农村部根据登记评审、投诉举报等情况，不定期组织开展飞行检查。",
+   "text": "第二十六条 省级农业农村部门、农业农村部对农药登记试验单位和登记试验过程进行监督检查，重点检查以下内容：\n（一）试验单位资质条件变化情况;\n（二）重要试验设备、设施情况;\n（三）试验地点、试验项目等备案信息是否相符;\n（四）试验过程是否遵循法定的技术准则和方法;\n（五）登记试验安全风险及其防范措施的落实情况;\n（六）其他不符合农药登记试验质量管理规范要求或者影响登记试验质量的情况。\n省级农业农村部门按照每年不少于百分之二十的比例，组织对辖区内农药登记试验单位进行检查。农业农村部根据登记评审、投诉举报等情况，不定期组织开展飞行检查。",
    "chapter": "第四章 监督检查"
   },
   {

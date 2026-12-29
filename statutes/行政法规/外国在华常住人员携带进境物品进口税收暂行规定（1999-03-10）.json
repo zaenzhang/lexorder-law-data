@@ -12,17 +12,15 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGY3YzlmZjBlZDA%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f7c9ff0ed0",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/外国在华常住人员携带进境物品进口税收暂行规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%96%E5%9B%BD%E5%9C%A8%E5%8D%8E%E5%B8%B8%E4%BD%8F%E4%BA%BA%E5%91%98%E6%90%BA%E5%B8%A6%E8%BF%9B%E5%A2%83%E7%89%A9%E5%93%81%E8%BF%9B%E5%8F%A3%E7%A8%8E%E6%94%B6%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/外国在华常住人员携带进境物品进口税收暂行规定/versions/1999-03-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%96%E5%9B%BD%E5%9C%A8%E5%8D%8E%E5%B8%B8%E4%BD%8F%E4%BA%BA%E5%91%98%E6%90%BA%E5%B8%A6%E8%BF%9B%E5%A2%83%E7%89%A9%E5%93%81%E8%BF%9B%E5%8F%A3%E7%A8%8E%E6%94%B6%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A/versions/1999-03-10.md",
+ "verification": "official",
  "preamble": [
-  "外国在华常住人员携带",
-  "进境物品进口税收暂行规定",
-  "(1999年1月3日经国务院批准　1999年3月10日海关总署发布",
-  "自1999年4月1日起施行)"
+  "(1999年1月3日经国务院批准　1999年3月10日海关总署发布 自1999年4月1日起施行)"
  ],
  "articles": [
   {
@@ -33,7 +31,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 经中华人民共和国主管部门批准的境外企业、新闻、经贸机构、文化团体及境外法人在我国境内设立的常驻机构(以下简称\"常驻机构\")，其获准进境并在我国境内居留一年以上的外国公民、华侨和港、澳、台居民(包括与其共同生活的配偶及未成年子女)等常驻人员(以下简称\"常住人员\")，进口的自用物品，适用于本规定。这些人员具体是指：\n(一)外国企业和其他经济贸易及文化等组织在华常驻机构的常住人员；\n(二)外国民间经济贸易和文化团体在华常驻机构的常住人员；\n(三)外国在华常驻新闻机构的常驻记者；\n(四)在华的中外合资、合作企业及外方独资企业的外方常住人员；\n(五)长期来华工作的外籍专家(含港、澳、台地区专家)和华侨专家；\n(六)长期来华学习的外国留学生和华侨留学生。"
+   "text": "第二条 经中华人民共和国主管部门批准的境外企业、新闻、经贸机构、文化团体及境外法人在我国境内设立的常驻机构(以下简称“常驻机构”)，其获准进境并在我国境内居留一年以上的外国公民、华侨和港、澳、台居民(包括与其共同生活的配偶及未成年子女)等常驻人员(以下简称“常住人员”)，进口的自用物品，适用于本规定。这些人员具体是指：\n(一)外国企业和其他经济贸易及文化等组织在华常驻机构的常住人员；\n(二)外国民间经济贸易和文化团体在华常驻机构的常住人员；\n(三)外国在华常驻新闻机构的常驻记者；\n(四)在华的中外合资、合作企业及外方独资企业的外方常住人员；\n(五)长期来华工作的外籍专家(含港、澳、台地区专家)和华侨专家；\n(六)长期来华学习的外国留学生和华侨留学生。"
   },
   {
    "number": 3,

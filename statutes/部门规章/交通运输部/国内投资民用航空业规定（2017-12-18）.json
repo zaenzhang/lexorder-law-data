@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b92d4d647839e10c3993ed0a",
+ "id": "cnlaw-2259939af8e6506cc479363b",
  "title": "国内投资民用航空业规定",
  "shortName": "国内投资民用航空业规定",
  "citationTitle": "《国内投资民用航空业规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第34号",
  "publishedOn": "2017-12-18",
  "effectiveFrom": "2018-01-19",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-12/18/content_5726196.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/国内投资民用航空业规定(2017-12-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%9B%BD%E5%86%85%E6%8A%95%E8%B5%84%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E4%B8%9A%E8%A7%84%E5%AE%9A%282017-12-18%29.md",
- "header": [
-  "2017年12月18日 交通运输部令第34号公布",
-  "2018年1月19日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/国内投资民用航空业规定/versions/2017-12-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%9B%BD%E5%86%85%E6%8A%95%E8%B5%84%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E4%B8%9A%E8%A7%84%E5%AE%9A/versions/2017-12-18.md",
+ "verification": "official",
+ "preamble": [
+  "(2017年12月18日交通运输部令第34号公布 自2018年1月19日起施行)"
  ],
  "articles": [
   {

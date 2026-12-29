@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-66a7e1aa8e040be7ba96b45a",
+ "id": "cnlaw-acce24020054448113a46c68",
  "title": "邮政行政执法监督办法",
  "shortName": "邮政行政执法监督办法",
  "citationTitle": "《邮政行政执法监督办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-07-09",
  "effectiveFrom": "2020-05-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-07/09/content_5711516.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/邮政行政执法监督办法(2021-07-09).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%82%AE%E6%94%BF%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E7%9B%91%E7%9D%A3%E5%8A%9E%E6%B3%95%282021-07-09%29.md",
- "header": [
-  "2020年2月24日 交通运输部令第5号公布",
-  "2021年7月9日 交通运输部《关于修改〈邮政行政执法监督办法〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/邮政行政执法监督办法/versions/2021-07-09.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%82%AE%E6%94%BF%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E7%9B%91%E7%9D%A3%E5%8A%9E%E6%B3%95/versions/2021-07-09.md",
+ "verification": "official",
+ "preamble": [
+  "(2020年2月24日交通运输部令第5号公布 根据2021年7月9日交通运输部《关于修改〈邮政行政执法监督办法〉的决定》修正)"
  ],
  "articles": [
   {

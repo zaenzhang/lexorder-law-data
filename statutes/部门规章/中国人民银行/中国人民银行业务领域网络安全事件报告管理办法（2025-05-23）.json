@@ -1,32 +1,32 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d31631f38aa79b947060aa37",
+ "id": "cnlaw-c906f7fc5f399613a3e06cc5",
  "title": "中国人民银行业务领域网络安全事件报告管理办法",
  "shortName": "中国人民银行业务领域网络安全事件报告管理办法",
  "citationTitle": "《中国人民银行业务领域网络安全事件报告管理办法》",
  "level": "部门规章",
  "issuer": "中国人民银行",
+ "office": "中国人民银行",
+ "docType": "部门规章",
  "publishedOn": "2025-05-23",
  "effectiveFrom": "2025-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2025/issue_12186/202507/content_7034092.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国人民银行/中国人民银行业务领域网络安全事件报告管理办法(2025-05-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1%E9%A2%86%E5%9F%9F%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E6%8A%A5%E5%91%8A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282025-05-23%29.md",
- "header": [
-  "2025年5月23日 中国人民银行令〔2025〕第4号公布",
-  "2025年8月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/中国人民银行/中国人民银行业务领域网络安全事件报告管理办法/versions/2025-05-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1%E9%A2%86%E5%9F%9F%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E6%8A%A5%E5%91%8A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2025-05-23.md",
+ "verification": "official",
  "preamble": [
-  "中国人民银行业务领域网络安全事件报告管理"
+  "（2025年5月12日经中国人民银行第8次行务会议审议通过　2025年5月23日中国人民银行令〔2025〕第4号公布　自2025年8月1日起施行）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为规范中国人民银行业务领域网络安全事件报告管理，根据《中华人民共和国网络安全法》《中华人民共和国数据安全法》《中华人民共和国个人信息保护法》《中华人民共和国中国人民银行法》等法律、行政法规，制定本办法。",
+   "text": "第一条 为规范中国人民银行业务领域网络安全事件报告管理，根据《中华人民共和国网络安全法》、《中华人民共和国数据安全法》、《中华人民共和国个人信息保护法》、《中华人民共和国中国人民银行法》等法律、行政法规，制定本办法。",
    "chapter": "第一章 总则"
   },
   {

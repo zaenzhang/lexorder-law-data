@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTQ0OGI5YzFmN2Q%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41448b9c1f7d",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国出境入境边防检查条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%87%BA%E5%A2%83%E5%85%A5%E5%A2%83%E8%BE%B9%E9%98%B2%E6%A3%80%E6%9F%A5%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国出境入境边防检查条例/versions/1995-07-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%87%BA%E5%A2%83%E5%85%A5%E5%A2%83%E8%BE%B9%E9%98%B2%E6%A3%80%E6%9F%A5%E6%9D%A1%E4%BE%8B/versions/1995-07-20.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国出境入境边防检查条例",
   "(1995年7月6日国务院第34次常务会议通过　1995年7月20日中华人民共和国国务院令第182号发布　自1995年9月1日起施行)"
  ],
  "articles": [
@@ -296,7 +296,7 @@
   {
    "number": 46,
    "label": "第四十六条",
-   "text": "第四十六条 本条例下列用语的含义：\n\"出境、入境的人员\"，是指一切离开、进入或者通过中华人民共和国国(边)境的中国籍、外国籍和无国籍人；\n\"出境、入境的交通运输工具\"，是指一切离开、进入或者通过中华人民共和国国(边)境的船舶、航空器、火车和机动车辆、非机动车辆以及驮畜；\n\"员工\"，是指出境、入境的船舶、航空器、火车和机动车辆的负责人、驾驶员、服务员和其他工作人员。",
+   "text": "第四十六条 本条例下列用语的含义：\n“出境、入境的人员”，是指一切离开、进入或者通过中华人民共和国国(边)境的中国籍、外国籍和无国籍人；\n“出境、入境的交通运输工具”，是指一切离开、进入或者通过中华人民共和国国(边)境的船舶、航空器、火车和机动车辆、非机动车辆以及驮畜；\n“员工”，是指出境、入境的船舶、航空器、火车和机动车辆的负责人、驾驶员、服务员和其他工作人员。",
    "chapter": "第六章 附则"
   },
   {

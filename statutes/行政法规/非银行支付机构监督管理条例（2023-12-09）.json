@@ -5,52 +5,50 @@
  "shortName": "非银行支付机构监督管理条例",
  "citationTitle": "《非银行支付机构监督管理条例》",
  "level": "行政法规",
- "office": "国务院",
+ "office": "待核验",
  "docType": "行政法规",
  "publishedOn": "2023-12-09",
  "effectiveFrom": "2024-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818c24df58018c8d185c8f657a&fileId=&type=&title=%E9%9D%9E%E9%93%B6%E8%A1%8C%E6%94%AF%E4%BB%98%E6%9C%BA%E6%9E%84%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818c24df58018c8d185c8f657a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/非银行支付机构监督管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%9D%9E%E9%93%B6%E8%A1%8C%E6%94%AF%E4%BB%98%E6%9C%BA%E6%9E%84%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "非银行支付机构监督管理条例"
- ],
+ "sourcePath": "corpus/行政法规/非银行支付机构监督管理条例/versions/2023-12-09.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%9D%9E%E9%93%B6%E8%A1%8C%E6%94%AF%E4%BB%98%E6%9C%BA%E6%9E%84%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2023-12-09.md",
+ "verification": "unverified",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范非银行支付机构行为，保护当事人合法权益，防范化解风险，促进非银行支付行业健康发展，根据《中华人民共和国中国人民银行法》、《中华人民共和国电子商务法》等法律，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本条例所称非银行支付机构，是指在中华人民共和国境内（以下简称境内）依法设立，除银行业金融机构外，取得支付业务许可，从事根据收款人或者付款人（以下统称用户）提交的电子支付指令转移货币资金等支付业务的有限责任公司或者股份有限公司。\n中华人民共和国境外（以下简称境外）的非银行机构拟为境内用户提供跨境支付服务的，应当依照本条例规定在境内设立非银行支付机构，国家另有规定的除外。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 非银行支付机构开展业务，应当遵守法律、行政法规的规定，遵循安全、高效、诚信和公平竞争的原则，以提供小额、便民支付服务为宗旨，维护国家金融安全，不得损害国家利益、社会公共利益和他人合法权益。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 非银行支付机构的监督管理，应当贯彻落实党和国家路线方针政策、决策部署，围绕服务实体经济，统筹发展和安全，维护公平竞争秩序。\n中国人民银行依法对非银行支付机构实施监督管理。中国人民银行的分支机构根据中国人民银行的授权，履行监督管理职责。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 非银行支付机构应当遵守反洗钱和反恐怖主义融资、反电信网络诈骗、防范和处置非法集资、打击赌博等规定，采取必要措施防范违法犯罪活动。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
@@ -368,19 +366,19 @@
    "number": 58,
    "label": "第五十八条",
    "text": "第五十八条 支付清算行业自律组织依法开展行业自律管理活动，接受中国人民银行的指导和监督。\n支付清算行业自律组织可以制定非银行支付机构行业自律规范。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 59,
    "label": "第五十九条",
    "text": "第五十九条 本条例施行前已按照有关规定设立的非银行支付机构的过渡办法，由中国人民银行规定。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 60,
    "label": "第六十条",
    "text": "第六十条 本条例自2024年5月1日起施行。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   }
  ]
 }

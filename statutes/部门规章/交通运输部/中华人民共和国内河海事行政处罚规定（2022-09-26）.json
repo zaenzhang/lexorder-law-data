@@ -1,26 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-2e1d37981bf07460a5ca01b3",
+ "id": "cnlaw-221311c6f78dd167c9ae531f",
  "title": "中华人民共和国内河海事行政处罚规定",
  "shortName": "内河海事行政处罚规定",
  "citationTitle": "《中华人民共和国内河海事行政处罚规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2022-09-26",
  "effectiveFrom": "2015-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-10/08/content_5711529.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/内河海事行政处罚规定(2022-09-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%86%85%E6%B2%B3%E6%B5%B7%E4%BA%8B%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E8%A7%84%E5%AE%9A%282022-09-26%29.md",
- "header": [
-  "2015年5月29日 交通运输部公布",
-  "2017年5月23日 《交通运输部关于修改〈中华人民共和国内河海事行政处罚规定〉的决定》第一次修正",
-  "2019年4月12日 《交通运输部关于修改〈中华人民共和国内河海事行政处罚规定〉的决定》第二次修正",
-  "2021年8月11日 《交通运输部关于修改〈中华人民共和国内河海事行政处罚规定〉的决定》第三次修正",
-  "2022年9月26日 《交通运输部关于修改〈中华人民共和国内河海事行政处罚规定〉的决定》第四次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/中华人民共和国内河海事行政处罚规定/versions/2022-09-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%86%85%E6%B2%B3%E6%B5%B7%E4%BA%8B%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E8%A7%84%E5%AE%9A/versions/2022-09-26.md",
+ "verification": "official",
+ "preamble": [
+  "(2015年5月29日交通运输部公布 根据2017年5月23日《交通运输部关于修改〈中华人民共和国内河海事行政处罚规定〉的决定》第一次修正 根据2019年4月12日《交通运输部关于修改〈中华人民共和国内河海事行政处罚规定〉的决定》第二次修正 根据2021年8月11日《交通运输部关于修改〈中华人民共和国内河海事行政处罚规定〉的决定》第三次修正 根据2022年9月26日《交通运输部关于修改〈中华人民共和国内河海事行政处罚规定〉的决定》第四次修正)"
  ],
  "articles": [
   {

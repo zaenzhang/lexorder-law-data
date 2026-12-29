@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTNhNTU1NDFkZGI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413a55541ddb",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国自然保护区条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国自然保护区条例/versions/2017-10-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA%E6%9D%A1%E4%BE%8B/versions/2017-10-07.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国自然保护区条例",
   "(1994年10月9日中华人民共和国国务院令第167号发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第一次修订　根据2017年10月7日《国务院关于修改部分行政法规的决定》第二次修订)"
  ],
  "articles": [
@@ -118,7 +118,7 @@
   {
    "number": 16,
    "label": "第十六条",
-   "text": "第十六条 自然保护区按照下列方法命名：\n国家级自然保护区：自然保护区所在地地名加\"国家级自然保护区\"。\n地方级自然保护区：自然保护区所在地地名加\"地方级自然保护区\"。\n有特殊保护对象的自然保护区，可以在自然保护区所在地地名后加特殊保护对象的名称。",
+   "text": "第十六条 自然保护区按照下列方法命名：\n国家级自然保护区：自然保护区所在地地名加“国家级自然保护区”。\n地方级自然保护区：自然保护区所在地地名加“地方级自然保护区”。\n有特殊保护对象的自然保护区，可以在自然保护区所在地地名后加特殊保护对象的名称。",
    "chapter": "第二章 自然保护区的建设"
   },
   {

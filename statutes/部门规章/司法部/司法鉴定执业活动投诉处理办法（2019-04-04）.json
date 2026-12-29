@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5ff04fde503341e1a184043e",
+ "id": "cnlaw-2f08c9a2ac42cd02b34ae6e1",
  "title": "司法鉴定执业活动投诉处理办法",
  "shortName": "司法鉴定执业活动投诉处理办法",
  "citationTitle": "《司法鉴定执业活动投诉处理办法》",
  "level": "部门规章",
  "issuer": "司法部",
+ "office": "司法部",
+ "docType": "部门规章",
  "publishedOn": "2019-04-04",
  "effectiveFrom": "2019-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2019/content_5416168.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/司法部/司法鉴定执业活动投诉处理办法(2019-04-04).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%8F%B8%E6%B3%95%E9%89%B4%E5%AE%9A%E6%89%A7%E4%B8%9A%E6%B4%BB%E5%8A%A8%E6%8A%95%E8%AF%89%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95%282019-04-04%29.md",
- "header": [
-  "2019年4月4日 司法部令第144号公布",
-  "2019年6月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/司法部/司法鉴定执业活动投诉处理办法/versions/2019-04-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%B8%E6%B3%95%E9%83%A8/%E5%8F%B8%E6%B3%95%E9%89%B4%E5%AE%9A%E6%89%A7%E4%B8%9A%E6%B4%BB%E5%8A%A8%E6%8A%95%E8%AF%89%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-04-04.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -83,7 +83,7 @@
   {
    "number": 11,
    "label": "第十一条",
-   "text": "第十一条 省级司法行政机关接到投诉的，可以交由设区的市级或者直辖市的区(县)司法行政机关处理。\n设区的市级或者直辖市的区(县)司法行政机关以及县级司法行政机关接到投诉的，应当按照本办法的规定直接处理。",
+   "text": "第十一条 省级司法行政机关接到投诉的，可以交由设区的市级或者直辖市的区（县）司法行政机关处理。\n设区的市级或者直辖市的区（县）司法行政机关以及县级司法行政机关接到投诉的，应当按照本办法的规定直接处理。",
    "chapter": "第二章 投诉受理"
   },
   {
@@ -245,7 +245,7 @@
   {
    "number": 38,
    "label": "第三十八条",
-   "text": "第三十八条 本办法自2019年6月1日起施行。2010年4月8日发布的《司法鉴定执业活动投诉处理办法》(司法部令第123号)同时废止。",
+   "text": "第三十八条 本办法自2019年6月1日起施行。2010年4月8日发布的《司法鉴定执业活动投诉处理办法》（司法部令第123号）同时废止。",
    "chapter": "第五章 附则"
   }
  ]

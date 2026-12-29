@@ -5,18 +5,21 @@
  "shortName": "中外合资经营企业法实施条例",
  "citationTitle": "《中外合资经营企业法实施条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1987-12-21",
  "effectiveFrom": "1987-12-21",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2001-07-22",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/中外合资经营企业法实施条例(1987-12-21).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%A4%96%E5%90%88%E8%B5%84%E7%BB%8F%E8%90%A5%E4%BC%81%E4%B8%9A%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B%281987-12-21%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/中外合资经营企业法实施条例/versions/1987-12-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%A4%96%E5%90%88%E8%B5%84%E7%BB%8F%E8%90%A5%E4%BC%81%E4%B8%9A%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B/versions/1987-12-21.md",
+ "verification": "unverified",
+ "preamble": [
   "1983年9月20日 国务院发布",
   "1986年1月15日 国务院《关于〈中华人民共和国中外合资经营企业法实施条例〉第一百条的修订》第一次修订",
   "1987年12月21日 《国务院关于修订〈中华人民共和国中外合资经营企业法实施条例〉第八十六条第三款的通知》第二次修订"
@@ -730,5 +733,6 @@
    "text": "第一百一十八条 本条例自发布之日起实施。",
    "chapter": "第十六章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

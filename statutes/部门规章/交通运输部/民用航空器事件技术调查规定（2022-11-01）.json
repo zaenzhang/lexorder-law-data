@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-11e8ad3112ba954322dbddcb",
+ "id": "cnlaw-d1d6e70e37375183a6d203e6",
  "title": "民用航空器事件技术调查规定",
  "shortName": "民用航空器事件技术调查规定",
  "citationTitle": "《民用航空器事件技术调查规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2022-11-01",
  "effectiveFrom": "2020-04-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-11/28/content_5730386.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/民用航空器事件技术调查规定(2022-11-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%99%A8%E4%BA%8B%E4%BB%B6%E6%8A%80%E6%9C%AF%E8%B0%83%E6%9F%A5%E8%A7%84%E5%AE%9A%282022-11-01%29.md",
- "header": [
-  "2020年1月3日 交通运输部令第2号公布",
-  "2022年11月1日 《交通运输部关于修改〈民用航空器事件调查规定〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/民用航空器事件技术调查规定/versions/2022-11-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%99%A8%E4%BA%8B%E4%BB%B6%E6%8A%80%E6%9C%AF%E8%B0%83%E6%9F%A5%E8%A7%84%E5%AE%9A/versions/2022-11-01.md",
+ "verification": "official",
+ "preamble": [
+  "（2020年1月3日交通运输部令第2号公布 根据2022年11月1日《交通运输部关于修改〈民用航空器事件调查规定〉的决定》修正）"
  ],
  "articles": [
   {
@@ -167,7 +170,7 @@
   {
    "number": 25,
    "label": "第二十五条",
-   "text": "第二十五条 由我国组织调查的事故或者严重征候，民航局应当将事故或者严重征候情况通知航空器登记国、运营人所在国、设计国、制造国和国际民航组织，并负责有关国家参加事故或者严重征候调查的具体联络工作。",
+   "text": "第二十五条 由我国组织调查的事故或者严重征候,民航局应当将事故或者严重征候情况通知航空器登记国、运营人所在国、设计国、制造国和国际民航组织，并负责有关国家参加事故或者严重征候调查的具体联络工作。",
    "chapter": "第四章 事件的报告"
   },
   {

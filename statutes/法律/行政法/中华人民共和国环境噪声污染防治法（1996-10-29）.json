@@ -15,14 +15,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY1ZGViZDAxZGI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5debd01db",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国环境噪声污染防治法（1996）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%8E%AF%E5%A2%83%E5%99%AA%E5%A3%B0%E6%B1%A1%E6%9F%93%E9%98%B2%E6%B2%BB%E6%B3%95%EF%BC%881996%EF%BC%89.md",
+ "sourcePath": "corpus/法律/中华人民共和国环境噪声污染防治法/versions/1996-10-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%8E%AF%E5%A2%83%E5%99%AA%E5%A3%B0%E6%B1%A1%E6%9F%93%E9%98%B2%E6%B2%BB%E6%B3%95/versions/1996-10-29.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国环境噪声污染防治法",
   "（1996年10月29日第八届全国人民代表大会常务委员会第二十二次会议通过）",
   "目　　录"
  ],
@@ -240,7 +240,7 @@
   {
    "number": 36,
    "label": "第三十六条",
-   "text": "第三十六条 建设经过已有的噪声敏感建筑物集中区域的高速公路和城市高架、轻轨道路，有可能造成环境噪声污染的，应当设置声屏障或者采取其他有效的控制[环境]{.mark}噪声污染的措施。",
+   "text": "第三十六条 建设经过已有的噪声敏感建筑物集中区域的高速公路和城市高架、轻轨道路，有可能造成环境噪声污染的，应当设置声屏障或者采取其他有效的控制环境噪声污染的措施。",
    "chapter": "第五章 交通运输噪声污染防治"
   },
   {
@@ -402,7 +402,7 @@
   {
    "number": 63,
    "label": "第六十三条",
-   "text": "第六十三条 本法中下列用语的含义是：\n（一）\"噪声排放\"是指噪声源向周围生活环境辐射噪声。\n（二）\"噪声敏感建筑物\"是指医院、学校、机关、科研单位、住宅等需要保持安静的建筑物。\n（三）\"噪声敏感建筑物集中区域\"是指医疗区、文教科研区和以机关或者居民住宅为主的区域。\n（四）\"夜间\"是[指晚]{.mark}二十二点至晨六点之间的期间。\n（五）\"机动车辆\"是指汽车和摩托车。",
+   "text": "第六十三条 本法中下列用语的含义是：\n（一）“噪声排放”是指噪声源向周围生活环境辐射噪声。\n（二）“噪声敏感建筑物”是指医院、学校、机关、科研单位、住宅等需要保持安静的建筑物。\n（三）“噪声敏感建筑物集中区域”是指医疗区、文教科研区和以机关或者居民住宅为主的区域。\n（四）“夜间”是指晚二十二点至晨六点之间的期间。\n（五）“机动车辆”是指汽车和摩托车。",
    "chapter": "第八章 附则"
   },
   {

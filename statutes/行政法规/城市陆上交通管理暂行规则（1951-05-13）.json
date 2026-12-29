@@ -5,16 +5,19 @@
  "shortName": "城市陆上交通管理暂行规则",
  "citationTitle": "《城市陆上交通管理暂行规则》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1951-05-13",
  "effectiveFrom": "1951-05-13",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/城市陆上交通管理暂行规则(1951-05-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9F%8E%E5%B8%82%E9%99%86%E4%B8%8A%E4%BA%A4%E9%80%9A%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99%281951-05-13%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/城市陆上交通管理暂行规则/versions/1951-05-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9F%8E%E5%B8%82%E9%99%86%E4%B8%8A%E4%BA%A4%E9%80%9A%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99/versions/1951-05-13.md",
+ "verification": "unverified",
+ "preamble": [
   "1951年5月13日 政政齐字第二十七号发布"
  ],
  "articles": [
