@@ -9,6 +9,9 @@
  "publishedOn": "2007-03-13",
  "effectiveFrom": "2007-05-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2020-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《药品、医疗器械、保健食品、特殊医学用途配方食品广告审查管理暂行办法》第三十四条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -175,5 +178,6 @@
    "label": "第三十一条",
    "text": "第三十一条 本办法自2007年5月1日起实施。1995年3月22日国家工商行政管理局、卫生部发布的《药品广告审查办法》（国家工商行政管理局令第25号）同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

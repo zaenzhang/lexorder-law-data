@@ -11,6 +11,9 @@
  "publishedOn": "2020-03-23",
  "effectiveFrom": "2020-03-23",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-11-10",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《非银行金融机构行政许可事项实施办法》第二百零四条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2020-03/27/content_5725828.htm",
  "sourceId": "cn-law-files",
@@ -1241,5 +1244,6 @@
    "text": "第二百零三条 本办法由银保监会负责解释。本办法自公布之日起施行，《中国银监会非银行金融机构行政许可事项实施办法》（中国银监会令2015年第6号公布，根据2018年8月17日《中国银保监会关于废止和修改部分规章的决定》修正）同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

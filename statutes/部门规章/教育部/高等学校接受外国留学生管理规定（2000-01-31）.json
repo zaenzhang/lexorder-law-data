@@ -9,6 +9,9 @@
  "publishedOn": "2000-01-31",
  "effectiveFrom": "2000-01-31",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2017-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《学校招收和培养国际学生管理办法》第四十八条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -319,5 +322,6 @@
    "text": "第五十条 实施全日制高等学历教育的普通高等学校以外的教育机构接受外国留学生，由教育部负责审批，有关管理办法另行制定。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

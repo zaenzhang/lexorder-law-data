@@ -10,6 +10,9 @@
  "publishedOn": "2000-01-31",
  "effectiveFrom": "2000-01-31",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2011-06-13",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于审判人员在诉讼活动中执行回避制度若干问题的规定》第十五条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/473927e374a5b0746c7581b8bc9544.html",
  "sourceId": "laws-data",
@@ -70,5 +73,6 @@
    "label": "第九条",
    "text": "第九条 本规定所称审判人员是指各级人民法院院长、副院长、审判委员会委员、庭长、副庭长、审判员、助理审判员。\n本规定所称法院其他工作人员是指法院中占行政编制的工作人员。\n人民陪审员、书记员、翻译人员、司法鉴定人员、勘验人员的回避问题，参照审判人员回避的有关内容执行。\n执行员在执行过程中的回避问题，参照审判人员回避的有关内容执行。\n2000年1月31日"
   }
- ]
+ ],
+ "validity": "已废止"
 }

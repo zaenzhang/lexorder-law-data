@@ -10,6 +10,9 @@
  "publishedOn": "1978-08-18",
  "effectiveFrom": "1978-08-18",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "1989-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国现役军官法》第五十四条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -297,5 +300,6 @@
    "text": "第四十六条 根据国家需要，预备役干部得被征集服现役。",
    "chapter": "第九章 预备役干部"
   }
- ]
+ ],
+ "validity": "已废止"
 }

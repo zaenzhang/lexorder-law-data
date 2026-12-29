@@ -11,6 +11,9 @@
  "publishedOn": "1997-11-04",
  "effectiveFrom": "1998-03-17",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2013-04-04",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院、最高人民检察院关于办理盗窃刑事案件适用法律若干问题的解释》第十五条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/9a2302e95908e96024b627bd6dc194.html",
  "sourceId": "cn-law-files",
@@ -93,5 +96,6 @@
    "label": "第十三条",
    "text": "第十三条 对于依法应当判处罚金刑的盗窃犯罪分子，应当在一千元以上盗窃数额的二倍以下判处罚金；对于依法应当判处罚金刑，但没有盗窃数额或者无法计算盗窃数额的犯罪分子，应当在一千元以上十万元以下判处罚金。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -15,7 +15,7 @@ Only the Python standard library is used.
 """
 from datetime import date
 import argparse, base64, gzip, hashlib, io, json, os, re, shutil, sqlite3, subprocess, sys, tarfile, urllib.parse
-import cn_law_files, practice, packinfo, quality, versions
+import cn_law_files, practice, packinfo, quality, repeals, versions
 from cn_text import NUM, cn2int, effective, leaked_headings, name_key, split_articles
 
 ap = argparse.ArgumentParser()
@@ -91,7 +91,9 @@ stats = {"sources": {}, "unnumbered": 0}
 def add_statute(source_id, uid, title, level, published, stated_eff, lines, *, branch=None, issuer=None, region=None,
                 office=None, doc_type=None, doc_number=None, validity=None, official_url=None, source_path=None,
                 force_unnumbered=False, extra=None, repealed_on=None):
-    title = title.strip()
+    title, repealed = cn_law_files.clean_title(title.strip())
+    if repealed: validity = "已废止"
+    if level == "地方性法规" and doc_type == "地方性法规": doc_type = cn_law_files.local_kind(title) or doc_type
     preamble, articles, appendix = ([], [], []) if force_unnumbered else split_articles(lines)
     doc = {"schemaVersion": 2, "id": uid, "title": title, "shortName": re.sub(r"^中华人民共和国", "", title),
            "citationTitle": f"《{title}》", "level": level}
@@ -99,7 +101,7 @@ def add_statute(source_id, uid, title, level, published, stated_eff, lines, *, b
     while doc["id"] in ids: doc["id"] = f"{uid}-{n}"; n += 1
     ids.add(doc["id"])
     for k, v in (("branch", branch), ("issuer", issuer), ("region", region), ("regionCode", REGION_CODES.get(region or "")),
-                 ("office", office), ("docType", doc_type), ("docNumber", doc_number)):
+                 ("city", cn_law_files.city(office, region)), ("office", office), ("docType", doc_type), ("docNumber", doc_number)):
         if v: doc[k] = v
     doc["publishedOn"] = published
     if articles:
@@ -432,11 +434,14 @@ date_stats["inherited"] = len(versions.mark_inherited(chains, {"法律", "法律
 for s in statutes:
     if s.get("_amended") and s["effectiveFrom"] < s["publishedOn"] and s["effectiveFromBasis"] == "stated" and not s.get("_curated"):
         s["effectiveFromBasis"] = "inherited"; date_stats["inherited"] += 1
-repeals = []
+manual = []
 for group in json.load(open(os.path.join(REPO, "extra", "repeals.json"), encoding="utf-8"))["repeals"]:
     for title in group["documents"]:
-        repeals.append({"title": title, "_name": name_key(title), "region": group.get("region"), "effectiveTo": group["effectiveTo"], "repealedBy": group["repealedBy"]})
-date_stats["repeal"] = len(versions.apply_repeals(chains, repeals))
+        manual.append({"title": title, "_name": name_key(title), "region": group.get("region"), "effectiveTo": group["effectiveTo"], "repealedBy": group["repealedBy"]})
+date_stats["repeal"] = len(versions.apply_repeals(chains, manual))
+# Repeal clauses in the texts: "《甲办法》同时废止", "关于废止《甲条例》的决定". Unnumbered documents can be repealed too.
+single = versions.build_chains(statutes, lambda s: s.get("docType") == "修改、废止的决定")
+date_stats["repealClause"] = len(versions.apply_repeal_clauses(single, repeals.find(statutes, name_key)))
 date_stats["nextVersion"] = len(versions.assign_next_version(chains))
 # A version that has ended is not 有效: 已修改 when a later one replaced it, 已废止 when it was repealed. This fills
 # in where the source has no status or has not caught up.
@@ -695,7 +700,7 @@ def statute_pack(pid, title, docs, extra=None):
     db = sqlite3.connect(path); db.executescript(STATUTE_SCHEMA)
     rows = 0
     for s in docs:
-        more = {k: s[k] for k in ("preamble", "appendix", "header", "gazetteIssue", "sourcePath", "originalEffectiveFrom", "headingsSource", "verification", "textFrom") if s.get(k)}
+        more = {k: s[k] for k in ("preamble", "appendix", "header", "gazetteIssue", "sourcePath", "originalEffectiveFrom", "headingsSource", "verification", "textFrom", "city") if s.get(k)}
         db.execute("insert into statutes values(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
             s["id"], s["title"], s.get("shortName"), name_key(s["title"]), s["level"], s.get("branch"), s.get("issuer"), s.get("region"),
             s.get("regionCode"), s.get("office"), s.get("docType"), s.get("docNumber"), s["publishedOn"], s.get("effectiveFrom"),

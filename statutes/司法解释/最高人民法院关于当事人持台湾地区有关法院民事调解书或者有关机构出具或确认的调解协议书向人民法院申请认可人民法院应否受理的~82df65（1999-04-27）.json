@@ -11,6 +11,9 @@
  "publishedOn": "1999-04-27",
  "effectiveFrom": "1999-05-12",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2015-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于认可和执行台湾地区法院民事判决的规定》第二十三条",
  "structure": "unnumbered",
  "officialUrl": "http://gongbao.court.gov.cn/Details/98b6f57bf77bfd149763268353637b.html",
  "sourceId": "cn-law-files",
@@ -31,5 +34,6 @@
   "台湾地区有关法院出具的民事调解书，是在法院主持下双方当事人达成的协议，应视为与法院民事判决书具有同等效力。当事人向人民法院申请认可的，人民法院应比照我院《关于人民法院认可台湾地区有关法院民事判决的规定》予以受理。但对台湾地区有关机构（包括民间调解机构）出具或确认的调解协议书，当事人向人民法院申请认可的，人民法院不应予以受理。",
   "此复",
   "1999年4月27日"
- ]
+ ],
+ "validity": "已废止"
 }

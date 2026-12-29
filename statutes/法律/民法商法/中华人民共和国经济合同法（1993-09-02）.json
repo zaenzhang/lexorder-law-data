@@ -11,6 +11,9 @@
  "publishedOn": "1993-09-02",
  "effectiveFrom": "1993-09-02",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "1999-10-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国合同法》第四百二十八条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -305,5 +308,6 @@
    "text": "第四十七条 本法从1982年7月1日起实施。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

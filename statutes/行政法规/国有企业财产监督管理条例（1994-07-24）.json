@@ -10,6 +10,9 @@
  "publishedOn": "1994-07-24",
  "effectiveFrom": "1994-07-24",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2000-03-15",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国有企业监事会暂行条例》第二十九条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -321,5 +324,6 @@
    "text": "第五十条 本条例自发布之日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

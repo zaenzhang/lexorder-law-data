@@ -12,6 +12,9 @@
  "publishedOn": "1989-12-26",
  "effectiveFrom": "1990-04-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2008-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国城乡规划法》第七十条",
  "structure": "articles",
  "officialUrl": "https://www.shandan.gov.cn/zfxxgk/fdzdgknr/jczwgkbzml/szfw/gsxx/202505/t20250527_1406563_ghb.html",
  "sourceId": "cn-law-files",
@@ -290,5 +293,6 @@
    "text": "第四十六条 本法自1990年4月1日起施行。国务院发布的《城市规划条例》同时废止。",
    "chapter": "第五章  法律责任"
   }
- ]
+ ],
+ "validity": "已废止"
 }

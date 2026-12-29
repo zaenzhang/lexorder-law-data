@@ -12,6 +12,9 @@
  "publishedOn": "2002-12-31",
  "effectiveFrom": "2003-02-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家计量技术规范管理办法》第三十九条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-06/25/content_5723649.htm",
  "sourceId": "cn-law-files",
@@ -222,5 +225,6 @@
    "text": "第三十三条 本办法自2003年2月1日起实施。原国家技术监督局1991年8月5日颁发的《关于＜修改国家计量检定规程＞的暂行规定》即行作废。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

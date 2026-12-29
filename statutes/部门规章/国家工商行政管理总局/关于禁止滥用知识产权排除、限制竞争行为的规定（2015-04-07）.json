@@ -12,6 +12,9 @@
  "publishedOn": "2015-04-07",
  "effectiveFrom": "2015-08-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-08-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《禁止滥用知识产权排除、限制竞争行为规定》第三十三条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2020-11/03/content_5723723.htm",
  "sourceId": "cn-law-files",
@@ -119,5 +122,6 @@
    "label": "第十九条",
    "text": "第十九条 本规定自2015年8月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

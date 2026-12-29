@@ -10,6 +10,9 @@
  "publishedOn": "1988-09-13",
  "effectiveFrom": "1988-09-13",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2007-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《行政机关公务员处分条例》第五十五条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -151,5 +154,6 @@
    "label": "第二十六条",
    "text": "第二十六条 本规定自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

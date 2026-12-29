@@ -9,6 +9,9 @@
  "publishedOn": "2006-11-24",
  "effectiveFrom": "2007-05-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2012-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《饲料和饲料添加剂生产许可管理办法》第二十四条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -205,5 +208,6 @@
    "text": "第三十一条 本办法自2007年5月1日起施行。本办法施行之前已设立的饲料生产企业，应当自本办法实施之日起一年内办理《饲料生产企业审查合格证》。\n分类:中华人民共和国农业部",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

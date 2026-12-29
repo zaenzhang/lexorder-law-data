@@ -11,6 +11,9 @@
  "publishedOn": "2011-12-05",
  "effectiveFrom": "2012-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国船舶吨税法》第二十二条",
  "structure": "articles",
  "officialUrl": "https://www.ln.gov.cn/web/zwgkx/lnsrmzfgb/2011n/qk/2011n_dessq/gwywj/A498ACF3955E4665AAF2E45A9F054C92/index.shtml",
  "sourceId": "cn-law-files",
@@ -132,5 +135,6 @@
    "label": "第二十一条",
    "text": "第二十一条 本条例自2012年1月1日起施行。1952年9月16日政务院财政经济委员会批准、1952年9月29日海关总署发布的《中华人民共和国海关船舶吨税暂行办法》同时废止。\n附：吨税税目税率表\n<table>\n<tr><td rowspan=\"3\">税　目（按船舶净吨位划分）</td><td colspan=\"6\">税　率（元/净吨）</td><td rowspan=\"3\">备　注</td></tr>\n<tr><td colspan=\"3\">普通税率（按执照期限划分）</td><td colspan=\"3\">优惠税率（按执照期限划分）</td></tr>\n<tr><td>1年</td><td>90日</td><td>30日</td><td>1年</td><td>90日</td><td>30日</td></tr>\n<tr><td>不超过2000净吨</td><td>12.6</td><td>4.2</td><td>2.1</td><td>9.0</td><td>3.0</td><td>1.5</td><td rowspan=\"4\">拖船和非机动驳船分别按相同净吨位船舶税率的50%计征税款</td></tr>\n<tr><td>超过2000净吨，但不超过10000净吨</td><td>24.0</td><td>8.0</td><td>4.0</td><td>17.4</td><td>5.8</td><td>2.9</td></tr>\n<tr><td>超过10000净吨，但不超过50000净吨</td><td>27.6</td><td>9.2</td><td>4.6</td><td>19.8</td><td>6.6</td><td>3.3</td></tr>\n<tr><td>超过50000净吨</td><td>31.8</td><td>10.6</td><td>5.3</td><td>22.8</td><td>7.6</td><td>3.8</td></tr>\n</table>"
   }
- ]
+ ],
+ "validity": "已废止"
 }

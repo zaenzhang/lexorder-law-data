@@ -9,6 +9,9 @@
  "publishedOn": "1991-12-26",
  "effectiveFrom": "1991-12-26",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2022-08-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家档案馆档案开放办法》第三十四条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -105,5 +108,6 @@
    "label": "第十七条",
    "text": "第十七条 本办法自1992年7月1日施行，1986年2月颁发的《档案开放档案暂行办法》同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

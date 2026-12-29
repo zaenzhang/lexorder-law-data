@@ -8,6 +8,9 @@
  "publishedOn": "2020-09-12",
  "effectiveFrom": "2020-09-14",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-04-26",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院、最高人民检察院关于办理侵犯知识产权刑事案件适用法律若干问题的解释》第三十一条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -83,5 +86,6 @@
    "label": "第十二条",
    "text": "第十二条 本解释自2020年9月14日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

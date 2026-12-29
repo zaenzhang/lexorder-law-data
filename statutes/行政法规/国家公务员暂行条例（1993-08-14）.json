@@ -10,6 +10,9 @@
  "publishedOn": "1993-08-14",
  "effectiveFrom": "1993-08-14",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2006-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国公务员法》第一百零七条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -549,5 +552,6 @@
    "text": "第八十八条 本条例自一九九三年十月一日起施行。施行的具体部署和步骤由国务院规定。",
    "chapter": "第十八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

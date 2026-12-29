@@ -11,6 +11,9 @@
  "publishedOn": "2013-11-14",
  "effectiveFrom": "2014-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-04-18",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《消费金融公司管理办法》第七十九条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2013-11/14/content_5725882.htm",
  "sourceId": "cn-law-files",
@@ -257,5 +260,6 @@
    "text": "第三十九条 本办法自２０１４年１月１日起施行，原《消费金融公司试点管理办法》（中国银监会令２００９年第３号）同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

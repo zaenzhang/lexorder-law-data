@@ -11,6 +11,9 @@
  "publishedOn": "2010-06-25",
  "effectiveFrom": "2010-06-25",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-03-20",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国监察法》第六十九条",
  "structure": "articles",
  "officialUrl": "https://www.hdcdi.gov.cn/new2022/qt/djfgzlk/202211/t20221130_4576807.htm",
  "sourceId": "cn-law-files",
@@ -329,5 +332,6 @@
    "text": "第五十一条 本法自公布之日起施行。１９９０年１２月９日国务院发布的《中华人民共和国行政监察条例》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

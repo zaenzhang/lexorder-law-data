@@ -10,6 +10,9 @@
  "publishedOn": "2007-12-01",
  "effectiveFrom": "2008-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2019-09-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国耕地占用税法》第十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/content/2008/content_848833.htm",
  "sourceId": "cn-law-files",
@@ -99,5 +102,6 @@
    "label": "第十六条",
    "text": "第十六条 本条例自2008年1月1日起施行。1987年4月1日国务院发布的《中华人民共和国耕地占用税暂行条例》同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

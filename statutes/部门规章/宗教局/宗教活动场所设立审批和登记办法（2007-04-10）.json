@@ -11,6 +11,9 @@
  "publishedOn": "2007-04-10",
  "effectiveFrom": "2007-04-10",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-09-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《宗教活动场所管理办法》第七十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2007-04/10/content_5728909.htm",
  "sourceId": "cn-law-files",
@@ -95,5 +98,6 @@
    "label": "第十五条",
    "text": "第十五条 本办法自公布之日起施行。1994年国务院宗教事务局颁发的《宗教活动场所登记办法》同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -10,6 +10,9 @@
  "publishedOn": "1993-12-13",
  "effectiveFrom": "1993-12-13",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2008-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国企业所得税法》第六十条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -121,5 +124,6 @@
    "label": "第二十条",
    "text": "第二十条 本条例自一九九四年一月一日起施行。国务院一九八四年九月十八日发布的《中华人民共和国国营企业所得税条例（草案）》和《国营企业调节税征收办法》、一九八五年四月十一日发布的《中华人民共和国集体企业所得税暂行条例》、一九八八年六月二十五日发布的《中华人民共和国私营企业所得税暂行条例》同时废止；国务院有关国有企业承包企业所得税的办法同时停止执行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

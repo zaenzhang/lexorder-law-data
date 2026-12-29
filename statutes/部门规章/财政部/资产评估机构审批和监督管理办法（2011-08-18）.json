@@ -9,6 +9,9 @@
  "publishedOn": "2011-08-18",
  "effectiveFrom": "2011-10-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2017-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《资产评估行业财政监督管理办法》第七十二条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -386,5 +389,6 @@
    "text": "第六十一条 本办法自2011年10月1日起施行。财政部2005年5月11日发布的《资产评估机构审批管理办法》（财政部令第22号）同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

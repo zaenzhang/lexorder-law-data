@@ -11,6 +11,9 @@
  "publishedOn": "2015-05-29",
  "effectiveFrom": "2013-07-01",
  "effectiveFromBasis": "inherited",
+ "effectiveTo": "2024-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《工贸企业有限空间作业安全规定》第二十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2013-05/20/content_5712799.htm",
  "sourceId": "cn-law-files",
@@ -209,5 +212,6 @@
    "text": "第三十一条 本规定自2013年7月1日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

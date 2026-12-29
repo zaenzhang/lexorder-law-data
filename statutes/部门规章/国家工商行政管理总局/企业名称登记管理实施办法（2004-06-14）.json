@@ -12,6 +12,9 @@
  "publishedOn": "2004-06-14",
  "effectiveFrom": "2004-07-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-10-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《企业名称登记管理规定实施办法》第五十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-06/24/content_5723664.htm",
  "sourceId": "cn-law-files",
@@ -306,5 +309,6 @@
    "text": "第四十七条 本办法自2004年7月1日起施行。\n国家工商行政管理局《关于贯彻〈企业名称登记管理规定〉有关问题的通知》（工商企字［1991］第309号）、《关于执行〈企业名称登记管理规定〉有关问题的补充通知》《工商企字［1992］第283号》、《关于外商投资企业名称登记管理有关问题的通知》（工商企字［1993］第152号）同时废止。\n国家工商行政管理总局其他文件中有关企业名称的规定，与《企业名称登记管理规定》和本办法抵触的，同时失效。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

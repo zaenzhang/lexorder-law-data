@@ -10,6 +10,9 @@
  "publishedOn": "1993-08-01",
  "effectiveFrom": "1993-08-01",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2006-04-15",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《取水许可和水资源费征收管理条例》第五十八条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -211,5 +214,6 @@
    "label": "第三十八条",
    "text": "第三十八条 本办法自一九九三年九月一日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

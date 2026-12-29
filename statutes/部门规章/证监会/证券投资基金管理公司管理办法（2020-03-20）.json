@@ -11,6 +11,9 @@
  "publishedOn": "2020-03-20",
  "effectiveFrom": "2012-11-01",
  "effectiveFromBasis": "inherited",
+ "effectiveTo": "2022-06-20",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《公开募集证券投资基金管理人监督管理办法》第七十八条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-12/16/content_5724575.htm",
  "sourceId": "cn-law-files",
@@ -509,5 +512,6 @@
    "text": "第八十一条 本办法自2012年11月1日起施行。《证券投资基金管理公司管理办法》（证监会令第22号）同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

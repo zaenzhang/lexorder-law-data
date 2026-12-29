@@ -10,6 +10,9 @@
  "publishedOn": "1980-04-29",
  "effectiveFrom": "1980-04-29",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2011-08-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《烈士褒扬条例》第四十三条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -71,5 +74,6 @@
    "label": "第十条",
    "text": "第十条 本条例自发布之日起施行。过去有关褒扬革命烈士的规定同本条例有抵触的，以本条例为准。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

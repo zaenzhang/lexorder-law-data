@@ -11,6 +11,9 @@
  "publishedOn": "2004-04-21",
  "effectiveFrom": "2004-06-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2022-09-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《保险资产管理公司管理规定》第八十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2004-04/21/content_5725803.htm",
  "sourceId": "cn-law-files",
@@ -341,5 +344,6 @@
    "text": "第五十三条 本规定自2004年6月1日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

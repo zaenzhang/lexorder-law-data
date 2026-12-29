@@ -9,6 +9,9 @@
  "publishedOn": "1997-05-04",
  "effectiveFrom": "1997-05-04",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2012-12-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于印发〈人民法院司法警察条例〉的通知》第三十四条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/baec14812429b08d24b7dc27e14725.html",
  "sourceId": "laws-data",
@@ -179,5 +182,6 @@
    "label": "第三十一条",
    "text": "第三十一条 本条例自公布之日起施行。\n1997年5月4日"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -11,6 +11,9 @@
  "publishedOn": "2004-10-10",
  "effectiveFrom": "2005-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2026-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《欠税公告办法》第十四条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2004-10/11/content_5718646.htm",
  "sourceId": "cn-law-files",
@@ -103,5 +106,6 @@
    "label": "第十六条",
    "text": "第十六条 本办法自2005年1月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

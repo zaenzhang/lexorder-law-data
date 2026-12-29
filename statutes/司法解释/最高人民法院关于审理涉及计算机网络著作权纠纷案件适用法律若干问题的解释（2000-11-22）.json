@@ -11,6 +11,9 @@
  "publishedOn": "2000-11-22",
  "effectiveFrom": "2000-12-21",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2013-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于审理侵害信息网络传播权民事纠纷案件适用法律若干问题的规定》第十六条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/139ea2e30e87f51574cde174f3231f.html",
  "sourceId": "cn-law-files",
@@ -78,5 +81,6 @@
    "label": "第十条",
    "text": "第十条 人民法院在确定侵权赔偿数额时，可以根据被侵权人的请求，按照其因侵权行为所受直接经济损失和所失预期应得利益计算赔偿数额；也可以按照侵权人因侵权行为所得利益计算赔偿数额。侵权人不能证明其成本或者必要费用的，其因侵权行为所得收入，即为所得利益。\n被侵权人损失额不能确定的，人民法院依被侵权人的请求，可以根据侵害情节在人民币500元以上30万元以下确定赔偿数额，最多不得超过人民币50万元。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

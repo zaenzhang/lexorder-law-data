@@ -11,6 +11,9 @@
  "publishedOn": "1990-02-18",
  "effectiveFrom": "1990-02-18",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2002-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《法规规章备案条例》第二十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/shuju/1990/gwyb199003.pdf",
  "sourceId": "cn-law-files",
@@ -98,5 +101,6 @@
    "label": "第十四条",
    "text": "第十四条 本规定自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

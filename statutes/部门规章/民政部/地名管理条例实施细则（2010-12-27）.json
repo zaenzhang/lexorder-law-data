@@ -11,6 +11,9 @@
  "publishedOn": "2010-12-27",
  "effectiveFrom": "2010-12-27",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《地名管理条例实施办法》第二十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/1996-06/18/content_5713167.htm",
  "sourceId": "cn-law-files",
@@ -245,5 +248,6 @@
    "text": "第三十七条 本细则自发布之日起施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

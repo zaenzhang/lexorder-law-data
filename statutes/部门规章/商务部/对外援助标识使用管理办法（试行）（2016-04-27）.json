@@ -9,6 +9,9 @@
  "publishedOn": "2016-04-27",
  "effectiveFrom": "2016-06-22",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2020-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《对外援助标识使用管理办法》第三十一条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -182,5 +185,6 @@
    "text": "第二十七条 本办法自2016年6月22日起施行。《对外援助标识使用管理办法（试行）》（商务部2008年第16号令）同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

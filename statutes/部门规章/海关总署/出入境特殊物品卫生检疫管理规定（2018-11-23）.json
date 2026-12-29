@@ -11,6 +11,9 @@
  "publishedOn": "2018-11-23",
  "effectiveFrom": "2015-03-01",
  "effectiveFromBasis": "inherited",
+ "effectiveTo": "2026-08-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国海关进出境特殊货物物品卫生检疫管理规定》第三十一条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2018-11/23/content_5723456.htm",
  "sourceId": "cn-law-files",
@@ -239,5 +242,6 @@
    "text": "第三十六条 本规定自2015年3月1日起施行，国家质检总局2005年10月17日发布的《出入境特殊物品卫生检疫管理规定》（国家质检总局令第83号）同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

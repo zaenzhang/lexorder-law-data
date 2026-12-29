@@ -11,6 +11,9 @@
  "publishedOn": "2000-04-28",
  "effectiveFrom": "2000-05-18",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2013-04-27",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院、最高人民检察院关于办理敲诈勒索刑事案件适用法律若干问题的解释》第九条",
  "structure": "unnumbered",
  "officialUrl": "http://gongbao.court.gov.cn/Details/6b01f7e361da2c66d5e197c8b821f9.html",
  "sourceId": "cn-law-files",
@@ -28,5 +31,6 @@
   "一、敲诈勒索公私财物“数额较大”，以一千元至三千元为起点；",
   "二、敲诈勒索公私财物“数额巨大”，以一万元至三万元为起点。",
   "各省、自治区、直辖市高级人民法院可以根据本地区实际情况，在上述数额幅度内，研究确定本地区执行的敲诈勒索罪“数额较大”、“数额巨大”的具体数额标准，并报最高人民法院备案。"
- ]
+ ],
+ "validity": "已废止"
 }

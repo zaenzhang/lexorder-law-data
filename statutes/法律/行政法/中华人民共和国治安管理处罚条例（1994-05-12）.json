@@ -12,6 +12,9 @@
  "effectiveFrom": "1994-05-12",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "1987-01-01",
+ "effectiveTo": "2006-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国治安管理处罚法》第一百一十九条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -294,5 +297,6 @@
    "text": "第四十五条 本条例自1987年1月1日起施行。1957年10月22日公布的《中华人民共和国治安管理处罚条例》同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

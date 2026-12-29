@@ -10,6 +10,9 @@
  "publishedOn": "1984-01-05",
  "effectiveFrom": "1984-01-05",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1990-04-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国城市规划法》第四十六条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -351,5 +354,6 @@
    "text": "第五十五条 本条例自发布之日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

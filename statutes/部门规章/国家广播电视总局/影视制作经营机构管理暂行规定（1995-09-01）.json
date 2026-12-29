@@ -9,6 +9,9 @@
  "publishedOn": "1995-09-01",
  "effectiveFrom": "1995-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2004-08-20",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《广播电视节目制作经营管理规定》第三十条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -109,5 +112,6 @@
    "label": "第十八条",
    "text": "第十八条 本规定自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

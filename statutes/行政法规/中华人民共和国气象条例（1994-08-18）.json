@@ -11,6 +11,9 @@
  "publishedOn": "1994-08-18",
  "effectiveFrom": "1994-08-18",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2000-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国气象法》第四十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/shuju/1994/gwyb199421.pdf",
  "sourceId": "cn-law-files",
@@ -260,5 +263,6 @@
    "text": "第四十条 本条例自发布之日起施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

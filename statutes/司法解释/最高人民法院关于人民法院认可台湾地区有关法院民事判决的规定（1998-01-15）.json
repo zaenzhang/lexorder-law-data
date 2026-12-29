@@ -11,6 +11,9 @@
  "publishedOn": "1998-01-15",
  "effectiveFrom": "1998-05-26",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2015-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于认可和执行台湾地区法院民事判决的规定》第二十三条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/fb1dc8f01ac04bb09130979de4ecd0.html",
  "sourceId": "cn-law-files",
@@ -121,5 +124,6 @@
    "label": "第十九条",
    "text": "第十九条 申请认可台湾地区有关法院民事裁定和台湾地区仲裁机构裁决的，适用本规定。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

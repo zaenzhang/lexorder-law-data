@@ -11,6 +11,9 @@
  "publishedOn": "2010-10-13",
  "effectiveFrom": "2010-11-13",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《合同行政监督管理办法》第二十三条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/content/2011/content_1803174.htm",
  "sourceId": "cn-law-files",
@@ -100,5 +103,6 @@
    "label": "第十六条",
    "text": "第十六条 本办法自2010年11月13日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

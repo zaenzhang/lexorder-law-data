@@ -11,6 +11,9 @@
  "publishedOn": "1994-06-04",
  "effectiveFrom": "1994-06-04",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2017-11-22",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国反间谍法实施细则》第二十六条",
  "structure": "articles",
  "officialUrl": "https://www.rituxian.gov.cn/info/1035/184531.htm",
  "sourceId": "cn-law-files",
@@ -188,5 +191,6 @@
    "text": "第二十八条 本细则自发布之日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

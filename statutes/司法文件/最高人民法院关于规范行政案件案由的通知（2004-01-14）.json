@@ -10,6 +10,9 @@
  "publishedOn": "2004-01-14",
  "effectiveFrom": "2004-01-14",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2021-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院印发〈关于行政案件案由的暂行规定〉的通知》",
  "structure": "unnumbered",
  "officialUrl": "http://gongbao.court.gov.cn/Details/474b8cf1e8e9c572ae3f821a221fad.html",
  "sourceId": "laws-data",
@@ -139,5 +142,6 @@
   "25.行政允诺",
   "26.行政监督",
   "27.其他行政行为"
- ]
+ ],
+ "validity": "已废止"
 }

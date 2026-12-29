@@ -11,6 +11,9 @@
  "publishedOn": "1983-09-02",
  "effectiveFrom": "1983-09-02",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1991-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国外商投资企业和外国企业所得税法》第三十条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -113,5 +116,6 @@
    "label": "第十八条",
    "text": "第十八条 本法自公布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

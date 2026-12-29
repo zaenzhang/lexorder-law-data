@@ -10,6 +10,9 @@
  "publishedOn": "1987-11-28",
  "effectiveFrom": "1987-11-28",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2005-11-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《麻醉药品和精神药品管理条例》第八十九条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -249,5 +252,6 @@
    "text": "第三十八条 本办法自发布之日起施行。1978年9月13日国务院颁发的《麻醉药品管理条例》同时废止。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

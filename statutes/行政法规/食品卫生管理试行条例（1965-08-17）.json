@@ -10,6 +10,9 @@
  "publishedOn": "1965-08-17",
  "effectiveFrom": "1965-08-17",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "1979-08-27",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国食品卫生管理条例》第二十八条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -106,5 +109,6 @@
    "label": "第十七条",
    "text": "第十七条 本条例经国务院批准后试行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

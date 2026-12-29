@@ -12,6 +12,9 @@
  "publishedOn": "2004-09-22",
  "effectiveFrom": "2004-10-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2022-04-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《证券基金经营机构董事、监事、高级管理人员及从业人员监督管理办法》第五十八条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-12/16/content_5724532.htm",
  "sourceId": "cn-law-files",
@@ -312,5 +315,6 @@
    "text": "第四十八条 本办法自2004年10月1日起施行。中国证监会发布的《基金从业人员资格管理办法暂行规定（证监发[1999]53号）》同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

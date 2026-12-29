@@ -9,6 +9,9 @@
  "publishedOn": "2009-04-07",
  "effectiveFrom": "2009-05-20",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2020-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《药品、医疗器械、保健食品、特殊医学用途配方食品广告审查管理暂行办法》第三十四条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -159,5 +162,6 @@
    "label": "第二十八条",
    "text": "第二十八条 本办法自2009年5月20日起施行。1995年3月8日发布的《医疗器械广告审查办法》（国家工商行政管理局、国家医药管理局令第24号）同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

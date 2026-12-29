@@ -9,6 +9,9 @@
  "publishedOn": "1990-05-25",
  "effectiveFrom": "1990-05-25",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2014-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国保守国家秘密法实施条例》第四十五条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -267,5 +270,6 @@
    "text": "第四十一条 本办法自发布之日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

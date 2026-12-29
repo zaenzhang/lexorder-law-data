@@ -10,6 +10,9 @@
  "publishedOn": "1988-07-21",
  "effectiveFrom": "1988-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2012-04-28",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《女职工劳动保护特别规定》第十六条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -117,5 +120,6 @@
    "label": "第十九条",
    "text": "第十九条 本规定自1988年9月1日起施行。1953年1月2日政务院修正发布的《中华人民共和国劳动保险条例》中有关女工人、女职员生育待遇的规定和1955年4月26日《国务院关于女工作人员生产假期的通知》同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

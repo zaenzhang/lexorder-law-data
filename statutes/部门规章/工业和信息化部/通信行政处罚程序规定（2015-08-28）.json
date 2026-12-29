@@ -11,6 +11,9 @@
  "publishedOn": "2015-08-28",
  "effectiveFrom": "2015-08-28",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-09-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《工业和信息化行政处罚程序规定》第五十九条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722725.htm",
  "sourceId": "cn-law-files",
@@ -317,5 +320,6 @@
    "text": "第四十九条 本规定自发布之日起施行。本规定施行前制定的规章和其他规范性文件与本规定不一致的，按本规定执行。原邮电部 1995 年 10 月 27 日发布的《通信行政处罚程序暂行规定》同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

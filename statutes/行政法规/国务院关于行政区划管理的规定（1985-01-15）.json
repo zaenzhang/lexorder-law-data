@@ -10,6 +10,9 @@
  "publishedOn": "1985-01-15",
  "effectiveFrom": "1985-01-15",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2019-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《行政区划管理条例》第二十七条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -71,5 +74,6 @@
    "label": "第十条",
    "text": "第十条 本规定自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

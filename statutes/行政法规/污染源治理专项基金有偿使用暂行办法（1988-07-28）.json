@@ -11,6 +11,9 @@
  "publishedOn": "1988-07-28",
  "effectiveFrom": "1988-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2003-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《排污费征收使用管理条例》第二十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/shuju/1988/gwyb198818.pdf",
  "sourceId": "cn-law-files",
@@ -123,5 +126,6 @@
    "label": "第十九条",
    "text": "第十九条 本办法自1988年9月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

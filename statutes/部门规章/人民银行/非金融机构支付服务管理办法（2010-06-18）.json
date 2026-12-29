@@ -11,6 +11,9 @@
  "publishedOn": "2010-06-18",
  "effectiveFrom": "2010-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-07-09",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《非银行支付机构监督管理条例实施细则》第七十七条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2010-06/18/content_5712733.htm",
  "sourceId": "cn-law-files",
@@ -323,5 +326,6 @@
    "text": "第五十条 本办法自2010年9月1日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

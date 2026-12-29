@@ -12,6 +12,9 @@
  "publishedOn": "2022-10-26",
  "effectiveFrom": "2023-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2026-02-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《鼓励外商投资产业目录(2025年版)》",
  "structure": "unnumbered",
  "officialUrl": "https://www.gov.cn/zhengce/2022-11/29/content_5730383.htm",
  "sourceId": "cn-law-files",
@@ -1560,5 +1563,6 @@
   "45.旅游景区（点）保护、开发和经营及其配套设施建设",
   "46.冰雪运动和旅游用品生产",
   "47.沙漠旅游、沙漠康养、沙区生态农业、沙料建材等沙漠经济产业"
- ]
+ ],
+ "validity": "已废止"
 }

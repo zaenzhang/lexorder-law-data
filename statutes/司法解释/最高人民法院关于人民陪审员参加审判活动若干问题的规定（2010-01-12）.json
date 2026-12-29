@@ -11,6 +11,9 @@
  "publishedOn": "2010-01-12",
  "effectiveFrom": "2010-01-12",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2019-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于适用〈中华人民共和国人民陪审员法〉若干问题的解释》第十九条",
  "structure": "articles",
  "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/301.html",
  "sourceId": "cn-law-files",
@@ -79,5 +82,6 @@
    "label": "第十条",
    "text": "第十条 人民陪审员应当认真阅读评议笔录，确认无误后签名；发现评议笔录与评议内容不一致的，应当要求更正后签名。\n人民陪审员应当审核裁判文书文稿并签名。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

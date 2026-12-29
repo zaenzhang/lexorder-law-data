@@ -12,6 +12,9 @@
  "effectiveFrom": "2009-08-27",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "1986-02-01",
+ "effectiveTo": "2013-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国出境入境管理法》第九十三条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -144,5 +147,6 @@
    "text": "第二十条 本法自1986年2月1日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

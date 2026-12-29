@@ -9,6 +9,9 @@
  "publishedOn": "2003-08-18",
  "effectiveFrom": "2004-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2010-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《广播电视广告播出管理办法》第四十四条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -169,5 +172,6 @@
    "label": "第三十条",
    "text": "第三十条 本办法自2004年1月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

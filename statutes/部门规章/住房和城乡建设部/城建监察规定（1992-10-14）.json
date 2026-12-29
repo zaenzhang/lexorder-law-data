@@ -9,6 +9,9 @@
  "publishedOn": "1992-10-14",
  "effectiveFrom": "1992-10-14",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2017-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《城市管理执法办法》第四十二条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -95,5 +98,6 @@
    "label": "第十五条",
    "text": "第十五条 本规定自一九九二年十一月一日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

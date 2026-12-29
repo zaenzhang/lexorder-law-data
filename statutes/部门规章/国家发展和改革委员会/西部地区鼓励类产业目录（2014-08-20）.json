@@ -11,6 +11,9 @@
  "publishedOn": "2014-08-20",
  "effectiveFrom": "2014-10-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2021-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《西部地区鼓励类产业目录（2020年本）》",
  "structure": "unnumbered",
  "officialUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/201408/t20140822_960786.html",
  "sourceId": "china-laws",
@@ -419,5 +422,6 @@
   "30、城市水系淤泥综合利用",
   "31、工业余热、余压、压差、发生气综合利用技术开发及应用",
   "32、农村生活污水、垃圾及畜禽粪便沼气化处理等环保技术开发及应用"
- ]
+ ],
+ "validity": "已废止"
 }

@@ -11,6 +11,9 @@
  "publishedOn": "2015-04-02",
  "effectiveFrom": "2015-04-02",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《生产安全事故罚款处罚规定》第二十四条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2007-07/12/content_5712834.htm",
  "sourceId": "cn-law-files",
@@ -133,5 +136,6 @@
    "label": "第二十二条",
    "text": "第二十二条 本规定自公布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

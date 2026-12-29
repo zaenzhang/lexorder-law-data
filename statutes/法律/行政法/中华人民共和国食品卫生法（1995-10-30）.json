@@ -11,6 +11,9 @@
  "publishedOn": "1995-10-30",
  "effectiveFrom": "1995-10-30",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2009-06-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国食品安全法》第一百零四条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -365,5 +368,6 @@
    "text": "第五十七条 本法自公布之日起施行。《中华人民共和国食品卫生法（试行）》同时废止。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

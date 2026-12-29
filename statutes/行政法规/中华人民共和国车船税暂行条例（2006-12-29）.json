@@ -11,6 +11,9 @@
  "publishedOn": "2006-12-29",
  "effectiveFrom": "2007-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2012-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国车船税法》第十三条",
  "structure": "articles",
  "officialUrl": "https://jiangsu.chinatax.gov.cn/art/2006/12/29/art_23636_4098.html",
  "sourceId": "cn-law-files",
@@ -90,5 +93,6 @@
    "label": "第十四条",
    "text": "第十四条 本条例自2007年1月1日起施行。1951年9月13日原政务院发布的《车船使用牌照税暂行条例》和1986年9月15日国务院发布的《中华人民共和国车船使用税暂行条例》同时废止。\n附：车船税税目税额表\n<table>\n<tr><td>税　目</td><td>计税单位</td><td>每年税额</td><td>备　注</td></tr>\n<tr><td>载客汽车</td><td>每辆</td><td>60元至660元</td><td>包括电车</td></tr>\n<tr><td>载货汽车</td><td>按自重每吨</td><td>16元至120元</td><td>包括半挂牵引车、挂车</td></tr>\n<tr><td>三轮汽车低速货车</td><td>按自重每吨</td><td>24元至120元</td><td></td></tr>\n<tr><td>摩托车</td><td>每辆</td><td>36元至180元</td><td></td></tr>\n<tr><td>船舶</td><td>按净吨位每吨</td><td>3元至6元</td><td>拖船和非机动驳船分别按船舶税额的50%计算</td></tr>\n</table>\n注：专项作业车、轮式专用机械车的计税单位及每年税额由国务院财政部门、税务主管部门参照本表确定。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

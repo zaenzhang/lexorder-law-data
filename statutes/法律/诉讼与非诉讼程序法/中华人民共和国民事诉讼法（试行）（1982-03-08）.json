@@ -12,6 +12,9 @@
  "publishedOn": "1982-03-08",
  "effectiveFrom": "1982-10-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1991-04-09",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国民事诉讼法》第二百七十条",
  "structure": "articles",
  "officialUrl": "https://gzw.xinjiang.gov.cn/gzw/zcwj/201806/8e26a3d630fa404180d4cb6feba134cd.shtml",
  "sourceId": "cn-law-files",
@@ -1254,5 +1257,6 @@
    "text": "第二百零五条 外国法院委托中华人民共和国人民法院代为送达、协助执行的法律文书，以及委托代为一定诉讼行为的委托书，必须附有中文译本。\n人民法院委托外国法院代为送达、协助执行的法律文书，以及委托代为一定诉讼行为的委托书，必须附有外文译本。",
    "chapter": "第五编 涉外民事诉讼程序的特别规定 / 第二十三章 司法协助"
   }
- ]
+ ],
+ "validity": "已废止"
 }

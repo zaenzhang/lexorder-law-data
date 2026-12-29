@@ -8,6 +8,9 @@
  "publishedOn": "2017-08-14",
  "effectiveFrom": "2017-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2022-03-06",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院最高人民检察院关于办理危害药品安全刑事案件适用法律若干问题的解释》第二十一条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -68,5 +71,6 @@
    "label": "第十条",
    "text": "第十条 本解释自2017年9月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

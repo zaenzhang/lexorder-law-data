@@ -11,6 +11,9 @@
  "publishedOn": "1982-11-19",
  "effectiveFrom": "1983-07-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1995-10-30",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国食品卫生法》第五十七条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -294,5 +297,6 @@
    "text": "第四十五条 本法自1983年7月1日起试行。\n自本法试行之日起，《中华人民共和国食品卫生管理条例》即行废止。过去颁布的食品卫生法规与本法抵触的，以本法为准。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

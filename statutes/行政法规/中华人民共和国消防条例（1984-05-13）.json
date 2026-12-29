@@ -10,6 +10,9 @@
  "publishedOn": "1984-05-13",
  "effectiveFrom": "1984-10-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1998-09-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国消防法》第五十四条",
  "structure": "articles",
  "officialUrl": "https://jtyst.fujian.gov.cn/qzg/xxgk/flfg/202208/t20220826_5982619.html",
  "sourceId": "cn-law-files",
@@ -211,5 +214,6 @@
    "text": "第三十二条 本条例自1984年10月1日起施行。1957年11月29日全国人民代表大会常务委员会会议批准的《消防监督条例》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -11,6 +11,9 @@
  "publishedOn": "2000-04-20",
  "effectiveFrom": "2000-04-20",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2016-04-11",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于审理毒品犯罪案件适用法律若干问题的解释》第十五条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/e9daccd50dc17fa1e3387a97169e9c.html",
  "sourceId": "cn-law-files",
@@ -53,5 +56,6 @@
    "label": "第五条",
    "text": "第五条 非法种植大麻五千株以上不满三万株，应当认定为刑法第三百五十一条第一款第（一）项规定的非法种植大麻“数量较大”；非法种植大麻三万株以上，应当认定为刑法第三百五十一条第二款规定的非法种植大麻“数量大”。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

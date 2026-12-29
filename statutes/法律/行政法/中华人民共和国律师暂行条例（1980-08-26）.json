@@ -11,6 +11,9 @@
  "publishedOn": "1980-08-26",
  "effectiveFrom": "1982-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1997-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国律师法》第五十三条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -150,5 +153,6 @@
    "text": "第二十一条 本条例自1982年1月1日起施行。",
    "chapter": "第四章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

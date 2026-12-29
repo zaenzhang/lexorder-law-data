@@ -11,6 +11,9 @@
  "publishedOn": "2002-07-16",
  "effectiveFrom": "2002-07-20",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2013-11-18",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院最高人民检察院关于办理抢夺刑事案件适用法律若干问题的解释》第七条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/a6a688d7085c6879f94f835aa7757a.html",
  "sourceId": "cn-law-files",
@@ -57,5 +60,6 @@
    "label": "第六条",
    "text": "第六条 各省、自治区、直辖市高级人民法院可以根据本地区经济发展状况，并考虑社会治安状况，在本解释第一条规定的数额幅度内，分别确定本地区执行的具体标准，并报最高人民法院备案。\n2002年7月16日"
   }
- ]
+ ],
+ "validity": "已废止"
 }

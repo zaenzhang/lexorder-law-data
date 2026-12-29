@@ -11,6 +11,9 @@
  "publishedOn": "2019-11-22",
  "effectiveFrom": "2020-01-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2022-02-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《动产和权利担保统一登记办法》第三十四条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5477313.htm",
  "sourceId": "cn-law-files",
@@ -242,5 +245,6 @@
    "text": "第三十七条 本办法自2020年1月1日起施行。《应收账款质押登记办法》（中国人民银行令〔2017〕第3号发布）同时废止。",
    "chapter": "第四章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

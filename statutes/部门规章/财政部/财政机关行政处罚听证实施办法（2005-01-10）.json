@@ -11,6 +11,9 @@
  "publishedOn": "2005-01-10",
  "effectiveFrom": "2005-03-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2022-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《财政行政处罚听证实施办法》第二十七条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2005-01/10/content_5717163.htm",
  "sourceId": "cn-law-files",
@@ -150,5 +153,6 @@
    "label": "第二十五条",
    "text": "第二十五条 本办法自2005年3月1日起施行。1998年5月15日财政部发布的《财政部门行政处罚听证程序实施办法》(财法字〔1998〕18号)同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

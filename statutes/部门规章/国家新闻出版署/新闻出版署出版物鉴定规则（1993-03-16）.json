@@ -9,6 +9,9 @@
  "publishedOn": "1993-03-16",
  "effectiveFrom": "1993-03-16",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2021-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《出版物鉴定管理办法》第三十七条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -109,5 +112,6 @@
    "text": "第十五条 本规则自发布之日起施行。",
    "chapter": "第四章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

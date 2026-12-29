@@ -10,6 +10,9 @@
  "publishedOn": "1982-05-12",
  "effectiveFrom": "1982-05-12",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2003-08-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《城市生活无着的流浪乞讨人员救助管理办法》第十八条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -81,5 +84,6 @@
    "label": "第十二条",
    "text": "第十二条 本办法自发布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

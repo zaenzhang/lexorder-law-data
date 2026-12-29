@@ -10,6 +10,9 @@
  "publishedOn": "2016-02-04",
  "effectiveFrom": "2016-02-04",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2025-09-11",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国务院办公厅关于进一步加强旅游市场综合监管的通知》",
  "structure": "unnumbered",
  "officialUrl": "https://www.gov.cn/gongbao/content/2016/content_5051225.htm",
  "sourceId": "cn-law-files",
@@ -58,5 +61,6 @@
   "各地区、各有关部门要充分认识进一步加强旅游市场综合监管的重要意义，切实强化组织领导，积极抓好工作落实。国家旅游局要会同有关部门加强对本通知落实情况的监督检查，重大情况及时向国务院报告。",
   "国务院办公厅",
   "2016年2月4日"
- ]
+ ],
+ "validity": "已废止"
 }

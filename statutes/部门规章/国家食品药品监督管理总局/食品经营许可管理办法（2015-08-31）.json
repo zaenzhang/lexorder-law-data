@@ -12,6 +12,9 @@
  "publishedOn": "2015-08-31",
  "effectiveFrom": "2015-10-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-12-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《食品经营许可和备案管理办法》第六十六条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2020-11/02/content_5723725.htm",
  "sourceId": "cn-law-files",
@@ -366,5 +369,6 @@
    "text": "第五十七条 本办法自2015年10月1日起施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

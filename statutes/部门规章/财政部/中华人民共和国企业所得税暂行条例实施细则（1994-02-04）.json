@@ -9,6 +9,9 @@
  "publishedOn": "1994-02-04",
  "effectiveFrom": "1994-02-04",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2008-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国企业所得税法实施条例》第一百三十二条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -379,5 +382,6 @@
    "text": "第六十条 本细则自《中华人民共和国企业所得税暂行条例》施行之日起施行。财政部于1984年10月18日发布的《中华人民共和国国营企业所得税条例（草案）实施细则》、1985年7月22日发布的《中华人民共和国集体企业所得税暂行条例施行细则》、1988年11月17日发布的《中华人民共和国私营企业所得税暂行条例施行细则》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

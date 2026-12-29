@@ -12,6 +12,9 @@
  "publishedOn": "2020-07-17",
  "effectiveFrom": "2020-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2026-03-20",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《科学技术活动违规行为调查处理规定》第五十三条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2020-07/17/content_5711102.htm",
  "sourceId": "cn-law-files",
@@ -228,5 +231,6 @@
    "text": "第三十四条 本规定由科学技术部负责解释。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

@@ -11,6 +11,9 @@
  "publishedOn": "2019-07-16",
  "effectiveFrom": "2019-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-12-13",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《自然资源行政复议行政应诉规定》第五十条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2019-07/26/content_5711400.htm",
  "sourceId": "cn-law-files",
@@ -218,5 +221,6 @@
    "label": "第三十九条",
    "text": "第三十九条 本规定自2019年9月1日起施行。原国土资源部2017年5月8日发布的《国土资源行政应诉规定》（国土资源部令第71号）同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

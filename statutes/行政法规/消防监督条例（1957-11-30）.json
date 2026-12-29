@@ -10,6 +10,9 @@
  "publishedOn": "1957-11-30",
  "effectiveFrom": "1957-11-30",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "1984-10-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国消防条例》第三十二条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -81,5 +84,6 @@
    "label": "第十二条",
    "text": "第十二条 本条例自公布之日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

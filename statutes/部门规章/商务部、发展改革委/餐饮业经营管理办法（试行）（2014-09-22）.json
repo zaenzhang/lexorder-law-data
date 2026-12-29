@@ -12,6 +12,9 @@
  "publishedOn": "2014-09-22",
  "effectiveFrom": "2014-11-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-06-15",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《餐饮业促进和经营管理办法》第二十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2014-10/08/content_5712350.htm",
  "sourceId": "cn-law-files",
@@ -144,5 +147,6 @@
    "label": "第二十四条",
    "text": "第二十四条 本办法自2014年11月1日起实施。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

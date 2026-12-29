@@ -11,6 +11,9 @@
  "publishedOn": "2010-02-12",
  "effectiveFrom": "2010-02-20",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《个人贷款管理办法》第五十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2010-02/12/content_5725814.htm",
  "sourceId": "cn-law-files",
@@ -295,5 +298,6 @@
    "text": "第四十七条 本办法自发布之日起施行。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

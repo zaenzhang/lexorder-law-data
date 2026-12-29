@@ -11,6 +11,9 @@
  "publishedOn": "2004-08-28",
  "effectiveFrom": "2005-05-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-04-27",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国人民陪审员法》第三十二条",
  "structure": "articles",
  "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808081777d0c94017784688bef08d8",
  "sourceId": "cn-law-files",
@@ -124,5 +127,6 @@
    "label": "第二十条",
    "text": "第二十条 本决定自2005年5月1日起施行。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

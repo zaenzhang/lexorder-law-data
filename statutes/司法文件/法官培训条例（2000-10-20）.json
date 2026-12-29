@@ -10,6 +10,9 @@
  "publishedOn": "2000-10-20",
  "effectiveFrom": "2000-10-20",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2020-09-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《法官教育培训工作条例》第五十七条",
  "structure": "articles",
  "officialUrl": "http://gongbao.court.gov.cn/Details/a2316046325691b0e78a8a3247530b.html",
  "sourceId": "laws-data",
@@ -184,5 +187,6 @@
    "label": "第三十二条",
    "text": "第三十二条 本条例自二〇〇一年一月一日起施行。\n2000年10月20日"
   }
- ]
+ ],
+ "validity": "已废止"
 }

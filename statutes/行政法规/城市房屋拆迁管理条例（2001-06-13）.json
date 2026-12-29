@@ -11,6 +11,9 @@
  "publishedOn": "2001-06-13",
  "effectiveFrom": "2001-11-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2011-01-21",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国有土地上房屋征收与补偿条例》第三十五条",
  "structure": "articles",
  "officialUrl": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201104/t20110411_776663.html",
  "sourceId": "cn-law-files",
@@ -267,5 +270,6 @@
    "text": "第四十条 本条例自2001年11月1日起施行。1991年3月22日国务院公布的《城市房屋拆迁管理条例》同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

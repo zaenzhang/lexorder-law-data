@@ -11,6 +11,9 @@
  "publishedOn": "2005-06-03",
  "effectiveFrom": "2005-07-03",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《导游等级考核管理办法》第二十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2005-09/26/content_5712552.htm",
  "sourceId": "cn-law-files",
@@ -108,5 +111,6 @@
    "label": "第十七条",
    "text": "第十七条 本办法由2005年7月3日起施行。原有政策、规定与本办法不符的， 以本办法为准。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

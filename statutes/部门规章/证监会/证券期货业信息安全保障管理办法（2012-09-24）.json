@@ -12,6 +12,9 @@
  "publishedOn": "2012-09-24",
  "effectiveFrom": "2012-11-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2023-05-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《证券期货业网络和信息安全管理办法》第七十五条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2021-12/16/content_5726820.htm",
  "sourceId": "cn-law-files",
@@ -330,5 +333,6 @@
    "text": "第五十一条 本办法自2012年11月1日起施行。《证券期货业信息安全保障管理暂行办法》（证监信息字〔2005〕5号）同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

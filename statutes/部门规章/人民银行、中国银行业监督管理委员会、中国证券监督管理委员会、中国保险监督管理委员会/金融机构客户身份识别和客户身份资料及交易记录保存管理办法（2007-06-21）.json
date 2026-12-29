@@ -11,6 +11,9 @@
  "publishedOn": "2007-06-21",
  "effectiveFrom": "2007-06-21",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2026-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《金融机构客户尽职调查和客户身份资料及交易记录保存管理办法》第五十二条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/zhengce/2007-06/21/content_5712694.htm",
  "sourceId": "cn-law-files",
@@ -233,5 +236,6 @@
    "text": "第三十五条 本办法自2007年8 月1日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

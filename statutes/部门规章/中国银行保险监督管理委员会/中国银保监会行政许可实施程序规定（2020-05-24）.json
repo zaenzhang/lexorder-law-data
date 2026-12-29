@@ -11,6 +11,9 @@
  "publishedOn": "2020-05-24",
  "effectiveFrom": "2020-07-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2026-03-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《国家金融监督管理总局行政许可实施程序规定》第五十条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5535324.htm",
  "sourceId": "cn-law-files",
@@ -260,5 +263,6 @@
    "text": "第四十条 本规定自2020年7月1日起施行。《中国银行业监督管理委员会行政许可实施程序规定》（银监会令2006年第1号）和《中国保险监督管理委员会行政许可实施办法》（保监会令2014年第2号）同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

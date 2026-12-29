@@ -11,6 +11,9 @@
  "publishedOn": "1991-04-09",
  "effectiveFrom": "1991-07-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2008-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国企业所得税法》第六十条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -174,5 +177,6 @@
    "label": "第三十条",
    "text": "第三十条 本法自1991年7月1日起施行。《中华人民共和国中外合资经营企业所得税法》和《中华人民共和国外国企业所得税法》同时废止。"
   }
- ]
+ ],
+ "validity": "已废止"
 }

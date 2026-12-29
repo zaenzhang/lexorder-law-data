@@ -11,6 +11,9 @@
  "publishedOn": "2001-12-20",
  "effectiveFrom": "2002-02-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2006-12-11",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《中华人民共和国外资银行管理条例》第七十三条",
  "structure": "articles",
  "officialUrl": "https://www.shanghai.gov.cn/nw4346/20200813/0001-4346_250.html",
  "sourceId": "cn-law-files",
@@ -332,5 +335,6 @@
    "text": "第五十二条 本条例自2002年2月1日起施行。1994年2月25日国务院发布的《中华人民共和国外资金融机构管理条例》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }

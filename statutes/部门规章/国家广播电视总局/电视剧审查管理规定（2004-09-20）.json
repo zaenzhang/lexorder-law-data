@@ -9,6 +9,9 @@
  "publishedOn": "2004-09-20",
  "effectiveFrom": "2004-10-20",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2010-07-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《电视剧制作许可证管理规定》第四十一条",
  "structure": "articles",
  "sourceId": "lawrefbook",
  "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
@@ -235,5 +238,6 @@
    "text": "第三十六条 本规定自2004年10月20日起施行，广电总局《电视剧审查暂行规定》（广电总局令第1号）同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已废止"
 }
