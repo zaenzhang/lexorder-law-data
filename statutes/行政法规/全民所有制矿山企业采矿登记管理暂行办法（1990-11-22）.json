@@ -10,9 +10,6 @@
  "publishedOn": "1990-11-22",
  "effectiveFrom": "1990-11-22",
  "effectiveFromBasis": "stated",
- "effectiveTo": "2014-07-29",
- "effectiveToBasis": "repeal",
- "repealedBy": "《矿产资源开采登记管理办法》第三十四条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -190,6 +187,5 @@
    "label": "第三十三条",
    "text": "第三十三条 本办法自发布之日起施行。"
   }
- ],
- "validity": "已废止"
+ ]
 }

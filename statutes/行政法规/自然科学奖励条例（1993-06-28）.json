@@ -10,9 +10,6 @@
  "publishedOn": "1993-06-28",
  "effectiveFrom": "1993-06-28",
  "effectiveFromBasis": "publication",
- "effectiveTo": "2013-07-18",
- "effectiveToBasis": "repeal",
- "repealedBy": "《国家科学技术奖励条例》第二十五条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -80,6 +77,5 @@
    "label": "第十一条",
    "text": "第十一条 本条例自发布之日起实行。过去发布的有关自然科学奖励的条例或规定，凡与本条例有抵触的，以本条例为准。"
   }
- ],
- "validity": "已废止"
+ ]
 }

@@ -91,7 +91,7 @@ articles(
 - **律迹整理的日期优先**：`jurisdictions/<法域>/statutes/` 里有同名、同公布日期的版本时，`effective_from` 取它的值（basis 记为 stated），有 `effectiveTo` 时也取它的值（`effective_to_basis = curated`）。同日有多份时，没有作为文本公布过的现行汇编（`versionKind: consolidated`）让位于原公布文本。
 - **汇编文本的施行日**：本版 `effective_from` 早于公布日期、又等于链中某个更早版本的施行日（汇编文本沿用了原法施行日）时，改记为公布日期，basis 记为 publication，原值存 `originalEffectiveFrom`。
 - **inherited**：链的第一版仍早于公布日期时，对法律、法律解释、行政法规、监察法规、地方性法规记为 inherited；司法解释、司法文件、部门规章保留原 basis（这些文件写明溯及的执行日期是可能的）。来源按修正、修订日期定版的文件，施行日仍早于该日期的，不分层级都记为 inherited。
-- **失效日期**，按优先顺序：律迹整理的日期（curated）→ 来源写明的废止日（source，如 china-laws 的 `repealed_date`/`repealed_by`）→ `extra/repeals.json` 的废止记录（repeal，只作用于链的最后一版）→ 其他文件写明的整件废止（repeal，同样只作用于最后一版；同一地区、废止文件公布在后，且“部分条款废止”不算）→ 链中后面第一个施行日严格更晚的版本的施行日（next-version）。同一天施行的几个版本区间相同，按日期取版本时以最晚公布者为准。
+- **失效日期**，按优先顺序：律迹整理的日期（curated）→ 来源写明的废止日（source，如 china-laws 的 `repealed_date`/`repealed_by`）→ `extra/repeals.json` 的废止记录（repeal，只作用于链的最后一版）→ 其他文件写明的整件废止（repeal，同样只作用于最后一版；同一地区、废止文件公布在后，且“部分条款废止”不算；修正文本照抄原来的废止条款，日期取条款里写明的施行日，没写明的不填）→ 链中后面第一个施行日严格更晚的版本的施行日（next-version）。同一天施行的几个版本区间相同，按日期取版本时以最晚公布者为准。
 - **检查**：构建断言每个 `effective_to` 都晚于 `effective_from`，basis 只取上面列出的值；同样的值写进 `statutes/index.json`、每个 JSON 文件和数据包。
 
 仍有不足（见 `dist/quality.json` 和 README 路线图）：同一天的修改决定规定了另外施行日期的（如刑法修正案（九）），改记的公布日期早于实际施行日；没有后续版本、来源也没写废止日的已废止文件没有失效日期。

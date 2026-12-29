@@ -11,9 +11,6 @@
  "publishedOn": "1957-06-25",
  "effectiveFrom": "1957-06-25",
  "effectiveFromBasis": "publication",
- "effectiveTo": "2013-01-01",
- "effectiveToBasis": "repeal",
- "repealedBy": "《中华人民共和国人民警察法》第五十二条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -81,6 +78,5 @@
    "label": "第十一条",
    "text": "第十一条 因公残废的人民警察同因公残废的现役军人享受国家同样的抚恤和优待。\n人民警察因公牺牲或者病故，其家属同因公牺牲或者病故的现役军人的家属享受国家同样的抚恤和优待。"
   }
- ],
- "validity": "已废止"
+ ]
 }

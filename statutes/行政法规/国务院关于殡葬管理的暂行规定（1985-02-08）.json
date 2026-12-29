@@ -11,9 +11,6 @@
  "publishedOn": "1985-02-08",
  "effectiveFrom": "1985-02-08",
  "effectiveFromBasis": "stated",
- "effectiveTo": "2012-11-09",
- "effectiveToBasis": "repeal",
- "repealedBy": "《殡葬管理条例》第二十四条",
  "structure": "articles",
  "officialUrl": "https://www.gov.cn/gongbao/shuju/1985/gwyb198506.pdf",
  "sourceId": "cn-law-files",
@@ -96,6 +93,5 @@
    "label": "第十四条",
    "text": "第十四条 本规定自发布之日起施行。"
   }
- ],
- "validity": "已废止"
+ ]
 }

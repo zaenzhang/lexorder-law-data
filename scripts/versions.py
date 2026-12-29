@@ -112,17 +112,21 @@ def apply_repeals(chains, repeals):
 
 
 def apply_repeal_clauses(chains, repeals):
-    """Repeals read from the texts themselves (scripts/repeals.py) end the last version of the named document.
-    Skipped when the data does not have that document, when it already ended, or when a version was published
+    """Repeals read from the texts themselves (scripts/repeals.py) end the last version of the named document,
+    every copy of it. Skipped when the data does not have that document, when it already ended, or when a version was published
     after the repeal: a clause is weaker evidence than a date from the sources. Returns the rows changed."""
     changed = []
     for rep in repeals:
         members = chains.get((rep.get("region") or "", rep["_name"]))
         if not members: continue
-        r = members[-1]
-        if r.get("effectiveTo") or r["publishedOn"] >= rep["publishedOn"] or r["effectiveFrom"] >= rep["effectiveTo"]: continue
-        r["effectiveTo"], r["effectiveToBasis"], r["repealedBy"] = rep["effectiveTo"], "repeal", rep["repealedBy"]
-        changed.append(r)
+        tail = [r for r in members if position(r) == position(members[-1])]
+        if tail[0]["publishedOn"] >= min(rep["publishedOn"], rep["effectiveTo"]) or tail[0]["effectiveFrom"] >= rep["effectiveTo"]: continue
+        ended = next((r for r in tail if r.get("effectiveTo")), None)
+        for r in tail:
+            if r.get("effectiveTo"): continue
+            r["effectiveTo"], r["effectiveToBasis"], r["repealedBy"] = rep["effectiveTo"], "repeal", rep["repealedBy"]
+            if ended: r.update({k: ended[k] for k in ("effectiveTo", "effectiveToBasis", "repealedBy") if k in ended})
+            changed.append(r)
     return changed
 
 

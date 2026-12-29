@@ -10,9 +10,6 @@
  "publishedOn": "1951-08-15",
  "effectiveFrom": "1951-08-15",
  "effectiveFromBasis": "publication",
- "effectiveTo": "2011-01-08",
- "effectiveToBasis": "repeal",
- "repealedBy": "《旅馆业治安管理办法》第二十条",
  "structure": "articles",
  "sourceId": "cn-law-files",
  "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
@@ -84,6 +81,5 @@
    "label": "第十二条",
    "text": "第十二条 本规则经中央人民政府政务院政治法律委员会批准，由中央人民政府公安部公布施行。"
   }
- ],
- "validity": "已废止"
+ ]
 }

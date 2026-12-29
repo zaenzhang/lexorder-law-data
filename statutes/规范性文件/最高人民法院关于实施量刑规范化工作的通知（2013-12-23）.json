@@ -10,6 +10,9 @@
  "publishedOn": "2013-12-23",
  "effectiveFrom": "2013-12-23",
  "effectiveFromBasis": "publication",
+ "effectiveTo": "2017-04-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院关于实施修订后的〈关于常见犯罪的量刑指导意见〉的通知》",
  "structure": "unnumbered",
  "officialUrl": "https://www.court.gov.cn/shenpan/xiangqing/6621.html",
  "sourceId": "cn-law-files",
@@ -36,5 +39,6 @@
   "在实施过程中，遇到重大疑难问题，要及时层报最高人民法院，确保量刑规范化工作全面、顺利实施。",
   "最高人民法院",
   "2013年12月23日"
- ]
+ ],
+ "validity": "已废止"
 }

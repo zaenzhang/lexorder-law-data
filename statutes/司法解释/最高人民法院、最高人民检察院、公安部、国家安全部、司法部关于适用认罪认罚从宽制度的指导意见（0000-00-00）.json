@@ -9,6 +9,9 @@
  "publishedOn": "0000-00-00",
  "effectiveFrom": "0000-00-00",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2026-04-30",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《最高人民法院最高人民检察院公安部国家安全部司法部印发〈关于适用认罪认罚从宽制度的指导意见〉的通知》",
  "structure": "unnumbered",
  "sourceId": "laws-data",
  "sourceCommit": "a11f7406a5b273de9e93091519205a1ef87433b5",
@@ -130,5 +133,6 @@
   "十三、附则",
   "59．国家安全机关、军队保卫部门、中国海警局、监狱办理刑事案件，适用本意见的有关规定。",
   "60．本指导意见由会签单位协商解释，自发布之日起施行。"
- ]
+ ],
+ "validity": "已废止"
 }

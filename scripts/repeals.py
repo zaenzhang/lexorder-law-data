@@ -53,21 +53,40 @@ def decided_titles(title, paragraphs):
     return out
 
 
+DATED = re.compile(r"自\s*(\d{4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日\s*起(?:正式)?(?:施行|实施|执行|生效|试行)")
+AMENDED = re.compile(r"修正|修订|修改")  # in the enactment history above the text: "（2003年…通过　根据…修正）"
+
+
+def repealed_on(row, texts, i):
+    """Day the clause in texts[i] took effect, None when it cannot be told. An amended edition repeats the first
+    edition's clause, so the date in the text counts, not the edition's own; without one, only a first edition's does."""
+    for text in (texts[i], "\n".join(texts)):
+        found = DATED.findall(text)
+        if found: return "%04d-%02d-%02d" % tuple(int(x) for x in found[-1])
+    history = list(row.get("header") or ()) + [p for p in row.get("preamble") or () if p.lstrip().startswith(("（", "("))]
+    if row.get("_amended") or row["effectiveFromBasis"] == "inherited" or any(map(AMENDED.search, history)): return None
+    return max(row["effectiveFrom"], row["publishedOn"])
+
+
 def find(rows, name_key):
     """[{region, _name, effectiveTo, repealedBy, publishedOn}] from the clauses in rows. Of several versions of
-    the repealing document that repeat the clause, the first one counts."""
+    the repealing document that repeat the clause, the first one with a date counts."""
     best = {}
     for row in rows:
         if row.get("docType") == "修改、废止的决定":
-            clauses = [("", decided_titles(row["title"], row.get("paragraphs", ())))]
+            on = max(row["effectiveFrom"], row["publishedOn"]) if row["effectiveFromBasis"] == "publication" else row["effectiveFrom"]
+            clauses = [("", decided_titles(row["title"], row.get("paragraphs", ())), on)]
         else:
-            clauses = [(a["label"], repealed_titles(a["text"])) for a in row.get("articles", ()) if "废止" in a["text"]]
-        for label, titles in clauses:
+            parts = [(a["label"], a["text"]) for a in row.get("articles", ())] or [("", p) for p in row.get("paragraphs", ())]
+            texts = [text for _, text in parts]
+            clauses = [(label, repealed_titles(text), repealed_on(row, texts, i)) for i, (label, text) in enumerate(parts) if "废止" in text]
+        for label, titles, on in clauses:
+            if not on: continue
             for title in titles:
                 key = (row.get("region") or "", name_key(title))
                 if key[1] == name_key(row["title"]): continue  # its own earlier version: the version chain covers it
                 item = {"title": title, "_name": key[1], "region": row.get("region"), "publishedOn": row["publishedOn"],
-                        "effectiveTo": max(row["effectiveFrom"], row["publishedOn"]) if row["effectiveFromBasis"] == "publication" else row["effectiveFrom"],
+                        "effectiveTo": on,
                         "repealedBy": f"《{quoted(row['title'])}》{label}", "by": row["id"]}
                 old = best.get((key, name_key(row["title"])))
                 if not old or (item["publishedOn"], item["by"]) < (old["publishedOn"], old["by"]): best[key, name_key(row["title"])] = item

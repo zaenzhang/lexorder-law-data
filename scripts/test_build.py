@@ -360,6 +360,23 @@ class Repeals(unittest.TestCase):
         self.assertEqual((old["effectiveTo"], old["repealedBy"]), ("2010-03-01", "《甲乙条例》第九条"))
         self.assertNotIn("effectiveTo", elsewhere)
 
+    def ended(self, *texts, copies=1, **new):
+        base = {"title": "甲办法", "level": "行政法规", "publishedOn": "1996-01-01", "effectiveFrom": "1996-01-01", "effectiveFromBasis": "stated", "structure": "articles"}
+        olds = [{**base, "id": f"old{i}"} for i in range(copies)]
+        rows = olds + [{**base, "id": "new", "title": "乙条例", "publishedOn": "2011-10-29", "effectiveFrom": "2012-01-01", **new}]
+        for r in rows: r["_name"] = name_key(r["title"])
+        versions.apply_repeal_clauses(versions.build_chains(rows, lambda r: False), repeals.find(rows, name_key))
+        return [r.get("effectiveTo") for r in olds]
+
+    def test_amended_edition_repeats_the_clause(self):
+        dated, undated = [{"label": "第九条", "text": f"本条例自{day}起施行，《甲办法》同时废止。"} for day in ("2004年1月1日", "公布之日")]
+        self.assertEqual(self.ended(articles=[dated], preamble=["（2003年通过　2011年修正）"]), ["2004-01-01"])
+        self.assertEqual(self.ended(articles=[undated], preamble=["（2003年通过　2011年修正）"]), [None])
+        self.assertEqual(self.ended(articles=[undated]), ["2012-01-01"])
+
+    def test_paragraphs_and_copies(self):
+        self.assertEqual(self.ended(copies=2, structure="unnumbered", paragraphs=["本通知自印发之日起施行，《甲办法》同时废止。"]), ["2012-01-01"] * 2)
+
 
 class Sorting(unittest.TestCase):
     def test_title_marks(self):

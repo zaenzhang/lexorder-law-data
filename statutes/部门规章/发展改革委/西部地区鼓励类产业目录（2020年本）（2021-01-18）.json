@@ -11,6 +11,9 @@
  "publishedOn": "2021-01-18",
  "effectiveFrom": "2021-03-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-01-01",
+ "effectiveToBasis": "repeal",
+ "repealedBy": "《西部地区鼓励类产业目录(2025年本)》",
  "structure": "unnumbered",
  "officialUrl": "https://www.gov.cn/zhengce/2021-11/30/content_5713276.htm",
  "sourceId": "cn-law-files",
@@ -580,5 +583,6 @@
   "44. 服务外包",
   "45. 农村道路旅客运输",
   "46. 在边境县市进行边境贸易进出口产品加工(《产业结构调整指导目录》限制类、淘汰类项目除外)"
- ]
+ ],
+ "validity": "已废止"
 }
