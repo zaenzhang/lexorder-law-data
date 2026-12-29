@@ -347,6 +347,11 @@ class Repeals(unittest.TestCase):
         for text in ("《甲办法》第三条同时废止。", "《甲办法》中有关收费的规定同时废止。", "《甲办法》与本办法不一致的，同时废止。", "依照《甲办法》作出的决定不同时废止。"):
             self.assertEqual(repeals.repealed_titles(text), [])
 
+    def test_lists(self):
+        for text in ("《甲目录》鼓励类和2017年发布的《乙目录》同时废止。", "现将修订后的《甲目录》予以公布，自2016年10月8日起施行，《乙目录》同时废止。", "公布《甲目录》，自2016年10月8日起施行，《乙目录》同时废止。"):
+            self.assertEqual(repeals.repealed_titles(text), ["乙目录"])
+        self.assertEqual(repeals.repealed_titles("《甲办法》（93）财会协字第122号、《丙办法》（财会[2003]34号）和1994年7月1日通过的《乙办法》同时废止。"), ["甲办法", "丙办法", "乙办法"])
+
     def test_decisions(self):
         self.assertEqual(repeals.decided_titles("某市人民代表大会常务委员会关于废止《甲条例》的决定", ["决定废止《甲条例》、《乙条例》。", "废止《丙条例》第三条。"]), ["甲条例", "乙条例"])
 
@@ -373,6 +378,13 @@ class Repeals(unittest.TestCase):
         self.assertEqual(self.ended(articles=[dated], preamble=["（2003年通过　2011年修正）"]), ["2004-01-01"])
         self.assertEqual(self.ended(articles=[undated], preamble=["（2003年通过　2011年修正）"]), [None])
         self.assertEqual(self.ended(articles=[undated]), ["2012-01-01"])
+
+    def test_unnumbered_edition_ends_its_predecessor(self):
+        base = {"title": "定价目录", "level": "规范性文件", "effectiveFromBasis": "stated", "structure": "unnumbered"}
+        rows = [{**base, "id": str(y), "publishedOn": f"{y}-03-13", "effectiveFrom": f"{y}-05-01", "paragraphs": ["本目录自2020年5月1日起施行，2015年公布的《定价目录》同时废止。"] if y == 2020 else []} for y in (2010, 2015, 2020)]
+        for r in rows: r["_name"] = name_key(r["title"])
+        versions.apply_repeal_clauses(versions.build_chains(rows, lambda r: False), repeals.find(rows, name_key))
+        self.assertEqual([r.get("effectiveTo") for r in rows], [None, "2020-05-01", None])
 
     def test_paragraphs_and_copies(self):
         self.assertEqual(self.ended(copies=2, structure="unnumbered", paragraphs=["本通知自印发之日起施行，《甲办法》同时废止。"]), ["2012-01-01"] * 2)
