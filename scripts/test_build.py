@@ -351,6 +351,7 @@ class Repeals(unittest.TestCase):
         for text in ("《甲目录》鼓励类和2017年发布的《乙目录》同时废止。", "现将修订后的《甲目录》予以公布，自2016年10月8日起施行，《乙目录》同时废止。", "公布《甲目录》，自2016年10月8日起施行，《乙目录》同时废止。"):
             self.assertEqual(repeals.repealed_titles(text), ["乙目录"])
         self.assertEqual(repeals.repealed_titles("《甲办法》（93）财会协字第122号、《丙办法》（财会[2003]34号）和1994年7月1日通过的《乙办法》同时废止。"), ["甲办法", "丙办法", "乙办法"])
+        self.assertEqual(repeals.repealed_titles("1990年发布的《甲规定》和2003年6月16日起施行的《乙规定》同时废止。"), ["甲规定", "乙规定"])
 
     def test_decisions(self):
         self.assertEqual(repeals.decided_titles("某市人民代表大会常务委员会关于废止《甲条例》的决定", ["决定废止《甲条例》、《乙条例》。", "废止《丙条例》第三条。"]), ["甲条例", "乙条例"])

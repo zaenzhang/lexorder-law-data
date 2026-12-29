@@ -15,7 +15,7 @@ MENTIONED = re.compile(r"\s*(?:的?(?:修正|修改|修订|批准|规定|决定|
 
 # What follows a title that is one of several: the next one. Not "鼓励类和《乙》" (a part) or "予以公布，自…起施行，《乙》" (the new text).
 NEXT = re.compile(r"\s*(?:[、，,；:：《]|和|及|以及|与|或|并|(?:[^《，、]{0,12}第?\s*\d+\s*号）?[、，,]))")
-STARTS = re.compile(r"起(?:正式)?(?:施行|实施|执行|生效|试行)")
+STARTS = re.compile(r"起(?:正式)?(?:施行|实施|执行|生效|试行)(?!的)")  # "2003年6月16日起施行的《乙》" describes the next one
 
 
 def quoted(title):
