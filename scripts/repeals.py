@@ -13,6 +13,10 @@ CONFLICT = re.compile(r"不一致|抵触|不符|不相符|相冲突")
 # A title that is only mentioned: "根据《关于修改…的决定》修正的《甲》", "《乙》施行之日起"
 MENTIONED = re.compile(r"\s*(?:的?(?:修正|修改|修订|批准|规定|决定|施行|实施|生效|公布|发布|第[^，、]{1,12}[条款项])|第|中|的?有关|的?部分)")
 
+# What follows a title that is one of several: the next one. Not "鼓励类和《乙》" (a part) or "予以公布，自…起施行，《乙》" (the new text).
+NEXT = re.compile(r"\s*(?:[、，,；:：《]|和|及|以及|与|或|并|(?:[^《，、]{0,12}第?\s*\d+\s*号）?[、，,]))")
+STARTS = re.compile(r"起(?:正式)?(?:施行|实施|执行|生效|试行)(?!的)")  # "2003年6月16日起施行的《乙》" describes the next one
+
 
 def quoted(title):
     return title.replace("《", "〈").replace("》", "〉")
@@ -30,9 +34,10 @@ def repealed_titles(text):
             if not found: continue
             tail = PAREN.sub("", part[found[-1].end():])
             if not WHOLE.fullmatch(tail): continue
-            for m in found:
-                rest = PAREN.sub("", part[m.end():])
-                if MENTIONED.match(rest) and m is not found[-1]: continue
+            for m, following in zip(found, found[1:] + [None]):
+                if following:
+                    rest = PAREN.sub("", part[m.end():])
+                    if MENTIONED.match(rest) or not NEXT.match(rest) or STARTS.search(part[m.end():following.start()]): continue
                 title = re.sub(r"\s", "", m.group(1))
                 if title not in out: out.append(title)
     return out
@@ -84,10 +89,11 @@ def find(rows, name_key):
             if not on: continue
             for title in titles:
                 key = (row.get("region") or "", name_key(title))
-                if key[1] == name_key(row["title"]): continue  # its own earlier version: the version chain covers it
+                same = key[1] == name_key(row["title"])  # its own earlier edition
                 item = {"title": title, "_name": key[1], "region": row.get("region"), "publishedOn": row["publishedOn"],
                         "effectiveTo": on,
-                        "repealedBy": f"《{quoted(row['title'])}》{label}", "by": row["id"]}
-                old = best.get((key, name_key(row["title"])))
-                if not old or (item["publishedOn"], item["by"]) < (old["publishedOn"], old["by"]): best[key, name_key(row["title"])] = item
+                        "repealedBy": f"《{quoted(row['title'])}》{label}", "by": row["id"], "same": same}
+                by = row["id"] if same else name_key(row["title"])
+                old = best.get((key, by))
+                if not old or (item["publishedOn"], item["by"]) < (old["publishedOn"], old["by"]): best[key, by] = item
     return sorted(best.values(), key=lambda r: (r["region"] or "", r["_name"], r["publishedOn"], r["by"]))

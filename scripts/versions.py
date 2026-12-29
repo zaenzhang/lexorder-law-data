@@ -119,6 +119,9 @@ def apply_repeal_clauses(chains, repeals):
     for rep in repeals:
         members = chains.get((rep.get("region") or "", rep["_name"]))
         if not members: continue
+        if rep.get("same"):  # an unnumbered edition that ends its predecessor; assign_next_version does the numbered ones
+            members = [r for r in members if r["publishedOn"] < rep["publishedOn"]]
+            if not members or members[-1].get("structure") != "unnumbered": continue
         tail = [r for r in members if position(r) == position(members[-1])]
         if tail[0]["publishedOn"] >= min(rep["publishedOn"], rep["effectiveTo"]) or tail[0]["effectiveFrom"] >= rep["effectiveTo"]: continue
         ended = next((r for r in tail if r.get("effectiveTo")), None)
