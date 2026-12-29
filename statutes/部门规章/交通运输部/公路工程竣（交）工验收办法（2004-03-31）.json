@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c23494f0883c453233ca1039",
+ "id": "cnlaw-30fdf2807664bf1940b1ff9d",
  "title": "公路工程竣（交）工验收办法",
  "shortName": "公路工程竣（交）工验收办法",
  "citationTitle": "《公路工程竣（交）工验收办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通部令第3号",
  "publishedOn": "2004-03-31",
  "effectiveFrom": "2004-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2004-03/15/content_5726189.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/公路工程竣（交）工验收办法(2004-03-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%85%AC%E8%B7%AF%E5%B7%A5%E7%A8%8B%E7%AB%A3%EF%BC%88%E4%BA%A4%EF%BC%89%E5%B7%A5%E9%AA%8C%E6%94%B6%E5%8A%9E%E6%B3%95%282004-03-31%29.md",
- "header": [
-  "2004年3月31日 交通部令第3号公布",
-  "2004年10月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/公路工程竣（交）工验收办法/versions/2004-03-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%85%AC%E8%B7%AF%E5%B7%A5%E7%A8%8B%E7%AB%A3%EF%BC%88%E4%BA%A4%EF%BC%89%E5%B7%A5%E9%AA%8C%E6%94%B6%E5%8A%9E%E6%B3%95/versions/2004-03-31.md",
+ "verification": "official",
+ "preamble": [
+  "(2004年3月31日交通部令第3号公布 自2004年10月1日起施行)"
  ],
  "articles": [
   {
@@ -95,7 +99,7 @@
   {
    "number": 13,
    "label": "第十三条",
-   "text": "第十三条 各合同段工程质量评分采用所含各单位工程质量评分的加权平均值。即：\n工程各合同段交工验收结束后，由项目法人对整个工程项目进行工程质量评定，工程质量评分采用各合同段工程质量评分的加权平均值。即：\n工程质量等级评定分为合格和不合格，工程质量评分值大于等于75分的为合格，小于75分的为不合格。",
+   "text": "第十三条 各合同段工程质量评分采用所含各单位工程质量评分的加权平均值。即：\n工程各合同段交工验收结束后,由项目法人对整个工程项目进行工程质量评定,工程质量评分采用各合同段工程质量评分的加权平均值。即：\n工程质量等级评定分为合格和不合格，工程质量评分值大于等于75分的为合格,小于75分的为不合格。",
    "chapter": "第二章 交工验收"
   },
   {

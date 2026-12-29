@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181a22bcb4901a23add61253e76&fileId=&type=&title=%E6%97%A0%E9%9A%9C%E7%A2%8D%E7%8E%AF%E5%A2%83%E5%BB%BA%E8%AE%BE%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181a22bcb4901a23add61253e76",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/无障碍环境建设条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%97%A0%E9%9A%9C%E7%A2%8D%E7%8E%AF%E5%A2%83%E5%BB%BA%E8%AE%BE%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/无障碍环境建设条例/versions/2026-10-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%97%A0%E9%9A%9C%E7%A2%8D%E7%8E%AF%E5%A2%83%E5%BB%BA%E8%AE%BE%E6%9D%A1%E4%BE%8B/versions/2026-10-29.md",
+ "verification": "official",
  "preamble": [
-  "无障碍环境建设条例",
   "（2012年6月28日中华人民共和国国务院令第622号公布　根据2026年10月29日《国务院关于修改和废止部分行政法规的决定》修订）"
  ],
  "articles": [
@@ -27,49 +27,49 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了创造无障碍环境，保障残疾人等社会成员平等参与社会生活，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本条例所称无障碍环境建设，是指为便于残疾人等社会成员自主安全地通行道路、出入相关建筑物、搭乘公共交通工具、交流信息、获得社区服务所进行的建设活动。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 无障碍环境建设应当与经济和社会发展水平相适应，遵循实用、易行、广泛受益的原则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 县级以上人民政府应当将无障碍环境建设纳入国民经济和社会发展规划。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国务院住房和城乡建设主管部门负责全国无障碍设施工程建设活动的监督管理工作，会同国务院有关部门制定无障碍设施工程建设标准，并对无障碍设施工程建设的情况进行监督检查。\n国务院工业和信息化主管部门等有关部门在各自职责范围内，做好无障碍环境建设工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国家鼓励、支持采用无障碍通用设计的技术和产品，推进残疾人专用的无障碍技术和产品的开发、应用和推广。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 国家倡导无障碍环境建设理念，鼓励公民、法人和其他组织为无障碍环境建设提供捐助和志愿服务。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
    "label": "第八条",
    "text": "第八条 对在无障碍环境建设工作中作出显著成绩的单位和个人，按照国家有关规定给予表彰和奖励。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 9,
@@ -231,7 +231,7 @@
    "number": 35,
    "label": "第三十五条",
    "text": "第三十五条 本条例自2012年8月1日起施行。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   }
  ]
 }

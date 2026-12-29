@@ -1,0 +1,32 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-d3f35778f6a28d55b1f8e3a1",
+ "title": "最高人民法院关于债务人有多个债权人而将其全部财产抵押给其中一个债权人是否有效问题的批复",
+ "shortName": "最高人民法院关于债务人有多个债权人而将其全部财产抵押给其中一个债权人是否有效问题的批复",
+ "citationTitle": "《最高人民法院关于债务人有多个债权人而将其全部财产抵押给其中一个债权人是否有效问题的批复》",
+ "level": "司法解释",
+ "office": "最高人民法院",
+ "docType": "司法解释",
+ "docNumber": "法复〔1994〕2号",
+ "publishedOn": "1994-03-26",
+ "effectiveFrom": "1994-03-26",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/1a58e661fd77c1a7955cac14ae045e.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于债务人有多个债权人而将其全部财产抵押给其中一个债权人是否有效问题的批复/versions/1994-03-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%80%BA%E5%8A%A1%E4%BA%BA%E6%9C%89%E5%A4%9A%E4%B8%AA%E5%80%BA%E6%9D%83%E4%BA%BA%E8%80%8C%E5%B0%86%E5%85%B6%E5%85%A8%E9%83%A8%E8%B4%A2%E4%BA%A7%E6%8A%B5%E6%8A%BC%E7%BB%99%E5%85%B6%E4%B8%AD%E4%B8%80%E4%B8%AA%E5%80%BA%E6%9D%83%E4%BA%BA%E6%98%AF%E5%90%A6%E6%9C%89%E6%95%88%E9%97%AE%E9%A2%98%E7%9A%84%E6%89%B9%E5%A4%8D/versions/1994-03-26.md",
+ "verification": "official",
+ "paragraphs": [
+  "最高人民法院",
+  "关于债务人有多个债权人而将其全部财产",
+  "抵押给其中一个债权人是否有效问题的批复",
+  "法复〔1994〕2号",
+  "山东省高级人民法院：",
+  "你院《关于债务人有多个债权人，而将其全部财产抵押给一个债权人是否有效的请示》收悉。经研究，答复如下：",
+  "债务人有多个债权人时，而将其全部财产抵押给其中一个债权人，因此丧失了履行其他债务的能力，损害了其他债权人的合法权益，根据《中华人民共和国民法通则》第四条、第五条的规定，应当认定该抵押协议无效。",
+  "1994年3月26日"
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-b3a1c1b05fcf02e046ac4213",
+ "id": "cnlaw-a574cdd06bdc72d3a5cce59c",
  "title": "反倾销调查信息披露暂行规则",
  "shortName": "反倾销调查信息披露暂行规则",
  "citationTitle": "《反倾销调查信息披露暂行规则》",
@@ -8,19 +8,20 @@
  "issuer": "对外贸易经济合作部",
  "office": "对外贸易经济合作部",
  "docType": "部门规章",
+ "docNumber": "对外贸易经济合作部令第18号",
  "publishedOn": "2002-03-13",
  "effectiveFrom": "2002-04-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_6356a7001d2143a8aeebf01d5604eb10.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/2002-03/13/content_5712485.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/反倾销调查信息披露暂行规则.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%8D%E5%80%BE%E9%94%80%E8%B0%83%E6%9F%A5%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99.md",
+ "sourcePath": "corpus/部门规章/对外贸易经济合作部/反倾销调查信息披露暂行规则/versions/2002-03-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AF%B9%E5%A4%96%E8%B4%B8%E6%98%93%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E9%83%A8/%E5%8F%8D%E5%80%BE%E9%94%80%E8%B0%83%E6%9F%A5%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99/versions/2002-03-13.md",
+ "verification": "official",
  "preamble": [
-  "(2002年3月13日对外贸易经济合作部令第18号公布　自2002年4月15日起施行)"
+  "（2002年3月13日对外贸易经济合作部令第18号公布　自2002年4月15日起施行）"
  ],
  "articles": [
   {
@@ -61,7 +62,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 外经贸部在向有关利害关系方进行披露后，应给予该利害关系方不少于10天的时间，对初裁决定及披露的相关事项予以评论。该评论应以书面方式在规定时间内提交外经贸部。"
+   "text": "第八条 外经贸部在向有关利害关系方进行披露后，应给予该利害关系方不少于10天的时间，对初裁决定及披露的相关事项予以评论。\n该评论应以书面方式在规定时间内提交外经贸部。"
   },
   {
    "number": 9,
@@ -71,7 +72,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 外经贸部在终裁决定作出前进行披露时应给予被披露的有关利害关系方不少于10天的时间，对披露的有关事项进行评论。该评论应以书面方式在规定的时间内提交外经贸部。"
+   "text": "第十条 外经贸部在终裁决定作出前进行披露时应给予被披露的有关利害关系方不少于10天的时间，对披露的有关事项进行评论。\n该评论应以书面方式在规定的时间内提交外经贸部。"
   },
   {
    "number": 11,
@@ -88,5 +89,6 @@
    "label": "第十三条",
    "text": "第十三条 本规则自2002年4月15日起实施。"
   }
- ]
+ ],
+ "validity": "有效"
 }

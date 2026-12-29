@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3ZmQ5ODM0MTAxODA1YTQxYzU3YzcyMTQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5679685.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国水下文物保护管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%B4%E4%B8%8B%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国水下文物保护管理条例/versions/2022-01-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%B4%E4%B8%8B%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2022-01-23.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国水下文物保护管理条例",
   "（1989年10月20日中华人民共和国国务院令第42号发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第一次修订　2022年1月23日中华人民共和国国务院令第751号第二次修订）"
  ],
  "articles": [

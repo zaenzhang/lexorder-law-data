@@ -14,12 +14,13 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ1ZmZiNWM0YzAxNWZmYjZhYTM4NTAxNTk%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=402881e45ffb5c4c015ffb6aa3850159",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于在民事审判工作中适用《中华人民共和国工会法》若干问题的解释.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%9C%A8%E6%B0%91%E4%BA%8B%E5%AE%A1%E5%88%A4%E5%B7%A5%E4%BD%9C%E4%B8%AD%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B7%A5%E4%BC%9A%E6%B3%95%E3%80%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于在民事审判工作中适用《中华人民共和国工会法》若干问题的解释/versions/2003-06-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%9C%A8%E6%B0%91%E4%BA%8B%E5%AE%A1%E5%88%A4%E5%B7%A5%E4%BD%9C%E4%B8%AD%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B7%A5%E4%BC%9A%E6%B3%95%E3%80%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A/versions/2003-06-25.md",
+ "verification": "unverified",
  "preamble": [
   "最高人民法院",
   "关于在民事审判工作中适用《中华人民",
@@ -37,7 +38,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 根据工会法第十八条规定，人民法院审理劳动争议案件，涉及确定基层工会专职主席、副主席或者委员延长的劳动合同期限的，应当自上述人员工会职务任职期限届满之日起计算，延长的期限等于其工会职务任职的期间。\n工会法第十八条规定的\"个人严重过失\"，是指具有《中华人民共和国劳动法》第二十五条第（二）项、第（三）项或者第（四）项规定的情形。"
+   "text": "第二条 根据工会法第十八条规定，人民法院审理劳动争议案件，涉及确定基层工会专职主席、副主席或者委员延长的劳动合同期限的，应当自上述人员工会职务任职期限届满之日起计算，延长的期限等于其工会职务任职的期间。\n工会法第十八条规定的“个人严重过失”，是指具有《中华人民共和国劳动法》第二十五条第（二）项、第（三）项或者第（四）项规定的情形。"
   },
   {
    "number": 3,
@@ -47,7 +48,7 @@
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 人民法院根据工会法第四十三条的规定受理工会提出的拨缴工会经费的支付令申请后，应当先行征询被申请人的意见。被申请人仅对应拨缴经费数额有异议的，人民法院应当就无异议部分的工会经费数额发出支付令。\n人民法院在审理涉及工会经费的案件中，需要按照工会法第四十二条第一款第（二）项规定的\"全部职工\"、\"工资总额\"确定拨缴数额的，\"全部职工\"、\"工资总额\"的计算，应当按照国家有关部门规定的标准执行。"
+   "text": "第四条 人民法院根据工会法第四十三条的规定受理工会提出的拨缴工会经费的支付令申请后，应当先行征询被申请人的意见。被申请人仅对应拨缴经费数额有异议的，人民法院应当就无异议部分的工会经费数额发出支付令。\n人民法院在审理涉及工会经费的案件中，需要按照工会法第四十二条第一款第（二）项规定的“全部职工”、“工资总额”确定拨缴数额的，“全部职工”、“工资总额”的计算，应当按照国家有关部门规定的标准执行。"
   },
   {
    "number": 5,

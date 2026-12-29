@@ -1,25 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-3873b1f8231e52334f868d32",
+ "id": "cnlaw-af0504a85574ae2f03d33b5a",
  "title": "就业服务与就业管理规定",
  "shortName": "就业服务与就业管理规定",
  "citationTitle": "《就业服务与就业管理规定》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
+ "docNumber": "劳动保障部令第28号",
  "publishedOn": "2007-11-05",
  "effectiveFrom": "2008-01-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2014-12-23",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201505/t20150514_780808.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/就业服务与就业管理规定(2007-11-05).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%B0%B1%E4%B8%9A%E6%9C%8D%E5%8A%A1%E4%B8%8E%E5%B0%B1%E4%B8%9A%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282007-11-05%29.md",
- "header": [
-  "2007年11月5日 中华人民共和国劳动和社会保障部令第28号发布"
- ],
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/就业服务与就业管理规定/versions/2015-04-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%B0%B1%E4%B8%9A%E6%9C%8D%E5%8A%A1%E4%B8%8E%E5%B0%B1%E4%B8%9A%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2015-04-30.md",
+ "textFrom": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%B0%B1%E4%B8%9A%E6%9C%8D%E5%8A%A1%E4%B8%8E%E5%B0%B1%E4%B8%9A%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282007-11-05%29.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -483,5 +486,6 @@
    "text": "第七十七条 本规定自2008年1月1日起施行。劳动部1994年10月27日颁布的《职业指导办法》、劳动和社会保障部2000年12月8日颁布的《劳动力市场管理规定》同时废止。",
    "chapter": "第九章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

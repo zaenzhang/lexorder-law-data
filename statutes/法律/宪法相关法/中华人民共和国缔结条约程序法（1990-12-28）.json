@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY1Yzg3YzAxNDU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c87c0145",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国缔结条约程序法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%BC%94%E7%BB%93%E6%9D%A1%E7%BA%A6%E7%A8%8B%E5%BA%8F%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国缔结条约程序法/versions/1990-12-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%BC%94%E7%BB%93%E6%9D%A1%E7%BA%A6%E7%A8%8B%E5%BA%8F%E6%B3%95/versions/1990-12-28.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国缔结条约程序法",
   "（1990年12月28日第七届全国人民代表大会常务委员会第十七次会议通过）"
  ],
  "articles": [
@@ -87,7 +87,7 @@
   {
    "number": 13,
    "label": "第十三条",
-   "text": "第十三条 中华人民共和国同外国缔结的双边条约、协定，以中文和缔约另一方的官方文字写成，两种文本同等作准；必要时，可以附加使用缔约双方同意的另一种第三国文字，作为同等作准的第三种正式文本或者作为起参考作用的非正式文本；经缔约双方同意，也可以规定对条约、协定的解释发生分歧时，以该第三种文本为准。\n某些属于具体业务事项的协定，以及同国际组织缔结的条约、协定，经缔约双方同意或者依照有关国际组织章程的规定，也可以只使用国际上较通用的一种文字。"
+   "text": "第十三条 中华人民共和国同外国缔结的双边条约、协定，以中文和缔约另一方的官方文字写成，两种文本同等作准；必要时，可以附加使用缔约双方同意的一种第三国文字，作为同等作准的第三种正式文本或者作为起参考作用的非正式文本；经缔约双方同意，也可以规定对条约、协定的解释发生分歧时，以该第三种文本为准。\n某些属于具体业务事项的协定，以及同国际组织缔结的条约、协定，经缔约双方同意或者依照有关国际组织章程的规定，也可以只使用国际上较通用的一种文字。"
   },
   {
    "number": 14,

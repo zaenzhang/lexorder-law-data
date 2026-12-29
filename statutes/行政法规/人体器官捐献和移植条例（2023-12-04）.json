@@ -5,64 +5,62 @@
  "shortName": "人体器官捐献和移植条例",
  "citationTitle": "《人体器官捐献和移植条例》",
  "level": "行政法规",
- "office": "国务院",
+ "office": "待核验",
  "docType": "行政法规",
  "publishedOn": "2023-12-04",
  "effectiveFrom": "2024-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818c24df58018c8d0fb82e6563&fileId=&type=&title=%E4%BA%BA%E4%BD%93%E5%99%A8%E5%AE%98%E6%8D%90%E7%8C%AE%E5%92%8C%E7%A7%BB%E6%A4%8D%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818c24df58018c8d0fb82e6563",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/人体器官捐献和移植条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BA%BA%E4%BD%93%E5%99%A8%E5%AE%98%E6%8D%90%E7%8C%AE%E5%92%8C%E7%A7%BB%E6%A4%8D%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "人体器官捐献和移植条例"
- ],
+ "sourcePath": "corpus/行政法规/人体器官捐献和移植条例/versions/2023-12-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BA%BA%E4%BD%93%E5%99%A8%E5%AE%98%E6%8D%90%E7%8C%AE%E5%92%8C%E7%A7%BB%E6%A4%8D%E6%9D%A1%E4%BE%8B/versions/2023-12-04.md",
+ "verification": "unverified",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范人体器官捐献和移植，保证医疗质量，保障人体健康，维护公民的合法权益，弘扬社会主义核心价值观，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 在中华人民共和国境内从事人体器官捐献和移植，适用本条例；从事人体细胞和角膜、骨髓等人体组织捐献和移植，不适用本条例。\n本条例所称人体器官捐献，是指自愿、无偿提供具有特定生理功能的心脏、肺脏、肝脏、肾脏、胰腺或者小肠等人体器官的全部或者部分用于移植的活动。\n本条例所称人体器官移植，是指将捐献的人体器官植入接受人身体以代替其病损器官的活动。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 人体器官捐献和移植工作坚持人民至上、生命至上。国家建立人体器官捐献和移植工作体系，推动人体器官捐献，规范人体器官获取和分配，提升人体器官移植服务能力，加强监督管理。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 县级以上人民政府卫生健康部门负责人体器官捐献和移植的监督管理工作。县级以上人民政府发展改革、公安、民政、财政、市场监督管理、医疗保障等部门在各自职责范围内负责与人体器官捐献和移植有关的工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 红十字会依法参与、推动人体器官捐献工作，开展人体器官捐献的宣传动员、意愿登记、捐献见证、缅怀纪念、人道关怀等工作，加强人体器官捐献组织网络、协调员队伍的建设和管理。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 任何组织或者个人不得以任何形式买卖人体器官，不得从事与买卖人体器官有关的活动。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 任何组织或者个人对违反本条例规定的行为，有权向卫生健康部门和其他有关部门举报；对卫生健康部门和其他有关部门未依法履行监督管理职责的行为，有权向本级人民政府、上级人民政府有关部门举报。接到举报的人民政府、卫生健康部门和其他有关部门对举报应当及时核实、处理，对实名举报的，应当将处理结果向举报人通报。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -103,7 +101,7 @@
   {
    "number": 14,
    "label": "第十四条",
-   "text": "第十四条 红十字会向遗体器官捐献人亲属颁发捐献证书，动员社会各方力量设置遗体器官捐献人缅怀纪念设施。设置遗体器官捐献人缅怀纪念设施应当因地制宜、注重实效。\n中国红十字会总会、国务院卫生健康部门应当定期组织开展遗体器官捐献人缅怀纪念活动。",
+   "text": "第十四条 红十字会向遗体器官捐献人亲属颁发捐献证书，动员社会各方力量设置遗体器官捐献人缅怀纪念设施。设置遗体器官捐献人缅怀纪念设施应当因地制宜、注重实效。\n中国红十字会总会、国务院卫生健康部门应当定期组织开展遗体器官捐献人缅怀纪念活动。\n​",
    "chapter": "第二章 人体器官的捐献"
   },
   {

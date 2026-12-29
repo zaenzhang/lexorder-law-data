@@ -35,13 +35,13 @@ practice[]: 字段同 packs[]，kind 固定为 practice，每个法域一项
 ```sql
 meta(key, value)        -- kind, pack, version, schemaVersion, jurisdiction
 statutes(
-  id primary key,       -- flk-<国家法律法规数据库编号> | lawrefbook-… | lawsdata-… | lexorder-…
+  id primary key,       -- flk-<国家法律法规数据库编号> | cnlaw-… | chinalaws-… | lawrefbook-… | lawsdata-… | lexorder-…
   title, short_name,
   name_key,             -- 去掉“中华人民共和国”、空白和书名号后的名称，用来按名称查
-  level,                -- 法律 | 法律解释 | 行政法规 | 监察法规 | 司法解释 | 司法文件 | 部门规章 | 地方性法规
+  level,                -- 法律 | 法律解释 | 行政法规 | 监察法规 | 司法解释 | 司法文件 | 部门规章 | 规范性文件 | 地方性法规 | 地方政府规章
   branch,               -- 法律部门，仅 level=法律：宪法、宪法相关法、民法商法、行政法、经济法、社会法、刑法、诉讼与非诉讼程序法……
   issuer,               -- 制定机关，仅部门规章
-  region, region_code,  -- 省级地区和两位代码，仅地方性法规
+  region, region_code,  -- 省级地区和两位代码，仅地方文件（地方性法规、地方政府规章、地方规范性文件）
   office,               -- 来源记载的制定或发布机关
   doc_type,             -- 来源的原始分类（如“修改、废止的决定”）
   doc_number,           -- 文号
@@ -50,11 +50,13 @@ statutes(
   effective_from_basis, -- stated（写明）| publication（来源没写，暂记为公布日期；或汇编文本沿用了原法施行日，已改记为公布日期）
                         -- | inherited（版本链的第一版仍早于公布日期：沿用了没有收录的更早文本的施行日，此为某日公布的文本，更早的文本可能不同）
   effective_to,         -- 失效日期，不含当日：这一天起本版本不再适用；按法域当地日期；NULL 表示没有已知的失效日期
-  validity,             -- 有效 | 已修改 | 已废止 | 尚未生效 | NULL（来源未标注）
+  validity,             -- 有效 | 已修改 | 已废止 | 尚未生效 | NULL（来源未标注）；已过失效日期而来源没标或仍标有效的，被后一版本取代记为已修改，被废止记为已废止
   structure,            -- articles | unnumbered
   official_url, source_id, source_url, status, article_count,
   extra,                -- JSON：preamble（条文之前的文字）、appendix（条文之后的附件）、
-                        -- originalEffectiveFrom（被改记前来源写的施行日期）、headingsSource（编章标题取自哪个版本，见下）等
+                        -- originalEffectiveFrom（被改记前来源写的施行日期）、headingsSource（编章标题取自哪个版本，见下）、
+                        -- verification（official 正文取自发布机关网页并经机器校验 | unverified 待核验，仅 cn-law-files）、
+                        -- textFrom（正文改用另一来源的同版文本时，那份文本的地址）等
   effective_to_basis,   -- source（来源写明的废止日）| curated（律迹整理的日期）| repeal（extra/repeals.json）| next-version（下一版本的施行日）
   repealed_by)          -- 废止依据，如“《中华人民共和国民法典》第一千二百六十条”；只在 source、repeal 时有
 articles(
@@ -87,7 +89,7 @@ articles(
 - **排序**：链内按公布日期、再按施行日期排序；同一（名称键、公布日期、施行日期）的重复行占同一个位置。
 - **律迹整理的日期优先**：`jurisdictions/<法域>/statutes/` 里有同名、同公布日期的版本时，`effective_from` 取它的值（basis 记为 stated），有 `effectiveTo` 时也取它的值（`effective_to_basis = curated`）。同日有多份时，没有作为文本公布过的现行汇编（`versionKind: consolidated`）让位于原公布文本。
 - **汇编文本的施行日**：本版 `effective_from` 早于公布日期、又等于链中某个更早版本的施行日（汇编文本沿用了原法施行日）时，改记为公布日期，basis 记为 publication，原值存 `originalEffectiveFrom`。
-- **inherited**：链的第一版仍早于公布日期时，对法律、法律解释、行政法规、监察法规、地方性法规记为 inherited；司法解释、司法文件、部门规章保留原 basis（这些文件写明溯及的执行日期是可能的）。
+- **inherited**：链的第一版仍早于公布日期时，对法律、法律解释、行政法规、监察法规、地方性法规记为 inherited；司法解释、司法文件、部门规章保留原 basis（这些文件写明溯及的执行日期是可能的）。来源按修正、修订日期定版的文件，施行日仍早于该日期的，不分层级都记为 inherited。
 - **失效日期**，按优先顺序：律迹整理的日期（curated）→ 来源写明的废止日（source，如 china-laws 的 `repealed_date`/`repealed_by`）→ `extra/repeals.json` 的废止记录（repeal，只作用于链的最后一版）→ 链中后面第一个施行日严格更晚的版本的施行日（next-version）。同一天施行的几个版本区间相同，按日期取版本时以最晚公布者为准。
 - **检查**：构建断言每个 `effective_to` 都晚于 `effective_from`，basis 只取上面列出的值；同样的值写进 `statutes/index.json`、每个 JSON 文件和数据包。
 

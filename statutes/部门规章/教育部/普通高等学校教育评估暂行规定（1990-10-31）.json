@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6de4314d3037c8bf81aff6df",
+ "id": "cnlaw-bfb1fd54a560320e9761ae76",
  "title": "普通高等学校教育评估暂行规定",
  "shortName": "普通高等学校教育评估暂行规定",
  "citationTitle": "《普通高等学校教育评估暂行规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
+ "docNumber": "国家教育委员会令第14号",
  "publishedOn": "1990-10-31",
  "effectiveFrom": "1990-10-31",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1990-10/31/content_5713355.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/普通高等学校教育评估暂行规定(1990-10-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%99%AE%E9%80%9A%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%95%99%E8%82%B2%E8%AF%84%E4%BC%B0%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A%281990-10-31%29.md",
- "header": [
-  "1990年10月31日 国家教育委员会令第14号公布",
-  "1990年10月31日 施行"
+ "sourcePath": "corpus/部门规章/教育部/普通高等学校教育评估暂行规定/versions/1990-10-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%99%AE%E9%80%9A%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%95%99%E8%82%B2%E8%AF%84%E4%BC%B0%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A/versions/1990-10-31.md",
+ "verification": "official",
+ "preamble": [
+  "（1990年10月31日国家教育委员会令第14号公布　自1990年10月31日起施行）"
  ],
  "articles": [
   {

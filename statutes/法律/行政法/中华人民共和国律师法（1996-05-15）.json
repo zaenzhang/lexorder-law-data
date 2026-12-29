@@ -6,18 +6,21 @@
  "citationTitle": "《中华人民共和国律师法》",
  "level": "法律",
  "branch": "行政法",
+ "office": "全国人民代表大会常务委员会",
+ "docType": "法律",
  "publishedOn": "1996-05-15",
  "effectiveFrom": "1997-01-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2001-12-29",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法/律师法(1996-05-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95/%E5%BE%8B%E5%B8%88%E6%B3%95%281996-05-15%29.md",
- "header": [
+ "sourcePath": "corpus/法律/中华人民共和国律师法/versions/1996-05-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%BE%8B%E5%B8%88%E6%B3%95/versions/1996-05-15.md",
+ "verification": "unverified",
+ "preamble": [
   "1996年5月15日 第八届全国人民代表大会常务委员会第十九次会议通过",
   "1996年5月15日 中华人民共和国主席令第六十七号公布",
   "1997年1月1日 施行"
@@ -341,5 +344,6 @@
    "text": "第五十三条 本法自1997年1月1日起施行。1980年8月26日第五届全国人民代表大会常务委员会第十五次会议通过的《中华人民共和国律师暂行条例》同时废止。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

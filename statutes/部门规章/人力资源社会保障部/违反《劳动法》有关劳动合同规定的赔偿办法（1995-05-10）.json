@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8262c4d4942143ab8e6dd5d2",
+ "id": "cnlaw-ebdf1d6c4b75b39cfecfd852",
  "title": "违反《劳动法》有关劳动合同规定的赔偿办法",
  "shortName": "违反《劳动法》有关劳动合同规定的赔偿办法",
  "citationTitle": "《违反《劳动法》有关劳动合同规定的赔偿办法》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
  "publishedOn": "1995-05-10",
  "effectiveFrom": "1995-05-10",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711266.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/违反《劳动法》有关劳动合同规定的赔偿办法(1995-05-10).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E8%BF%9D%E5%8F%8D%E3%80%8A%E5%8A%B3%E5%8A%A8%E6%B3%95%E3%80%8B%E6%9C%89%E5%85%B3%E5%8A%B3%E5%8A%A8%E5%90%88%E5%90%8C%E8%A7%84%E5%AE%9A%E7%9A%84%E8%B5%94%E5%81%BF%E5%8A%9E%E6%B3%95%281995-05-10%29.md",
- "header": [
-  "1995年5月10日 劳部发〔1995〕223号公布 自公布之日施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/违反《劳动法》有关劳动合同规定的赔偿办法/versions/1995-05-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E8%BF%9D%E5%8F%8D%E3%80%8A%E5%8A%B3%E5%8A%A8%E6%B3%95%E3%80%8B%E6%9C%89%E5%85%B3%E5%8A%B3%E5%8A%A8%E5%90%88%E5%90%8C%E8%A7%84%E5%AE%9A%E7%9A%84%E8%B5%94%E5%81%BF%E5%8A%9E%E6%B3%95/versions/1995-05-10.md",
+ "verification": "official",
+ "preamble": [
+  "（1995年5月10日劳部发〔1995〕223号公布 自公布之日起施行）"
  ],
  "articles": [
   {

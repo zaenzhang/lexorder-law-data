@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c8b41e5f5400a1598dc20c2d",
+ "id": "cnlaw-683f9826acc849dec263059d",
  "title": "高等学校预防与处理学术不端行为办法",
  "shortName": "高等学校预防与处理学术不端行为办法",
  "citationTitle": "《高等学校预防与处理学术不端行为办法》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国教育部令第40号",
  "publishedOn": "2016-06-16",
  "effectiveFrom": "2016-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-07/19/content_5713390.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/高等学校预防与处理学术不端行为办法(2016-06-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E9%A2%84%E9%98%B2%E4%B8%8E%E5%A4%84%E7%90%86%E5%AD%A6%E6%9C%AF%E4%B8%8D%E7%AB%AF%E8%A1%8C%E4%B8%BA%E5%8A%9E%E6%B3%95%282016-06-16%29.md",
- "header": [
-  "2016年6月16日 中华人民共和国教育部令第40号公布",
-  "2016年9月1日 施行"
+ "sourcePath": "corpus/部门规章/教育部/高等学校预防与处理学术不端行为办法/versions/2016-06-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E9%A2%84%E9%98%B2%E4%B8%8E%E5%A4%84%E7%90%86%E5%AD%A6%E6%9C%AF%E4%B8%8D%E7%AB%AF%E8%A1%8C%E4%B8%BA%E5%8A%9E%E6%B3%95/versions/2016-06-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2016年6月16日中华人民共和国教育部令第40号公布　自2016年9月1日起施行）"
  ],
  "articles": [
   {

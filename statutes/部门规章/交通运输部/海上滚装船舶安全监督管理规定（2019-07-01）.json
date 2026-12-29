@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-aa738a72448865547f4af51a",
+ "id": "cnlaw-f8f45e78f2946f4eb28eaa7d",
  "title": "海上滚装船舶安全监督管理规定",
  "shortName": "海上滚装船舶安全监督管理规定",
  "citationTitle": "《海上滚装船舶安全监督管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2019-07-01",
  "effectiveFrom": "2019-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2019/content_5446223.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/海上滚装船舶安全监督管理规定(2019-07-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B5%B7%E4%B8%8A%E6%BB%9A%E8%A3%85%E8%88%B9%E8%88%B6%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282019-07-01%29.md",
- "header": [
-  "2019年7月1日 交通运输部令2019年第23号公布",
-  "2019年9月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/交通运输部/海上滚装船舶安全监督管理规定/versions/2019-07-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B5%B7%E4%B8%8A%E6%BB%9A%E8%A3%85%E8%88%B9%E8%88%B6%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2019-07-01.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了加强海上滚装船舶安全监督管理，保障海上人命和财产安全，依据《中华人民共和国海上交通安全法》《中华人民共和国船舶和海上设施检验条例》等法律、行政法规，制定本规定。",
+   "text": "第一条 为了加强海上滚装船舶安全监督管理，保障海上人命和财产安全，依据《中华人民共和国海上交通安全法》、《中华人民共和国船舶和海上设施检验条例》等法律、行政法规，制定本规定。",
    "chapter": "第一章 总则"
   },
   {

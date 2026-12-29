@@ -5,21 +5,21 @@
  "shortName": "人民检察院检察委员会工作规则",
  "citationTitle": "《人民检察院检察委员会工作规则》",
  "level": "司法解释",
- "office": "最高人民检察院",
+ "office": "待核验",
  "docType": "司法解释",
  "publishedOn": "2020-07-31",
  "effectiveFrom": "2020-07-31",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3MzZiYjE5ZDAxNzQyZDgxYzcwOTc4MjM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808081736bb19d01742d81c7097823",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/人民检察院检察委员会工作规则.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E6%A3%80%E5%AF%9F%E5%A7%94%E5%91%98%E4%BC%9A%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%88%99.md",
+ "sourcePath": "corpus/司法解释/人民检察院检察委员会工作规则/versions/2020-07-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E6%A3%80%E5%AF%9F%E5%A7%94%E5%91%98%E4%BC%9A%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%88%99/versions/2020-07-31.md",
+ "verification": "unverified",
  "preamble": [
-  "人民检察院检察委员会工作规则",
   "（2020年6月15日最高人民检察院第十三届检察委员会",
   "第三十九次会议通过，自2020年7月31日起施行）",
   "目  录"
@@ -29,25 +29,25 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范人民检察院检察委员会工作，保障检察委员会依法履行职责，根据《中华人民共和国人民检察院组织法》《中华人民共和国检察官法》等有关法律规定，结合检察工作实际，制定本规则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 检察委员会是人民检察院的办案组织和重大业务工作议事决策机构。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 检察委员会讨论决定案件和事项实行民主集中制。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 检察委员会履行下列职能：\n（一）讨论决定重大、疑难、复杂案件；\n（二）总结检察工作经验；\n（三）讨论决定有关检察工作的其他重大问题。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
@@ -245,25 +245,25 @@
    "number": 37,
    "label": "第三十七条",
    "text": "第三十七条 检察委员会讨论决定的案件和事项，其提交、讨论、表决、作出决定、执行和督办等均在统一业务应用系统中进行，全程留痕。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 38,
    "label": "第三十八条",
    "text": "第三十八条 出席、列席检察委员会会议的人员，对检察委员会讨论的内容和情况应当保密。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 39,
    "label": "第三十九条",
    "text": "第三十九条 检察委员会及其委员的司法责任的认定和追究，适用《中华人民共和国人民检察院组织法》《中华人民共和国检察官法》和检察官惩戒相关规定。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 40,
    "label": "第四十条",
-   "text": "第四十条 本规则自公布之日起施行，《人民检察院检察委员会组织条例》（高检发〔2008〕5号）《人民检察院检察委员会议事和工作规则》（高检发〔2009〕23号）同时废止。\n主送：各级人民检察院。\n抄送：中央政法委，全国人大监察司法委，全国人大常委会法工委；\n本院领导同志、检委会专职委员；\n驻院纪检监察组，机关各部门。\n最高人民检察院办公厅                      2020年8月3日印发\n最高人民检察院\n高检发释字〔2020〕3号\n－1－\n－1－",
-   "chapter": "第八章 附 则"
+   "text": "第四十条 本规则自公布之日起施行，《人民检察院检察委员会组织条例》（高检发〔2008〕5号）《人民检察院检察委员会议事和工作规则》（高检发〔2009〕23号）同时废止。\n|  主送：各级人民检察院。                                                                                                          |\n|抄送：中央政法委，全国人大监察司法委，全国人大常委会法工委；                                                                      |\n|本院领导同志、检委会专职委员；                                                                                                    |\n|驻院纪检监察组，机关各部门。                                                                                                      |\n|  最高人民检察院办公厅                      2020年8月3日印发                                                                      |\n-----------------------\n最高人民检察院\n高检发释字〔2020〕3号",
+   "chapter": "第八章 附则"
   }
  ]
 }

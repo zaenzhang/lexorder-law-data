@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8cee88424b47155db633f87d",
+ "id": "cnlaw-ef3df525ffd8422cbf974823",
  "title": "水上交通事故统计办法",
  "shortName": "水上交通事故统计办法",
  "citationTitle": "《水上交通事故统计办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-09-01",
  "effectiveFrom": "2015-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-09/01/content_5711528.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/水上交通事故统计办法(2021-09-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%B4%E4%B8%8A%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E7%BB%9F%E8%AE%A1%E5%8A%9E%E6%B3%95%282021-09-01%29.md",
- "header": [
-  "2014年9月30日 交通运输部令2014年第15号公布",
-  "2021年9月1日 《交通运输部关于修改<水上交通事故统计办法>的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/水上交通事故统计办法/versions/2021-09-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%B4%E4%B8%8A%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E7%BB%9F%E8%AE%A1%E5%8A%9E%E6%B3%95/versions/2021-09-01.md",
+ "verification": "official",
+ "preamble": [
+  "(2014年9月30日交通运输部令2014年第15号公布",
+  "根据2021年9月1日《交通运输部关于修改<水上交通事故统计办法>的决定》修正)"
  ],
  "articles": [
   {

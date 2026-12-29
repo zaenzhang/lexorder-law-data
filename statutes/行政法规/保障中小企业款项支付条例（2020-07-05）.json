@@ -14,15 +14,13 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3NmQ1Y2JjZTAxNzZkNzFmMjEwZDAzYTI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5530344.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/保障中小企业款项支付条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BF%9D%E9%9A%9C%E4%B8%AD%E5%B0%8F%E4%BC%81%E4%B8%9A%E6%AC%BE%E9%A1%B9%E6%94%AF%E4%BB%98%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "保障中小企业款项支付条例"
- ],
+ "sourcePath": "corpus/行政法规/保障中小企业款项支付条例/versions/2020-07-05.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BF%9D%E9%9A%9C%E4%B8%AD%E5%B0%8F%E4%BC%81%E4%B8%9A%E6%AC%BE%E9%A1%B9%E6%94%AF%E4%BB%98%E6%9D%A1%E4%BE%8B/versions/2020-07-05.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -107,7 +105,7 @@
   {
    "number": 17,
    "label": "第十七条",
-   "text": "第十七条 省级以上人民政府负责中小企业促进工作综合管理的部门应当建立便利畅通的渠道，受理对机关、事业单位和大型企业拒绝或者迟延支付中小企业款项的投诉。\n受理投诉部门应当按照\"属地管理、分级负责，谁主管谁负责\"的原则，及时将投诉转交有关部门、地方人民政府处理，有关部门、地方人民政府应当依法及时处理，并将处理结果告知投诉人，同时反馈受理投诉部门。\n机关、事业单位和大型企业不履行及时支付中小企业款项义务，情节严重的，受理投诉部门可以依法依规将其失信信息纳入全国信用信息共享平台，并将相关涉企信息通过企业信用信息公示系统向社会公示，依法实施失信惩戒。"
+   "text": "第十七条 省级以上人民政府负责中小企业促进工作综合管理的部门应当建立便利畅通的渠道，受理对机关、事业单位和大型企业拒绝或者迟延支付中小企业款项的投诉。\n受理投诉部门应当按照“属地管理、分级负责，谁主管谁负责”的原则，及时将投诉转交有关部门、地方人民政府处理，有关部门、地方人民政府应当依法及时处理，并将处理结果告知投诉人，同时反馈受理投诉部门。\n机关、事业单位和大型企业不履行及时支付中小企业款项义务，情节严重的，受理投诉部门可以依法依规将其失信信息纳入全国信用信息共享平台，并将相关涉企信息通过企业信用信息公示系统向社会公示，依法实施失信惩戒。"
   },
   {
    "number": 18,

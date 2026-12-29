@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3YjY0NzJhMzAxN2I2NTc3ODIwZjAwNjE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081817b6472a3017b6577820f0061",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国法律援助法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B3%95%E5%BE%8B%E6%8F%B4%E5%8A%A9%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国法律援助法/versions/2021-08-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B3%95%E5%BE%8B%E6%8F%B4%E5%8A%A9%E6%B3%95/versions/2021-08-20.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国法律援助法",
   "（2021年8月20日第十三届全国人民代表大会常务委员会第三十次会议通过）",
   "目　　录"
  ],
@@ -29,67 +29,67 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范和促进法律援助工作，保障公民和有关当事人的合法权益，保障法律正确实施，维护社会公平正义，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本法所称法律援助，是国家建立的为经济困难公民和符合法定条件的其他当事人无偿提供法律咨询、代理、刑事辩护等法律服务的制度，是公共法律服务体系的组成部分。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 法律援助工作坚持中国共产党领导，坚持以人民为中心，尊重和保障人权，遵循公开、公平、公正的原则，实行国家保障与社会参与相结合。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 县级以上人民政府应当将法律援助工作纳入国民经济和社会发展规划、基本公共服务体系，保障法律援助事业与经济社会协调发展。\n县级以上人民政府应当健全法律援助保障体系，将法律援助相关经费列入本级政府预算，建立动态调整机制，保障法律援助工作需要，促进法律援助均衡发展。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国务院司法行政部门指导、监督全国的法律援助工作。县级以上地方人民政府司法行政部门指导、监督本行政区域的法律援助工作。\n县级以上人民政府其他有关部门依照各自职责，为法律援助工作提供支持和保障。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 人民法院、人民检察院、公安机关应当在各自职责范围内保障当事人依法获得法律援助，为法律援助人员开展工作提供便利。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 律师协会应当指导和支持律师事务所、律师参与法律援助工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
    "label": "第八条",
    "text": "第八条 国家鼓励和支持群团组织、事业单位、社会组织在司法行政部门指导下，依法提供法律援助。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 9,
    "label": "第九条",
    "text": "第九条 国家鼓励和支持企业事业单位、社会组织和个人等社会力量，依法通过捐赠等方式为法律援助事业提供支持；对符合条件的，给予税收优惠。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 10,
    "label": "第十条",
    "text": "第十条 司法行政部门应当开展经常性的法律援助宣传教育，普及法律援助知识。\n新闻媒体应当积极开展法律援助公益宣传，并加强舆论监督。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 11,
    "label": "第十一条",
    "text": "第十一条 国家对在法律援助工作中做出突出贡献的组织和个人，按照有关规定给予表彰、奖励。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 12,
@@ -431,25 +431,25 @@
    "number": 68,
    "label": "第六十八条",
    "text": "第六十八条 工会、共产主义青年团、妇女联合会、残疾人联合会等群团组织开展法律援助工作，参照适用本法的相关规定。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 69,
    "label": "第六十九条",
    "text": "第六十九条 对外国人和无国籍人提供法律援助，我国法律有规定的，适用法律规定；我国法律没有规定的，可以根据我国缔结或者参加的国际条约，或者按照互惠原则，参照适用本法的相关规定。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 70,
    "label": "第七十条",
    "text": "第七十条 对军人军属提供法律援助的具体办法，由国务院和中央军事委员会有关部门制定。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 71,
    "label": "第七十一条",
    "text": "第七十一条 本法自2022年1月1日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

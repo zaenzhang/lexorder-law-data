@@ -12,16 +12,15 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOTc4NDAxNmY0MjAxYmY1ZDAyOGM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4201bf5d028c",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/关于工资总额组成的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%85%B3%E4%BA%8E%E5%B7%A5%E8%B5%84%E6%80%BB%E9%A2%9D%E7%BB%84%E6%88%90%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/关于工资总额组成的规定/versions/1990-01-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%85%B3%E4%BA%8E%E5%B7%A5%E8%B5%84%E6%80%BB%E9%A2%9D%E7%BB%84%E6%88%90%E7%9A%84%E8%A7%84%E5%AE%9A/versions/1990-01-01.md",
+ "verification": "official",
  "preamble": [
-  "关于工资总额组成的规定",
-  "(1989年9月30日国务院批准　1990年1月1日国家统计局令第1号发布",
-  "自发布之日起施行)"
+  "(1989年9月30日国务院批准　1990年1月1日国家统计局令第1号发布  自发布之日起施行)"
  ],
  "articles": [
   {

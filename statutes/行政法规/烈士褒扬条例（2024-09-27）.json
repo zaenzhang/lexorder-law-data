@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181927f0e7b0192949ff642357d&fileId=&type=&title=%E7%83%88%E5%A3%AB%E8%A4%92%E6%89%AC%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11646/202410/content_6980862.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/烈士褒扬条例（2024）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%83%88%E5%A3%AB%E8%A4%92%E6%89%AC%E6%9D%A1%E4%BE%8B%EF%BC%882024%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/烈士褒扬条例/versions/2024-09-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%83%88%E5%A3%AB%E8%A4%92%E6%89%AC%E6%9D%A1%E4%BE%8B/versions/2024-09-27.md",
+ "verification": "official",
  "preamble": [
-  "烈士褒扬条例",
   "（2011年7月26日中华人民共和国国务院令第601号公布　根据2019年3月2日《国务院关于修改部分行政法规的决定》第一次修订　根据2019年8月1日《国务院关于修改〈烈士褒扬条例〉的决定》第二次修订　2024年9月27日中华人民共和国国务院令第791号第三次修订）"
  ],
  "articles": [
@@ -27,43 +27,43 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了弘扬烈士精神，抚恤优待烈士遗属，根据《中华人民共和国英雄烈士保护法》等有关法律，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 公民在保卫祖国、社会主义建设以及促进世界和平和人类进步事业中英勇牺牲被评定为烈士的，依照本条例的规定予以褒扬。烈士的遗属，依照本条例的规定享受抚恤优待。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 烈士褒扬工作坚持中国共产党的领导。\n国家褒扬、纪念和保护烈士，维护烈士尊严荣誉，保障烈士遗属合法权益，宣传烈士事迹和精神，弘扬社会主义核心价值观，在全社会营造崇尚烈士、缅怀烈士、学习烈士、捍卫烈士、关爱烈士遗属的氛围。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国家对烈士遗属的抚恤优待应当与经济社会发展水平相适应，随经济社会的发展逐步提高。\n烈士褒扬和烈士遗属抚恤优待经费列入预算，应当按照规定用途使用，接受财政部门、审计机关的监督。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 全社会应当支持烈士褒扬工作，优待帮扶烈士遗属。\n鼓励和支持社会力量为烈士褒扬和烈士遗属抚恤优待提供捐助。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国务院退役军人工作主管部门负责全国的烈士褒扬工作。县级以上地方人民政府退役军人工作主管部门负责本行政区域的烈士褒扬工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 对在烈士褒扬工作中做出显著成绩的单位和个人，按照有关规定给予表彰、奖励。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -423,25 +423,25 @@
    "number": 67,
    "label": "第六十七条",
    "text": "第六十七条 本条例所称战时，按照国家和军队有关规定执行。\n国家综合性消防救援队伍人员在执行任务中牺牲应当评定烈士的，按照国家有关规定执行。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 68,
    "label": "第六十八条",
    "text": "第六十八条 烈士证书、烈士评定通知书由国务院退役军人工作主管部门印制。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 69,
    "label": "第六十九条",
    "text": "第六十九条 位于国外的烈士纪念设施的保护，由国务院退役军人工作主管部门会同外交部等有关部门办理。烈士在国外安葬的，由中华人民共和国驻该国外交、领事代表机构结合驻在国实际情况组织开展祭扫活动。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 70,
    "label": "第七十条",
    "text": "第七十条 本条例自2025年1月1日起施行。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   }
  ]
 }

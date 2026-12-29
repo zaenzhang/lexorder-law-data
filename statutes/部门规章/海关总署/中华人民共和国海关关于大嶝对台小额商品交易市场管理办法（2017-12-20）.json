@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-34dc2490c26b3d66a688a420",
+ "id": "cnlaw-c3df5e1b14f185f2ffc7893c",
  "title": "中华人民共和国海关关于大嶝对台小额商品交易市场管理办法",
  "shortName": "海关关于大嶝对台小额商品交易市场管理办法",
  "citationTitle": "《中华人民共和国海关关于大嶝对台小额商品交易市场管理办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2017-12-20",
  "effectiveFrom": "2007-10-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-12/20/content_5723393.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关关于大嶝对台小额商品交易市场管理办法(2017-12-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E5%85%B3%E4%BA%8E%E5%A4%A7%E5%B6%9D%E5%AF%B9%E5%8F%B0%E5%B0%8F%E9%A2%9D%E5%95%86%E5%93%81%E4%BA%A4%E6%98%93%E5%B8%82%E5%9C%BA%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-12-20%29.md",
- "header": [
-  "2007年8月31日 海关总署第163号令发布",
-  "2013年12月31日 海关总署令第214号发布的《海关总署关于修改〈中华人民共和国海关关于大嶝对台小额商品交易市场管理办法〉的决定》第一次修改",
-  "2017年12月20日 海关总署令第235号公布的《海关总署关于修改部分规章的决定》第二次修改"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关关于大嶝对台小额商品交易市场管理办法/versions/2017-12-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E5%85%B3%E4%BA%8E%E5%A4%A7%E5%B6%9D%E5%AF%B9%E5%8F%B0%E5%B0%8F%E9%A2%9D%E5%95%86%E5%93%81%E4%BA%A4%E6%98%93%E5%B8%82%E5%9C%BA%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-12-20.md",
+ "verification": "official",
+ "preamble": [
+  "（2007年8月31日海关总署第163号令发布　根据2013年12月31日海关总署令第214号发布的《海关总署关于修改〈中华人民共和国海关关于大嶝对台小额商品交易市场管理办法〉的决定》第一次修改　根据2017年12月20日海关总署令第235号公布的《海关总署关于修改部分规章的决定》第二次修改）"
  ],
  "articles": [
   {

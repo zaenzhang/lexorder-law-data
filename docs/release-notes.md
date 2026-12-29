@@ -8,20 +8,19 @@
 
 ## 新增
 
-- **编章目录**：司法解释等文件的分部标题（如“一、管辖”和其下的“（一）不动产抵押”）现在和法律的编、章、节一样记在条文的 `chapter` 里，阅读时可以按部分浏览。全国性法规库有 82 件、5,410 条新增了编章，包括民诉法解释、民事诉讼证据规定、民法典合同编通则解释、担保制度解释、总则编解释、婚姻家庭编解释（一）、继承编解释（一）、民法典时间效力规定和行政诉讼法解释。随律迹安装的精选法规 75 件中，46 件带编章目录；劳动法 1994 年版、仲裁法 1994 年和 2009 年版、劳动合同法 2007 年版、行政诉讼法 2014 年版的章节取自章节未变的后一版本，依据写在 `headingsSource` 里。
-- **失效日期**：每个法规版本可以有 `effectiveTo`（失效日期，不含当日）、`effectiveToBasis`（来由：来源写明、律迹整理、废止记录、下一版本的施行日）和 `repealedBy`（废止依据）。本版有 7,723 个版本有了失效日期，其中包括《民法典》第一千二百六十条自 2021 年 1 月 1 日起废止的婚姻法、继承法、民法通则、收养法、担保法、合同法、物权法、侵权责任法、民法总则。法规数据包的 `statutes` 表在末尾增加 `effective_to_basis`、`repealed_by` 两列。
-- **只提示真正的更新**：`catalog.json` 为每个数据包增加内容摘要 `contentSha256` 和内容最后一次变化所在的版本 `updatedIn`，顶层增加本版发布说明的地址 `notesUrl`。以后内容没变的包不再提示更新。本版是第一份带内容摘要的目录，所有数据包都会提示更新一次。
-- **质量报告**：每个版本附 `quality.json`，列出缺少时效、只有公布日期、施行区间冲突、已修改或已废止但没有失效日期等指标，按全国性文件和地方性法规分开。
+- **更全的法规库**：法律法规从 32,213 件增加到 **45,502 件**，条文从 119 万条增加到 1,615,085 条。主来源换成中文法律文献共建库 [cn-law-files](https://github.com/lean-cn-law/cn-law-files)。
+- **地方政府规章**：新增 7,827 件，和地方性法规放在同一个省份数据包里。
+- **规范性文件**：新增 1,158 件，包括国务院办公厅、最高人民法院、国家税务总局、财政部等机关的文件。
+- **历史版本**：补上民事诉讼法 1991、2007、2012 年版等以前没有的版本。
+- **编章目录**：公司法 1999、2004 年版和行政诉讼法 1989 年版有了编章目录。
 
 ## 变更
 
-- **施行日期**：汇编文本沿用原法施行日的 133 个版本改记为公布日期，原值保留在 `originalEffectiveFrom`（例如刑法 1998–2017 年间的各修正文本原来都记为 1997 年 10 月 1 日）。仍早于公布日期、又没有收录更早文本的法律、行政法规和地方性法规版本，依据记为 `inherited`：这是某日公布的文本，更早的文本可能不同。
-- 精选法规写明的日期优先于其他来源：例如刑法 2023 年修正文本的施行日期为 2024 年 3 月 1 日（刑法修正案（十二）），企业破产法（试行）为 1988 年 11 月 1 日。
-- 字段说明见 [docs/schema.md](https://github.com/zaenzhang/lexorder-law-data/blob/main/docs/schema.md)。新增的都是字段和列，原有字段的含义不变。
-
-## 修复
-
-- 455 条条文末尾混进的分部标题（如“二、回避”）和 73 个文件前言末尾的标题已移出正文，改为编章。法规件数和条文数不变。
+- 正文更干净：去掉了页码、多余编号和格式残留，引号和括号恢复为全角。
+- 编章标题去掉了“总　则”这类字间空格。
+- 已被新版本取代或已废止、但来源仍标“有效”或没有标注的版本，时效改为“已修改”或“已废止”。
+- 部分规章的公布日期原来误记为施行日期，现按发布机关的公布日期更正。
+- 新增两个可选字段：`verification`（正文是否取自发布机关网页并经机器校验）和 `textFrom`（正文改用另一来源时的出处）。国家法律法规数据库收录的文件编号不变；部分部门规章换了编号。
 
 ## 下载
 
@@ -31,33 +30,33 @@
 
 ## 已知问题
 
-- 没有后续版本、来源也没写废止日的已废止文件，还没有失效日期；没有失效日期不代表仍然有效。
-- 由同一天的修改决定另定施行日期的版本，施行日期暂记为公布日期。例如刑法修正案（九）修正后的文本记为 2015 年 8 月 29 日，实际自 2015 年 11 月 1 日起施行。
-- 公司法 1993、1999、2004、2005 年版和行政诉讼法 1989 年版暂无编章目录。
+- 多数地方性法规的正文从 Word 原件提取，尚未逐件对照发布机关原文；引用前请打开官方链接核对。
+- 15,372 件没有时效标注，其中一半以上是地方政府规章。没有标注不代表有效。
+- 没有后续版本、来源也没写废止日的已废止文件，还没有失效日期。
+- 公司法 1993、2005 年版暂无编章目录。
 - 数据仅供学习和研究使用，不构成法律意见。
 
 ---
 
-# v2026.12.12
+# v2026.12.29
 
 Open legal data packs for [LexOrder](https://github.com/zaenzhang/LexOrder) and other tools. In LexOrder, install or update them under **Settings → 法规库** (statute library); no manual download is needed.
 
 ## New
 
-- **Tables of contents**: part headings of judicial interpretations and similar documents (such as "一、管辖" and, below it, "（一）不动产抵押") are now recorded in each article's `chapter`, like the parts, chapters and sections of a law, so these documents can be browsed by part. 82 documents with 5,410 articles in the national library gain headings, among them the interpretations of the Civil Procedure Law and the Administrative Litigation Law, the provisions on evidence in civil procedure, and the Civil Code interpretations on contracts (general part), security interests, the general part, marriage and family (I), succession (I) and temporal application. Of the 75 curated statutes installed with LexOrder, 46 now have a table of contents. For the Labour Law of 1994, the Arbitration Law of 1994 and 2009, the Labour Contract Law of 2007 and the Administrative Litigation Law of 2014, the chapters were taken from the next version, whose amendment left the chapters unchanged; `headingsSource` states the basis.
-- **End dates**: each statute version can carry `effectiveTo` (the first day it no longer applies), `effectiveToBasis` (stated by the source, curated by LexOrder, a recorded repeal, or the commencement of the next version) and `repealedBy` (the repealing provision). 7,723 versions now have an end date, including the nine laws repealed by Article 1260 of the Civil Code from 1 January 2021 (Marriage Law, Succession Law, General Principles of the Civil Law, Adoption Law, Security Law, Contract Law, Property Law, Tort Liability Law and General Provisions of the Civil Law). The `statutes` table of the statute packs gains two columns at the end, `effective_to_basis` and `repealed_by`.
-- **Updates only when content changes**: `catalog.json` gives every pack a content digest `contentSha256` and `updatedIn`, the release in which its content last changed, plus `notesUrl`, the address of the release notes. From now on, packs whose content did not change are no longer offered as updates. This is the first catalog with content digests, so every pack is offered as an update once.
-- **Quality report**: each release has a `quality.json` with counts of versions lacking a validity status, with only a publication date, with overlapping validity intervals, or marked amended or repealed without an end date, for national and local legislation separately.
+- **A larger statute library**: 45,502 documents (previously 32,213) with 1,615,085 articles (previously 1.19 million). The primary source is now [cn-law-files](https://github.com/lean-cn-law/cn-law-files), a community collection of Chinese legal texts.
+- **Local government rules**: 7,827 documents, in the same provincial packs as local regulations.
+- **Normative documents**: 1,158 documents issued by the General Office of the State Council, the Supreme People's Court, the State Taxation Administration, the Ministry of Finance and others.
+- **Earlier versions** that were missing, such as the Civil Procedure Law of 1991, 2007 and 2012.
+- **Tables of contents** for the Company Law of 1999 and 2004 and the Administrative Litigation Law of 1989.
 
 ## Changes
 
-- **Commencement dates**: 133 consolidated texts that repeated the original act's commencement date now carry their publication date instead, with the old value kept in `originalEffectiveFrom` (for example, the amended texts of the Criminal Law from 1998 to 2017 all used to say 1 October 1997). Versions of laws, administrative regulations and local regulations that still take effect before their publication, and whose earlier texts are not in the data, are marked `inherited`: the text is the one published on that day, and earlier texts may differ.
-- Dates given in the curated statutes take precedence over other sources: the 2023 text of the Criminal Law applies from 1 March 2024 (Amendment XII), and the Enterprise Bankruptcy Law (for Trial Implementation) from 1 November 1988.
-- Fields are described in [docs/schema.md](https://github.com/zaenzhang/lexorder-law-data/blob/main/docs/schema.md). Only fields and columns were added; existing fields keep their meaning.
-
-## Fixes
-
-- Part headings that had slipped into the end of 455 articles (such as "二、回避") and into the end of the preamble of 73 documents were moved out of the text and into the headings. The number of statutes and articles is unchanged.
+- Cleaner text: page numbers, stray list numbers and leftover markup are gone, and quotation marks and brackets are full-width again.
+- Headings no longer contain spacing between characters ("总　则").
+- Versions that were replaced or repealed but still marked in force, or not marked at all, are now marked amended or repealed.
+- Some rules carried their commencement date as publication date; they now carry the date of publication.
+- Two optional fields: `verification` (whether the text was taken from the issuing body's website and checked by machine) and `textFrom` (where the text comes from when another source's copy is used). Documents from the national database keep their ids; some department rules have new ones.
 
 ## Download
 
@@ -67,7 +66,8 @@ Open legal data packs for [LexOrder](https://github.com/zaenzhang/LexOrder) and 
 
 ## Known issues
 
-- Repealed documents that have no later version and no repeal date in the source still have no end date; a missing end date does not mean a version is in force.
-- Where an amending decision set a commencement date later than its publication, the amended text still carries the publication date: the text amended by Criminal Law Amendment IX says 29 August 2015, but it applied from 1 November 2015.
-- The Company Law of 1993, 1999, 2004 and 2005 and the Administrative Litigation Law of 1989 have no table of contents yet.
+- The text of most local regulations was extracted from Word files and has not been compared with the issuing body's text one by one; check the official link before citing.
+- 15,372 documents have no validity status, more than half of them local government rules. No status does not mean in force.
+- Repealed documents that have no later version and no repeal date in the source still have no end date.
+- The Company Law of 1993 and 2005 has no table of contents yet.
 - The data is for study and research and is not legal advice.

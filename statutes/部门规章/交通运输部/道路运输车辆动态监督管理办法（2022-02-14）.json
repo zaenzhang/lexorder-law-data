@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-007a390e01ade5bfa008203e",
+ "id": "cnlaw-968a1d5c71a77f54629f6ccc",
  "title": "道路运输车辆动态监督管理办法",
  "shortName": "道路运输车辆动态监督管理办法",
  "citationTitle": "《道路运输车辆动态监督管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2022-02-14",
  "effectiveFrom": "2014-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-02/14/content_5717870.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/道路运输车辆动态监督管理办法(2022-02-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%81%93%E8%B7%AF%E8%BF%90%E8%BE%93%E8%BD%A6%E8%BE%86%E5%8A%A8%E6%80%81%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282022-02-14%29.md",
- "header": [
-  "2014年1月28日 交通运输部 公安部 国家安全生产监督管理总局发布",
-  "2016年4月20日 《交通运输部 公安部 国家安全生产监督管理总局关于修改〈道路运输车辆动态监督管理办法〉的决定》第一次修正",
-  "2022年2月14日 《交通运输部 公安部 应急管理部关于修改〈道路运输车辆动态监督管理办法〉的决定》第二次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/道路运输车辆动态监督管理办法/versions/2022-02-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%81%93%E8%B7%AF%E8%BF%90%E8%BE%93%E8%BD%A6%E8%BE%86%E5%8A%A8%E6%80%81%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2022-02-14.md",
+ "verification": "official",
+ "preamble": [
+  "（2014年1月28日交通运输部 公安部 国家安全生产监督管理总局发布 根据2016年4月20日《交通运输部 公安部 国家安全生产监督管理总局关于修改〈道路运输车辆动态监督管理办法〉的决定》第一次修正 根据2022年2月14日《交通运输部 公安部 应急管理部关于修改〈道路运输车辆动态监督管理办法〉的决定》第二次修正）"
  ],
  "articles": [
   {

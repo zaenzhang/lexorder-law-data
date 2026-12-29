@@ -12,14 +12,14 @@
  "effectiveFromBasis": "inherited",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTMxOTBiZDFjMzg%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413190bd1c38",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/艾滋病防治条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%89%BE%E6%BB%8B%E7%97%85%E9%98%B2%E6%B2%BB%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/艾滋病防治条例/versions/2019-03-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%89%BE%E6%BB%8B%E7%97%85%E9%98%B2%E6%B2%BB%E6%9D%A1%E4%BE%8B/versions/2019-03-02.md",
+ "verification": "official",
  "preamble": [
-  "艾滋病防治条例",
   "(2006年1月29日中华人民共和国国务院令第457号公布　根据2019年3月2日《国务院关于修改部分行政法规的决定》修订)"
  ],
  "articles": [

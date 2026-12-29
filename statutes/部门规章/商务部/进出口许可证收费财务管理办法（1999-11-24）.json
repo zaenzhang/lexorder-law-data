@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-9dd835f3959785f705c6323d",
+ "id": "cnlaw-1c1fbd06d7fb64050ebb2752",
  "title": "进出口许可证收费财务管理办法",
  "shortName": "进出口许可证收费财务管理办法",
  "citationTitle": "《进出口许可证收费财务管理办法》",
@@ -12,15 +12,15 @@
  "effectiveFrom": "2000-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_512e8c0188ed40c4be9bc94c0c64e275.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/1999-11/24/content_5712389.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/进出口许可证收费财务管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%AE%B8%E5%8F%AF%E8%AF%81%E6%94%B6%E8%B4%B9%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/部门规章/商务部/进出口许可证收费财务管理办法/versions/1999-11-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%AE%B8%E5%8F%AF%E8%AF%81%E6%94%B6%E8%B4%B9%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1999-11-24.md",
+ "verification": "official",
  "preamble": [
-  "(1999年11月24日对外贸易经济合作部外经贸配字〔1999〕89号公布　自2000年1月1日起施行)"
+  "（1999年11月24日对外贸易经济合作部外经贸配字〔1999〕89号公布　自2000年1月1日起施行）"
  ],
  "articles": [
   {
@@ -116,13 +116,13 @@
   {
    "number": 16,
    "label": "第十六条",
-   "text": "第十六条 基本业务费用的核定基本业务费按下列三项内容进行核定：\n（一）按各签证机构上年度签证数量每份X元进行核定。\n（二）按各签证机构上年度专用设备配置量每台计算机Y元进行核定。\n（三）按各签证机构上年度许可证签发及管理工作人员数量每人Z元进行核定。",
+   "text": "第十六条 基本业务费用的核定\n基本业务费按下列三项内容进行核定：\n（一）按各签证机构上年度签证数量每份X元进行核定。\n（二）按各签证机构上年度专用设备配置量每台计算机Y元进行核定。\n（三）按各签证机构上年度许可证签发及管理工作人员数量每人Z元进行核定。",
    "chapter": "第三章 业务经营范围"
   },
   {
    "number": 17,
    "label": "第十七条",
-   "text": "第十七条 专线通讯费用的核定根据许可证局与电讯部门签订的专线通讯协议书规定按实际费用开支进行核定。",
+   "text": "第十七条 专线通讯费用的核定\n根据许可证局与电讯部门签订的专线通讯协议书规定按实际费用开支进行核定。",
    "chapter": "第三章 业务经营范围"
   },
   {
@@ -225,13 +225,14 @@
    "number": 34,
    "label": "第三十四条",
    "text": "第三十四条 本办法由许可证局负责解释。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 35,
    "label": "第三十五条",
    "text": "第三十五条 本办法自2000年1月1日起执行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "有效"
 }

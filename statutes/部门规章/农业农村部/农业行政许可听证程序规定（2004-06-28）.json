@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1b2c0efed43df0d1d966dce6",
+ "id": "cnlaw-ed25db08ba7fb45a041647c9",
  "title": "农业行政许可听证程序规定",
  "shortName": "农业行政许可听证程序规定",
  "citationTitle": "《农业行政许可听证程序规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "农业部令第35号",
  "publishedOn": "2004-06-28",
  "effectiveFrom": "2004-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2004-06/28/content_5721289.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业行政许可听证程序规定(2004-06-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%90%AC%E8%AF%81%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A%282004-06-28%29.md",
- "header": [
-  "2004年6月28日 农业部令第35号公布"
+ "sourcePath": "corpus/部门规章/农业农村部/农业行政许可听证程序规定/versions/2004-06-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%90%AC%E8%AF%81%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A/versions/2004-06-28.md",
+ "verification": "official",
+ "preamble": [
+  "（2004年6月28日农业部令第35号公布）"
  ],
  "articles": [
   {

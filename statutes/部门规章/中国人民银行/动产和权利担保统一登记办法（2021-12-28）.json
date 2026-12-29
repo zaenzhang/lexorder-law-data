@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-328a1090db88e0db78bee118",
+ "id": "cnlaw-9707590b70f64e108f2a5e7d",
  "title": "动产和权利担保统一登记办法",
  "shortName": "动产和权利担保统一登记办法",
  "citationTitle": "《动产和权利担保统一登记办法》",
  "level": "部门规章",
  "issuer": "中国人民银行",
+ "office": "中国人民银行",
+ "docType": "部门规章",
  "publishedOn": "2021-12-28",
  "effectiveFrom": "2022-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5682419.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国人民银行/动产和权利担保统一登记办法(2021-12-28).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E5%8A%A8%E4%BA%A7%E5%92%8C%E6%9D%83%E5%88%A9%E6%8B%85%E4%BF%9D%E7%BB%9F%E4%B8%80%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95%282021-12-28%29.md",
- "header": [
-  "2021年12月28日 中国人民银行令〔2021〕第7号公布",
-  "2022年2月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/中国人民银行/动产和权利担保统一登记办法/versions/2021-12-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E5%8A%A8%E4%BA%A7%E5%92%8C%E6%9D%83%E5%88%A9%E6%8B%85%E4%BF%9D%E7%BB%9F%E4%B8%80%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95/versions/2021-12-28.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为规范动产和权利担保统一登记，保护担保当事人和利害关系人的合法权益，根据《中华人民共和国民法典》《优化营商环境条例》《国务院关于实施动产和权利担保统一登记的决定》（国发〔2020〕18号）等相关法律法规规定，制定本办法。",
+   "text": "第一条 为规范动产和权利担保统一登记，保护担保当事人和利害关系人的合法权益，根据《中华人民共和国民法典》、《优化营商环境条例》、《国务院关于实施动产和权利担保统一登记的决定》（国发〔2020〕18号）等相关法律法规规定，制定本办法。",
    "chapter": "第一章 总则"
   },
   {

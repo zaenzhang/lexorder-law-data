@@ -13,15 +13,15 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjEzNWY0NjAxNmYyMTY2OWJjZDFhYmQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f21669bcd1abd",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国法官法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B3%95%E5%AE%98%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国法官法/versions/2019-04-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B3%95%E5%AE%98%E6%B3%95/versions/2019-04-23.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国法官法",
-  "（1995年2月28日第八届全国人民代表大会常务委员会第十二次会议通过　根据2001年6月30日第九届全国人民代表大会常务委员会第二十二次会议《关于修改\\<中华人民共和国法官法\\>的决定》第一次修正　根据2017年9月1日第十二届全国人民代表大会常务委员会第二十九次会议《关于修改\\<中华人民共和国法官法\\>等八部法律的决定》第二次修正　2019年4月23日第十三届全国人民代表大会常务委员会第十次会议修订）",
+  "（1995年2月28日第八届全国人民代表大会常务委员会第十二次会议通过　根据2001年6月30日第九届全国人民代表大会常务委员会第二十二次会议《关于修改〈中华人民共和国法官法〉的决定》第一次修正　根据2017年9月1日第十二届全国人民代表大会常务委员会第二十九次会议《关于修改〈中华人民共和国法官法〉等八部法律的决定》第二次修正　2019年4月23日第十三届全国人民代表大会常务委员会第十次会议修订）",
   "目　　录"
  ],
  "articles": [
@@ -29,43 +29,43 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了全面推进高素质法官队伍建设，加强对法官的管理和监督，维护法官合法权益，保障人民法院依法独立行使审判权，保障法官依法履行职责，保障司法公正，根据宪法，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 法官是依法行使国家审判权的审判人员，包括最高人民法院、地方各级人民法院和军事法院等专门人民法院的院长、副院长、审判委员会委员、庭长、副庭长和审判员。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 法官必须忠实执行宪法和法律，维护社会公平正义，全心全意为人民服务。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 法官应当公正对待当事人和其他诉讼参与人，对一切个人和组织在适用法律上一律平等。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 法官应当勤勉尽责，清正廉明，恪守职业道德。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 法官审判案件，应当以事实为根据，以法律为准绳，秉持客观公正的立场。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 法官依法履行职责，受法律保护，不受行政机关、社会团体和个人的干涉。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -419,25 +419,25 @@
    "number": 66,
    "label": "第六十六条",
    "text": "第六十六条 国家对初任法官实行统一法律职业资格考试制度，由国务院司法行政部门商最高人民法院等有关部门组织实施。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 67,
    "label": "第六十七条",
    "text": "第六十七条 人民法院的法官助理在法官指导下负责审查案件材料、草拟法律文书等审判辅助事务。\n人民法院应当加强法官助理队伍建设，为法官遴选储备人才。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 68,
    "label": "第六十八条",
    "text": "第六十八条 有关法官的权利、义务和管理制度，本法已有规定的，适用本法的规定；本法未作规定的，适用公务员管理的相关法律法规。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 69,
    "label": "第六十九条",
    "text": "第六十九条 本法自2019年10月1日起施行。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   }
  ]
 }

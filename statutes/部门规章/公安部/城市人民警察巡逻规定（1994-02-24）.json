@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-99718e86f01e28a463d319ee",
+ "id": "cnlaw-c9f82bb8f37d8a32b4790101",
  "title": "城市人民警察巡逻规定",
  "shortName": "城市人民警察巡逻规定",
  "citationTitle": "《城市人民警察巡逻规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第17号",
  "publishedOn": "1994-02-24",
  "effectiveFrom": "1994-02-24",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712933.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/城市人民警察巡逻规定(1994-02-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%9F%8E%E5%B8%82%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E5%B7%A1%E9%80%BB%E8%A7%84%E5%AE%9A%281994-02-24%29.md",
- "header": [
-  "1994年2月24日 公安部令第17号发布 自发布之日施行"
+ "sourcePath": "corpus/部门规章/公安部/城市人民警察巡逻规定/versions/1994-02-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%9F%8E%E5%B8%82%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E5%B7%A1%E9%80%BB%E8%A7%84%E5%AE%9A/versions/1994-02-24.md",
+ "verification": "official",
+ "preamble": [
+  "(1994年2月24日公安部令第17号发布 自发布之日起施行)"
  ],
  "articles": [
   {

@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a83111321211ee289716770c",
+ "id": "cnlaw-8d25bd51f79e5e2164c52fbd",
  "title": "上市公司信息披露管理办法",
  "shortName": "上市公司信息披露管理办法",
  "citationTitle": "《上市公司信息披露管理办法》",
  "level": "部门规章",
  "issuer": "中国证券监督管理委员会",
+ "office": "中国证券监督管理委员会",
+ "docType": "部门规章",
  "publishedOn": "2021-03-18",
  "effectiveFrom": "2021-05-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-07-01",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5605111.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国证券监督管理委员会/上市公司信息披露管理办法(2021-03-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%88%B8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%91%98%E4%BC%9A/%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282021-03-18%29.md",
- "header": [
-  "2007年1月30日 证监会令第40号公布",
-  "2021年3月18日 证监会令第182号修订"
- ],
+ "sourcePath": "corpus/部门规章/中国证券监督管理委员会/上市公司信息披露管理办法/versions/2021-03-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%88%B8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%91%98%E4%BC%9A/%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-03-18.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -410,5 +412,6 @@
    "text": "第六十五条 本办法自2021年5月1日起施行。2007年1月30日发布的《上市公司信息披露管理办法》（证监会令第40号）、2016年12月9日发布的《公开发行证券的公司信息披露编报规则第13号——季度报告的内容与格式》（证监会公告〔2016〕33号）同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

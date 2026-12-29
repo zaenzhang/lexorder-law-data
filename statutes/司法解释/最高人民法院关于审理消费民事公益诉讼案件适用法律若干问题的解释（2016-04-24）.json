@@ -7,6 +7,7 @@
  "level": "司法解释",
  "office": "最高人民法院",
  "docType": "司法解释",
+ "docNumber": "法释〔2016〕10号",
  "publishedOn": "2016-04-24",
  "effectiveFrom": "2016-05-01",
  "effectiveFromBasis": "stated",
@@ -14,21 +15,20 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ1ZmZiYmU0MTAxNWZmYmM4OWQ4MjAwMzU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.court.gov.cn/fabu/xiangqing/20082.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于审理消费民事公益诉讼案件适用法律若干问题的解释.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E6%B6%88%E8%B4%B9%E6%B0%91%E4%BA%8B%E5%85%AC%E7%9B%8A%E8%AF%89%E8%AE%BC%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于审理消费民事公益诉讼案件适用法律若干问题的解释/versions/2016-04-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E6%B6%88%E8%B4%B9%E6%B0%91%E4%BA%8B%E5%85%AC%E7%9B%8A%E8%AF%89%E8%AE%BC%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A/versions/2016-04-24.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国最高人民法院",
-  "公 告",
-  "最高人民法院《关于审理消费民事公益诉讼案件适用法律若干问题的解释》已于2016年2月1日由最高人民法院审判委员会第1677次会议通过，现予公布，自2016年5月1日起施行。",
-  "2016年4月24日",
+  "《最高人民法院关于审理消费民事公益诉讼案件适用法律若干问题的解释》已于2016年2月1日由最高人民法院审判委员会第1677次会议通过，现予公布，自2016年5月1日起施行。",
   "最高人民法院",
-  "关于审理消费民事公益诉讼案件",
-  "适用法律若干问题的解释",
+  "2016年4月24日",
   "法释〔2016〕10号",
+  "最高人民法院关于审理消费民事公益诉讼案件适用法律若干问题的解释",
+  "（2016年2月1日最高人民法院审判委员会第1677次会议通过，自2016年5月1日起施行）",
   "为正确审理消费民事公益诉讼案件，根据《中华人民共和国民事诉讼法》《中华人民共和国侵权责任法》《中华人民共和国消费者权益保护法》等法律规定，结合审判实践，制定本解释。"
  ],
  "articles": [
@@ -45,7 +45,7 @@
   {
    "number": 3,
    "label": "第三条",
-   "text": "第三条 消费民事公益诉讼案件管辖适用最高人民法院《关于适用〈中华人民共和国民事诉讼法〉的解释》第二百八十五条的有关规定。\n经最高人民法院批准，高级人民法院可以根据本辖区实际情况，在辖区内确定部分中级人民法院受理第一审消费民事公益诉讼案件。"
+   "text": "第三条 消费民事公益诉讼案件管辖适用《最高人民法院关于适用〈中华人民共和国民事诉讼法〉的解释》第二百八十五条的有关规定。\n经最高人民法院批准，高级人民法院可以根据本辖区实际情况，在辖区内确定部分中级人民法院受理第一审消费民事公益诉讼案件。"
   },
   {
    "number": 4,

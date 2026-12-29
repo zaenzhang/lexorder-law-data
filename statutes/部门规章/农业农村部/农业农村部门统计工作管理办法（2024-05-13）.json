@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-be083dd80a1c9ee2c716b4ef",
+ "id": "cnlaw-0364493c566cd2dee62e2b7c",
  "title": "农业农村部门统计工作管理办法",
  "shortName": "农业农村部门统计工作管理办法",
  "citationTitle": "《农业农村部门统计工作管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2024-05-13",
  "effectiveFrom": "2024-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11506/202408/content_6966484.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业农村部门统计工作管理办法(2024-05-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8%E9%97%A8%E7%BB%9F%E8%AE%A1%E5%B7%A5%E4%BD%9C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282024-05-13%29.md",
- "header": [
-  "2024年5月13日 农业农村部令2024年第1号公布"
+ "sourcePath": "corpus/部门规章/农业农村部/农业农村部门统计工作管理办法/versions/2024-05-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8%E9%97%A8%E7%BB%9F%E8%AE%A1%E5%B7%A5%E4%BD%9C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2024-05-13.md",
+ "verification": "official",
+ "preamble": [
+  "（2024年4月7日经农业农村部第4次常务会议审议通过　2024年5月13日农业农村部令第1号公布　自2024年7月1日起施行）"
  ],
  "articles": [
   {
@@ -64,7 +68,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 各级农业农村主管部门贯彻执行法律、法规、规章和本级人民政府的决定及履行本部门职责，需要开展统计活动的，应当制定相应的统计调查项目。\n统计调查项目包括：\n（一）综合统计调查项目，指涉及“三农”发展全局的统计调查项目；\n（二）专业统计调查项目，指涉及农业农村某一行业、某个领域、某项工作的统计调查项目。",
+   "text": "第八条 各级农业农村主管部门贯彻执行法律、法规、规章和本级人民政府的决定及履行本部门职责，需要开展统计活动的，应当制定相应的统计调查项目。\n统计调查项目包括：\n（一）综合统计调查项目，指涉及三农发展全局的统计调查项目；\n（二）专业统计调查项目，指涉及农业农村某一行业、某个领域、某项工作的统计调查项目。",
    "chapter": "第二章 统计调查"
   },
   {

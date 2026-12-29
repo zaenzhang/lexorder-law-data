@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY2M2FjNTAzMmY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf63ac5032f",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国护照法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%8A%A4%E7%85%A7%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国护照法/versions/2006-04-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%8A%A4%E7%85%A7%E6%B3%95/versions/2006-04-29.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国护照法",
   "（2006年4月29日第十届全国人民代表大会常务委员会第二十一次会议通过）"
  ],
  "articles": [
@@ -87,7 +87,7 @@
   {
    "number": 13,
    "label": "第十三条",
-   "text": "第十三条 申请人有下列情形之一的，护照签发机关不予签发护照:\n（一）不具有中华人民共和国国籍的；\n（二）无法证明身份的；\n（三）在申请过程中弄虚作假的；\n（四）被判处刑罚正在服刑的；\n（五）人民法院通知有未了结的民事案件不能出境的；\n（六）属于刑事案件被告人或者犯罪嫌疑人的；\n（七）国务院有关主管部门认为出境后将对国家安全造成危害或者对国家利益造成重大损失的。"
+   "text": "第十三条 申请人有下列情形之一的，护照签发机关不予签发护照：\n（一）不具有中华人民共和国国籍的；\n（二）无法证明身份的；\n（三）在申请过程中弄虚作假的；\n（四）被判处刑罚正在服刑的；\n（五）人民法院通知有未了结的民事案件不能出境的；\n（六）属于刑事案件被告人或者犯罪嫌疑人的；\n（七）国务院有关主管部门认为出境后将对国家安全造成危害或者对国家利益造成重大损失的。"
   },
   {
    "number": 14,

@@ -5,16 +5,19 @@
  "shortName": "国家建设征用土地条例",
  "citationTitle": "《国家建设征用土地条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1982-05-14",
  "effectiveFrom": "1982-05-14",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/国家建设征用土地条例(1982-05-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%AE%B6%E5%BB%BA%E8%AE%BE%E5%BE%81%E7%94%A8%E5%9C%9F%E5%9C%B0%E6%9D%A1%E4%BE%8B%281982-05-14%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/国家建设征用土地条例/versions/1982-05-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%AE%B6%E5%BB%BA%E8%AE%BE%E5%BE%81%E7%94%A8%E5%9C%9F%E5%9C%B0%E6%9D%A1%E4%BE%8B/versions/1982-05-14.md",
+ "verification": "unverified",
+ "preamble": [
   "1982年5月14日 国务院关于公布《国家建设征用土地条例》的通知（国发〔1982〕80号）发布"
  ],
  "articles": [

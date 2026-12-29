@@ -7,19 +7,20 @@
  "level": "行政法规",
  "office": "国务院",
  "docType": "行政法规",
+ "docNumber": "中华人民共和国国务院令第27号",
  "publishedOn": "1989-02-11",
  "effectiveFrom": "1989-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTU5Y2NmODIyZTc%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4159ccf822e7",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/铺设海底电缆管道管理规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%93%BA%E8%AE%BE%E6%B5%B7%E5%BA%95%E7%94%B5%E7%BC%86%E7%AE%A1%E9%81%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/铺设海底电缆管道管理规定/versions/1989-02-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%93%BA%E8%AE%BE%E6%B5%B7%E5%BA%95%E7%94%B5%E7%BC%86%E7%AE%A1%E9%81%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1989-02-11.md",
+ "verification": "official",
  "preamble": [
-  "铺设海底电缆管道管理规定",
   "(1989年1月20日国务院第32次常务会议通过　1989年2月11日中华人民共和国国务院令第27号发布　自1989年3月1日起施行)"
  ],
  "articles": [
@@ -116,7 +117,7 @@
   {
    "number": 19,
    "label": "第十九条",
-   "text": "第十九条 本规定中的\"电缆\"系指通信电缆及电力电缆；\"管道\"系指输水、输气、输油及输送其他物质的管状输送设施。"
+   "text": "第十九条 本规定中的“电缆”系指通信电缆及电力电缆；“管道”系指输水、输气、输油及输送其他物质的管状输送设施。"
   },
   {
    "number": 20,

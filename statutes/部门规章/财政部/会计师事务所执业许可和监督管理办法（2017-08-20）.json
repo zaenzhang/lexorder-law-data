@@ -1,26 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-91a64732021b975e78896794",
+ "id": "cnlaw-a4b02ce216e08e5d9d9e60b6",
  "title": "会计师事务所执业许可和监督管理办法",
  "shortName": "会计师事务所执业许可和监督管理办法",
  "citationTitle": "《会计师事务所执业许可和监督管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2017-08-20",
  "effectiveFrom": "2017-10-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2019-01-02",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-08/20/content_5717194.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/会计师事务所执业许可和监督管理办法(2017-08-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BC%9A%E8%AE%A1%E5%B8%88%E4%BA%8B%E5%8A%A1%E6%89%80%E6%89%A7%E4%B8%9A%E8%AE%B8%E5%8F%AF%E5%92%8C%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-08-20%29.md",
- "header": [
-  "2017年8月20日 财政部财政部令第89号公布",
-  "2017年10月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/财政部/会计师事务所执业许可和监督管理办法/versions/2017-08-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BC%9A%E8%AE%A1%E5%B8%88%E4%BA%8B%E5%8A%A1%E6%89%80%E6%89%A7%E4%B8%9A%E8%AE%B8%E5%8F%AF%E5%92%8C%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-08-20.md",
+ "textFrom": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BC%9A%E8%AE%A1%E5%B8%88%E4%BA%8B%E5%8A%A1%E6%89%80%E6%89%A7%E4%B8%9A%E8%AE%B8%E5%8F%AF%E5%92%8C%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-08-20%29.md",
+ "verification": "official",
  "preamble": [
   "财政部对《会计师事务所审批和监督暂行办法》（财政部令第24号）进行了修订，修订后的《会计师事务所执业许可和监督管理办法》已经部长办公会审议通过。现予公布，自2017年10月1日起施行。",
   "2017年8月20日"
@@ -284,5 +285,6 @@
    "text": "第八十一条 本办法自2017年10月1日起施行。财政部2005年1月18日发布的《会计师事务所审批和监督暂行办法》（财政部令第24号）同时废止。",
    "chapter": "第六章 法律责任"
   }
- ]
+ ],
+ "validity": "已修改"
 }

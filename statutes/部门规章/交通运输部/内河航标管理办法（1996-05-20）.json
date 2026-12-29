@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0b721091c8c912fe786062bf",
+ "id": "cnlaw-a4931b0527fc88c01105bb35",
  "title": "内河航标管理办法",
  "shortName": "内河航标管理办法",
  "citationTitle": "《内河航标管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通部令第2号",
  "publishedOn": "1996-05-20",
- "effectiveFrom": "1996-05-20",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1996-08-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1996-05/20/content_5717930.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/内河航标管理办法(1996-05-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%86%85%E6%B2%B3%E8%88%AA%E6%A0%87%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%281996-05-20%29.md",
- "header": [
-  "1996年5月20日 交通部令第2号公布",
-  "1996年8月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/内河航标管理办法/versions/1996-05-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%86%85%E6%B2%B3%E8%88%AA%E6%A0%87%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1996-05-20.md",
+ "verification": "official",
+ "preamble": [
+  "(1996年5月20日交通部令第2号公布 自1996年8月1日起施行)"
  ],
  "articles": [
   {

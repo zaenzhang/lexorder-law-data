@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-6189ef740ecd6a2557e3adc6",
+ "id": "cnlaw-8b4cf16f9b7cdef091ed9771",
  "title": "援外青年志愿者选派和管理暂行办法",
  "shortName": "援外青年志愿者选派和管理暂行办法",
  "citationTitle": "《援外青年志愿者选派和管理暂行办法》",
@@ -12,15 +12,15 @@
  "effectiveFrom": "2004-11-02",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_e81a68f195c344679c6a74950fb9e553.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/2004-11/02/content_5712415.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/援外青年志愿者选派和管理暂行办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%8F%B4%E5%A4%96%E9%9D%92%E5%B9%B4%E5%BF%97%E6%84%BF%E8%80%85%E9%80%89%E6%B4%BE%E5%92%8C%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/部门规章/商务部/援外青年志愿者选派和管理暂行办法/versions/2004-11-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E6%8F%B4%E5%A4%96%E9%9D%92%E5%B9%B4%E5%BF%97%E6%84%BF%E8%80%85%E9%80%89%E6%B4%BE%E5%92%8C%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2004-11-02.md",
+ "verification": "official",
  "preamble": [
-  "(2004年11月2日商务部令第18号公布　自公布之日起30日后施行)"
+  "（2004年11月2日商务部令第18号公布　自公布之日起30日后施行）"
  ],
  "articles": [
   {
@@ -46,7 +46,7 @@
   {
    "number": 5,
    "label": "第五条",
-   "text": "第五条 商务部是援外青年志愿者援外服务的主管部门。受商务部委托，中国青年志愿者协会负责援外青年志愿者的选派和具体管理工作。"
+   "text": "第五条 商务部是援外青年志愿者援外服务的主管部门。\n受商务部委托，中国青年志愿者协会负责援外青年志愿者的选派和具体管理工作。"
   },
   {
    "number": 6,
@@ -66,7 +66,7 @@
   {
    "number": 9,
    "label": "第九条",
-   "text": "第九条 商务部负责与受援方有关部门商谈、签署合作协议。中国青年志愿者协会根据合作协议负责组织招募、选定、培训和派遣援外青年志愿者。"
+   "text": "第九条 商务部负责与受援方有关部门商谈、签署合作协议。\n中国青年志愿者协会根据合作协议负责组织招募、选定、培训和派遣援外青年志愿者。"
   },
   {
    "number": 10,
@@ -118,5 +118,6 @@
    "label": "第十九条",
    "text": "第十九条 本办法由商务部负责解释，并自公布之日起30日后施行。"
   }
- ]
+ ],
+ "validity": "有效"
 }

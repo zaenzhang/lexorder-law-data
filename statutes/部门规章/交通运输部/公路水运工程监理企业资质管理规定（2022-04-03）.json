@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f9d3b1e6fd7ddc9878e0401c",
+ "id": "cnlaw-14ac4d523e84c2536dcf69f0",
  "title": "公路水运工程监理企业资质管理规定",
  "shortName": "公路水运工程监理企业资质管理规定",
  "citationTitle": "《公路水运工程监理企业资质管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2022-04-03",
  "effectiveFrom": "2022-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-04/24/content_5717877.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/公路水运工程监理企业资质管理规定(2022-04-03).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%85%AC%E8%B7%AF%E6%B0%B4%E8%BF%90%E5%B7%A5%E7%A8%8B%E7%9B%91%E7%90%86%E4%BC%81%E4%B8%9A%E8%B5%84%E8%B4%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282022-04-03%29.md",
- "header": [
-  "2022年4月3日 交通运输部令2022年第12号公布",
-  "2022年6月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/公路水运工程监理企业资质管理规定/versions/2022-04-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%85%AC%E8%B7%AF%E6%B0%B4%E8%BF%90%E5%B7%A5%E7%A8%8B%E7%9B%91%E7%90%86%E4%BC%81%E4%B8%9A%E8%B5%84%E8%B4%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2022-04-03.md",
+ "verification": "official",
+ "preamble": [
+  "（2022年4月3日交通运输部令2022年第12号公布 自2022年6月1日起施行）"
  ],
  "articles": [
   {

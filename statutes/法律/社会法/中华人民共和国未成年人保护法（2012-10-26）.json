@@ -15,15 +15,15 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY3NDY0MzA2ODE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf746430681",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国未成年人保护法（2012）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4%E6%B3%95%EF%BC%882012%EF%BC%89.md",
+ "sourcePath": "corpus/法律/中华人民共和国未成年人保护法/versions/2012-10-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BF%9D%E6%8A%A4%E6%B3%95/versions/2012-10-26.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国未成年人保护法",
-  "(1991年9月4日第七届全国人民代表大会常务委员会第二十一次会议通过　2006年12月29日第十届全国人民代表大会常务委员会第二十五次会议修订　根据2012年10月26日第十一届全国人民代表大会常务委员会第二十九次会议《关于修改\\<中华人民共和国未成年人保护法\\>的决定》修正)",
+  "（1991年9月4日第七届全国人民代表大会常务委员会第二十一次会议通过　2006年12月29日第十届全国人民代表大会常务委员会第二十五次会议修订　根据2012年10月26日第十一届全国人民代表大会常务委员会第二十九次会议《关于修改〈中华人民共和国未成年人保护法〉的决定》修正）",
   "目　　录"
  ],
  "articles": [
@@ -54,7 +54,7 @@
   {
    "number": 5,
    "label": "第五条",
-   "text": "第五条 保护未成年人的工作，应当遵循下列原则:\n（一）尊重未成年人的人格尊严；\n（二）适应未成年人身心发展的规律和特点；\n（三）教育与保护相结合。",
+   "text": "第五条 保护未成年人的工作，应当遵循下列原则：\n（一）尊重未成年人的人格尊严；\n（二）适应未成年人身心发展的规律和特点；\n（三）教育与保护相结合。",
    "chapter": "第一章 总则"
   },
   {

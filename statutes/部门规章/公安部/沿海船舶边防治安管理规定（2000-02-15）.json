@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-fc56d1a013fbe8ca265e90d6",
+ "id": "cnlaw-4c181d2a2e455ffa2b5d82f4",
  "title": "沿海船舶边防治安管理规定",
  "shortName": "沿海船舶边防治安管理规定",
  "citationTitle": "《沿海船舶边防治安管理规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第47号",
  "publishedOn": "2000-02-15",
- "effectiveFrom": "2000-02-15",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "2000-05-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712928.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/沿海船舶边防治安管理规定(2000-02-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E6%B2%BF%E6%B5%B7%E8%88%B9%E8%88%B6%E8%BE%B9%E9%98%B2%E6%B2%BB%E5%AE%89%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282000-02-15%29.md",
- "header": [
-  "2000年2月15日 公安部令第47号发布",
-  "2000年5月1日 施行"
+ "sourcePath": "corpus/部门规章/公安部/沿海船舶边防治安管理规定/versions/2000-02-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E6%B2%BF%E6%B5%B7%E8%88%B9%E8%88%B6%E8%BE%B9%E9%98%B2%E6%B2%BB%E5%AE%89%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2000-02-15.md",
+ "verification": "official",
+ "preamble": [
+  "(2000年2月15日公安部令第47号发布 自2000年5月1日起施行)"
  ],
  "articles": [
   {

@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-faf41d3cf5cc245d6f035a2a",
+ "id": "cnlaw-2cfc0acf32f6249a939e9fc5",
  "title": "水行政许可实施办法",
  "shortName": "水行政许可实施办法",
  "citationTitle": "《水行政许可实施办法》",
  "level": "部门规章",
  "issuer": "水利部",
+ "office": "水利部",
+ "docType": "部门规章",
+ "docNumber": "水利部令第23号",
  "publishedOn": "2005-07-08",
  "effectiveFrom": "2005-07-08",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2005-07/08/content_5712300.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/水利部/水行政许可实施办法(2005-07-08).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282005-07-08%29.md",
- "header": [
-  "2005年7月8日 水利部令第23号发布 自发布之日施行"
+ "sourcePath": "corpus/部门规章/水利部/水行政许可实施办法/versions/2005-07-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2005-07-08.md",
+ "verification": "official",
+ "preamble": [
+  "（2005年7月8日水利部令第23号发布 　自发布之日起施行）"
  ],
  "articles": [
   {

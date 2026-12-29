@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE4MGUwYTYxMzAxODExZTI2MjRhNTFlOWE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff80818180e0a61301811e2624a51e9a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/旅馆业治安管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%97%85%E9%A6%86%E4%B8%9A%E6%B2%BB%E5%AE%89%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/旅馆业治安管理办法/versions/2022-03-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%97%85%E9%A6%86%E4%B8%9A%E6%B2%BB%E5%AE%89%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2022-03-29.md",
+ "verification": "official",
  "preamble": [
-  "旅馆业治安管理办法",
   "（1987年9月23日国务院批准　1987年11月10日公安部发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第一次修订　根据2020年11月29日《国务院关于修改和废止部分行政法规的决定》第二次修订　根据2022年3月29日《国务院关于修改和废止部分行政法规的决定》第三次修订）"
  ],
  "articles": [

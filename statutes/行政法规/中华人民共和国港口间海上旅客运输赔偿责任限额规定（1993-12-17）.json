@@ -12,15 +12,14 @@
  "effectiveFromBasis": "publication",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTFkMWM5NjE3ZmM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f411d1c9617fc",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国港口间海上旅客运输赔偿责任限额规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B8%AF%E5%8F%A3%E9%97%B4%E6%B5%B7%E4%B8%8A%E6%97%85%E5%AE%A2%E8%BF%90%E8%BE%93%E8%B5%94%E5%81%BF%E8%B4%A3%E4%BB%BB%E9%99%90%E9%A2%9D%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国港口间海上旅客运输赔偿责任限额规定/versions/1993-12-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B8%AF%E5%8F%A3%E9%97%B4%E6%B5%B7%E4%B8%8A%E6%97%85%E5%AE%A2%E8%BF%90%E8%BE%93%E8%B5%94%E5%81%BF%E8%B4%A3%E4%BB%BB%E9%99%90%E9%A2%9D%E8%A7%84%E5%AE%9A/versions/1993-12-17.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国港口间",
-  "海上旅客运输赔偿责任限额规定",
   "(1993年11月20日国务院批准　1993年12月17日交通部令第6号发布　自1994年1月1日起施行)"
  ],
  "articles": [

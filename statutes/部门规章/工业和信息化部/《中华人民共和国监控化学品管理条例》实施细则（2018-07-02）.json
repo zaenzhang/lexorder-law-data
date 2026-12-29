@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-346df504aea29c8dfecd9184",
+ "id": "cnlaw-e698f5f3042558b606b9fce7",
  "title": "《中华人民共和国监控化学品管理条例》实施细则",
  "shortName": "《中华人民共和国监控化学品管理条例》实施细则",
  "citationTitle": "《《中华人民共和国监控化学品管理条例》实施细则》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国工业和信息化部令第48号",
  "publishedOn": "2018-07-02",
  "effectiveFrom": "2019-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722691.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/《监控化学品管理条例》实施细则(2018-07-02).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E3%80%8A%E7%9B%91%E6%8E%A7%E5%8C%96%E5%AD%A6%E5%93%81%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%E3%80%8B%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99%282018-07-02%29.md",
- "header": [
-  "2018年7月2日 中华人民共和国工业和信息化部令第48号公布",
-  "2019年1月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/《中华人民共和国监控化学品管理条例》实施细则/versions/2018-07-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%9B%91%E6%8E%A7%E5%8C%96%E5%AD%A6%E5%93%81%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%E3%80%8B%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99/versions/2018-07-02.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年7月2日中华人民共和国工业和信息化部令第48号公布。自2019年1月1日起施行。）"
  ],
  "articles": [
   {

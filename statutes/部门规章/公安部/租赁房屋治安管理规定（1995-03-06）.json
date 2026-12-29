@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-3ff4de403a78c42ceff9e768",
+ "id": "cnlaw-b1cf050457a91b015cb54006",
  "title": "租赁房屋治安管理规定",
  "shortName": "租赁房屋治安管理规定",
  "citationTitle": "《租赁房屋治安管理规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第24号",
  "publishedOn": "1995-03-06",
  "effectiveFrom": "1995-03-06",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712878.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/租赁房屋治安管理规定(1995-03-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E7%A7%9F%E8%B5%81%E6%88%BF%E5%B1%8B%E6%B2%BB%E5%AE%89%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%281995-03-06%29.md",
- "header": [
-  "1995年3月6日 公安部令第24号发布 自发布之日施行"
+ "sourcePath": "corpus/部门规章/公安部/租赁房屋治安管理规定/versions/1995-03-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E7%A7%9F%E8%B5%81%E6%88%BF%E5%B1%8B%E6%B2%BB%E5%AE%89%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1995-03-06.md",
+ "verification": "official",
+ "preamble": [
+  "(1995年3月6日公安部令第24号发布 自发布之日起施行)"
  ],
  "articles": [
   {

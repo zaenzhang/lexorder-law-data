@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-20b1bf4b65a6cc5957145372",
+ "id": "cnlaw-38151f3078423f882d8b9f8e",
  "title": "地震行政法制监督规定",
  "shortName": "地震行政法制监督规定",
  "citationTitle": "《地震行政法制监督规定》",
  "level": "部门规章",
  "issuer": "中国地震局",
+ "office": "中国地震局",
+ "docType": "部门规章",
+ "docNumber": "中国地震局令第5号",
  "publishedOn": "2000-01-18",
  "effectiveFrom": "2000-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2009-06/05/content_5720154.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国地震局/地震行政法制监督规定(2000-01-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E9%9C%87%E5%B1%80/%E5%9C%B0%E9%9C%87%E8%A1%8C%E6%94%BF%E6%B3%95%E5%88%B6%E7%9B%91%E7%9D%A3%E8%A7%84%E5%AE%9A%282000-01-18%29.md",
- "header": [
-  "2000年1月18日 中国地震局令第5号公布",
-  "2000年3月1日 施行"
+ "sourcePath": "corpus/部门规章/中国地震局/地震行政法制监督规定/versions/2000-01-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E9%9C%87%E5%B1%80/%E5%9C%B0%E9%9C%87%E8%A1%8C%E6%94%BF%E6%B3%95%E5%88%B6%E7%9B%91%E7%9D%A3%E8%A7%84%E5%AE%9A/versions/2000-01-18.md",
+ "verification": "official",
+ "preamble": [
+  "(2000年1月18日中国地震局令第5号公布 自2000年3月1日起施行)"
  ],
  "articles": [
   {

@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff541ea01a0ae6f2e813c14&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B3%A8%E5%86%8C%E5%BB%BA%E7%AD%91%E5%B8%88%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff541ea01a0ae6f2e813c14",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国注册建筑师条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B3%A8%E5%86%8C%E5%BB%BA%E7%AD%91%E5%B8%88%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国注册建筑师条例/versions/2026-01-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B3%A8%E5%86%8C%E5%BB%BA%E7%AD%91%E5%B8%88%E6%9D%A1%E4%BE%8B/versions/2026-01-30.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国注册建筑师条例",
   "（1995年9月23日中华人民共和国国务院令第184号发布　根据2019年4月23日《国务院关于修改部分行政法规的决定》第一次修订　根据2026年1月30日《国务院关于修改和废止部分行政法规的决定》第二次修订）"
  ],
  "articles": [
@@ -27,37 +27,37 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了加强对注册建筑师的管理，提高建筑设计质量与水平，保障公民生命和财产安全，维护社会公共利益，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本条例所称注册建筑师，是指依法取得注册建筑师证书并从事房屋建筑设计及相关业务的人员。\n注册建筑师分为一级注册建筑师和二级注册建筑师。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 注册建筑师的考试、注册和执业，适用本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国务院建设行政主管部门、人事行政主管部门和省、自治区、直辖市人民政府建设行政主管部门、人事行政主管部门依照本条例的规定对注册建筑师的考试、注册和执业实施指导和监督。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 全国注册建筑师管理委员会和省、自治区、直辖市注册建筑师管理委员会，依照本条例的规定负责注册建筑师的考试和注册的具体工作。\n全国注册建筑师管理委员会由国务院建设行政主管部门、人事行政主管部门、其他有关行政主管部门的代表和建筑设计专家组成。\n省、自治区、直辖市注册建筑师管理委员会由省、自治区、直辖市建设行政主管部门、人事行政主管部门、其他有关行政主管部门的代表和建筑设计专家组成。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 注册建筑师可以组建注册建筑师协会，维护会员的合法权益。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
@@ -141,31 +141,31 @@
    "number": 20,
    "label": "第二十条",
    "text": "第二十条 注册建筑师的执业范围：\n（一）建筑设计；\n（二）建筑设计技术咨询；\n（三）建筑物调查与鉴定；\n（四）对本人主持设计的项目进行施工指导和监督；\n（五）国务院建设行政主管部门规定的其他业务。",
-   "chapter": "第三章 执 业"
+   "chapter": "第三章 执业"
   },
   {
    "number": 21,
    "label": "第二十一条",
    "text": "第二十一条 注册建筑师执行业务，应当加入建筑设计单位。\n建筑设计单位的资质等级及其业务范围，由国务院建设行政主管部门规定。",
-   "chapter": "第三章 执 业"
+   "chapter": "第三章 执业"
   },
   {
    "number": 22,
    "label": "第二十二条",
    "text": "第二十二条 一级注册建筑师的执业范围不受建筑规模和工程复杂程度的限制。二级注册建筑师的执业范围不得超越国家规定的建筑规模和工程复杂程度。",
-   "chapter": "第三章 执 业"
+   "chapter": "第三章 执业"
   },
   {
    "number": 23,
    "label": "第二十三条",
    "text": "第二十三条 注册建筑师执行业务，由建筑设计单位统一接受委托并统一收费。",
-   "chapter": "第三章 执 业"
+   "chapter": "第三章 执业"
   },
   {
    "number": 24,
    "label": "第二十四条",
    "text": "第二十四条 因设计质量造成的经济损失，由建筑设计单位承担赔偿责任；建筑设计单位有权向签字的注册建筑师追偿。",
-   "chapter": "第三章 执 业"
+   "chapter": "第三章 执业"
   },
   {
    "number": 25,
@@ -231,19 +231,19 @@
    "number": 35,
    "label": "第三十五条",
    "text": "第三十五条 本条例所称建筑设计单位，包括专门从事建筑设计的工程设计单位和其他从事建筑设计的工程设计单位。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 36,
    "label": "第三十六条",
    "text": "第三十六条 外国人申请参加中国注册建筑师全国统一考试和注册以及外国建筑师申请在中国境内执行注册建筑师业务，按照对等原则办理。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 37,
    "label": "第三十七条",
    "text": "第三十七条 本条例自发布之日起施行。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   }
  ]
 }

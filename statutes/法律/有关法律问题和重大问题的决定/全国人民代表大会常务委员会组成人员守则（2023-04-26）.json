@@ -12,14 +12,14 @@
  "effectiveFrom": "2023-04-26",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE4NzIxN2Y2ZTAxODdiZGM5M2I1MTQwMzA%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff80818187217f6e0187bdc93b514030",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/有关法律问题和重大问题的决定/全国人民代表大会常务委员会组成人员守则.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%9C%89%E5%85%B3%E6%B3%95%E5%BE%8B%E9%97%AE%E9%A2%98%E5%92%8C%E9%87%8D%E5%A4%A7%E9%97%AE%E9%A2%98%E7%9A%84%E5%86%B3%E5%AE%9A/%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E7%BB%84%E6%88%90%E4%BA%BA%E5%91%98%E5%AE%88%E5%88%99.md",
+ "sourcePath": "corpus/法律/全国人民代表大会常务委员会组成人员守则/versions/2023-04-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E7%BB%84%E6%88%90%E4%BA%BA%E5%91%98%E5%AE%88%E5%88%99/versions/2023-04-26.md",
+ "verification": "official",
  "preamble": [
-  "全国人民代表大会常务委员会组成人员守则",
   "（1993年7月2日第八届全国人民代表大会常务委员会第二次会议通过　2023年4月26日第十四届全国人民代表大会常务委员会第二次会议修订）"
  ],
  "articles": [
@@ -36,7 +36,7 @@
   {
    "number": 3,
    "label": "第三条",
-   "text": "第三条 常务委员会组成人员应当坚持中国共产党的领导，坚持以马克思列宁主义、毛泽东思想、邓小平理论、\"三个代表\"重要思想、科学发展观、习近平新时代中国特色社会主义思想为指导，依照宪法和法律规定履行职责、开展工作。\n常务委员会组成人员应当旗帜鲜明讲政治，坚决维护党中央权威和集中统一领导，深刻领悟\"两个确立\"的决定性意义，增强\"四个意识\"、坚定\"四个自信\"、做到\"两个维护\"，自觉在思想上政治上行动上同以习近平同志为核心的党中央保持高度一致，把党的领导贯彻落实到人大工作各方面全过程。"
+   "text": "第三条 常务委员会组成人员应当坚持中国共产党的领导，坚持以马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想为指导，依照宪法和法律规定履行职责、开展工作。\n常务委员会组成人员应当旗帜鲜明讲政治，坚决维护党中央权威和集中统一领导，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，自觉在思想上政治上行动上同以习近平同志为核心的党中央保持高度一致，把党的领导贯彻落实到人大工作各方面全过程。"
   },
   {
    "number": 4,

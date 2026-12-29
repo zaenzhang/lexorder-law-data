@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1d9cc2343a933eed5ce2975d",
+ "id": "cnlaw-14e377d2555607217c056be1",
  "title": "国家秘密定密管理规定",
  "shortName": "国家秘密定密管理规定",
  "citationTitle": "《国家秘密定密管理规定》",
  "level": "部门规章",
  "issuer": "国家保密局",
+ "office": "国家保密局",
+ "docType": "部门规章",
  "publishedOn": "2025-03-18",
  "effectiveFrom": "2025-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202506/content_7030049.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家保密局/国家秘密定密管理规定(2025-03-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E4%BF%9D%E5%AF%86%E5%B1%80/%E5%9B%BD%E5%AE%B6%E7%A7%98%E5%AF%86%E5%AE%9A%E5%AF%86%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282025-03-18%29.md",
- "header": [
-  "2025年2月17日 国家保密局局务会会议通过",
-  "2025年3月18日 国家保密局令2025年第1号公布",
-  "2025年5月1日 施行"
+ "sourcePath": "corpus/部门规章/国家保密局/国家秘密定密管理规定/versions/2025-03-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E4%BF%9D%E5%AF%86%E5%B1%80/%E5%9B%BD%E5%AE%B6%E7%A7%98%E5%AF%86%E5%AE%9A%E5%AF%86%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2025-03-18.md",
+ "verification": "official",
+ "preamble": [
+  "（2025年2月17日国家保密局局务会会议通过，2025年3月18日国家保密局令2025年第1号公布 自2025年5月1日起施行）"
  ],
  "articles": [
   {

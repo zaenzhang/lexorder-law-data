@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5f258761443f9859408e051f",
+ "id": "cnlaw-620cb496c1868b4c8dcf1e8b",
  "title": "建筑施工特种作业人员管理规定",
  "shortName": "建筑施工特种作业人员管理规定",
  "citationTitle": "《建筑施工特种作业人员管理规定》",
  "level": "部门规章",
  "issuer": "住房和城乡建设部",
+ "office": "住房和城乡建设部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国住房和城乡建设部令第60号",
  "publishedOn": "2025-12-17",
  "effectiveFrom": "2026-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202601/content_7053933.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/住房和城乡建设部/建筑施工特种作业人员管理规定(2025-12-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E5%BB%BA%E7%AD%91%E6%96%BD%E5%B7%A5%E7%89%B9%E7%A7%8D%E4%BD%9C%E4%B8%9A%E4%BA%BA%E5%91%98%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282025-12-17%29.md",
- "header": [
-  "2025年12月17日 中华人民共和国住房和城乡建设部令第60号公布",
-  "2026年6月1日 施行"
+ "sourcePath": "corpus/部门规章/住房和城乡建设部/建筑施工特种作业人员管理规定/versions/2025-12-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E5%BB%BA%E7%AD%91%E6%96%BD%E5%B7%A5%E7%89%B9%E7%A7%8D%E4%BD%9C%E4%B8%9A%E4%BA%BA%E5%91%98%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2025-12-17.md",
+ "verification": "official",
+ "preamble": [
+  "（2025年12月17日中华人民共和国住房和城乡建设部令第60号公布　自2026年6月1日起施行）"
  ],
  "articles": [
   {

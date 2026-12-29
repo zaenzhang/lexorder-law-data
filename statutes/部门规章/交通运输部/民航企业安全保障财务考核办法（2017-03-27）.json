@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5b811c04a9bf20f4a8f16c82",
+ "id": "cnlaw-6495efe103d70762985544e7",
  "title": "民航企业安全保障财务考核办法",
  "shortName": "民航企业安全保障财务考核办法",
  "citationTitle": "《民航企业安全保障财务考核办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第7号",
  "publishedOn": "2017-03-27",
  "effectiveFrom": "2017-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-03/27/content_5717887.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/民航企业安全保障财务考核办法(2017-03-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E8%88%AA%E4%BC%81%E4%B8%9A%E5%AE%89%E5%85%A8%E4%BF%9D%E9%9A%9C%E8%B4%A2%E5%8A%A1%E8%80%83%E6%A0%B8%E5%8A%9E%E6%B3%95%282017-03-27%29.md",
- "header": [
-  "2017年3月27日 交通运输部令第7号公布",
-  "2017年5月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/民航企业安全保障财务考核办法/versions/2017-03-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E8%88%AA%E4%BC%81%E4%B8%9A%E5%AE%89%E5%85%A8%E4%BF%9D%E9%9A%9C%E8%B4%A2%E5%8A%A1%E8%80%83%E6%A0%B8%E5%8A%9E%E6%B3%95/versions/2017-03-27.md",
+ "verification": "official",
+ "preamble": [
+  "(2017年3月27日交通运输部令第7号公布 自2017年5月1日起施行)"
  ],
  "articles": [
   {

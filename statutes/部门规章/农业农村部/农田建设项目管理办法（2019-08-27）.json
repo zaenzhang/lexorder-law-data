@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0cbf1c686d5708509d58b35e",
+ "id": "cnlaw-76742b91ed1c7e92bcf4afbe",
  "title": "农田建设项目管理办法",
  "shortName": "农田建设项目管理办法",
  "citationTitle": "《农田建设项目管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2019-08-27",
  "effectiveFrom": "2019-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2019/content_5449659.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农田建设项目管理办法(2019-08-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E7%94%B0%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282019-08-27%29.md",
- "header": [
-  "2019年8月27日 农业农村部令2019年第4号公布",
-  "2019年10月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/农业农村部/农田建设项目管理办法/versions/2019-08-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E7%94%B0%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-08-27.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为规范农田建设项目管理，确保项目建设质量，实现项目预期目标，依据《中华人民共和国农业法》《基本农田保护条例》《政府投资条例》等法律、行政法规，制定本办法。",
+   "text": "第一条 为规范农田建设项目管理，确保项目建设质量，实现项目预期目标，依据《中华人民共和国农业法》、《基本农田保护条例》、《政府投资条例》等法律、行政法规，制定本办法。",
    "chapter": "第一章 总则"
   },
   {
@@ -119,7 +119,7 @@
   {
    "number": 17,
    "label": "第十七条",
-   "text": "第十七条 农田建设项目应按照批复的初步设计文件和年度实施计划组织实施，按期完工，并达到项目设计目标。建设期一般为1—2年。",
+   "text": "第十七条 农田建设项目应按照批复的初步设计文件和年度实施计划组织实施，按期完工，并达到项目设计目标。建设期一般为1-2年。",
    "chapter": "第四章 组织实施"
   },
   {

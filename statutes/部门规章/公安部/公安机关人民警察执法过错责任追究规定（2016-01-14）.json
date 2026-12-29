@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e25aa0afd5c827d0353730f5",
+ "id": "cnlaw-e65a8ba9b259eca3134ae8da",
  "title": "公安机关人民警察执法过错责任追究规定",
  "shortName": "公安机关人民警察执法过错责任追究规定",
  "citationTitle": "《公安机关人民警察执法过错责任追究规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
  "publishedOn": "2016-01-14",
  "effectiveFrom": "2016-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2016/content_5067924.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/公安机关人民警察执法过错责任追究规定(2016-01-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E6%89%A7%E6%B3%95%E8%BF%87%E9%94%99%E8%B4%A3%E4%BB%BB%E8%BF%BD%E7%A9%B6%E8%A7%84%E5%AE%9A%282016-01-14%29.md",
- "header": [
-  "2016年1月14日 公安部令第138号发布",
-  "2016年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/公安部/公安机关人民警察执法过错责任追究规定/versions/2016-01-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E6%89%A7%E6%B3%95%E8%BF%87%E9%94%99%E8%B4%A3%E4%BB%BB%E8%BF%BD%E7%A9%B6%E8%A7%84%E5%AE%9A/versions/2016-01-14.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -173,7 +173,7 @@
   {
    "number": 26,
    "label": "第二十六条",
-   "text": "第二十六条 被追究执法过错责任的公安机关人民警察及其所属部门不服执法过错责任追究的，可以在收到执法过错责任追究决定之日起五日内向作出决定的公安机关或者上一级公安机关申诉；接受申诉的公安机关应当认真核实，并在三十日内作出最终决定。法律、法规另有规定的，按照有关规定办理。",
+   "text": "第二十六条 被追究执法过错责任的公安机关人民警察及其所属部门不服执法过错责任追究的，可以在收到执法过错责任追究决定之日起5日内向作出决定的公安机关或者上一级公安机关申诉；接受申诉的公安机关应当认真核实，并在30日内作出最终决定。法律、法规另有规定的，按照有关规定办理。",
    "chapter": "第四章 执法过错责任追究的程序"
   },
   {

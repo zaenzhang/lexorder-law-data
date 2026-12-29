@@ -5,64 +5,62 @@
  "shortName": "政务数据共享条例",
  "citationTitle": "《政务数据共享条例》",
  "level": "行政法规",
- "office": "国务院",
+ "office": "待核验",
  "docType": "行政法规",
  "publishedOn": "2025-05-28",
  "effectiveFrom": "2025-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181971b86bf019762f8ffd5005e&fileId=&type=&title=%E6%94%BF%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%85%B1%E4%BA%AB%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181971b86bf019762f8ffd5005e",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/政务数据共享条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%94%BF%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%85%B1%E4%BA%AB%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "政务数据共享条例"
- ],
+ "sourcePath": "corpus/行政法规/政务数据共享条例/versions/2025-05-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%94%BF%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%85%B1%E4%BA%AB%E6%9D%A1%E4%BE%8B/versions/2025-05-28.md",
+ "verification": "unverified",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了推进政务数据安全有序高效共享利用，提升政府数字化治理能力和政务服务效能，全面建设数字政府，根据《中华人民共和国网络安全法》、《中华人民共和国数据安全法》、《中华人民共和国个人信息保护法》等法律，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 政府部门和法律、法规授权的具有管理公共事务职能的组织（以下统称政府部门）之间政务数据共享以及相关安全、监督、管理等工作，适用本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 本条例所称政务数据，是指政府部门在依法履行职责过程中收集和产生的各类数据，但不包括属于国家秘密、工作秘密的数据。\n本条例所称政务数据共享，是指政府部门因依法履行职责需要，使用其他政府部门的政务数据或者为其他政府部门提供政务数据的行为。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 政务数据共享工作应当坚持中国共产党的领导，贯彻总体国家安全观，统筹发展和安全，遵循统筹协调、标准统一、依法共享、合理使用、安全可控的原则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 开展政务数据共享工作，应当遵守法律法规，履行政务数据安全保护义务，不得危害国家安全、公共利益，不得损害公民、法人和其他组织的合法权益。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国家建立政务数据共享标准体系，推进政务数据共享工作标准化、规范化。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 国家鼓励政务数据共享领域的管理创新、机制创新和技术创新，持续提升政务数据共享效率、应用水平和安全保障能力。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -278,13 +276,13 @@
    "number": 43,
    "label": "第四十三条",
    "text": "第四十三条 国家推动政府部门与其他国家机关参照本条例规定根据各自履行职责需要开展数据共享。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   },
   {
    "number": 44,
    "label": "第四十四条",
    "text": "第四十四条 本条例自2025年8月1日起施行。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   }
  ]
 }

@@ -1,29 +1,32 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0422a5e54c51f1fed22ea0b1",
+ "id": "cnlaw-60eb1326399be0fefdeb88d7",
  "title": "民用航空货物运输管理规定",
  "shortName": "民用航空货物运输管理规定",
  "citationTitle": "《民用航空货物运输管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2024-06-19",
  "effectiveFrom": "2024-12-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11526/202408/content_6969182.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/民用航空货物运输管理规定(2024-06-19).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E8%B4%A7%E7%89%A9%E8%BF%90%E8%BE%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282024-06-19%29.md",
- "header": [
-  "2024年6月19日 交通运输部令2024年第8号公布",
-  "2024年12月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/民用航空货物运输管理规定/versions/2024-06-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E8%B4%A7%E7%89%A9%E8%BF%90%E8%BE%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2024-06-19.md",
+ "verification": "official",
+ "preamble": [
+  "（2024年6月14日经交通运输部第12次部务会议通过　2024年6月19日交通运输部令2024年第8号公布　自2024年12月1日起施行）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了规范民用航空货物运输管理，保障民用航空运输安全，促进民用航空货物运输发展，根据《中华人民共和国民用航空法》《中华人民共和国安全生产法》《民用机场管理条例》等法律、行政法规，制定本规定。",
+   "text": "第一条 为了规范民用航空货物运输管理，保障民用航空运输安全，促进民用航空货物运输发展，根据《中华人民共和国民用航空法》、《中华人民共和国安全生产法》、《民用机场管理条例》等法律、行政法规，制定本规定。",
    "chapter": "第一章 总则"
   },
   {

@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-57c87581f92582b9b8f7b137",
+ "id": "cnlaw-f775f6277b088da548261ba8",
  "title": "学位论文作假行为处理办法",
  "shortName": "学位论文作假行为处理办法",
  "citationTitle": "《学位论文作假行为处理办法》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国教育部令第34号",
  "publishedOn": "2012-11-13",
  "effectiveFrom": "2013-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2012-11/13/content_5713384.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/学位论文作假行为处理办法(2012-11-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E4%BD%9C%E5%81%87%E8%A1%8C%E4%B8%BA%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95%282012-11-13%29.md",
- "header": [
-  "2012年11月13日 中华人民共和国教育部令第34号公布",
-  "2013年1月1日 施行"
+ "sourcePath": "corpus/部门规章/教育部/学位论文作假行为处理办法/versions/2012-11-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E4%BD%9C%E5%81%87%E8%A1%8C%E4%B8%BA%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95/versions/2012-11-13.md",
+ "verification": "official",
+ "preamble": [
+  "（2012年11月13日中华人民共和国教育部令第34号公布　自2013年1月1日起施行）"
  ],
  "articles": [
   {

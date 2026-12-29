@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff54ab801a0ae8cb4462d0e&fileId=&type=&title=%20%E5%85%A8%E5%9B%BD%E6%B1%A1%E6%9F%93%E6%BA%90%E6%99%AE%E6%9F%A5%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff54ab801a0ae8cb4462d0e",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/全国污染源普查条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%85%A8%E5%9B%BD%E6%B1%A1%E6%9F%93%E6%BA%90%E6%99%AE%E6%9F%A5%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/全国污染源普查条例/versions/2026-08-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%85%A8%E5%9B%BD%E6%B1%A1%E6%9F%93%E6%BA%90%E6%99%AE%E6%9F%A5%E6%9D%A1%E4%BE%8B/versions/2026-08-08.md",
+ "verification": "official",
  "preamble": [
-  "全国污染源普查条例",
   "（2007年10月9日中华人民共和国国务院令第508号公布　根据2019年3月2日《国务院关于修改部分行政法规的决定》第一次修订　根据2026年8月8日《国务院关于修改和废止部分行政法规的决定》第二次修订）"
  ],
  "articles": [
@@ -27,43 +27,43 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了科学、有效地组织实施全国污染源普查，保障污染源普查数据的准确性和及时性，根据《中华人民共和国生态环境法典》和《中华人民共和国统计法》，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 污染源普查的任务是，掌握各类污染源的数量、行业和地区分布情况，了解主要污染物的产生、排放和处理情况，建立健全重点污染源档案、污染源信息数据库和环境统计平台，为制定经济社会发展和环境保护政策、规划提供依据。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 本条例所称污染源，是指因生产、生活和其他活动向环境排放污染物或者对环境产生不良影响的场所、设施、装置以及其他污染发生源。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 污染源普查按照全国统一领导、部门分工协作、地方分级负责、各方共同参与的原则组织实施。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 污染源普查所需经费，由中央和地方各级人民政府共同负担，并列入相应年度的财政预算，按时拨付，确保足额到位。\n污染源普查经费应当统一管理，专款专用，严格控制支出。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 全国污染源普查每10年进行1次，标准时点为普查年份的12月31日。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 报刊、广播、电视和互联网等新闻媒体，应当及时开展污染源普查工作的宣传报道。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -267,13 +267,13 @@
    "number": 41,
    "label": "第四十一条",
    "text": "第四十一条 军队、武装警察部队的污染源普查工作，由中国人民解放军总后勤部按照国家统一规定和要求组织实施。\n新疆生产建设兵团的污染源普查工作，由新疆生产建设兵团按照国家统一规定和要求组织实施。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 42,
    "label": "第四十二条",
    "text": "第四十二条 本条例自公布之日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

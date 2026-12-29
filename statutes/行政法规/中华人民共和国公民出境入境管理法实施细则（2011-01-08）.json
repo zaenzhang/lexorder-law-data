@@ -12,15 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTQzYWU0MzFmNWY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4143ae431f5f",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国公民出境入境管理法实施细则.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%AC%E6%B0%91%E5%87%BA%E5%A2%83%E5%85%A5%E5%A2%83%E7%AE%A1%E7%90%86%E6%B3%95%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国公民出境入境管理法实施细则/versions/2011-01-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%AC%E6%B0%91%E5%87%BA%E5%A2%83%E5%85%A5%E5%A2%83%E7%AE%A1%E7%90%86%E6%B3%95%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99/versions/2011-01-08.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国公民",
-  "出境入境管理法实施细则",
   "(1986年12月3日国务院批准　1986年12月26日公安部、外交部、交通部发布　1994年7月13日国务院批准第一次修订　1994年7月15日公安部、外交部、交通部发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第二次修订)"
  ],
  "articles": [
@@ -33,7 +32,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 本实施细则适用于中国公民因私事出境、入境。所称\"私事\"，是指：定居、探亲、访友、继承财产、留学、就业、旅游和其他非公务活动。",
+   "text": "第二条 本实施细则适用于中国公民因私事出境、入境。所称“私事”，是指：定居、探亲、访友、继承财产、留学、就业、旅游和其他非公务活动。",
    "chapter": "第一章 总则"
   },
   {
@@ -117,7 +116,7 @@
   {
    "number": 16,
    "label": "第十六条",
-   "text": "第十六条 中国公民出境入境的主要证件------中华人民共和国护照和中华人民共和国旅行证由持证人保存、使用。除公安机关和原发证机关有权依法吊销、收缴证件以及人民检察院、人民法院有权依法扣留证件外，其他任何机关、团体和企业、事业单位或者个人不得扣留证件。",
+   "text": "第十六条 中国公民出境入境的主要证件——中华人民共和国护照和中华人民共和国旅行证由持证人保存、使用。除公安机关和原发证机关有权依法吊销、收缴证件以及人民检察院、人民法院有权依法扣留证件外，其他任何机关、团体和企业、事业单位或者个人不得扣留证件。",
    "chapter": "第五章 证件管理"
   },
   {

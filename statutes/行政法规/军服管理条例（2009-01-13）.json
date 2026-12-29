@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOThiZDAxNmY0MjRkYjczYzA0OWM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f424db73c049c",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/军服管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%86%9B%E6%9C%8D%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/军服管理条例/versions/2009-01-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%86%9B%E6%9C%8D%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2009-01-13.md",
+ "verification": "unverified",
  "preamble": [
-  "军服管理条例",
   "(2009年1月13日中华人民共和国国务院、中华人民共和国中央军事委员会令第547号公布　自2009年3月1日起施行)"
  ],
  "articles": [
@@ -71,7 +71,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 禁止买卖、出租或者擅自出借、赠送军服。\n禁止使用军服和中国人民解放军曾经装备的制式服装从事经营活动。\n禁止以\"军需\"、\"军服\"、\"军品\"等用语招揽顾客。"
+   "text": "第十条 禁止买卖、出租或者擅自出借、赠送军服。\n禁止使用军服和中国人民解放军曾经装备的制式服装从事经营活动。\n禁止以“军需”、“军服”、“军品”等用语招揽顾客。"
   },
   {
    "number": 11,
@@ -96,7 +96,7 @@
   {
    "number": 15,
    "label": "第十五条",
-   "text": "第十五条 违反本条例规定，使用军服和中国人民解放军曾经装备的制式服装从事经营活动，或者以\"军需\"、\"军服\"、\"军品\"等用语招揽顾客的，由工商行政管理部门责令改正，没收违法物品和违法所得，并处2000元以上2万元以下的罚款；拒不改正的，责令停业整顿。"
+   "text": "第十五条 违反本条例规定，使用军服和中国人民解放军曾经装备的制式服装从事经营活动，或者以“军需”、“军服”、“军品”等用语招揽顾客的，由工商行政管理部门责令改正，没收违法物品和违法所得，并处2000元以上2万元以下的罚款；拒不改正的，责令停业整顿。"
   },
   {
    "number": 16,

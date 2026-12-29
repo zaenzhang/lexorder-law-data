@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-3c2881a5a467e03103f05db1",
+ "id": "cnlaw-bd54c341fb34cedaad31b9d3",
  "title": "金融企业国有资本保值增值结果确认暂行办法",
  "shortName": "金融企业国有资本保值增值结果确认暂行办法",
  "citationTitle": "《金融企业国有资本保值增值结果确认暂行办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2007-01-11",
  "effectiveFrom": "2007-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2007-01/11/content_5717174.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/金融企业国有资本保值增值结果确认暂行办法(2007-01-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E9%87%91%E8%9E%8D%E4%BC%81%E4%B8%9A%E5%9B%BD%E6%9C%89%E8%B5%84%E6%9C%AC%E4%BF%9D%E5%80%BC%E5%A2%9E%E5%80%BC%E7%BB%93%E6%9E%9C%E7%A1%AE%E8%AE%A4%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282007-01-11%29.md",
- "header": [
-  "2007年1月11日 财政部财政部令第43号公布",
-  "2007年3月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/金融企业国有资本保值增值结果确认暂行办法/versions/2007-01-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E9%87%91%E8%9E%8D%E4%BC%81%E4%B8%9A%E5%9B%BD%E6%9C%89%E8%B5%84%E6%9C%AC%E4%BF%9D%E5%80%BC%E5%A2%9E%E5%80%BC%E7%BB%93%E6%9E%9C%E7%A1%AE%E8%AE%A4%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2007-01-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2007-01-11财政部财政部令第43号公布　2007-03-01实施）"
  ],
  "articles": [
   {
@@ -95,7 +98,7 @@
   {
    "number": 13,
    "label": "第十三条",
-   "text": "第十三条 下列情形不计算国有资本保值增值率，直接确定国有资本保值增值结果：\n（一）国有资本年初数为负值、剔除客观增减因素后年末数为正值，国有资本保值增值结果为增值；\n（二）国有资本年初数为正值、剔除客观增减因素后年末数为负值，国有资本保值增值结果为减值；\n（三） 国有资本年初数为负值、剔除客观增减因素后年末数为负值且绝对值大于年初数，国有资本保值增值结果为减值；\n（四）国有资本年初数为负值、剔除客观增减因素后年末数为负值且绝对数小于年初数，国有资本保值增值结果为增值。",
+   "text": "第十三条 下列情形不计算国有资本保值增值率，直接确定国有资本保值增值结果：\n(一)国有资本年初数为负值、剔除客观增减因素后年末数为正值，国有资本保值增值结果为增值；\n(二)国有资本年初数为正值、剔除客观增减因素后年末数为负值，国有资本保值增值结果为减值；\n(三) 国有资本年初数为负值、剔除客观增减因素后年末数为负值且绝对值大于年初数，国有资本保值增值结果为减值；\n（四）国有资本年初数为负值、剔除客观增减因素后年末数为负值且绝对数小于年初数，国有资本保值增值结果为增值。",
    "chapter": "第二章 指标计算"
   },
   {

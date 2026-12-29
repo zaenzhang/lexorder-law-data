@@ -1,24 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5b2bd9ac543fd9ce0500c11b",
+ "id": "cnlaw-7e49dc27e4a9105af7de5bed",
  "title": "会计从业资格管理办法",
  "shortName": "会计从业资格管理办法",
  "citationTitle": "《会计从业资格管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2012-12-10",
  "effectiveFrom": "2013-07-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2016-05-11",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2012-12/10/content_5727451.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/会计从业资格管理办法(2012-12-10).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BC%9A%E8%AE%A1%E4%BB%8E%E4%B8%9A%E8%B5%84%E6%A0%BC%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282012-12-10%29.md",
+ "sourcePath": "corpus/部门规章/财政部/会计从业资格管理办法/versions/2012-12-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BC%9A%E8%AE%A1%E4%BB%8E%E4%B8%9A%E8%B5%84%E6%A0%BC%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2012-12-10.md",
+ "verification": "official",
  "preamble": [
-  "（2012-12-10财政部中华人民共和国财政部令第73号公布 2013-07-01实施）"
+  "（2012-12-10财政部中华人民共和国财政部令第73号公布　2013-07-01实施）"
  ],
  "articles": [
   {
@@ -243,5 +247,6 @@
    "text": "第三十七条 本办法自2013年7月1日起施行。财政部2005年1月22日发布的《会计从业资格管理办法》（财政部令第26号）同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

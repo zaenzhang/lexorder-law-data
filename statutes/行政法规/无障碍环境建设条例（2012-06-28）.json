@@ -14,16 +14,13 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTExNGY2MzE0ZTg%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2012/content_2182743.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/无障碍环境建设条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%97%A0%E9%9A%9C%E7%A2%8D%E7%8E%AF%E5%A2%83%E5%BB%BA%E8%AE%BE%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "无障碍环境建设条例",
-  "(2012年6月13日国务院第208次常务会议通过　2012年6月28日中华人民共和国国务院令第622号公布　自2012年8月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/无障碍环境建设条例/versions/2012-06-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%97%A0%E9%9A%9C%E7%A2%8D%E7%8E%AF%E5%A2%83%E5%BB%BA%E8%AE%BE%E6%9D%A1%E4%BE%8B/versions/2012-06-28.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -94,7 +91,7 @@
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 县级以上人民政府应当优先推进下列机构、场所的无障碍设施改造：\n(一)特殊教育、康复、社会福利等机构；\n(二)国家机关的公共服务场所；\n(三)文化、体育、医疗卫生等单位的公共服务场所；\n(四)交通运输、金融、邮政、商业、旅游等公共服务场所。",
+   "text": "第十二条 县级以上人民政府应当优先推进下列机构、场所的无障碍设施改造：\n（一）特殊教育、康复、社会福利等机构；\n（二）国家机关的公共服务场所；\n（三）文化、体育、医疗卫生等单位的公共服务场所；\n（四）交通运输、金融、邮政、商业、旅游等公共服务场所。",
    "chapter": "第二章 无障碍设施建设"
   },
   {

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-4ed1199408567dc3ca79c7d6",
+ "id": "cnlaw-6ced5851cfa91585c8255a7e",
  "title": "邮政行业统计管理办法",
  "shortName": "邮政行业统计管理办法",
  "citationTitle": "《邮政行业统计管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2013-04-12",
  "effectiveFrom": "2012-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2013-04/12/content_5717914.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/邮政行业统计管理办法(2013-04-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%82%AE%E6%94%BF%E8%A1%8C%E4%B8%9A%E7%BB%9F%E8%AE%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282013-04-12%29.md",
- "header": [
-  "2011年10月11日 交通运输部令第8号发布",
-  "2013年4月12日 交通运输部《关于修改〈邮政行业统计管理办法〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/邮政行业统计管理办法/versions/2013-04-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%82%AE%E6%94%BF%E8%A1%8C%E4%B8%9A%E7%BB%9F%E8%AE%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2013-04-12.md",
+ "verification": "official",
+ "preamble": [
+  "(2011年10月11日交通运输部令第8号发布 根据2013年4月12日交通运输部《关于修改〈邮政行业统计管理办法〉的决定》修正)"
  ],
  "articles": [
   {

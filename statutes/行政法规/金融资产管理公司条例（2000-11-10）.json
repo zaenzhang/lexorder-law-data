@@ -12,16 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTFjZDhiYzE3ZGY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2001/content_61070.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/金融资产管理公司条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%87%91%E8%9E%8D%E8%B5%84%E4%BA%A7%E7%AE%A1%E7%90%86%E5%85%AC%E5%8F%B8%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "金融资产管理公司条例",
-  "(2000年11月1日国务院第32次常务会议通过　2000年11月10日中华人民共和国国务院令第297号公布　自公布之日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/金融资产管理公司条例/versions/2000-11-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E9%87%91%E8%9E%8D%E8%B5%84%E4%BA%A7%E7%AE%A1%E7%90%86%E5%85%AC%E5%8F%B8%E6%9D%A1%E4%BE%8B/versions/2000-11-10.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -80,7 +77,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 金融资产管理公司在其收购的国有银行不良贷款范围内，管理和处置因收购国有银行不良贷款形成的资产时，可以从事下列业务活动：\n(一)追偿债务；\n(二)对所收购的不良贷款形成的资产进行租赁或者以其他形式转让、重组；\n(三)债权转股权，并对企业阶段性持股；\n(四)资产管理范围内公司的上市推荐及债券、股票承销；\n(五)发行金融债券，向金融机构借款；\n(六)财务及法律咨询，资产及项目评估；\n(七)中国人民银行、中国证券监督管理委员会批准的其他业务活动。\n金融资产管理公司可以向中国人民银行申请再贷款。",
+   "text": "第十条 金融资产管理公司在其收购的国有银行不良贷款范围内，管理和处置因收购国有银行不良贷款形成的资产时，可以从事下列业务活动：\n（一）追偿债务；\n（二）对所收购的不良贷款形成的资产进行租赁或者以其他形式转让、重组；\n（三）债权转股权，并对企业阶段性持股；\n（四）资产管理范围内公司的上市推荐及债券、股票承销；\n（五）发行金融债券，向金融机构借款；\n（六）财务及法律咨询，资产及项目评估；\n（七）中国人民银行、中国证券监督管理委员会批准的其他业务活动。\n金融资产管理公司可以向中国人民银行申请再贷款。",
    "chapter": "第二章 公司的设立和业务范围"
   },
   {
@@ -104,7 +101,7 @@
   {
    "number": 14,
    "label": "第十四条",
-   "text": "第十四条 金融资产管理公司收购不良贷款的资金来源包括：\n(一)划转中国人民银行发放给国有独资商业银行的部分再贷款；\n(二)发行金融债券。\n中国人民银行发放给国有独资商业银行的再贷款划转给金融资产管理公司，实行固定利率，年利率为2.25%。",
+   "text": "第十四条 金融资产管理公司收购不良贷款的资金来源包括：\n（一）划转中国人民银行发放给国有独资商业银行的部分再贷款；\n（二）发行金融债券。\n中国人民银行发放给国有独资商业银行的再贷款划转给金融资产管理公司，实行固定利率，年利率为2.25%。",
    "chapter": "第三章 收购不良贷款的范围、额度及资金来源"
   },
   {

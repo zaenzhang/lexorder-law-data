@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-40d3269570707f3b415bece6",
+ "id": "cnlaw-c712bdb0fe71bb065227211f",
  "title": "志愿服务记录与证明出具办法（试行）",
  "shortName": "志愿服务记录与证明出具办法（试行）",
  "citationTitle": "《志愿服务记录与证明出具办法（试行）》",
  "level": "部门规章",
  "issuer": "民政部",
+ "office": "民政部",
+ "docType": "部门规章",
  "publishedOn": "2020-12-02",
  "effectiveFrom": "2021-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5593441.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/民政部/志愿服务记录与证明出具办法（试行）(2020-12-02).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E5%BF%97%E6%84%BF%E6%9C%8D%E5%8A%A1%E8%AE%B0%E5%BD%95%E4%B8%8E%E8%AF%81%E6%98%8E%E5%87%BA%E5%85%B7%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%282020-12-02%29.md",
- "header": [
-  "2020年12月2日 民政部令第67号公布",
-  "2021年2月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/民政部/志愿服务记录与证明出具办法（试行）/versions/2020-12-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E5%BF%97%E6%84%BF%E6%9C%8D%E5%8A%A1%E8%AE%B0%E5%BD%95%E4%B8%8E%E8%AF%81%E6%98%8E%E5%87%BA%E5%85%B7%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2020-12-02.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

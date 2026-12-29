@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8fb7d30ed205c6b8d991670e",
+ "id": "cnlaw-2f5559c36190bce5723ed80b",
  "title": "独立学院设置与管理办法",
  "shortName": "独立学院设置与管理办法",
  "citationTitle": "《独立学院设置与管理办法》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2015-11-10",
  "effectiveFrom": "2008-04-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2008-02/20/content_5713376.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/独立学院设置与管理办法(2015-11-10).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E7%8B%AC%E7%AB%8B%E5%AD%A6%E9%99%A2%E8%AE%BE%E7%BD%AE%E4%B8%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282015-11-10%29.md",
- "header": [
-  "2008年2月22日 中华人民共和国教育部令第26号公布",
-  "2015年11月10日 《教育部关于废止和修改部分规章的决定》修正"
+ "sourcePath": "corpus/部门规章/教育部/独立学院设置与管理办法/versions/2015-11-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E7%8B%AC%E7%AB%8B%E5%AD%A6%E9%99%A2%E8%AE%BE%E7%BD%AE%E4%B8%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2015-11-10.md",
+ "verification": "official",
+ "preamble": [
+  "（2008年2月22日中华人民共和国教育部令第26号公布　根据2015年11月10日《教育部关于废止和修改部分规章的决定》修正）"
  ],
  "articles": [
   {

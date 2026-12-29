@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8869a203f3e6d9ff9fcc962a",
+ "id": "cnlaw-ee3625c2b8a19cffd340cf68",
  "title": "外国人在中国永久居留审批管理办法",
  "shortName": "外国人在中国永久居留审批管理办法",
  "citationTitle": "《外国人在中国永久居留审批管理办法》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部、外交部令第74号",
  "publishedOn": "2004-08-15",
  "effectiveFrom": "2004-08-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712892.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/外国人在中国永久居留审批管理办法(2004-08-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%A4%96%E5%9B%BD%E4%BA%BA%E5%9C%A8%E4%B8%AD%E5%9B%BD%E6%B0%B8%E4%B9%85%E5%B1%85%E7%95%99%E5%AE%A1%E6%89%B9%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282004-08-15%29.md",
- "header": [
-  "2004年8月15日 公安部、外交部令第74号发布 自发布之日施行"
+ "sourcePath": "corpus/部门规章/公安部/外国人在中国永久居留审批管理办法/versions/2004-08-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%A4%96%E5%9B%BD%E4%BA%BA%E5%9C%A8%E4%B8%AD%E5%9B%BD%E6%B0%B8%E4%B9%85%E5%B1%85%E7%95%99%E5%AE%A1%E6%89%B9%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2004-08-15.md",
+ "verification": "official",
+ "preamble": [
+  "(2004年8月15日公安部、外交部令第74号发布 自发布之日起施行)"
  ],
  "articles": [
   {

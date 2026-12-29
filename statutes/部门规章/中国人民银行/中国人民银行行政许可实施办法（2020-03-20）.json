@@ -1,26 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-524866407a928cad272436e1",
+ "id": "cnlaw-a0881d95df6af6d0f50b6e59",
  "title": "中国人民银行行政许可实施办法",
  "shortName": "中国人民银行行政许可实施办法",
  "citationTitle": "《中国人民银行行政许可实施办法》",
  "level": "部门规章",
  "issuer": "中国人民银行",
+ "office": "中国人民银行",
+ "docType": "部门规章",
  "publishedOn": "2020-03-20",
  "effectiveFrom": "2020-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5525095.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国人民银行/中国人民银行行政许可实施办法(2020-03-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282020-03-20%29.md",
- "header": [
-  "2020年6月1日 施行"
- ],
- "preamble": [
-  "中国人民银行行政许可实施办法 （2020年3月20日中国人民银行令〔2020〕第1号公布 自2020年6月1日起施行）"
- ],
+ "sourcePath": "corpus/部门规章/中国人民银行/中国人民银行行政许可实施办法/versions/2020-03-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2020-03-20.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

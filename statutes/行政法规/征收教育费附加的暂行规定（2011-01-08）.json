@@ -12,14 +12,14 @@
  "effectiveFromBasis": "publication",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTIzOTZmYzE5NzM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f412396fc1973",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/征收教育费附加的暂行规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%BE%81%E6%94%B6%E6%95%99%E8%82%B2%E8%B4%B9%E9%99%84%E5%8A%A0%E7%9A%84%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/征收教育费附加的暂行规定/versions/2011-01-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%BE%81%E6%94%B6%E6%95%99%E8%82%B2%E8%B4%B9%E9%99%84%E5%8A%A0%E7%9A%84%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A/versions/2011-01-08.md",
+ "verification": "official",
  "preamble": [
-  "征收教育费附加的暂行规定",
   "(1986年4月28日国务院发布　根据1990年6月7日《国务院关于修改〈征收教育费附加的暂行规定〉的决定》第一次修订　根据2005年8月20日《国务院关于修改〈征收教育费附加的暂行规定〉的决定》第二次修订　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第三次修订)"
  ],
  "articles": [
@@ -46,7 +46,7 @@
   {
    "number": 5,
    "label": "第五条",
-   "text": "第五条 教育费附加由税务机关负责征收。\n教育费附加纳入预算管理，作为教育专项资金，根据\"先收后支、列收列支、收支平衡\"的原则使用和管理。地方各级人民政府应当依照国家有关规定，使预算内教育事业费逐步增长，不得因教育费附加纳入预算专项资金管理而抵顶教育事业费拨款。"
+   "text": "第五条 教育费附加由税务机关负责征收。\n教育费附加纳入预算管理，作为教育专项资金，根据“先收后支、列收列支、收支平衡”的原则使用和管理。地方各级人民政府应当依照国家有关规定，使预算内教育事业费逐步增长，不得因教育费附加纳入预算专项资金管理而抵顶教育事业费拨款。"
   },
   {
    "number": 6,

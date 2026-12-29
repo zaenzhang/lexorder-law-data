@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-298b618fee87dbb81500caf7",
+ "id": "cnlaw-6436247ae8c4aeea9277a825",
  "title": "农业植物疫情报告与发布管理办法",
  "shortName": "农业植物疫情报告与发布管理办法",
  "citationTitle": "《农业植物疫情报告与发布管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国农业部令第4号",
  "publishedOn": "2010-01-18",
  "effectiveFrom": "2010-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-01/18/content_5721319.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业植物疫情报告与发布管理办法(2010-01-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%A4%8D%E7%89%A9%E7%96%AB%E6%83%85%E6%8A%A5%E5%91%8A%E4%B8%8E%E5%8F%91%E5%B8%83%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282010-01-18%29.md",
- "header": [
-  "2010年1月18日 中华人民共和国农业部令第4号公布",
-  "2010年3月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/农业植物疫情报告与发布管理办法/versions/2010-01-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%A4%8D%E7%89%A9%E7%96%AB%E6%83%85%E6%8A%A5%E5%91%8A%E4%B8%8E%E5%8F%91%E5%B8%83%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2010-01-18.md",
+ "verification": "official",
+ "preamble": [
+  "(2010年1月18日中华人民共和国农业部令第4号公布 自2010年3月1日起施行)"
  ],
  "articles": [
   {

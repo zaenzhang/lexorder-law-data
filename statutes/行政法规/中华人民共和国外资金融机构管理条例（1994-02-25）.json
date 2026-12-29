@@ -5,18 +5,21 @@
  "shortName": "外资金融机构管理条例",
  "citationTitle": "《中华人民共和国外资金融机构管理条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1994-02-25",
  "effectiveFrom": "1994-04-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2002-02-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/外资金融机构管理条例(1994-02-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%96%E8%B5%84%E9%87%91%E8%9E%8D%E6%9C%BA%E6%9E%84%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%281994-02-25%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/中华人民共和国外资金融机构管理条例/versions/1994-02-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E8%B5%84%E9%87%91%E8%9E%8D%E6%9C%BA%E6%9E%84%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/1994-02-25.md",
+ "verification": "unverified",
+ "preamble": [
   "1994年2月25日 中华人民共和国国务院令第148号公布",
   "1994年4月1日 施行",
   "2002年1月1日 废止"
@@ -322,5 +325,6 @@
    "text": "第五十一条 本条例自1994年4月1日起施行。1985年4月2日国务院发布的《中华人民共和国经济特区外资银行、中外合资银行管理条例》和1990年9月7日国务院批准、1990年9月8日中国人民银行发布的《上海外资金融机构、中外合资金融机构管理办法》同时废止。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

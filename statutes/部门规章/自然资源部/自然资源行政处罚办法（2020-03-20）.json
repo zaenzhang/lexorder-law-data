@@ -1,23 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-fcf87a3cc8cdcf6d179ac799",
+ "id": "cnlaw-4e2e157a206ba5a959e17f1d",
  "title": "自然资源行政处罚办法",
  "shortName": "自然资源行政处罚办法",
  "citationTitle": "《自然资源行政处罚办法》",
  "level": "部门规章",
  "issuer": "自然资源部",
+ "office": "自然资源部",
+ "docType": "部门规章",
  "publishedOn": "2020-03-20",
  "effectiveFrom": "2014-07-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
+ "effectiveTo": "2024-05-01",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2020-03/27/content_5711390.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/自然资源部/自然资源行政处罚办法(2020-03-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E5%8A%9E%E6%B3%95%282020-03-20%29.md",
- "header": [
-  "2014年4月10日 国土资源部令第60号公布",
-  "2020年3月20日 自然资源部第1次部务会《自然资源部关于第二批废止和修改的部门规章的决定》修正"
+ "sourcePath": "corpus/部门规章/自然资源部/自然资源行政处罚办法/versions/2020-03-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E5%8A%9E%E6%B3%95/versions/2020-03-20.md",
+ "verification": "official",
+ "preamble": [
+  "（2014年4月10日国土资源部令第60号公布 根据2020年3月20日自然资源部第1次部务会《自然资源部关于第二批废止和修改的部门规章的决定》修正）"
  ],
  "articles": [
   {
@@ -302,5 +307,6 @@
    "text": "第四十七条 本办法自2014年7月1日起施行。原地质矿产部1993年7月19日发布的《违反矿产资源法规行政处罚办法》和原国家土地管理局1995年12月18日发布的《土地违法案件查处办法》同时废止。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

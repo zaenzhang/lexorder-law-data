@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e9d83805f05eae4931bed4ea",
+ "id": "cnlaw-12bf72a7fba06af10cc67239",
  "title": "船舶引航管理规定",
  "shortName": "船舶引航管理规定",
  "citationTitle": "《船舶引航管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-09-01",
  "effectiveFrom": "2002-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-09/01/content_5711533.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/船舶引航管理规定(2021-09-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E5%BC%95%E8%88%AA%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-09-01%29.md",
- "header": [
-  "2001年11月30日 交通部令第10号发布",
-  "2021年9月1日 交通运输部《关于修改〈船舶引航管理规定〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/船舶引航管理规定/versions/2021-09-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E5%BC%95%E8%88%AA%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-09-01.md",
+ "verification": "official",
+ "preamble": [
+  "(2001年11月30日交通部令第10号发布 根据2021年9月1日交通运输部《关于修改〈船舶引航管理规定〉的决定》修正)"
  ],
  "articles": [
   {

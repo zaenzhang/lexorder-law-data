@@ -5,17 +5,22 @@
  "shortName": "煤炭生产许可证管理办法",
  "citationTitle": "《煤炭生产许可证管理办法》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
+ "docNumber": "国务院令第168号",
  "publishedOn": "1994-12-20",
  "effectiveFrom": "1994-12-20",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.nea.gov.cn/2012-01/04/c_131060647.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/煤炭生产许可证管理办法(1994-12-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%85%A4%E7%82%AD%E7%94%9F%E4%BA%A7%E8%AE%B8%E5%8F%AF%E8%AF%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%281994-12-20%29.md",
- "header": [
-  "1994年12月20日 中华人民共和国国务院令第168号发布"
+ "sourcePath": "corpus/行政法规/煤炭生产许可证管理办法/versions/1994-12-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%85%A4%E7%82%AD%E7%94%9F%E4%BA%A7%E8%AE%B8%E5%8F%AF%E8%AF%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1994-12-20.md",
+ "verification": "official",
+ "preamble": [
+  "（国务院 1994年12月20日颁布 国务院令第168号）"
  ],
  "articles": [
   {
@@ -87,7 +92,7 @@
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 煤炭生产许可证的颁发管理机关，应当加强对煤炭生产许可证的监督管理，并实行年检制度。煤矿企业应当接受煤炭生产许可证颁发管理机关的监督、检查。",
+   "text": "第十二条 煤炭生产许可证的颁发管理机关，应当加强对煤炭生产许可证的监督管理，并实行年检制度。\n煤矿企业应当接受煤炭生产许可证颁发管理机关的监督、检查。",
    "chapter": "第四章 煤炭生产许可证的监督管理"
   },
   {

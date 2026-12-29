@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGYwZmFmMTBjZDI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f0faf10cd2",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/实施国际著作权条约的规定（1992）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%AE%9E%E6%96%BD%E5%9B%BD%E9%99%85%E8%91%97%E4%BD%9C%E6%9D%83%E6%9D%A1%E7%BA%A6%E7%9A%84%E8%A7%84%E5%AE%9A%EF%BC%881992%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/实施国际著作权条约的规定/versions/1992-09-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%AE%9E%E6%96%BD%E5%9B%BD%E9%99%85%E8%91%97%E4%BD%9C%E6%9D%83%E6%9D%A1%E7%BA%A6%E7%9A%84%E8%A7%84%E5%AE%9A/versions/1992-09-25.md",
+ "verification": "official",
  "preamble": [
-  "实施国际著作权条约的规定",
   "(1992年9月25日中华人民共和国国务院令第105号发布　自1992年9月30日起施行)"
  ],
  "articles": [
@@ -43,7 +43,7 @@
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 本规定所称外国作品，包括：\n(一)\n作者或者作者之一，其他著作权人或者著作权人之一是国际著作权条约成员国的国民或者在该条约的成员国有经常居所的居民的作品；\n(二)\n作者不是国际著作权条约成员国的国民或者在该条约的成员国有经常居所的居民，但是在该条约的成员国首次或者同时发表的作品；\n(三)\n中外合资经营企业、中外合作经营企业和外资企业按照合同约定是著作权人或者著作权人之一的，其委托他人创作的作品。"
+   "text": "第四条 本规定所称外国作品，包括：\n(一) 作者或者作者之一，其他著作权人或者著作权人之一是国际著作权条约成员国的国民或者在该条约的成员国有经常居所的居民的作品；\n(二) 作者不是国际著作权条约成员国的国民或者在该条约的成员国有经常居所的居民，但是在该条约的成员国首次或者同时发表的作品；\n(三) 中外合资经营企业、中外合作经营企业和外资企业按照合同约定是著作权人或者著作权人之一的，其委托他人创作的作品。"
   },
   {
    "number": 5,

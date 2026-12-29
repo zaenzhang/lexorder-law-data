@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-14eea06c9e0c6834c8979bc2",
+ "id": "cnlaw-a678513bcc25cd6552487a72",
  "title": "农产品质量安全承诺达标合格证管理办法",
  "shortName": "农产品质量安全承诺达标合格证管理办法",
  "citationTitle": "《农产品质量安全承诺达标合格证管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2025-12-02",
  "effectiveFrom": "2026-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2026/issue_12606/202603/content_7061759.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农产品质量安全承诺达标合格证管理办法(2025-12-02).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BA%A7%E5%93%81%E8%B4%A8%E9%87%8F%E5%AE%89%E5%85%A8%E6%89%BF%E8%AF%BA%E8%BE%BE%E6%A0%87%E5%90%88%E6%A0%BC%E8%AF%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282025-12-02%29.md",
- "header": [
-  "2025年12月2日 农业农村部令2025年第4号公布",
-  "2026年2月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/农产品质量安全承诺达标合格证管理办法/versions/2025-12-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BA%A7%E5%93%81%E8%B4%A8%E9%87%8F%E5%AE%89%E5%85%A8%E6%89%BF%E8%AF%BA%E8%BE%BE%E6%A0%87%E5%90%88%E6%A0%BC%E8%AF%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2025-12-02.md",
+ "verification": "official",
+ "preamble": [
+  "（2025年11月21日经农业农村部常务会议审议通过　2025年12月2日农业农村部令2025年第4号公布　自2026年2月1日起施行）"
  ],
  "articles": [
   {
@@ -28,7 +31,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 本办法所称农产品质量安全承诺达标合格证（以下简称“承诺达标合格证”），是指农产品生产企业、农民专业合作社、农户和从事农产品收购的单位或者个人，根据质量安全控制、检测结果等依法开具，承诺其销售的农产品未使用禁用农药、兽药及其他化合物且使用的常规农药、兽药残留不超标等的证明。"
+   "text": "第二条 本办法所称农产品质量安全承诺达标合格证（以下简称承诺达标合格证），是指农产品生产企业、农民专业合作社、农户和从事农产品收购的单位或者个人，根据质量安全控制、检测结果等依法开具，承诺其销售的农产品未使用禁用农药、兽药及其他化合物且使用的常规农药、兽药残留不超标等的证明。"
   },
   {
    "number": 3,

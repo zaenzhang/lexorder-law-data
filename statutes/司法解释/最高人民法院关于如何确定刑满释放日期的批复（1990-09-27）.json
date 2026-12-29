@@ -1,0 +1,29 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-3ffe07d495deae30e6209240",
+ "title": "最高人民法院关于如何确定刑满释放日期的批复",
+ "shortName": "最高人民法院关于如何确定刑满释放日期的批复",
+ "citationTitle": "《最高人民法院关于如何确定刑满释放日期的批复》",
+ "level": "司法解释",
+ "office": "最高人民法院",
+ "docType": "司法解释",
+ "docNumber": "法（研）复〔1990〕14号",
+ "publishedOn": "1990-09-27",
+ "effectiveFrom": "1990-09-27",
+ "effectiveFromBasis": "publication",
+ "structure": "unnumbered",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/7214b05fd6e57271b1567d379a823e.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于如何确定刑满释放日期的批复/versions/1990-09-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%A6%82%E4%BD%95%E7%A1%AE%E5%AE%9A%E5%88%91%E6%BB%A1%E9%87%8A%E6%94%BE%E6%97%A5%E6%9C%9F%E7%9A%84%E6%89%B9%E5%A4%8D/versions/1990-09-27.md",
+ "verification": "official",
+ "paragraphs": [
+  "关于如何确定刑满释放日期的批复",
+  "法（研）复〔1990〕14号",
+  "浙江省高级人民法院：",
+  "你院《关于如何确定刑满释放日期的请示》收悉。经研究，我们认为，被判处有期徒刑、拘役的犯罪分子的刑满释放日期，应为判决书确定的刑期的终止之日。例如，犯罪分子被判处有期徒刑一年，判决书确定刑期自一九九〇年一月一日起至一九九〇年十二月三十一日止，其刑满释放日期应为一九九〇年十二月三十一日。",
+  "1990年9月27日"
+ ]
+}

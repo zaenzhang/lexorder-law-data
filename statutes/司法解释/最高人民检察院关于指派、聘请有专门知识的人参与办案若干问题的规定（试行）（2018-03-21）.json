@@ -12,12 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MGU1YmI2ODFjZTEyODAxNjg4NDI2NTFjMTFiMzE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c90e5bb681ce1280168842651c11b31",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民检察院关于指派、聘请有专门知识的人参与办案若干问题的规定（试行）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E5%85%B3%E4%BA%8E%E6%8C%87%E6%B4%BE%E3%80%81%E8%81%98%E8%AF%B7%E6%9C%89%E4%B8%93%E9%97%A8%E7%9F%A5%E8%AF%86%E7%9A%84%E4%BA%BA%E5%8F%82%E4%B8%8E%E5%8A%9E%E6%A1%88%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89.md",
+ "sourcePath": "corpus/司法解释/最高人民检察院关于指派、聘请有专门知识的人参与办案若干问题的规定（试行）/versions/2018-03-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%A3%80%E5%AF%9F%E9%99%A2%E5%85%B3%E4%BA%8E%E6%8C%87%E6%B4%BE%E3%80%81%E8%81%98%E8%AF%B7%E6%9C%89%E4%B8%93%E9%97%A8%E7%9F%A5%E8%AF%86%E7%9A%84%E4%BA%BA%E5%8F%82%E4%B8%8E%E5%8A%9E%E6%A1%88%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2018-03-21.md",
+ "verification": "unverified",
  "preamble": [
   "中华人民共和国最高人民检察院",
   "公    告",
@@ -157,7 +158,7 @@
   {
    "number": 25,
    "label": "第二十五条",
-   "text": "第二十五条 本规定自公布之日起试行。\n－2－\n－1－"
+   "text": "第二十五条 本规定自公布之日起试行。"
   }
  ]
 }

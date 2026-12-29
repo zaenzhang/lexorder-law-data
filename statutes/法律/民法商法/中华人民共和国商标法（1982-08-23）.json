@@ -6,18 +6,21 @@
  "citationTitle": "《中华人民共和国商标法》",
  "level": "法律",
  "branch": "民法商法",
+ "office": "全国人民代表大会常务委员会",
+ "docType": "法律",
  "publishedOn": "1982-08-23",
  "effectiveFrom": "1983-03-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "1993-02-22",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "民法商法/商标法(1982-08-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E6%B0%91%E6%B3%95%E5%95%86%E6%B3%95/%E5%95%86%E6%A0%87%E6%B3%95%281982-08-23%29.md",
- "header": [
+ "sourcePath": "corpus/法律/中华人民共和国商标法/versions/1982-08-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%95%86%E6%A0%87%E6%B3%95/versions/1982-08-23.md",
+ "verification": "unverified",
+ "preamble": [
   "1982年8月23日 第五届全国人民代表大会常务委员会第二十四次会议通过",
   "1983年3月1日 施行"
  ],
@@ -280,5 +283,6 @@
    "text": "第四十三条 本法自1983年3月1日起施行。1963年4月10日国务院公布的《商标管理条例》同时废止；其他有关商标管理的规定，凡与本法抵触的，同时失效。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

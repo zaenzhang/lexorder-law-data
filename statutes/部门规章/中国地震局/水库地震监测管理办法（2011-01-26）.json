@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b64b0f311502fdf5cf99f697",
+ "id": "cnlaw-d56eedd2781bbdcc60f05294",
  "title": "水库地震监测管理办法",
  "shortName": "水库地震监测管理办法",
  "citationTitle": "《水库地震监测管理办法》",
  "level": "部门规章",
  "issuer": "中国地震局",
+ "office": "中国地震局",
+ "docType": "部门规章",
+ "docNumber": "中国地震局令第9号",
  "publishedOn": "2011-01-26",
  "effectiveFrom": "2011-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2011-02/23/content_5720157.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国地震局/水库地震监测管理办法(2011-01-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E9%9C%87%E5%B1%80/%E6%B0%B4%E5%BA%93%E5%9C%B0%E9%9C%87%E7%9B%91%E6%B5%8B%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282011-01-26%29.md",
- "header": [
-  "2011年1月26日 中国地震局令第9号公布",
-  "2011年1月5日 施行"
+ "sourcePath": "corpus/部门规章/中国地震局/水库地震监测管理办法/versions/2011-01-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E9%9C%87%E5%B1%80/%E6%B0%B4%E5%BA%93%E5%9C%B0%E9%9C%87%E7%9B%91%E6%B5%8B%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2011-01-26.md",
+ "verification": "unverified",
+ "preamble": [
+  "(2011年1月26日中国地震局令第9号公布 自2011年1月5日起施行)"
  ],
  "articles": [
   {

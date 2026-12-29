@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-40d77509c2b16eaa2ae763a9",
+ "id": "cnlaw-eb359d6f8842ce36bdf624d8",
  "title": "农药包装废弃物回收处理管理办法",
  "shortName": "农药包装废弃物回收处理管理办法",
  "citationTitle": "《农药包装废弃物回收处理管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "生态环境部令第6号",
  "publishedOn": "2020-08-27",
  "effectiveFrom": "2020-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2020-10/01/content_5721335.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农药包装废弃物回收处理管理办法(2020-08-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E5%8C%85%E8%A3%85%E5%BA%9F%E5%BC%83%E7%89%A9%E5%9B%9E%E6%94%B6%E5%A4%84%E7%90%86%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282020-08-27%29.md",
- "header": [
-  "2020年8月27日 中华人民共和国农业农村部 生态环境部令第6号公布",
-  "2020年10月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/农药包装废弃物回收处理管理办法/versions/2020-08-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E5%8C%85%E8%A3%85%E5%BA%9F%E5%BC%83%E7%89%A9%E5%9B%9E%E6%94%B6%E5%A4%84%E7%90%86%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2020-08-27.md",
+ "verification": "official",
+ "preamble": [
+  "（2020年8月27日中华人民共和国农业农村部 生态环境部令第6号公布 自2020年10月1日起施行）"
  ],
  "articles": [
   {

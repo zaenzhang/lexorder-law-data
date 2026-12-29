@@ -1,25 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-030c270c3d4f76b178adac07",
+ "id": "cnlaw-82dc93cc8ecc39dea0b841a1",
  "title": "出租汽车驾驶员从业资格管理规定",
  "shortName": "出租汽车驾驶员从业资格管理规定",
  "citationTitle": "《出租汽车驾驶员从业资格管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-08-11",
  "effectiveFrom": "2021-08-11",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "2012-04-01",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-08/11/content_5711519.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/出租汽车驾驶员从业资格管理规定(2021-08-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%87%BA%E7%A7%9F%E6%B1%BD%E8%BD%A6%E9%A9%BE%E9%A9%B6%E5%91%98%E4%BB%8E%E4%B8%9A%E8%B5%84%E6%A0%BC%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-08-11%29.md",
- "header": [
-  "2011年12月26日 交通运输部第13号令发布",
-  "2016年8月26日 《交通运输部关于修改〈出租汽车驾驶员从业资格管理规定〉的决定》第一次修正",
-  "2021年8月11日 《交通运输部关于修改〈出租汽车驾驶员从业资格管理规定〉的决定》第二次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/出租汽车驾驶员从业资格管理规定/versions/2021-08-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%87%BA%E7%A7%9F%E6%B1%BD%E8%BD%A6%E9%A9%BE%E9%A9%B6%E5%91%98%E4%BB%8E%E4%B8%9A%E8%B5%84%E6%A0%BC%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-08-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2011年12月26日交通运输部第13号令发布 根据2016年8月26日《交通运输部关于修改〈出租汽车驾驶员从业资格管理规定〉的决定》第一次修正 根据2021年8月11日《交通运输部关于修改〈出租汽车驾驶员从业资格管理规定〉的决定》第二次修正）"
  ],
  "articles": [
   {

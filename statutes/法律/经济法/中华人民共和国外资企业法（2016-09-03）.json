@@ -6,22 +6,22 @@
  "citationTitle": "《中华人民共和国外资企业法》",
  "level": "法律",
  "branch": "经济法",
- "office": "全国人民代表大会",
+ "office": "全国人民代表大会常务委员会",
  "docType": "法律",
  "publishedOn": "2016-09-03",
  "effectiveFrom": "2016-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY4MjEzMjA5MWY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf82132091f",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国外资企业法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E8%B5%84%E4%BC%81%E4%B8%9A%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国外资企业法/versions/2016-09-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E8%B5%84%E4%BC%81%E4%B8%9A%E6%B3%95/versions/2016-09-03.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国外资企业法",
-  "（1986年4月12日第六届全国人民代表大会第四次会议通过　根据2000年10月31日第九届全国人民代表大会常务委员会第十八次会议《关于修改\\<中华人民共和国外资企业法\\>的决定》第一次修正　根据2016年9月3日第十二届全国人民代表大会常务委员会第二十二次会议《关于修改\\<中华人民共和国外资企业法\\>等四部法律的决定》第二次修正）"
+  "（1986年4月12日第六届全国人民代表大会第四次会议通过　根据2000年10月31日第九届全国人民代表大会常务委员会第十八次会议《关于修改〈中华人民共和国外资企业法〉的决定》第一次修正　根据2016年9月3日第十二届全国人民代表大会常务委员会第二十二次会议《关于修改〈中华人民共和国外资企业法〉等四部法律的决定》第二次修正）"
  ],
  "articles": [
   {

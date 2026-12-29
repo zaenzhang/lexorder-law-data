@@ -13,16 +13,15 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3MjlkMWVmZTAxNzI5ZDUwYjVjNTAwYmY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808081729d1efe01729d50b5c500bf",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国民法典.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8.md",
+ "sourcePath": "corpus/法律/民法商法/中华人民共和国民法典/versions/2020-05-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E6%B0%91%E6%B3%95%E5%95%86%E6%B3%95/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8/versions/2020-05-28.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国民法典",
-  "（2020年5月28日第十三届全国人民代表大会第三次",
-  "会议通过）",
+  "（2020年5月28日第十三届全国人民代表大会第三次会议通过）",
   "目　　录",
   "附　　则"
  ],
@@ -7578,7 +7577,7 @@
   {
    "number": 1259,
    "label": "第一千二百五十九条",
-   "text": "第一千二百五十九条 民法所称的\"以上\"、\"以下\"、\"以内\"、\"届满\"，包括本数；所称的\"不满\"、\"超过\"、\"以外\"，不包括本数。",
+   "text": "第一千二百五十九条 民法所称的“以上”、“以下”、“以内”、“届满”，包括本数；所称的“不满”、“超过”、“以外”，不包括本数。",
    "chapter": "第七编 侵权责任 / 第十章 建筑物和物件损害责任"
   },
   {

@@ -1,32 +1,37 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d46015900998dd723d74f2cf",
+ "id": "cnlaw-94b619e8d8f978e1d31e4214",
  "title": "渔业船舶船名规定",
  "shortName": "渔业船舶船名规定",
  "citationTitle": "《渔业船舶船名规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2013-12-31",
  "effectiveFrom": "2013-12-31",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2013-12/31/content_5721376.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/渔业船舶船名规定(2013-12-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E4%B8%9A%E8%88%B9%E8%88%B6%E8%88%B9%E5%90%8D%E8%A7%84%E5%AE%9A%282013-12-31%29.md",
- "header": [
-  "1998年3月2日 农渔发〔1998〕1号公布",
-  "2007年11月8日 农业部令第6号",
-  "2010年11月26日 农业部令2010年第11号",
-  "2013年12月31日 农业部令2013年第5号修订",
-  "2013年12月31日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/渔业船舶船名规定/versions/2013-12-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E4%B8%9A%E8%88%B9%E8%88%B6%E8%88%B9%E5%90%8D%E8%A7%84%E5%AE%9A/versions/2013-12-31.md",
+ "verification": "official",
+ "preamble": [
+  "（1998年3月2日农渔发〔1998〕1号公布 2007年11月8日农业部令第6号、2010年11月26日农业部令2010年第11号、2013年12月31日农业部令2013年第5号修订 自2013年12月31日起施行）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为加强渔业船舶的监督管理工作，规范渔业船舶船名，根据《中华人民共和国海商法》、《中华人民共和国渔业船舶登记办法》等有关法律、法规，制定本规定。 第二条 凡具有中华人民共和国国籍的渔业船舶均应依照本规定标写船名、船籍港和悬挂船名牌。"
+   "text": "第一条 为加强渔业船舶的监督管理工作，规范渔业船舶船名，根据《中华人民共和国海商法》、《中华人民共和国渔业船舶登记办法》等有关法律、法规，制定本规定。"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 凡具有中华人民共和国国籍的渔业船舶均应依照本规定标写船名、船籍港和悬挂船名牌。"
   },
   {
    "number": 3,

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d6dc0889479001af4dc19de6",
+ "id": "cnlaw-2f5367596df23625fc8d764e",
  "title": "超限运输车辆行驶公路管理规定",
  "shortName": "超限运输车辆行驶公路管理规定",
  "citationTitle": "《超限运输车辆行驶公路管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-08-11",
  "effectiveFrom": "2016-09-21",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-08/11/content_5711522.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/超限运输车辆行驶公路管理规定(2021-08-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%B6%85%E9%99%90%E8%BF%90%E8%BE%93%E8%BD%A6%E8%BE%86%E8%A1%8C%E9%A9%B6%E5%85%AC%E8%B7%AF%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-08-11%29.md",
- "header": [
-  "2016年8月19日 交通运输部令第62号发布",
-  "2021年8月11日 交通运输部《关于修改〈超限运输车辆行驶公路管理规定〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/超限运输车辆行驶公路管理规定/versions/2021-08-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%B6%85%E9%99%90%E8%BF%90%E8%BE%93%E8%BD%A6%E8%BE%86%E8%A1%8C%E9%A9%B6%E5%85%AC%E8%B7%AF%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-08-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2016年8月19日交通运输部令第62号发布 根据2021年8月11日交通运输部《关于修改〈超限运输车辆行驶公路管理规定〉的决定》修正）"
  ],
  "articles": [
   {

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-043787d536839e2d843d21f6",
+ "id": "cnlaw-5a9e3905890836dc90359dc7",
  "title": "公安机关反有组织犯罪工作规定",
  "shortName": "公安机关反有组织犯罪工作规定",
  "citationTitle": "《公安机关反有组织犯罪工作规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
  "publishedOn": "2022-08-26",
  "effectiveFrom": "2022-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5719987.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/公安机关反有组织犯罪工作规定(2022-08-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E5%8F%8D%E6%9C%89%E7%BB%84%E7%BB%87%E7%8A%AF%E7%BD%AA%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A%282022-08-26%29.md",
- "header": [
-  "2022年8月26日 公安部令第165号发布",
-  "2022年10月1日 施行"
+ "sourcePath": "corpus/部门规章/公安部/公安机关反有组织犯罪工作规定/versions/2022-08-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E5%8F%8D%E6%9C%89%E7%BB%84%E7%BB%87%E7%8A%AF%E7%BD%AA%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A/versions/2022-08-26.md",
+ "verification": "official",
+ "preamble": [
+  "目　　录"
  ],
  "articles": [
   {

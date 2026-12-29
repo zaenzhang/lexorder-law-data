@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d86141a9963288ed9ea02845",
+ "id": "cnlaw-a9f5d537f132457f4896a30f",
  "title": "内河渡口渡船安全管理规定",
  "shortName": "内河渡口渡船安全管理规定",
  "citationTitle": "《内河渡口渡船安全管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2014-06-18",
  "effectiveFrom": "2014-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2014-06/12/content_5717935.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/内河渡口渡船安全管理规定(2014-06-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%86%85%E6%B2%B3%E6%B8%A1%E5%8F%A3%E6%B8%A1%E8%88%B9%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282014-06-18%29.md",
- "header": [
-  "2014年6月18日 交通运输部令2014年第9号公布",
-  "2014年8月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/内河渡口渡船安全管理规定/versions/2014-06-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%86%85%E6%B2%B3%E6%B8%A1%E5%8F%A3%E6%B8%A1%E8%88%B9%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2014-06-18.md",
+ "verification": "official",
+ "preamble": [
+  "(2014年6月18日交通运输部令2014年第9号公布 自2014年8月1日起施行)"
  ],
  "articles": [
   {
@@ -53,7 +56,7 @@
   {
    "number": 6,
    "label": "第六条",
-   "text": "第六条 渡口的设置应当具备下列安全条件：\n（一）选址应当在水流平缓、水深足够、坡岸稳定、视野开阔、适宜船舶停靠的地点，并且与危险物品生产、堆放场所之间的距离符合危险品管理相关规定；\n（二）具备货物装卸、旅客上下的安全设施；\n（三）配备必要的救生设备和专门管理人员。\n新建、改建国道、省道，原则上不设置渡口。县道、乡道设置和撤销渡口应当征求公路管理机构的意见。\n在通航密集区内有可供人、车通行桥梁、隧道的，应当避免在桥梁、隧道临近范围内设置渡口，但市区河道两岸供市民出行、上下班的渡口除外。",
+   "text": "第六条 渡口的设置应当具备下列安全条件：\n(一)选址应当在水流平缓、水深足够、坡岸稳定、视野开阔、适宜船舶停靠的地点，并且与危险物品生产、堆放场所之间的距离符合危险品管理相关规定；\n(二)具备货物装卸、旅客上下的安全设施；\n(三)配备必要的救生设备和专门管理人员。\n新建、改建国道、省道，原则上不设置渡口。县道、乡道设置和撤销渡口应当征求公路管理机构的意见。\n在通航密集区内有可供人、车通行桥梁、隧道的，应当避免在桥梁、隧道临近范围内设置渡口，但市区河道两岸供市民出行、上下班的渡口除外。",
    "chapter": "第二章 渡口"
   },
   {

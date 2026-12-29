@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=f77ee28fe50241918f872785b51904f4&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%AE%B6%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E6%B3%95",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=f77ee28fe50241918f872785b51904f4",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国国家通用语言文字法（2025）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%AE%B6%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E6%B3%95%EF%BC%882025%EF%BC%89.md",
+ "sourcePath": "corpus/法律/中华人民共和国国家通用语言文字法/versions/2025-12-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%AE%B6%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E6%B3%95/versions/2025-12-27.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国国家通用语言文字法",
   "（2000年10月31日第九届全国人民代表大会常务委员会第十八次会议通过　2025年12月27日第十四届全国人民代表大会常务委员会第十九次会议修订）",
   "目　　录"
  ],
@@ -29,55 +29,55 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了推动国家通用语言文字的规范化、标准化及其健康发展，更好发挥国家通用语言文字在社会生活和促进各民族、各地区经济文化交流中的作用，铸牢中华民族共同体意识，坚定文化自信，根据宪法，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本法所称的国家通用语言文字是普通话和规范汉字，是国家法定全国通用的语言文字。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 国家推广普及国家通用语言文字。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 公民有学习和使用国家通用语言文字的权利。任何组织或者个人都不得妨碍公民学习和使用国家通用语言文字。\n国家为公民学习和使用国家通用语言文字提供条件。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国家语言文字事业坚持中国共产党的领导。\n国家通用语言文字的使用应当有利于维护国家主权和民族尊严，有利于国家统一和民族团结，有利于培育和弘扬社会主义核心价值观，有利于传承发展中华优秀文化和构筑中华民族共有精神家园，有利于社会主义物质文明建设和精神文明建设。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国家颁布国家通用语言文字的规范和标准，管理国家通用语言文字的社会应用，支持国家通用语言文字的教学和科学研究，推进国家通用语言文字的信息化、数字化、智能化建设，促进国家通用语言文字的规范、丰富和发展。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 县级以上人民政府应当将语言文字事业纳入国民经济和社会发展相关规划，将语言文字工作所需经费列入本级预算。\n各级人民政府及其有关部门应当采取措施，推广普及国家通用语言文字。\n国家加强民族地区、农村地区和边远地区推广普及国家通用语言文字的条件保障。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
    "label": "第八条",
    "text": "第八条 对为国家通用语言文字事业做出突出贡献的组织和个人，按照国家有关规定给予表彰、奖励。\n每年9月的第三周为国家通用语言文字推广普及宣传周。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 9,
    "label": "第九条",
    "text": "第九条 各民族都有使用和发展自己的语言文字的自由。\n少数民族语言文字的使用依据宪法、民族区域自治法及其他法律的有关规定。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 10,
@@ -215,7 +215,7 @@
    "number": 32,
    "label": "第三十二条",
    "text": "第三十二条 本法自2026年1月1日起施行。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   }
  ]
 }

@@ -12,16 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGUzMGQ3NDA5NDU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2003/content_62309.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/法律援助条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%B3%95%E5%BE%8B%E6%8F%B4%E5%8A%A9%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "法律援助条例",
-  "(2003年7月16日国务院第15次常务会议通过　2003年7月21日中华人民共和国国务院令第385号公布　自2003年9月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/法律援助条例/versions/2003-07-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%B3%95%E5%BE%8B%E6%8F%B4%E5%8A%A9%E6%9D%A1%E4%BE%8B/versions/2003-07-21.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

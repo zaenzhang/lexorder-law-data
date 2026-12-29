@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-625e02d9c987053fd6eaf94b",
+ "id": "cnlaw-bcc4866cfba0e1ebc92d7d7d",
  "title": "公路建设项目代建管理办法",
  "shortName": "公路建设项目代建管理办法",
  "citationTitle": "《公路建设项目代建管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第3号",
  "publishedOn": "2015-05-07",
  "effectiveFrom": "2015-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2015-05/07/content_5717901.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/公路建设项目代建管理办法(2015-05-07).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%85%AC%E8%B7%AF%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E4%BB%A3%E5%BB%BA%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282015-05-07%29.md",
- "header": [
-  "2015年5月7日 交通运输部令第3号公布",
-  "2015年7月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/公路建设项目代建管理办法/versions/2015-05-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%85%AC%E8%B7%AF%E5%BB%BA%E8%AE%BE%E9%A1%B9%E7%9B%AE%E4%BB%A3%E5%BB%BA%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2015-05-07.md",
+ "verification": "official",
+ "preamble": [
+  "(2015年5月7日交通运输部令第3号公布 自2015年7月1日起施行)"
  ],
  "articles": [
   {

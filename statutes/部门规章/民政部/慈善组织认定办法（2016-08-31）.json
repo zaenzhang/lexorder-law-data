@@ -1,23 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-4f0d0cf9369123aadccf9344",
+ "id": "cnlaw-137318e823dc096f3028c863",
  "title": "慈善组织认定办法",
  "shortName": "慈善组织认定办法",
  "citationTitle": "《慈善组织认定办法》",
  "level": "部门规章",
  "issuer": "民政部",
+ "office": "民政部",
+ "docType": "部门规章",
+ "docNumber": "民政部令第58号",
  "publishedOn": "2016-08-31",
  "effectiveFrom": "2016-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2024-09-05",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-08/31/content_5713170.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/民政部/慈善组织认定办法(2016-08-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E6%85%88%E5%96%84%E7%BB%84%E7%BB%87%E8%AE%A4%E5%AE%9A%E5%8A%9E%E6%B3%95%282016-08-31%29.md",
- "header": [
-  "2016年8月31日 民政部令第58号公布",
-  "2016年9月1日 施行"
+ "sourcePath": "corpus/部门规章/民政部/慈善组织认定办法/versions/2016-08-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E6%85%88%E5%96%84%E7%BB%84%E7%BB%87%E8%AE%A4%E5%AE%9A%E5%8A%9E%E6%B3%95/versions/2016-08-31.md",
+ "verification": "official",
+ "preamble": [
+  "(2016年8月31日民政部令第58号公布 自2016年9月1日起施行)"
  ],
  "articles": [
   {
@@ -85,5 +91,6 @@
    "label": "第十三条",
    "text": "第十三条 本办法自2016年9月1日起施行。"
   }
- ]
+ ],
+ "validity": "已修改"
 }

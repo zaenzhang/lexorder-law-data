@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-52b6fd850e03c1cdd5c1f70f",
+ "id": "cnlaw-21dfb320c442290cf2a10138",
  "title": "船舶载运危险货物安全监督管理规定",
  "shortName": "船舶载运危险货物安全监督管理规定",
  "citationTitle": "《船舶载运危险货物安全监督管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2024-12-31",
  "effectiveFrom": "2025-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202501/content_7000247.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/船舶载运危险货物安全监督管理规定(2024-12-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E8%BD%BD%E8%BF%90%E5%8D%B1%E9%99%A9%E8%B4%A7%E7%89%A9%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282024-12-31%29.md",
- "header": [
-  "2024年12月31日 交通运输部令2024年第14号公布",
-  "2025年3月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/船舶载运危险货物安全监督管理规定/versions/2024-12-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E8%BD%BD%E8%BF%90%E5%8D%B1%E9%99%A9%E8%B4%A7%E7%89%A9%E5%AE%89%E5%85%A8%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2024-12-31.md",
+ "verification": "official",
+ "preamble": [
+  "(2024年12月31日交通运输部令2024年第14号公布 自2025年3月1日起施行)"
  ],
  "articles": [
   {

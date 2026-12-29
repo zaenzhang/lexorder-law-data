@@ -1,27 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5e69e3dbfb7ad2db20ca90ad",
+ "id": "cnlaw-99d60962a94055d0b5aca81d",
  "title": "机动车维修管理规定",
  "shortName": "机动车维修管理规定",
  "citationTitle": "《机动车维修管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2023-11-10",
  "effectiveFrom": "2005-08-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-08/11/content_5711524.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/机动车维修管理规定(2023-11-10).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%9C%BA%E5%8A%A8%E8%BD%A6%E7%BB%B4%E4%BF%AE%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282023-11-10%29.md",
- "header": [
-  "2005年6月24日 交通部发布",
-  "2015年8月8日 《交通运输部关于修改〈机动车维修管理规定〉的决定》第一次修正",
-  "2016年4月19日 《交通运输部关于修改〈机动车维修管理规定〉的决定》第二次修正",
-  "2019年6月21日 《交通运输部关于修改〈机动车维修管理规定〉的决定》第三次修正",
-  "2021年8月11日 《交通运输部关于修改〈机动车维修管理规定〉的决定》第四次修正",
-  "2023年11月10日 《交通运输部关于修改〈机动车维修管理规定〉的决定》第五次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/机动车维修管理规定/versions/2023-11-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%9C%BA%E5%8A%A8%E8%BD%A6%E7%BB%B4%E4%BF%AE%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2023-11-10.md",
+ "verification": "official",
+ "preamble": [
+  "（2005年6月24日交通部发布 根据2015年8月8日《交通运输部关于修改〈机动车维修管理规定〉的决定》第一次修正 根据2016年4月19日《交通运输部关于修改〈机动车维修管理规定〉的决定》第二次修正 根据2019年6月21日《交通运输部关于修改〈机动车维修管理规定〉的决定》第三次修正 根据2021年8月11日《交通运输部关于修改〈机动车维修管理规定〉的决定》第四次修正 根据2023年11月10日《交通运输部关于修改〈机动车维修管理规定〉的决定》第五次修正）"
  ],
  "articles": [
   {

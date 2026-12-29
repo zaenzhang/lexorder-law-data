@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-10f430205e24de096e4dbd4c",
+ "id": "cnlaw-f45cfde4784f4a17cbae49dd",
  "title": "干部调配工作规定",
  "shortName": "干部调配工作规定",
  "citationTitle": "《干部调配工作规定》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
  "publishedOn": "1991-02-04",
  "effectiveFrom": "1991-02-04",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711278.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/干部调配工作规定(1991-02-04).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%B9%B2%E9%83%A8%E8%B0%83%E9%85%8D%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A%281991-02-04%29.md",
- "header": [
-  "1991年2月4日 人调发〔1991〕4号公布 自公布之日施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/干部调配工作规定/versions/1991-02-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%B9%B2%E9%83%A8%E8%B0%83%E9%85%8D%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A/versions/1991-02-04.md",
+ "verification": "official",
+ "preamble": [
+  "（1991年2月4日人调发〔1991〕4号公布 自公布之日起施行）"
  ],
  "articles": [
   {

@@ -1,25 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-18653ac2ee8c87304811a97f",
+ "id": "cnlaw-bcdf6cc8c4f648f2677a48cb",
  "title": "资产评估行业财政监督管理办法",
  "shortName": "资产评估行业财政监督管理办法",
  "citationTitle": "《资产评估行业财政监督管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2017-04-21",
  "effectiveFrom": "2017-06-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2019-01-02",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-04/21/content_5717192.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/资产评估行业财政监督管理办法(2017-04-21).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B5%84%E4%BA%A7%E8%AF%84%E4%BC%B0%E8%A1%8C%E4%B8%9A%E8%B4%A2%E6%94%BF%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-04-21%29.md",
- "header": [
-  "2017年4月21日 财政部财政部令第86号公布",
-  "2017年6月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/资产评估行业财政监督管理办法/versions/2017-04-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B5%84%E4%BA%A7%E8%AF%84%E4%BC%B0%E8%A1%8C%E4%B8%9A%E8%B4%A2%E6%94%BF%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-04-21.md",
+ "verification": "official",
+ "preamble": [
+  "（2017-04-21财政部财政部令第86号公布　2017-06-01实施）"
  ],
  "articles": [
   {
@@ -337,7 +340,7 @@
   {
    "number": 53,
    "label": "第五十三条",
-   "text": "第五十三条 财政部门受理投诉、举报，应当采用书面审查的方式及时进行处理，必要时可以成立由本部门两名以上执法人员和聘用的专家组成的调查组，进行调查取证。有关当事人应当如实反映情况，提供相关材料。\n调查组成员与当事人有直接利害关系的，应当回避；对调查工作中知悉的国家秘密和商业秘密，应当保密。\n受理的投诉、举报事项同时涉及其他行政管理部门职责的，应当会同其他行政管理部门进行处理。",
+   "text": "第五十三条 财政部门受理投诉、举报，应当采用书面审查的方式及时进行处理，必要时可以成立由本部门两名以上执法人员和聘用的专家组成的调查组，进行调查取证。有关当事人应当如实反映情况，提供相关材料。\n调查组成员与当事人有直接利害关系的,应当回避；对调查工作中知悉的国家秘密和商业秘密，应当保密。\n受理的投诉、举报事项同时涉及其他行政管理部门职责的，应当会同其他行政管理部门进行处理。",
    "chapter": "第六章 调查处理"
   },
   {
@@ -454,5 +457,6 @@
    "text": "第七十二条 本办法自2017年6月1日起施行。财政部2011年8月11日发布的《资产评估机构审批和监督管理办法》(财政部令第64号)同时废止。",
    "chapter": "第八章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

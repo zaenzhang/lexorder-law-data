@@ -1,29 +1,31 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b5b350a7341cb70996395e3b",
+ "id": "cnlaw-61d5b55f17ea92292095fa93",
  "title": "金融企业国有资产评估监督管理暂行办法",
  "shortName": "金融企业国有资产评估监督管理暂行办法",
  "citationTitle": "《金融企业国有资产评估监督管理暂行办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2007-10-12",
  "effectiveFrom": "2007-10-12",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2007-10/12/content_5717151.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/金融企业国有资产评估监督管理暂行办法(2007-10-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E9%87%91%E8%9E%8D%E4%BC%81%E4%B8%9A%E5%9B%BD%E6%9C%89%E8%B5%84%E4%BA%A7%E8%AF%84%E4%BC%B0%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282007-10-12%29.md",
- "header": [
-  "2007年10月12日 财政部中华人民共和国财政部令第47号公布",
-  "2008年1月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/财政部/金融企业国有资产评估监督管理暂行办法/versions/2007-10-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E9%87%91%E8%9E%8D%E4%BC%81%E4%B8%9A%E5%9B%BD%E6%9C%89%E8%B5%84%E4%BA%A7%E8%AF%84%E4%BC%B0%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2007-10-12.md",
+ "verification": "unverified",
  "preamble": [
+  "（2007-10-12财政部中华人民共和国财政部令第47号公布　2008-01-01实施）",
   "中华人民共和国财政部令第47号",
   "《金融企业国有资产评估监督管理暂行办法》已经部务会议审议通过，现予公布，自2008年 1月1日起施行。",
-  "部 长 谢旭人",
-  "二〇〇七年十月十二日"
+  "部　长　 谢旭人",
+  "二〇〇七年十月十二日",
+  "金融企业国有资产评估监督管理暂行办法"
  ],
  "articles": [
   {

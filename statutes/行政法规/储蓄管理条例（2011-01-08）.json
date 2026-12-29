@@ -12,14 +12,14 @@
  "effectiveFromBasis": "inherited",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGYyY2I0ODBkNmU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f2cb480d6e",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/储蓄管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%82%A8%E8%93%84%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/储蓄管理条例/versions/2011-01-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%82%A8%E8%93%84%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2011-01-08.md",
+ "verification": "official",
  "preamble": [
-  "储蓄管理条例",
   "(1992年12月11日中华人民共和国国务院令第107号发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》修订)"
  ],
  "articles": [
@@ -50,7 +50,7 @@
   {
    "number": 5,
    "label": "第五条",
-   "text": "第五条 国家保护个人合法储蓄存款的所有权及其他合法权益，鼓励个人参加储蓄。\n储蓄机构办理储蓄业务，必须遵循\"存款自愿，取款自由，存款有息，为储户保密\"的原则。",
+   "text": "第五条 国家保护个人合法储蓄存款的所有权及其他合法权益，鼓励个人参加储蓄。\n储蓄机构办理储蓄业务，必须遵循“存款自愿，取款自由，存款有息，为储户保密”的原则。",
    "chapter": "第一章 总则"
   },
   {

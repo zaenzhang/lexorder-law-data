@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-fd654d3b0695c09268ef5c6d",
+ "id": "cnlaw-f7fcf3c832cd05f5f6e81014",
  "title": "烟草专卖品准运证管理办法",
  "shortName": "烟草专卖品准运证管理办法",
  "citationTitle": "《烟草专卖品准运证管理办法》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国工业和信息化部令第36号",
  "publishedOn": "2016-05-26",
  "effectiveFrom": "2016-07-20",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722670.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/烟草专卖品准运证管理办法(2016-05-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E7%83%9F%E8%8D%89%E4%B8%93%E5%8D%96%E5%93%81%E5%87%86%E8%BF%90%E8%AF%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282016-05-26%29.md",
- "header": [
-  "2016年5月26日 ，中华人民共和国工业和信息化部令第36号公布",
-  "2016年7月20日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/烟草专卖品准运证管理办法/versions/2016-05-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E7%83%9F%E8%8D%89%E4%B8%93%E5%8D%96%E5%93%81%E5%87%86%E8%BF%90%E8%AF%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2016-05-26.md",
+ "verification": "official",
+ "preamble": [
+  "（2016年5月26日，中华人民共和国工业和信息化部令第36号公布。自2016年7月20日起施行。）"
  ],
  "articles": [
   {

@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9d4d960b8bcbc761cbdfc062",
+ "id": "cnlaw-d7b503eb55248f7b3a4a7b65",
  "title": "民用航空统计管理规定",
  "shortName": "民用航空统计管理规定",
  "citationTitle": "《民用航空统计管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第78号",
  "publishedOn": "2016-12-08",
  "effectiveFrom": "2017-01-07",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-12/08/content_5717926.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/民用航空统计管理规定(2016-12-08).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E7%BB%9F%E8%AE%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282016-12-08%29.md",
- "header": [
-  "2016年12月8日 交通运输部令第78号公布",
-  "2017年1月7日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/民用航空统计管理规定/versions/2016-12-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E7%BB%9F%E8%AE%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2016-12-08.md",
+ "verification": "official",
+ "preamble": [
+  "(2016年12月8日交通运输部令第78号公布 自2017年1月7日起施行)"
  ],
  "articles": [
   {

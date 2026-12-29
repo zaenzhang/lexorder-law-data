@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a5880bc9c63960d7ac540ccf",
+ "id": "cnlaw-6062c4e5f3d6bb4033adaf71",
  "title": "生鲜乳生产收购管理办法",
  "shortName": "生鲜乳生产收购管理办法",
  "citationTitle": "《生鲜乳生产收购管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2008-11-11",
  "effectiveFrom": "2008-11-11",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2008-11/07/content_5721357.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/生鲜乳生产收购管理办法(2008-11-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E7%94%9F%E9%B2%9C%E4%B9%B3%E7%94%9F%E4%BA%A7%E6%94%B6%E8%B4%AD%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282008-11-11%29.md",
- "header": [
-  "2008年11月11日 农业部令2008年第15号公布",
-  "2008年11月11日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/生鲜乳生产收购管理办法/versions/2008-11-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E7%94%9F%E9%B2%9C%E4%B9%B3%E7%94%9F%E4%BA%A7%E6%94%B6%E8%B4%AD%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2008-11-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2008年11月11日农业部令2008年第15号公布 自2008年11月11日起施行）"
  ],
  "articles": [
   {
@@ -119,7 +122,7 @@
   {
    "number": 17,
    "label": "第十七条",
-   "text": "第十七条 省级人民政府畜牧兽医主管部门应当根据当地奶源分布情况，按照方便奶畜养殖者、促进规模化养殖的原则，制定生鲜乳收购站建设规划，对生鲜乳收购站进行科学合理布局。\n县级人民政府畜牧兽医主管部门应当根据本省的生鲜乳收购站建设规划，结合本地区奶畜存栏量、日产奶量、运输半径等因素，确定生鲜乳收购站的建设数量和规模，并报省级人民政府畜牧兽医主管部门批准。",
+   "text": "第十七条 省级人民政府畜牧兽医主管部门应当根据当地奶源分布情况，按照方便奶畜养殖者、促进规模化养殖的原则，制定生鲜乳收购站建设规划，对生鲜乳收购站进行科学合理布局。\n县级人民政府畜牧兽医主管部门应当根据本省的生鲜乳收购站建设规划，结合本地区奶畜存栏量、日产奶量、运输半径等因素,确定生鲜乳收购站的建设数量和规模，并报省级人民政府畜牧兽医主管部门批准。",
    "chapter": "第三章 生鲜乳收购"
   },
   {

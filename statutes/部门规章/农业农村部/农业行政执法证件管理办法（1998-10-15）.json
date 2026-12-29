@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a33abc7baff923f5385244bb",
+ "id": "cnlaw-e33b4fc667abd03180534336",
  "title": "农业行政执法证件管理办法",
  "shortName": "农业行政执法证件管理办法",
  "citationTitle": "《农业行政执法证件管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "农业部令第1号",
  "publishedOn": "1998-10-15",
  "effectiveFrom": "1998-10-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1998-10/15/content_5721290.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业行政执法证件管理办法(1998-10-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E8%AF%81%E4%BB%B6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%281998-10-15%29.md",
- "header": [
-  "1998年10月15日 农业部令第1号公布"
+ "sourcePath": "corpus/部门规章/农业农村部/农业行政执法证件管理办法/versions/1998-10-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E8%A1%8C%E6%94%BF%E6%89%A7%E6%B3%95%E8%AF%81%E4%BB%B6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1998-10-15.md",
+ "verification": "unverified",
+ "preamble": [
+  "（1998年10月15日农业部令第1号公布）"
  ],
  "articles": [
   {

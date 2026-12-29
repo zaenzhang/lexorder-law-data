@@ -1,24 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-765a4dafce27ee1944367d33",
+ "id": "cnlaw-233cfe3741d0a846f521e938",
  "title": "注册会计师注册办法",
  "shortName": "注册会计师注册办法",
  "citationTitle": "《注册会计师注册办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2005-01-22",
  "effectiveFrom": "2005-03-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2017-12-04",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2005-01/22/content_5717165.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/注册会计师注册办法(2005-01-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%B3%A8%E5%86%8C%E4%BC%9A%E8%AE%A1%E5%B8%88%E6%B3%A8%E5%86%8C%E5%8A%9E%E6%B3%95%282005-01-22%29.md",
+ "sourcePath": "corpus/部门规章/财政部/注册会计师注册办法/versions/2005-01-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%B3%A8%E5%86%8C%E4%BC%9A%E8%AE%A1%E5%B8%88%E6%B3%A8%E5%86%8C%E5%8A%9E%E6%B3%95/versions/2005-01-22.md",
+ "verification": "unverified",
  "preamble": [
-  "（2005-01-22财政部财政部令第25号公布 2005-03-01实施）"
+  "（2005-01-22财政部财政部令第25号公布　2005-03-01实施）"
  ],
  "articles": [
   {
@@ -141,5 +145,6 @@
    "label": "第二十四条",
    "text": "第二十四条 本办法自2005年3月1日起施行。\n自本办法施行之日起， 《注册会计师注册审批暂行办法》（93）财会协字第122号、《外籍中国注册会计师注册审批暂行办法》（财协字[1998]9号）、《〈外籍中国注册会计师注册审批暂行办法〉的补充规定》（财会[2003]34号）同时废止。\n附件省略"
   }
- ]
+ ],
+ "validity": "已修改"
 }

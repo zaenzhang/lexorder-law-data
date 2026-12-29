@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6a669c7f6859513b866654b8",
+ "id": "cnlaw-adf3031dbe25c647b06b4d2c",
  "title": "汽车维修质量纠纷调解办法",
  "shortName": "汽车维修质量纠纷调解办法",
  "citationTitle": "《汽车维修质量纠纷调解办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "1998-06-12",
  "effectiveFrom": "1998-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1998-06/12/content_5718078.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/汽车维修质量纠纷调解办法(1998-06-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B1%BD%E8%BD%A6%E7%BB%B4%E4%BF%AE%E8%B4%A8%E9%87%8F%E7%BA%A0%E7%BA%B7%E8%B0%83%E8%A7%A3%E5%8A%9E%E6%B3%95%281998-06-12%29.md",
- "header": [
-  "1998年6月12日 交通部交公路发〔1998〕349号公布",
-  "1998年9月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/汽车维修质量纠纷调解办法/versions/1998-06-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B1%BD%E8%BD%A6%E7%BB%B4%E4%BF%AE%E8%B4%A8%E9%87%8F%E7%BA%A0%E7%BA%B7%E8%B0%83%E8%A7%A3%E5%8A%9E%E6%B3%95/versions/1998-06-12.md",
+ "verification": "official",
+ "preamble": [
+  "(1998年6月12日交通部交公路发〔1998〕349号公布 自1998年9月1日起施行)"
  ],
  "articles": [
   {

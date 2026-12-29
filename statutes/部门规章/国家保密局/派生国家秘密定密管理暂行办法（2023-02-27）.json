@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f79f1c29230e286b6abd0ff4",
+ "id": "cnlaw-7b84f0fcaaf689d4a1ac841b",
  "title": "派生国家秘密定密管理暂行办法",
  "shortName": "派生国家秘密定密管理暂行办法",
  "citationTitle": "《派生国家秘密定密管理暂行办法》",
  "level": "部门规章",
  "issuer": "国家保密局",
+ "office": "国家保密局",
+ "docType": "部门规章",
  "publishedOn": "2023-02-27",
  "effectiveFrom": "2023-04-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202506/content_7030051.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家保密局/派生国家秘密定密管理暂行办法(2023-02-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E4%BF%9D%E5%AF%86%E5%B1%80/%E6%B4%BE%E7%94%9F%E5%9B%BD%E5%AE%B6%E7%A7%98%E5%AF%86%E5%AE%9A%E5%AF%86%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282023-02-27%29.md",
- "header": [
-  "2023年2月27日 印发",
-  "2023年4月1日 施行"
+ "sourcePath": "corpus/部门规章/国家保密局/派生国家秘密定密管理暂行办法/versions/2023-02-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E4%BF%9D%E5%AF%86%E5%B1%80/%E6%B4%BE%E7%94%9F%E5%9B%BD%E5%AE%B6%E7%A7%98%E5%AF%86%E5%AE%9A%E5%AF%86%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2023-02-27.md",
+ "verification": "official",
+ "preamble": [
+  "(2023年2月27日印发　自2023年4月1日起施行)"
  ],
  "articles": [
   {

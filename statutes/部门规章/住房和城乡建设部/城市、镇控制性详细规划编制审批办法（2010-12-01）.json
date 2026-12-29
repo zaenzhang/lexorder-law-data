@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9370597f2b07a00c23da6268",
+ "id": "cnlaw-d4db9174e31121461d28ba80",
  "title": "城市、镇控制性详细规划编制审批办法",
  "shortName": "城市、镇控制性详细规划编制审批办法",
  "citationTitle": "《城市、镇控制性详细规划编制审批办法》",
  "level": "部门规章",
  "issuer": "住房和城乡建设部",
+ "office": "住房和城乡建设部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国住房和城乡建设部令第7号",
  "publishedOn": "2010-12-01",
  "effectiveFrom": "2011-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-01/25/content_5711967.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/住房和城乡建设部/城市、镇控制性详细规划编制审批办法(2010-12-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E5%9F%8E%E5%B8%82%E3%80%81%E9%95%87%E6%8E%A7%E5%88%B6%E6%80%A7%E8%AF%A6%E7%BB%86%E8%A7%84%E5%88%92%E7%BC%96%E5%88%B6%E5%AE%A1%E6%89%B9%E5%8A%9E%E6%B3%95%282010-12-01%29.md",
- "header": [
-  "2010年12月1日 中华人民共和国住房和城乡建设部令第7号发布",
-  "2011年1月1日 施行"
+ "sourcePath": "corpus/部门规章/住房和城乡建设部/城市、镇控制性详细规划编制审批办法/versions/2010-12-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E5%9F%8E%E5%B8%82%E3%80%81%E9%95%87%E6%8E%A7%E5%88%B6%E6%80%A7%E8%AF%A6%E7%BB%86%E8%A7%84%E5%88%92%E7%BC%96%E5%88%B6%E5%AE%A1%E6%89%B9%E5%8A%9E%E6%B3%95/versions/2010-12-01.md",
+ "verification": "official",
+ "preamble": [
+  "（2010年12月1日中华人民共和国住房和城乡建设部令第7号发布　自2011年1月1日起施行）"
  ],
  "articles": [
   {

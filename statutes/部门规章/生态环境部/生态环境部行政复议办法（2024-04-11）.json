@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9fa9b6878956d9f013492801",
+ "id": "cnlaw-4c6ebc5f894585bf875d8ddc",
  "title": "生态环境部行政复议办法",
  "shortName": "生态环境部行政复议办法",
  "citationTitle": "《生态环境部行政复议办法》",
  "level": "部门规章",
  "issuer": "生态环境部",
+ "office": "生态环境部",
+ "docType": "部门规章",
  "publishedOn": "2024-04-11",
  "effectiveFrom": "2024-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11366/202405/content_6954197.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/生态环境部/生态环境部行政复议办法(2024-04-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8%E8%A1%8C%E6%94%BF%E5%A4%8D%E8%AE%AE%E5%8A%9E%E6%B3%95%282024-04-11%29.md",
- "header": [
-  "2024年4月11日 生态环境部令第33号公布",
-  "2024年6月1日 施行"
+ "sourcePath": "corpus/部门规章/生态环境部/生态环境部行政复议办法/versions/2024-04-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8%E8%A1%8C%E6%94%BF%E5%A4%8D%E8%AE%AE%E5%8A%9E%E6%B3%95/versions/2024-04-11.md",
+ "verification": "official",
+ "preamble": [
+  "目　　录"
  ],
  "articles": [
   {
@@ -293,7 +296,7 @@
   {
    "number": 46,
    "label": "第四十六条",
-   "text": "第四十六条 本办法关于行政复议期间有关“三日”“五日”“七日”“十日”的规定是指工作日，不含法定休假日。\n期间开始之日，不计算在内。期间届满的最后一日是节假日的，以节假日后的第一日为期间届满的日期。期间不包括在途时间，行政复议文书在期满前交邮的，不算过期。",
+   "text": "第四十六条 本办法关于行政复议期间有关“三日”、“五日”、“七日”、“十日”的规定是指工作日，不含法定休假日。\n期间开始之日，不计算在内。期间届满的最后一日是节假日的，以节假日后的第一日为期间届满的日期。期间不包括在途时间，行政复议文书在期满前交邮的，不算过期。",
    "chapter": "第六章 附则"
   },
   {

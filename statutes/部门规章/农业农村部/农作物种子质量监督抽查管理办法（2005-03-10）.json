@@ -1,22 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7e596e9b364bdc446a7c2a6e",
+ "id": "cnlaw-8954a75ca19cc7da750f6669",
  "title": "农作物种子质量监督抽查管理办法",
  "shortName": "农作物种子质量监督抽查管理办法",
  "citationTitle": "《农作物种子质量监督抽查管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "农业部令第50号",
  "publishedOn": "2005-03-10",
  "effectiveFrom": "2005-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2005-05/01/content_5721394.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农作物种子质量监督抽查管理办法(2005-03-10).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BD%9C%E7%89%A9%E7%A7%8D%E5%AD%90%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E6%8A%BD%E6%9F%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282005-03-10%29.md",
- "header": [
-  "2005年3月10日 公布,农业部令第50号"
+ "sourcePath": "corpus/部门规章/农业农村部/农作物种子质量监督抽查管理办法/versions/2005-03-10.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BD%9C%E7%89%A9%E7%A7%8D%E5%AD%90%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E6%8A%BD%E6%9F%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2005-03-10.md",
+ "verification": "official",
+ "preamble": [
+  "（2005年3月10日公布,农业部令第50号）"
  ],
  "articles": [
   {

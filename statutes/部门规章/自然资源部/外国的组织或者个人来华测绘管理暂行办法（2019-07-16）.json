@@ -1,26 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-947a5b2a11d4acc345935126",
+ "id": "cnlaw-0d6fb7aa8062666652c97b91",
  "title": "外国的组织或者个人来华测绘管理暂行办法",
  "shortName": "外国的组织或者个人来华测绘管理暂行办法",
  "citationTitle": "《外国的组织或者个人来华测绘管理暂行办法》",
  "level": "部门规章",
  "issuer": "自然资源部",
+ "office": "自然资源部",
+ "docType": "部门规章",
  "publishedOn": "2019-07-16",
  "effectiveFrom": "2019-07-16",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "2007-03-01",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2019-08/13/content_5711393.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/自然资源部/外国的组织或者个人来华测绘管理暂行办法(2019-07-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E5%A4%96%E5%9B%BD%E7%9A%84%E7%BB%84%E7%BB%87%E6%88%96%E8%80%85%E4%B8%AA%E4%BA%BA%E6%9D%A5%E5%8D%8E%E6%B5%8B%E7%BB%98%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282019-07-16%29.md",
- "header": [
-  "2007年1月19日 国土资源部第38号令公布",
-  "2007年3月1日 施行",
-  "2011年4月27日 《国土资源部关于修改〈外国的组织或者个人来华测绘管理暂行办法〉的决定》第一次修正",
-  "2019年7月16日 自然资源部第2次部务会议《自然资源部关于第一批废止和修改的部门规章的决定》第二次修正"
+ "sourcePath": "corpus/部门规章/自然资源部/外国的组织或者个人来华测绘管理暂行办法/versions/2019-07-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E5%A4%96%E5%9B%BD%E7%9A%84%E7%BB%84%E7%BB%87%E6%88%96%E8%80%85%E4%B8%AA%E4%BA%BA%E6%9D%A5%E5%8D%8E%E6%B5%8B%E7%BB%98%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2019-07-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2007年1月19日国土资源部第38号令公布 自2007年3月1日起施行 根据2011年4月27日《国土资源部关于修改〈外国的组织或者个人来华测绘管理暂行办法〉的决定》第一次修正 根据2019年7月16日自然资源部第2次部务会议《自然资源部关于第一批废止和修改的部门规章的决定》第二次修正）"
  ],
  "articles": [
   {

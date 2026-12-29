@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d6eac1a984970eabef98223e",
+ "id": "cnlaw-2476c4966bcb3e5b016e4128",
  "title": "社会保险业务档案管理规定（试行）",
  "shortName": "社会保险业务档案管理规定（试行）",
  "citationTitle": "《社会保险业务档案管理规定（试行）》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
+ "docNumber": "人力资源社会保障部令第3号",
  "publishedOn": "2009-07-23",
- "effectiveFrom": "2009-07-23",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "2009-09-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711335.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/社会保险业务档案管理规定（试行）(2009-07-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%A9%E4%B8%9A%E5%8A%A1%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%282009-07-23%29.md",
- "header": [
-  "2009年7月23日 人力资源社会保障部令第3号公布",
-  "2009年9月1日 施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/社会保险业务档案管理规定（试行）/versions/2009-07-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%A9%E4%B8%9A%E5%8A%A1%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2009-07-23.md",
+ "verification": "official",
+ "preamble": [
+  "（2009年7月23日人力资源社会保障部令第3号公布 自2009年9月1日起施行）"
  ],
  "articles": [
   {

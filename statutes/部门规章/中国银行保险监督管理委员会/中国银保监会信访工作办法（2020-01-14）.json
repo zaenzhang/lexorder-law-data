@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-76ee2b07a9abae088c6b7846",
+ "id": "cnlaw-3efa9430a4985c8ebd050c0e",
  "title": "中国银保监会信访工作办法",
  "shortName": "中国银保监会信访工作办法",
  "citationTitle": "《中国银保监会信访工作办法》",
  "level": "部门规章",
  "issuer": "中国银行保险监督管理委员会",
+ "office": "中国银行保险监督管理委员会",
+ "docType": "部门规章",
  "publishedOn": "2020-01-14",
  "effectiveFrom": "2020-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5509738.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/中国银行保险监督管理委员会/中国银保监会信访工作办法(2020-01-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E9%93%B6%E8%A1%8C%E4%BF%9D%E9%99%A9%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%91%98%E4%BC%9A/%E4%B8%AD%E5%9B%BD%E9%93%B6%E4%BF%9D%E7%9B%91%E4%BC%9A%E4%BF%A1%E8%AE%BF%E5%B7%A5%E4%BD%9C%E5%8A%9E%E6%B3%95%282020-01-14%29.md",
- "header": [
-  "2020年1月14日 中国银行保险监督管理委员会令2020年第2号公布",
-  "2020年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/中国银行保险监督管理委员会/中国银保监会信访工作办法/versions/2020-01-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%B8%AD%E5%9B%BD%E9%93%B6%E8%A1%8C%E4%BF%9D%E9%99%A9%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%91%98%E4%BC%9A/%E4%B8%AD%E5%9B%BD%E9%93%B6%E4%BF%9D%E7%9B%91%E4%BC%9A%E4%BF%A1%E8%AE%BF%E5%B7%A5%E4%BD%9C%E5%8A%9E%E6%B3%95/versions/2020-01-14.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为规范中国银行保险监督管理委员会及其派出机构（以下简称“银行保险监督管理机构”）信访工作，保障信访人合法权益，维护信访秩序，依据《中华人民共和国银行业监督管理法》《中华人民共和国保险法》《信访条例》《信访工作责任制实施办法》等规定，制定本办法。",
+   "text": "第一条 为规范中国银行保险监督管理委员会及其派出机构（以下简称“银行保险监督管理机构”）信访工作，保障信访人合法权益，维护信访秩序，依据《中华人民共和国银行业监督管理法》、《中华人民共和国保险法》、《信访条例》、《信访工作责任制实施办法》等规定，制定本办法。",
    "chapter": "第一章 总则"
   },
   {

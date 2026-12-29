@@ -1,29 +1,33 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-260425fcad1a13af1e9bbe8b",
+ "id": "cnlaw-dcb40d2b216ddc274f6a8e64",
  "title": "农业农村部行政许可实施管理办法",
  "shortName": "农业农村部行政许可实施管理办法",
  "citationTitle": "《农业农村部行政许可实施管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "农业农村部令第3号",
  "publishedOn": "2021-12-14",
  "effectiveFrom": "2022-01-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-01/15/content_5721337.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业农村部行政许可实施管理办法(2021-12-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282021-12-14%29.md",
- "header": [
-  "2021年12月14日 农业农村部令第3号公布",
-  "2022年1月15日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/农业农村部行政许可实施管理办法/versions/2021-12-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8%E8%A1%8C%E6%94%BF%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-12-14.md",
+ "verification": "official",
+ "preamble": [
+  "（2021年12月14日农业农村部令第3号公布，自2022年1月15日起施行）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了规范农业农村部行政许可实施，维护农业农村领域市场主体合法权益，优化农业农村发展环境，根据《中华人民共和国行政许可法》《优化营商环境条例》等法律法规，制定本办法。",
+   "text": "第一条 为了规范农业农村部行政许可实施，维护农业农村领域市场主体合法权益,优化农业农村发展环境,根据《中华人民共和国行政许可法》《优化营商环境条例》等法律法规,制定本办法。",
    "chapter": "第一章 总则"
   },
   {
@@ -215,7 +219,7 @@
   {
    "number": 33,
    "label": "第三十三条",
-   "text": "第三十三条 承办单位应当对实施的行政许可事项逐项明确监管主体，制定并公布全国统一、简明易行的监管规则，明确监管方式和标准。",
+   "text": "第三十三条 承办单位应当对实施的行政许可事项逐项明确监管主体,制定并公布全国统一、简明易行的监管规则，明确监管方式和标准。",
    "chapter": "第五章 监督管理"
   },
   {

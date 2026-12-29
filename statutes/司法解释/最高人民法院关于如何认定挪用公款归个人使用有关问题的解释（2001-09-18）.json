@@ -1,0 +1,47 @@
+{
+ "schemaVersion": 2,
+ "id": "cnlaw-d1133819440e2b2882939607",
+ "title": "最高人民法院关于如何认定挪用公款归个人使用有关问题的解释",
+ "shortName": "最高人民法院关于如何认定挪用公款归个人使用有关问题的解释",
+ "citationTitle": "《最高人民法院关于如何认定挪用公款归个人使用有关问题的解释》",
+ "level": "司法解释",
+ "office": "最高人民法院",
+ "docType": "司法解释",
+ "docNumber": "法释〔2001〕29号",
+ "publishedOn": "2001-09-18",
+ "effectiveFrom": "2001-10-26",
+ "effectiveFromBasis": "stated",
+ "structure": "articles",
+ "officialUrl": "http://gongbao.court.gov.cn/Details/164ba65f161ce9932ca4399098eda5.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于如何认定挪用公款归个人使用有关问题的解释/versions/2001-09-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%A6%82%E4%BD%95%E8%AE%A4%E5%AE%9A%E6%8C%AA%E7%94%A8%E5%85%AC%E6%AC%BE%E5%BD%92%E4%B8%AA%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%9C%89%E5%85%B3%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A/versions/2001-09-18.md",
+ "verification": "official",
+ "preamble": [
+  "最高人民法院",
+  "关于如何认定挪用公款归个人使用",
+  "有关问题的解释",
+  "（2001年9月18日最高人民法院审判委员会第1193次会议通过，自2001年10月26日起施行。）",
+  "法释〔2001〕29号",
+  "为依法惩处挪用公款犯罪活动，根据刑法的有关规定，现就如何认定挪用公款归个人使用的有关问题解释如下："
+ ],
+ "articles": [
+  {
+   "number": 1,
+   "label": "第一条",
+   "text": "第一条 国家工作人员利用职务上的便利，以个人名义将公款借给其他自然人或者不具有法人资格的私营独资企业、私营合伙企业等使用的，属于挪用公款归个人使用。"
+  },
+  {
+   "number": 2,
+   "label": "第二条",
+   "text": "第二条 国家工作人员利用职务上的便利，为谋取个人利益，以个人名义将公款借给其他单位使用的，属于挪用公款归个人使用。"
+  },
+  {
+   "number": 3,
+   "label": "第三条",
+   "text": "第三条 本解释施行后，我院此前发布的司法解释的有关内容与本解释不一致的，不再适用。"
+  }
+ ]
+}

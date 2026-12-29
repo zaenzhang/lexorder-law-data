@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f4aa85986755e59a76204f41",
+ "id": "cnlaw-5a455c656ad8a0c336157831",
  "title": "行政区域界线界桩管理办法",
  "shortName": "行政区域界线界桩管理办法",
  "citationTitle": "《行政区域界线界桩管理办法》",
  "level": "部门规章",
  "issuer": "民政部",
+ "office": "民政部",
+ "docType": "部门规章",
+ "docNumber": "民政部令第36号",
  "publishedOn": "2008-08-22",
  "effectiveFrom": "2008-09-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2008-08/22/content_5713161.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/民政部/行政区域界线界桩管理办法(2008-08-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%9F%9F%E7%95%8C%E7%BA%BF%E7%95%8C%E6%A1%A9%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282008-08-22%29.md",
- "header": [
-  "2008年8月22日 民政部令第36号公布",
-  "2008年9月1日 施行"
+ "sourcePath": "corpus/部门规章/民政部/行政区域界线界桩管理办法/versions/2008-08-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%91%E6%94%BF%E9%83%A8/%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%9F%9F%E7%95%8C%E7%BA%BF%E7%95%8C%E6%A1%A9%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2008-08-22.md",
+ "verification": "official",
+ "preamble": [
+  "(2008年8月22日民政部令第36号公布 自2008年9月1日起施行)"
  ],
  "articles": [
   {
@@ -68,7 +72,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 对丢失或者严重损坏、修复困难的界桩，应当重新制作，并根据下列情形在原地恢复埋设或者移位埋设：\n（一）双立、多立界桩和位于行政区域界线上的单立界桩，按照界桩成果表和登记表的记载在原地予以恢复；无法在原地恢复的，由双方就近选定适当位置移位埋设。\n（二）不在行政区域界线上的单立界桩，由双方就近在行政区域界线上选定适当位置埋设或者改设为双立界桩埋设。\n（三）行政区域界线交会点单立界桩无法在原地恢复的，可以改设为双立或者多立界桩埋设。\n（四）重新制作、埋设的界桩，其标注年份为重新埋设时的年份。"
+   "text": "第十条 对丢失或者严重损坏、修复困难的界桩，应当重新制作，并根据下列情形在原地恢复埋设或者移位埋设:\n（一）双立、多立界桩和位于行政区域界线上的单立界桩，按照界桩成果表和登记表的记载在原地予以恢复；无法在原地恢复的，由双方就近选定适当位置移位埋设。\n（二）不在行政区域界线上的单立界桩，由双方就近在行政区域界线上选定适当位置埋设或者改设为双立界桩埋设。\n（三）行政区域界线交会点单立界桩无法在原地恢复的，可以改设为双立或者多立界桩埋设。\n（四）重新制作、埋设的界桩，其标注年份为重新埋设时的年份。"
   },
   {
    "number": 11,

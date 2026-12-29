@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-5ae02102323015eb914afa07",
+ "id": "cnlaw-ac866d6cc0fcb4c2ad9ebc48",
  "title": "农药标签和说明书管理办法",
  "shortName": "农药标签和说明书管理办法",
  "citationTitle": "《农药标签和说明书管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2017-06-21",
  "effectiveFrom": "2017-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2017-06/21/content_5721292.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农药标签和说明书管理办法(2017-06-21).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%B4%E6%98%8E%E4%B9%A6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282017-06-21%29.md",
- "header": [
-  "2017年6月21日 农业部令2017年第7号公布",
-  "2017年8月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/农药标签和说明书管理办法/versions/2017-06-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E8%8D%AF%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%B4%E6%98%8E%E4%B9%A6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2017-06-21.md",
+ "verification": "unverified",
+ "preamble": [
+  "（2017年6月21日农业部令2017年第7号公布，自2017年8月1日起施行）"
  ],
  "articles": [
   {

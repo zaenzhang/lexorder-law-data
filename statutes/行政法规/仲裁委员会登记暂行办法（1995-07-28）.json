@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTQ4MGIxZTFmZmM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41480b1e1ffc",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/仲裁委员会登记暂行办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BB%B2%E8%A3%81%E5%A7%94%E5%91%98%E4%BC%9A%E7%99%BB%E8%AE%B0%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/仲裁委员会登记暂行办法/versions/1995-07-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BB%B2%E8%A3%81%E5%A7%94%E5%91%98%E4%BC%9A%E7%99%BB%E8%AE%B0%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/1995-07-28.md",
+ "verification": "official",
  "preamble": [
-  "仲裁委员会登记暂行办法",
   "(1995年7月28日国务院发布　自1995年9月1日起施行)"
  ],
  "articles": [

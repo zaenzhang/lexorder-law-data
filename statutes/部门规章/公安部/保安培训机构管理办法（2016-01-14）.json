@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7ed4c5e62095f35a57ccf283",
+ "id": "cnlaw-acb524c125d24361a763fff3",
  "title": "保安培训机构管理办法",
  "shortName": "保安培训机构管理办法",
  "citationTitle": "《保安培训机构管理办法》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
  "publishedOn": "2016-01-14",
  "effectiveFrom": "2016-01-14",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712917.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/保安培训机构管理办法(2016-01-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E4%BF%9D%E5%AE%89%E5%9F%B9%E8%AE%AD%E6%9C%BA%E6%9E%84%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282016-01-14%29.md",
- "header": [
-  "2005年12月31日 公安部令第85号发布",
-  "2016年1月14日 公安部令第136号修正"
+ "sourcePath": "corpus/部门规章/公安部/保安培训机构管理办法/versions/2016-01-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E4%BF%9D%E5%AE%89%E5%9F%B9%E8%AE%AD%E6%9C%BA%E6%9E%84%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2016-01-14.md",
+ "verification": "unverified",
+ "preamble": [
+  "(2005年12月31日公安部令第85号发布 根据2016年1月14日公安部令第136号修正)"
  ],
  "articles": [
   {

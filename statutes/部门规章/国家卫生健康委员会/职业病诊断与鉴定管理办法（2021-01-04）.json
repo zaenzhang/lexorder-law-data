@@ -1,23 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b53430058428e1e72ff6d9be",
+ "id": "cnlaw-9549982e892cf909384e331c",
  "title": "职业病诊断与鉴定管理办法",
  "shortName": "职业病诊断与鉴定管理办法",
  "citationTitle": "《职业病诊断与鉴定管理办法》",
  "level": "部门规章",
  "issuer": "国家卫生健康委员会",
+ "office": "国家卫生健康委员会",
+ "docType": "部门规章",
  "publishedOn": "2021-01-04",
  "effectiveFrom": "2021-01-04",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5598121.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家卫生健康委员会/职业病诊断与鉴定管理办法(2021-01-04).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A/%E8%81%8C%E4%B8%9A%E7%97%85%E8%AF%8A%E6%96%AD%E4%B8%8E%E9%89%B4%E5%AE%9A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282021-01-04%29.md",
- "header": [
-  "2021年1月4日 国家卫生健康委员会令第6号公布 自公布之日施行"
- ],
+ "sourcePath": "corpus/部门规章/国家卫生健康委员会/职业病诊断与鉴定管理办法/versions/2021-01-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A/%E8%81%8C%E4%B8%9A%E7%97%85%E8%AF%8A%E6%96%AD%E4%B8%8E%E9%89%B4%E5%AE%9A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-01-04.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -148,7 +149,7 @@
   {
    "number": 22,
    "label": "第二十二条",
-   "text": "第二十二条 劳动者依法要求进行职业病诊断的，职业病诊断机构不得拒绝劳动者进行职业病诊断的要求，并告知劳动者职业病诊断的程序和所需材料。劳动者应当填写《职业病诊断就诊登记表》，并提供本人掌握的职业病诊断有关资料。",
+   "text": "第二十二条 劳动者依法要求进行职业病诊断的，职业病诊断机构不得拒绝劳动者进行职业病诊断的要求,并告知劳动者职业病诊断的程序和所需材料。劳动者应当填写《职业病诊断就诊登记表》，并提供本人掌握的职业病诊断有关资料。",
    "chapter": "第三章 诊断"
   },
   {
@@ -389,13 +390,13 @@
    "number": 62,
    "label": "第六十二条",
    "text": "第六十二条 本办法所称“证据”，包括疾病的证据、接触职业病危害因素的证据，以及用于判定疾病与接触职业病危害因素之间因果关系的证据。",
-   "chapter": "第六章 附则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 63,
    "label": "第六十三条",
    "text": "第六十三条 本办法自公布之日起施行。原卫生部2013年2月19日公布的《职业病诊断与鉴定管理办法》同时废止。",
-   "chapter": "第六章 附则"
+   "chapter": "第七章 附则"
   }
  ]
 }

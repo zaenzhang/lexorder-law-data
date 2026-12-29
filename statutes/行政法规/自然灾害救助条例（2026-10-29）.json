@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181a22bc96801a23ad315a2369f&fileId=&type=&title=%E8%87%AA%E7%84%B6%E7%81%BE%E5%AE%B3%E6%95%91%E5%8A%A9%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181a22bc96801a23ad315a2369f",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/自然灾害救助条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%87%AA%E7%84%B6%E7%81%BE%E5%AE%B3%E6%95%91%E5%8A%A9%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/自然灾害救助条例/versions/2026-10-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%87%AA%E7%84%B6%E7%81%BE%E5%AE%B3%E6%95%91%E5%8A%A9%E6%9D%A1%E4%BE%8B/versions/2026-10-29.md",
+ "verification": "official",
  "preamble": [
-  "自然灾害救助条例",
   "（2010年7月8日中华人民共和国国务院令第577号公布　根据2019年3月2日《国务院关于修改部分行政法规的决定》第一次修订　根据2026年10月29日《国务院关于修改和废止部分行政法规的决定》第二次修订）"
  ],
  "articles": [
@@ -27,43 +27,43 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范自然灾害救助工作，保障受灾人员基本生活，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 自然灾害救助工作遵循以人为本、政府主导、分级管理、社会互助、灾民自救的原则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 自然灾害救助工作实行各级人民政府行政领导负责制。\n国家减灾委员会负责组织、领导全国的自然灾害救助工作，协调开展重大自然灾害救助活动。国务院应急管理部门负责全国的自然灾害救助工作，承担国家减灾委员会的具体工作。国务院有关部门按照各自职责做好全国的自然灾害救助相关工作。\n县级以上地方人民政府或者人民政府的自然灾害救助应急综合协调机构，组织、协调本行政区域的自然灾害救助工作。县级以上地方人民政府应急管理部门负责本行政区域的自然灾害救助工作。县级以上地方人民政府有关部门按照各自职责做好本行政区域的自然灾害救助相关工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 县级以上人民政府应当将自然灾害救助工作纳入国民经济和社会发展规划，建立健全与自然灾害救助需求相适应的资金、物资保障机制，将人民政府安排的自然灾害救助资金和自然灾害救助工作经费纳入财政预算。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 村民委员会、居民委员会以及红十字会、慈善会和公募基金会等社会组织，依法协助人民政府开展自然灾害救助工作。\n国家鼓励和引导单位和个人参与自然灾害救助捐赠、志愿服务等活动。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 各级人民政府应当加强防灾减灾宣传教育，提高公民的防灾避险意识和自救互救能力。\n村民委员会、居民委员会、企业事业单位应当根据所在地人民政府的要求，结合各自的实际情况，开展防灾减灾应急知识的宣传普及活动。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 对在自然灾害救助中作出突出贡献的单位和个人，按照国家有关规定给予表彰和奖励。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -219,19 +219,19 @@
    "number": 33,
    "label": "第三十三条",
    "text": "第三十三条 发生事故灾难、公共卫生事件、社会安全事件等突发事件，需要由县级以上人民政府应急管理部门开展生活救助的，参照本条例执行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 34,
    "label": "第三十四条",
    "text": "第三十四条 法律、行政法规对防灾、抗灾、救灾另有规定的，从其规定。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 35,
    "label": "第三十五条",
    "text": "第三十五条 本条例自2010年9月1日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

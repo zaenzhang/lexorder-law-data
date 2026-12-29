@@ -1,24 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f7f9fe1bd9664cd48bdd5491",
+ "id": "cnlaw-742a9624b6c7a1da68edcd14",
  "title": "乘用车企业平均燃料消耗量与新能源汽车积分并行管理办法",
  "shortName": "乘用车企业平均燃料消耗量与新能源汽车积分并行管理办法",
  "citationTitle": "《乘用车企业平均燃料消耗量与新能源汽车积分并行管理办法》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
  "publishedOn": "2020-06-15",
- "effectiveFrom": "2018-04-01",
- "effectiveFromBasis": "stated",
+ "effectiveFrom": "2020-06-15",
+ "effectiveFromBasis": "publication",
+ "originalEffectiveFrom": "2018-04-01",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-11/27/content_5722693.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/乘用车企业平均燃料消耗量与新能源汽车积分并行管理办法(2020-06-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E4%B9%98%E7%94%A8%E8%BD%A6%E4%BC%81%E4%B8%9A%E5%B9%B3%E5%9D%87%E7%87%83%E6%96%99%E6%B6%88%E8%80%97%E9%87%8F%E4%B8%8E%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E7%A7%AF%E5%88%86%E5%B9%B6%E8%A1%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282020-06-15%29.md",
- "header": [
-  "2017年9月27日 中华人民共和国工业和信息化部 中华人民共和国财政部 中华人民共和国商务部 中华人民共和国海关总署 中华人民共和国质检总局令第44号公布",
-  "2018年4月1日 施行",
-  "2020年6月15日 工业和信息化部 中华人民共和国财政部 中华人民共和国商务部 中华人民共和国海关总署 国家市场监督管理总局令第53号公布的《关于修改〈乘用车企业平均燃料消耗量与新能源汽车积分并行管理办法〉的决定》修订"
+ "sourcePath": "corpus/部门规章/工业和信息化部/乘用车企业平均燃料消耗量与新能源汽车积分并行管理办法/versions/2020-06-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E4%B9%98%E7%94%A8%E8%BD%A6%E4%BC%81%E4%B8%9A%E5%B9%B3%E5%9D%87%E7%87%83%E6%96%99%E6%B6%88%E8%80%97%E9%87%8F%E4%B8%8E%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E7%A7%AF%E5%88%86%E5%B9%B6%E8%A1%8C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2020-06-15.md",
+ "verification": "unverified",
+ "preamble": [
+  "（2017年9月27日中华人民共和国工业和信息化部 中华人民共和国财政部 中华人民共和国商务部 中华人民共和国海关总署 中华人民共和国质检总局令第44号公布。自2018年4月1日起施行。根据2020年6月15日工业和信息化部 中华人民共和国财政部 中华人民共和国商务部 中华人民共和国海关总署 国家市场监督管理总局令第53号公布的《关于修改〈乘用车企业平均燃料消耗量与新能源汽车积分并行管理办法〉的决定》修订。）"
  ],
  "articles": [
   {

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f27b62623f1105b9043b373c",
+ "id": "cnlaw-6ebafc53fd43f4ba012913cd",
  "title": "中华人民共和国船舶及其有关作业活动污染海洋环境防治管理规定",
  "shortName": "船舶及其有关作业活动污染海洋环境防治管理规定",
  "citationTitle": "《中华人民共和国船舶及其有关作业活动污染海洋环境防治管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2026-09-15",
  "effectiveFrom": "2026-11-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202610/content_7082786.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/船舶及其有关作业活动污染海洋环境防治管理规定(2026-09-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E8%88%B9%E8%88%B6%E5%8F%8A%E5%85%B6%E6%9C%89%E5%85%B3%E4%BD%9C%E4%B8%9A%E6%B4%BB%E5%8A%A8%E6%B1%A1%E6%9F%93%E6%B5%B7%E6%B4%8B%E7%8E%AF%E5%A2%83%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282026-09-15%29.md",
- "header": [
-  "2026年9月15日 交通运输部令2026年第17号公布",
-  "2026年11月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/中华人民共和国船舶及其有关作业活动污染海洋环境防治管理规定/versions/2026-09-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%88%B9%E8%88%B6%E5%8F%8A%E5%85%B6%E6%9C%89%E5%85%B3%E4%BD%9C%E4%B8%9A%E6%B4%BB%E5%8A%A8%E6%B1%A1%E6%9F%93%E6%B5%B7%E6%B4%8B%E7%8E%AF%E5%A2%83%E9%98%B2%E6%B2%BB%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2026-09-15.md",
+ "verification": "official",
+ "preamble": [
+  "(2026年9月15日交通运输部令2026年第17号公布 自2026年11月1日起施行)"
  ],
  "articles": [
   {

@@ -5,16 +5,19 @@
  "shortName": "国家公务员暂行条例",
  "citationTitle": "《国家公务员暂行条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1993-08-14",
  "effectiveFrom": "1993-08-14",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/国家公务员暂行条例(1993-08-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%8A%A1%E5%91%98%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B%281993-08-14%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/国家公务员暂行条例/versions/1993-08-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%8A%A1%E5%91%98%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B/versions/1993-08-14.md",
+ "verification": "unverified",
+ "preamble": [
   "1993年8月14日 中华人民共和国国务院令第125号公布"
  ],
  "articles": [

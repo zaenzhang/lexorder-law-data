@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c54f04a7778f9af37c34ce24",
+ "id": "cnlaw-8e861bda1706eb3d824ea54a",
  "title": "渔港费收规定",
  "shortName": "渔港费收规定",
  "citationTitle": "《渔港费收规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2011-12-31",
  "effectiveFrom": "1993-12-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2012-01/01/content_5721367.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/渔港费收规定(2011-12-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E6%B8%AF%E8%B4%B9%E6%94%B6%E8%A7%84%E5%AE%9A%282011-12-31%29.md",
- "header": [
-  "1993年10月7日 〔1993〕农（渔政）字第15号公布",
-  "2011年12月31日 农业部令2011年第4号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/渔港费收规定/versions/2011-12-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E6%B8%AF%E8%B4%B9%E6%94%B6%E8%A7%84%E5%AE%9A/versions/2011-12-31.md",
+ "verification": "official",
+ "preamble": [
+  "（1993年10月7日〔1993〕农（渔政）字第15号公布，2011年12月31日农业部令2011年第4号修订）"
  ],
  "articles": [
   {

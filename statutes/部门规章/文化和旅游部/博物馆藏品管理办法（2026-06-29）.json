@@ -1,23 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7d8ba4921a11fdd27f7e6ce4",
+ "id": "cnlaw-9b33726e8a3b6e26d88b04d3",
  "title": "博物馆藏品管理办法",
  "shortName": "博物馆藏品管理办法",
  "citationTitle": "《博物馆藏品管理办法》",
  "level": "部门规章",
  "issuer": "文化和旅游部",
+ "office": "文化和旅游部",
+ "docType": "部门规章",
  "publishedOn": "2026-06-29",
  "effectiveFrom": "2026-11-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202608/content_7079642.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/文化和旅游部/博物馆藏品管理办法(2026-06-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%96%87%E5%8C%96%E5%92%8C%E6%97%85%E6%B8%B8%E9%83%A8/%E5%8D%9A%E7%89%A9%E9%A6%86%E8%97%8F%E5%93%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282026-06-29%29.md",
- "header": [
-  "2026年11月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/文化和旅游部/博物馆藏品管理办法/versions/2026-06-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%96%87%E5%8C%96%E5%92%8C%E6%97%85%E6%B8%B8%E9%83%A8/%E5%8D%9A%E7%89%A9%E9%A6%86%E8%97%8F%E5%93%81%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2026-06-29.md",
+ "verification": "official",
  "preamble": [
   "（中华人民共和国文化和旅游部令第15号公布 《博物馆藏品管理办法》已经2026年6月29日文化和旅游部部务会议审议通过，自2026年11月1日起施行。）"
  ],

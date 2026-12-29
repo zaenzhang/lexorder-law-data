@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-ffb4d910aca3170bba4a6b30",
+ "id": "cnlaw-6c2ac838a2488e2d35c2b69e",
  "title": "财政行政处罚听证实施办法",
  "shortName": "财政行政处罚听证实施办法",
  "citationTitle": "《财政行政处罚听证实施办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2022-01-14",
  "effectiveFrom": "2022-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5687506.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/财政行政处罚听证实施办法(2022-01-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E5%90%AC%E8%AF%81%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282022-01-14%29.md",
- "header": [
-  "2022年1月14日 财政部中华人民共和国财政部令第109号公布",
-  "2022年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/财政部/财政行政处罚听证实施办法/versions/2022-01-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E8%B4%A2%E6%94%BF%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E5%90%AC%E8%AF%81%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2022-01-14.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

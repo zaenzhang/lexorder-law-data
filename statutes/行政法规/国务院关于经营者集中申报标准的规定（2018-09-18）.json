@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOTc4NDAxNmY0MjQ2NGMzMjA0NDc%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f42464c320447",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/国务院关于经营者集中申报标准的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%85%B3%E4%BA%8E%E7%BB%8F%E8%90%A5%E8%80%85%E9%9B%86%E4%B8%AD%E7%94%B3%E6%8A%A5%E6%A0%87%E5%87%86%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/国务院关于经营者集中申报标准的规定/versions/2018-09-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%85%B3%E4%BA%8E%E7%BB%8F%E8%90%A5%E8%80%85%E9%9B%86%E4%B8%AD%E7%94%B3%E6%8A%A5%E6%A0%87%E5%87%86%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2018-09-18.md",
+ "verification": "official",
  "preamble": [
-  "国务院关于经营者集中申报标准的规定",
   "(2008年8月3日国务院令第529号公布　根据2018年9月18日《国务院关于修改部分行政法规的决定》修订)"
  ],
  "articles": [

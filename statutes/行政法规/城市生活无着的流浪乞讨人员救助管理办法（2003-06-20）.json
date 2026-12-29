@@ -12,16 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGRkYjk4NDA4Mzk%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2003/content_62246.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/城市生活无着的流浪乞讨人员救助管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9F%8E%E5%B8%82%E7%94%9F%E6%B4%BB%E6%97%A0%E7%9D%80%E7%9A%84%E6%B5%81%E6%B5%AA%E4%B9%9E%E8%AE%A8%E4%BA%BA%E5%91%98%E6%95%91%E5%8A%A9%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
- "preamble": [
-  "城市生活无着的流浪乞讨人员救助管理办法",
-  "(2003年6月18日国务院第12次常务会议通过　2003年6月20日中华人民共和国国务院令第381号公布　自2003年8月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/城市生活无着的流浪乞讨人员救助管理办法/versions/2003-06-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9F%8E%E5%B8%82%E7%94%9F%E6%B4%BB%E6%97%A0%E7%9D%80%E7%9A%84%E6%B5%81%E6%B5%AA%E4%B9%9E%E8%AE%A8%E4%BA%BA%E5%91%98%E6%95%91%E5%8A%A9%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2003-06-20.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

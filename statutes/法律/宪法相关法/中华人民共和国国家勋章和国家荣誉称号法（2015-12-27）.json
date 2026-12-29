@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY3ZmFhNzA4OTM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7faa70893",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国国家勋章和国家荣誉称号法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%8B%8B%E7%AB%A0%E5%92%8C%E5%9B%BD%E5%AE%B6%E8%8D%A3%E8%AA%89%E7%A7%B0%E5%8F%B7%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国国家勋章和国家荣誉称号法/versions/2015-12-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%8B%8B%E7%AB%A0%E5%92%8C%E5%9B%BD%E5%AE%B6%E8%8D%A3%E8%AA%89%E7%A7%B0%E5%8F%B7%E6%B3%95/versions/2015-12-27.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国国家勋章和国家荣誉称号法",
   "（2015年12月27日第十二届全国人民代表大会常务委员会第十八次会议通过）"
  ],
  "articles": [
@@ -37,12 +37,12 @@
   {
    "number": 3,
    "label": "第三条",
-   "text": "第三条 国家设立\"共和国勋章\"，授予在中国特色社会主义建设和保卫国家中作出巨大贡献、建立卓越功勋的杰出人士。\n国家设立\"友谊勋章\"，授予在我国社会主义现代化建设和促进中外交流合作、维护世界和平中作出杰出贡献的外国人。"
+   "text": "第三条 国家设立“共和国勋章”，授予在中国特色社会主义建设和保卫国家中作出巨大贡献、建立卓越功勋的杰出人士。\n国家设立“友谊勋章”，授予在我国社会主义现代化建设和促进中外交流合作、维护世界和平中作出杰出贡献的外国人。"
   },
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 国家设立国家荣誉称号，授予在经济、社会、国防、外交、教育、科技、文化、卫生、体育等各领域各行业作出重大贡献、享有崇高声誉的杰出人士。\n国家荣誉称号的名称冠以\"人民\"，也可以使用其他名称。国家荣誉称号的具体名称由全国人民代表大会常务委员会在决定授予时确定。"
+   "text": "第四条 国家设立国家荣誉称号，授予在经济、社会、国防、外交、教育、科技、文化、卫生、体育等各领域各行业作出重大贡献、享有崇高声誉的杰出人士。\n国家荣誉称号的名称冠以“人民”，也可以使用其他名称。国家荣誉称号的具体名称由全国人民代表大会常务委员会在决定授予时确定。"
   },
   {
    "number": 5,
@@ -62,7 +62,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 中华人民共和国主席进行国事活动，可以直接授予外国政要、国际友人等人士\"友谊勋章\"。"
+   "text": "第八条 中华人民共和国主席进行国事活动，可以直接授予外国政要、国际友人等人士“友谊勋章”。"
   },
   {
    "number": 9,

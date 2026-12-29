@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-ba995d522d272c9d8d672785",
+ "id": "cnlaw-93953f05780df0b94e6afe83",
  "title": "中华人民共和国管辖海域外国人、外国船舶渔业活动管理暂行规定",
  "shortName": "管辖海域外国人、外国船舶渔业活动管理暂行规定",
  "citationTitle": "《中华人民共和国管辖海域外国人、外国船舶渔业活动管理暂行规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2022-01-07",
  "effectiveFrom": "2022-01-07",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-01/07/content_5721425.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/管辖海域外国人、外国船舶渔业活动管理暂行规定(2022-01-07).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E7%AE%A1%E8%BE%96%E6%B5%B7%E5%9F%9F%E5%A4%96%E5%9B%BD%E4%BA%BA%E3%80%81%E5%A4%96%E5%9B%BD%E8%88%B9%E8%88%B6%E6%B8%94%E4%B8%9A%E6%B4%BB%E5%8A%A8%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A%282022-01-07%29.md",
- "header": [
-  "1999年6月24日 农业部令第18号公布",
-  "2004年7月1日 农业部令第38号",
-  "2022年1月7日 农业农村部令 2022年第1号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/中华人民共和国管辖海域外国人、外国船舶渔业活动管理暂行规定/versions/2022-01-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%AE%A1%E8%BE%96%E6%B5%B7%E5%9F%9F%E5%A4%96%E5%9B%BD%E4%BA%BA%E3%80%81%E5%A4%96%E5%9B%BD%E8%88%B9%E8%88%B6%E6%B8%94%E4%B8%9A%E6%B4%BB%E5%8A%A8%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A/versions/2022-01-07.md",
+ "verification": "official",
+ "preamble": [
+  "（1999年6月24日农业部令第18号公布，2004年7月1日农业部令第38号、2022年1月7日农业农村部令 2022年第1号修订）"
  ],
  "articles": [
   {

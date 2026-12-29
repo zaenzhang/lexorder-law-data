@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d93a1c125df02b7d1f4300f1",
+ "id": "cnlaw-1d7b74fc889e21b1e95b5680",
  "title": "民用机场飞行程序和运行最低标准管理规定",
  "shortName": "民用机场飞行程序和运行最低标准管理规定",
  "citationTitle": "《民用机场飞行程序和运行最低标准管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第75号",
  "publishedOn": "2016-09-02",
  "effectiveFrom": "2017-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-09/02/content_5717922.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/民用机场飞行程序和运行最低标准管理规定(2016-09-02).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E6%9C%BA%E5%9C%BA%E9%A3%9E%E8%A1%8C%E7%A8%8B%E5%BA%8F%E5%92%8C%E8%BF%90%E8%A1%8C%E6%9C%80%E4%BD%8E%E6%A0%87%E5%87%86%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282016-09-02%29.md",
- "header": [
-  "2016年9月2日 交通运输部令第75号公布",
-  "2017年1月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/民用机场飞行程序和运行最低标准管理规定/versions/2016-09-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E6%9C%BA%E5%9C%BA%E9%A3%9E%E8%A1%8C%E7%A8%8B%E5%BA%8F%E5%92%8C%E8%BF%90%E8%A1%8C%E6%9C%80%E4%BD%8E%E6%A0%87%E5%87%86%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2016-09-02.md",
+ "verification": "official",
+ "preamble": [
+  "(2016年9月2日交通运输部令第75号公布 自2017年1月1日起施行)"
  ],
  "articles": [
   {

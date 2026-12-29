@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3NzdkMGM5NDAxNzdiZWFjNmQ1YTNmMjE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808081777d0c940177beac6d5a3f21",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国外资银行管理条例（2019）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E8%B5%84%E9%93%B6%E8%A1%8C%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%EF%BC%882019%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国外资银行管理条例/versions/2019-09-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%A4%96%E8%B5%84%E9%93%B6%E8%A1%8C%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2019-09-30.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国外资银行管理条例",
   "(2006年11月11日中华人民共和国国务院令第478号公布　根据2014年7月29日《国务院关于修改部分行政法规的决定》第一次修订　根据2014年11月27日《国务院关于修改〈中华人民共和国外资银行管理条例〉的决定》第二次修订　根据2019年9月30日《国务院关于修改〈中华人民共和国外资保险公司管理条例〉和〈中华人民共和国外资银行管理条例〉的决定》第三次修订)"
  ],
  "articles": [

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-40bff1cd82b1ab81b89faa51",
+ "id": "cnlaw-f2353f7e583f1f0c4efb4e3d",
  "title": "农作物种子质量检验机构考核管理办法",
  "shortName": "农作物种子质量检验机构考核管理办法",
  "citationTitle": "《农作物种子质量检验机构考核管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2022-01-07",
  "effectiveFrom": "2019-10-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2019-10/01/content_5721389.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农作物种子质量检验机构考核管理办法(2022-01-07).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BD%9C%E7%89%A9%E7%A7%8D%E5%AD%90%E8%B4%A8%E9%87%8F%E6%A3%80%E9%AA%8C%E6%9C%BA%E6%9E%84%E8%80%83%E6%A0%B8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282022-01-07%29.md",
- "header": [
-  "2019年8月27日 农业农村部令2019年第3号公布",
-  "2022年1月7日 农业农村部令2022年第1号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/农作物种子质量检验机构考核管理办法/versions/2022-01-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%BD%9C%E7%89%A9%E7%A7%8D%E5%AD%90%E8%B4%A8%E9%87%8F%E6%A3%80%E9%AA%8C%E6%9C%BA%E6%9E%84%E8%80%83%E6%A0%B8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2022-01-07.md",
+ "verification": "official",
+ "preamble": [
+  "（2019年8月27日农业农村部令2019年第3号公布，2022年1月7日农业农村部令2022年第1号修订）"
  ],
  "articles": [
   {

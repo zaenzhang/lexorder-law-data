@@ -1,23 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-7a23d6123d8879076f8ca548",
+ "id": "cnlaw-b3822be73b637a883616726e",
  "title": "外来入侵物种管理办法",
  "shortName": "外来入侵物种管理办法",
  "citationTitle": "《外来入侵物种管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第4号",
  "publishedOn": "2022-05-31",
  "effectiveFrom": "2022-08-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-07-15",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-06/17/content_5721291.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/外来入侵物种管理办法(2022-05-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%A4%96%E6%9D%A5%E5%85%A5%E4%BE%B5%E7%89%A9%E7%A7%8D%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282022-05-31%29.md",
- "header": [
-  "2022年5月31日 农业农村部 自然资源部 生态环境部 海关总署令第4号公布",
-  "2022年8月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/外来入侵物种管理办法/versions/2022-05-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%A4%96%E6%9D%A5%E5%85%A5%E4%BE%B5%E7%89%A9%E7%A7%8D%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2022-05-31.md",
+ "verification": "official",
+ "preamble": [
+  "（2022年5月31日农业农村部 自然资源部 生态环境部 海关总署令第4号公布　自2022年8月1日起施行）"
  ],
  "articles": [
   {
@@ -176,5 +182,6 @@
    "text": "第二十六条 本办法自2022年8月1日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3ZGVhOWMxODAxN2RlYjZlZTM2NTAxMjg%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081817dea9c18017deb6ee3650128",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国反有组织犯罪法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8F%8D%E6%9C%89%E7%BB%84%E7%BB%87%E7%8A%AF%E7%BD%AA%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国反有组织犯罪法/versions/2021-12-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8F%8D%E6%9C%89%E7%BB%84%E7%BB%87%E7%8A%AF%E7%BD%AA%E6%B3%95/versions/2021-12-24.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国反有组织犯罪法",
   "（2021年12月24日第十三届全国人民代表大会常务委员会第三十二次会议通过）",
   "目　　录"
  ],
@@ -29,49 +29,49 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了预防和惩治有组织犯罪，加强和规范反有组织犯罪工作，维护国家安全、社会秩序、经济秩序，保护公民和组织的合法权益，根据宪法，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本法所称有组织犯罪，是指《中华人民共和国刑法》第二百九十四条规定的组织、领导、参加黑社会性质组织犯罪，以及黑社会性质组织、恶势力组织实施的犯罪。\n本法所称恶势力组织，是指经常纠集在一起，以暴力、威胁或者其他手段，在一定区域或者行业领域内多次实施违法犯罪活动，为非作恶，欺压群众，扰乱社会秩序、经济秩序，造成较为恶劣的社会影响，但尚未形成黑社会性质组织的犯罪组织。\n境外的黑社会组织到中华人民共和国境内发展组织成员、实施犯罪，以及在境外对中华人民共和国国家或者公民犯罪的，适用本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 反有组织犯罪工作应当坚持总体国家安全观，综合运用法律、经济、科技、文化、教育等手段，建立健全反有组织犯罪工作机制和有组织犯罪预防治理体系。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 反有组织犯罪工作应当坚持专门工作与群众路线相结合，坚持专项治理与系统治理相结合，坚持与反腐败相结合，坚持与加强基层组织建设相结合，惩防并举、标本兼治。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 反有组织犯罪工作应当依法进行，尊重和保障人权，维护公民和组织的合法权益。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 监察机关、人民法院、人民检察院、公安机关、司法行政机关以及其他有关国家机关，应当根据分工，互相配合，互相制约，依法做好反有组织犯罪工作。\n有关部门应当动员、依靠村民委员会、居民委员会、企业事业单位、社会组织，共同开展反有组织犯罪工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 任何单位和个人都有协助、配合有关部门开展反有组织犯罪工作的义务。\n国家依法对协助、配合反有组织犯罪工作的单位和个人给予保护。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
    "label": "第八条",
    "text": "第八条 国家鼓励单位和个人举报有组织犯罪。\n对举报有组织犯罪或者在反有组织犯罪工作中作出突出贡献的单位和个人，按照国家有关规定给予表彰、奖励。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 9,
@@ -485,7 +485,7 @@
    "number": 77,
    "label": "第七十七条",
    "text": "第七十七条 本法自2022年5月1日起施行。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   }
  ]
 }

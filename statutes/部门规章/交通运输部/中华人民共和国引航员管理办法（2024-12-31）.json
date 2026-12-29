@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-28fa6adfa7a9e8c768461181",
+ "id": "cnlaw-d8404bd628d2898e868a9b23",
  "title": "中华人民共和国引航员管理办法",
  "shortName": "引航员管理办法",
  "citationTitle": "《中华人民共和国引航员管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2024-12-31",
  "effectiveFrom": "2025-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2025/issue_11886/202502/content_7007137.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/引航员管理办法(2024-12-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%BC%95%E8%88%AA%E5%91%98%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282024-12-31%29.md",
- "header": [
-  "2024年12月31日 交通运输部令2024年第13号公布",
-  "2025年3月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/中华人民共和国引航员管理办法/versions/2024-12-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%BC%95%E8%88%AA%E5%91%98%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2024-12-31.md",
+ "verification": "official",
+ "preamble": [
+  "（2024年12月27日经交通运输部第27次部务会议通过　2024年12月31日交通运输部令2024年第13号公布　自2025年3月1日起施行）"
  ],
  "articles": [
   {
@@ -263,7 +266,7 @@
   {
    "number": 41,
    "label": "第四十一条",
-   "text": "第四十一条 违反本办法的规定，引航员在引领船舶时，未持有相应的引航员适任证书的，由海事管理机构按照《中华人民共和国海上交通安全法》《中华人民共和国内河交通安全管理条例》等法律、行政法规的规定予以处罚。",
+   "text": "第四十一条 违反本办法的规定，引航员在引领船舶时，未持有相应的引航员适任证书的，由海事管理机构按照《中华人民共和国海上交通安全法》、《中华人民共和国内河交通安全管理条例》等法律、行政法规的规定予以处罚。",
    "chapter": "第五章 法律责任"
   },
   {

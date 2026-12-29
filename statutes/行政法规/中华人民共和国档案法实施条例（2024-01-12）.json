@@ -5,82 +5,80 @@
  "shortName": "档案法实施条例",
  "citationTitle": "《中华人民共和国档案法实施条例》",
  "level": "行政法规",
- "office": "国务院",
+ "office": "待核验",
  "docType": "行政法规",
  "publishedOn": "2024-01-12",
  "effectiveFrom": "2024-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818d736e08018dcf85118904b2&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A1%A3%E6%A1%88%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081818d736e08018dcf85118904b2",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国档案法实施条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A1%A3%E6%A1%88%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "中华人民共和国档案法实施条例"
- ],
+ "sourcePath": "corpus/行政法规/中华人民共和国档案法实施条例/versions/2024-01-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%A1%A3%E6%A1%88%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B/versions/2024-01-12.md",
+ "verification": "unverified",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 根据《中华人民共和国档案法》（以下简称《档案法》）的规定，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 《档案法》所称档案，其具体范围由国家档案主管部门或者国家档案主管部门会同国家有关部门确定。\n反映地方文化习俗、民族风貌、历史人物、特色品牌等的档案，其具体范围可以由省、自治区、直辖市档案主管部门会同同级有关部门确定。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 档案工作应当坚持和加强党的领导，全面贯彻党的路线方针政策和决策部署，健全党领导档案工作的体制机制，把党的领导贯彻到档案工作各方面和各环节。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 县级以上人民政府应当加强档案工作，建立健全档案机构，提供档案长久安全保管场所和设施，并将档案事业发展经费列入本级预算。\n机关、团体、企业事业单位和其他组织应当加强本单位档案工作，履行档案工作主体责任，保障档案工作依法开展。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国家档案馆馆藏的永久保管档案分一、二、三级管理，分级的具体标准和管理办法由国家档案主管部门制定。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 中央国家机关经国家档案主管部门同意，省、自治区、直辖市有关国家机关经本级档案主管部门同意，可以制定本系统专业档案的具体管理制度和办法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 县级以上人民政府及其有关部门，应当加强档案宣传教育工作，普及档案知识，传播档案文化，增强全社会档案意识。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
    "label": "第八条",
    "text": "第八条 国家加强档案相关专业人才培养，支持高等院校、职业学校设立档案学等相关专业。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 9,
    "label": "第九条",
    "text": "第九条 国家鼓励和支持企业事业单位、社会组织和个人等社会力量通过依法兴办实体、资助项目、从事志愿服务以及开展科学研究、技术创新和科技成果推广等形式，参与和支持档案事业的发展。\n档案行业组织依照法律、法规、规章及其章程的规定，加强行业自律，推动诚信建设，提供行业服务，开展学术交流和档案相关科普教育，参与政策咨询和标准制定等活动。\n档案主管部门应当在职责范围内予以指导。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 10,
    "label": "第十条",
    "text": "第十条 有下列情形之一的，由县级以上人民政府、档案主管部门或者本单位按照国家有关规定给予表彰、奖励：\n（一）对档案收集、整理、保护、利用做出显著成绩的；\n（二）对档案科学研究、技术创新、宣传教育、交流合作做出显著成绩的；\n（三）在重大活动、突发事件应对活动相关档案工作中表现突出的；\n（四）将重要或者珍贵档案捐献给国家的；\n（五）同违反档案法律、法规的行为作斗争，表现突出的；\n（六）长期从事档案工作，表现突出的。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 11,
@@ -332,7 +330,7 @@
    "number": 52,
    "label": "第五十二条",
    "text": "第五十二条 本条例自2024年3月1日起施行。《中华人民共和国档案法实施办法》同时废止。",
-   "chapter": "第八章 附 则"
+   "chapter": "第八章 附则"
   }
  ]
 }

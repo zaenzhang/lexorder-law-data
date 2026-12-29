@@ -1,25 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d34e3a01a119c6048ed81b85",
+ "id": "cnlaw-a77a69886ec1ce014245f803",
  "title": "国家蓄滞洪区运用财政补偿资金管理规定",
  "shortName": "国家蓄滞洪区运用财政补偿资金管理规定",
  "citationTitle": "《国家蓄滞洪区运用财政补偿资金管理规定》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2001-12-31",
  "effectiveFrom": "2002-01-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2006-07-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2001-12/31/content_5717214.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/国家蓄滞洪区运用财政补偿资金管理规定(2001-12-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E5%9B%BD%E5%AE%B6%E8%93%84%E6%BB%9E%E6%B4%AA%E5%8C%BA%E8%BF%90%E7%94%A8%E8%B4%A2%E6%94%BF%E8%A1%A5%E5%81%BF%E8%B5%84%E9%87%91%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282001-12-31%29.md",
- "header": [
-  "2001年12月31日 中华人民共和国财政部中华人民共和国财政部令第13号公布",
-  "2002年1月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/国家蓄滞洪区运用财政补偿资金管理规定/versions/2001-12-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E5%9B%BD%E5%AE%B6%E8%93%84%E6%BB%9E%E6%B4%AA%E5%8C%BA%E8%BF%90%E7%94%A8%E8%B4%A2%E6%94%BF%E8%A1%A5%E5%81%BF%E8%B5%84%E9%87%91%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2001-12-31.md",
+ "verification": "official",
+ "preamble": [
+  "（2001-12-31中华人民共和国财政部中华人民共和国财政部令第13号公布　2002-01-01实施）"
  ],
  "articles": [
   {
@@ -220,5 +223,6 @@
    "text": "第三十三条 本规定自２００２年１月１日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

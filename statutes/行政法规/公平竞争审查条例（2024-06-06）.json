@@ -12,57 +12,55 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819014e99a019025b8cdd249fd&fileId=&type=&title=%E5%85%AC%E5%B9%B3%E7%AB%9E%E4%BA%89%E5%AE%A1%E6%9F%A5%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11426/202406/content_6959686.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/公平竞争审查条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%85%AC%E5%B9%B3%E7%AB%9E%E4%BA%89%E5%AE%A1%E6%9F%A5%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "公平竞争审查条例"
- ],
+ "sourcePath": "corpus/行政法规/公平竞争审查条例/versions/2024-06-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%85%AC%E5%B9%B3%E7%AB%9E%E4%BA%89%E5%AE%A1%E6%9F%A5%E6%9D%A1%E4%BE%8B/versions/2024-06-06.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范公平竞争审查工作，促进市场公平竞争，优化营商环境，建设全国统一大市场，根据《中华人民共和国反垄断法》等法律，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 起草涉及经营者经济活动的法律、行政法规、地方性法规、规章、规范性文件以及具体政策措施（以下统称政策措施），行政机关和法律、法规授权的具有管理公共事务职能的组织（以下统称起草单位）应当依照本条例规定开展公平竞争审查。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 公平竞争审查工作坚持中国共产党的领导，贯彻党和国家路线方针政策和决策部署。\n国家加强公平竞争审查工作，保障各类经营者依法平等使用生产要素、公平参与市场竞争。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国务院建立公平竞争审查协调机制，统筹、协调和指导全国公平竞争审查工作，研究解决公平竞争审查工作中的重大问题，评估全国公平竞争审查工作情况。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 县级以上地方人民政府应当建立健全公平竞争审查工作机制，保障公平竞争审查工作力量，并将公平竞争审查工作经费纳入本级政府预算。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国务院市场监督管理部门负责指导实施公平竞争审查制度，督促有关部门和地方开展公平竞争审查工作。\n县级以上地方人民政府市场监督管理部门负责在本行政区域组织实施公平竞争审查制度。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 县级以上人民政府将公平竞争审查工作情况纳入法治政府建设、优化营商环境等考核评价内容。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -176,13 +174,13 @@
    "number": 26,
    "label": "第二十六条",
    "text": "第二十六条 国务院市场监督管理部门根据本条例制定公平竞争审查的具体实施办法。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   },
   {
    "number": 27,
    "label": "第二十七条",
    "text": "第二十七条 本条例自2024年8月1日起施行。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   }
  ]
 }

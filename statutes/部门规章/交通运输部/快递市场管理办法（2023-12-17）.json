@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f897aa30fb2f754e7e0f2f8d",
+ "id": "cnlaw-7ba8b6b18fb019ac4254787c",
  "title": "快递市场管理办法",
  "shortName": "快递市场管理办法",
  "citationTitle": "《快递市场管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2023-12-17",
  "effectiveFrom": "2024-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11206/202403/content_6937896.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/快递市场管理办法(2023-12-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%BF%AB%E9%80%92%E5%B8%82%E5%9C%BA%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282023-12-17%29.md",
- "header": [
-  "2023年12月17日 交通运输部令2023年第22号公布",
-  "2024年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/交通运输部/快递市场管理办法/versions/2023-12-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%BF%AB%E9%80%92%E5%B8%82%E5%9C%BA%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2023-12-17.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了加强快递市场监督管理，保障快递服务质量和安全，维护用户、快递从业人员和经营快递业务的企业的合法权益，促进快递业健康发展，根据《中华人民共和国邮政法》《快递暂行条例》等法律、行政法规，制定本办法。",
+   "text": "第一条 为了加强快递市场监督管理，保障快递服务质量和安全，维护用户、快递从业人员和经营快递业务的企业的合法权益，促进快递业健康发展，根据《中华人民共和国邮政法》、《快递暂行条例》等法律、行政法规，制定本办法。",
    "chapter": "第一章 总则"
   },
   {

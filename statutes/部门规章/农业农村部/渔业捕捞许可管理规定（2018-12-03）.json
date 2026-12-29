@@ -1,25 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-03de1f2f08a659d6f885ebf5",
+ "id": "cnlaw-a7e5b33cbb21da587238974d",
  "title": "渔业捕捞许可管理规定",
  "shortName": "渔业捕捞许可管理规定",
  "citationTitle": "《渔业捕捞许可管理规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2018-12-03",
  "effectiveFrom": "2019-01-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2022-01-07",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-12/03/content_5721303.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/渔业捕捞许可管理规定(2018-12-03).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E4%B8%9A%E6%8D%95%E6%8D%9E%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282018-12-03%29.md",
- "header": [
-  "2018年12月3日 农业农村部令2018年第1号公布",
-  "2019年1月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/渔业捕捞许可管理规定/versions/2018-12-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B8%94%E4%B8%9A%E6%8D%95%E6%8D%9E%E8%AE%B8%E5%8F%AF%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2018-12-03.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年12月3日农业农村部令2018年第1号公布 自2019年1月1日起施行）"
  ],
  "articles": [
   {
@@ -376,5 +379,6 @@
    "text": "第五十九条 本规定自2019年1月1日起施行。原农业部2002年8月23日发布，2004年7月1日、2007年11月8日和2013年12月31日修订的《渔业捕捞许可管理规定》同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

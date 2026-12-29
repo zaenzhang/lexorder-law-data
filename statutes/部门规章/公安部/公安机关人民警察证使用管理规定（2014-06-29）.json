@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0a6d04bcb386a4ed4f568e8c",
+ "id": "cnlaw-6fcb010b6ce45b96729f4c75",
  "title": "公安机关人民警察证使用管理规定",
  "shortName": "公安机关人民警察证使用管理规定",
  "citationTitle": "《公安机关人民警察证使用管理规定》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
  "publishedOn": "2014-06-29",
  "effectiveFrom": "2014-06-29",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712870.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/公安机关人民警察证使用管理规定(2014-06-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E8%AF%81%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282014-06-29%29.md",
- "header": [
-  "2008年2月28日 公安部令第97号发布",
-  "2014年6月29日 公安部令第132号修正"
+ "sourcePath": "corpus/部门规章/公安部/公安机关人民警察证使用管理规定/versions/2014-06-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%E8%AF%81%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2014-06-29.md",
+ "verification": "official",
+ "preamble": [
+  "(2008年2月28日公安部令第97号发布 根据2014年6月29日公安部令第132号修正)"
  ],
  "articles": [
   {

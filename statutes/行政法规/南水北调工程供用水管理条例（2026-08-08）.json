@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff54a6401a0ae8bd2772622&fileId=&type=&title=%E5%8D%97%E6%B0%B4%E5%8C%97%E8%B0%83%E5%B7%A5%E7%A8%8B%E4%BE%9B%E7%94%A8%E6%B0%B4%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff54a6401a0ae8bd2772622",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/南水北调工程供用水管理条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%8D%97%E6%B0%B4%E5%8C%97%E8%B0%83%E5%B7%A5%E7%A8%8B%E4%BE%9B%E7%94%A8%E6%B0%B4%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/南水北调工程供用水管理条例/versions/2026-08-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%8D%97%E6%B0%B4%E5%8C%97%E8%B0%83%E5%B7%A5%E7%A8%8B%E4%BE%9B%E7%94%A8%E6%B0%B4%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2026-08-08.md",
+ "verification": "official",
  "preamble": [
-  "南水北调工程供用水管理条例",
   "（2014年2月16日中华人民共和国国务院令第647号公布　根据2026年8月8日《国务院关于修改和废止部分行政法规的决定》修订）"
  ],
  "articles": [
@@ -27,37 +27,37 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了加强南水北调工程的供用水管理，充分发挥南水北调工程的经济效益、社会效益和生态效益，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 南水北调东线工程、中线工程的供用水管理，适用本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 南水北调工程的供用水管理遵循先节水后调水、先治污后通水、先环保后用水的原则，坚持全程管理、统筹兼顾、权责明晰、严格保护，确保调度合理、水质合格、用水节约、设施安全。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国务院水行政主管部门负责南水北调工程的水量调度、运行管理工作，国务院环境保护主管部门负责南水北调工程的水污染防治工作，国务院其他有关部门在各自职责范围内，负责南水北调工程供用水的有关工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 南水北调工程水源地、调水沿线区域、受水区县级以上地方人民政府负责本行政区域内南水北调工程供用水的有关工作，并将南水北调工程的水质保障、用水管理纳入国民经济和社会发展规划。\n国家对南水北调工程水源地、调水沿线区域的产业结构调整、生态环境保护予以支持，确保南水北调工程供用水安全。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国务院确定的南水北调工程管理单位具体负责南水北调工程的运行和保护工作。\n南水北调工程受水区省、直辖市人民政府确定的单位具体负责本行政区域内南水北调配套工程的运行和保护工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
@@ -351,13 +351,13 @@
    "number": 55,
    "label": "第五十五条",
    "text": "第五十五条 南水北调东线工程，指从江苏省扬州市附近的长江干流引水，调水到江苏省北部和山东省等地的主体工程。\n南水北调中线工程，指从丹江口水库引水，调水到河南省、河北省、北京市、天津市的主体工程。\n南水北调配套工程，指东线工程、中线工程分水口门以下，配置、调度分配给本行政区域使用的南水北调供水的工程。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 56,
    "label": "第五十六条",
    "text": "第五十六条 本条例自公布之日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

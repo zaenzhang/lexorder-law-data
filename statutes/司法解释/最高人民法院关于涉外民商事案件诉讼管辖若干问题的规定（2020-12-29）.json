@@ -12,12 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3OTlkZjQwMDAxNzliMTAzOTY1ZDE5ODk%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181799df4000179b103965d1989",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于涉外民商事案件诉讼管辖若干问题的规定（2020）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E6%B6%89%E5%A4%96%E6%B0%91%E5%95%86%E4%BA%8B%E6%A1%88%E4%BB%B6%E8%AF%89%E8%AE%BC%E7%AE%A1%E8%BE%96%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A%EF%BC%882020%EF%BC%89.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于涉外民商事案件诉讼管辖若干问题的规定/versions/2020-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E6%B6%89%E5%A4%96%E6%B0%91%E5%95%86%E4%BA%8B%E6%A1%88%E4%BB%B6%E8%AF%89%E8%AE%BC%E7%AE%A1%E8%BE%96%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2020-12-29.md",
+ "verification": "unverified",
  "preamble": [
   "最高人民法院",
   "关于涉外民商事案件诉讼管辖若干问题的规定",
@@ -62,7 +63,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 本规定于2002年3月1日起施行。本规定施行前已经受理的案件由原受理人民法院继续审理。\n本规定发布前的有关司法解释、规定与本规定不一致的，以本规定为准。\nPAGE\n167"
+   "text": "第七条 本规定于2002年3月1日起施行。本规定施行前已经受理的案件由原受理人民法院继续审理。\n本规定发布前的有关司法解释、规定与本规定不一致的，以本规定为准。"
   }
  ]
 }

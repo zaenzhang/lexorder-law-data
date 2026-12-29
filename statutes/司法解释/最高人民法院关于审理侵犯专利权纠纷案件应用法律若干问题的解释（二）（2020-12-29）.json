@@ -12,12 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3OTlkZjYxNDAxNzlhZDE3NTFhMzIxOGY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181799df6140179ad1751a3218f",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于审理侵犯专利权纠纷案件应用法律若干问题的解释（二）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E4%BE%B5%E7%8A%AF%E4%B8%93%E5%88%A9%E6%9D%83%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E5%BA%94%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E4%BA%8C%EF%BC%89.md",
+ "sourcePath": "corpus/司法解释/最高人民法院/最高人民法院关于审理侵犯专利权纠纷案件应用法律若干问题的解释（二）/versions/2020-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E4%BE%B5%E7%8A%AF%E4%B8%93%E5%88%A9%E6%9D%83%E7%BA%A0%E7%BA%B7%E6%A1%88%E4%BB%B6%E5%BA%94%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E4%BA%8C%EF%BC%89/versions/2020-12-29.md",
+ "verification": "unverified",
  "preamble": [
   "最高人民法院",
   "关于审理侵犯专利权纠纷案件应用法律",
@@ -88,7 +89,7 @@
   {
    "number": 12,
    "label": "第十二条",
-   "text": "第十二条 权利要求采用\"至少\"\"不超过\"等用语对数值特征进行界定，且本领域普通技术人员阅读权利要求书、说明书及附图后认为专利技术方案特别强调该用语对技术特征的限定作用，权利人主张与其不相同的数值特征属于等同特征的，人民法院不予支持。"
+   "text": "第十二条 权利要求采用“至少”“不超过”等用语对数值特征进行界定，且本领域普通技术人员阅读权利要求书、说明书及附图后认为专利技术方案特别强调该用语对技术特征的限定作用，权利人主张与其不相同的数值特征属于等同特征的，人民法院不予支持。"
   },
   {
    "number": 13,
@@ -128,7 +129,7 @@
   {
    "number": 20,
    "label": "第二十条",
-   "text": "第二十条 对于将依照专利方法直接获得的产品进一步加工、处理而获得的后续产品，进行再加工、处理的，人民法院应当认定不属于专利法第十一条规定的\"使用依照该专利方法直接获得的产品\"。"
+   "text": "第二十条 对于将依照专利方法直接获得的产品进一步加工、处理而获得的后续产品，进行再加工、处理的，人民法院应当认定不属于专利法第十一条规定的“使用依照该专利方法直接获得的产品”。"
   },
   {
    "number": 21,

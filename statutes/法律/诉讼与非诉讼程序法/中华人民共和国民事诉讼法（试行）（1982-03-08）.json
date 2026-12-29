@@ -6,19 +6,22 @@
  "citationTitle": "《中华人民共和国民事诉讼法（试行）》",
  "level": "法律",
  "branch": "诉讼与非诉讼程序法",
+ "office": "全国人民代表大会常务委员会",
+ "docType": "法律",
+ "docNumber": "全国人民代表大会常务委员会令第八号",
  "publishedOn": "1982-03-08",
- "effectiveFrom": "1982-03-08",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1982-10-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://gzw.xinjiang.gov.cn/gzw/zcwj/201806/8e26a3d630fa404180d4cb6feba134cd.shtml",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "诉讼与非诉讼程序法/民事诉讼法（试行）(1982-03-08).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%AF%89%E8%AE%BC%E4%B8%8E%E9%9D%9E%E8%AF%89%E8%AE%BC%E7%A8%8B%E5%BA%8F%E6%B3%95/%E6%B0%91%E4%BA%8B%E8%AF%89%E8%AE%BC%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%281982-03-08%29.md",
- "header": [
-  "1982年3月8日 第五届全国人民代表大会常务委员会第二十二次会议通过",
-  "1982年3月8日 中华人民共和国全国人民代表大会常务委员会令第八号公布",
-  "1982年10月1日 施行"
+ "sourcePath": "corpus/法律/中华人民共和国民事诉讼法（试行）/versions/1982-03-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E4%BA%8B%E8%AF%89%E8%AE%BC%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/1982-03-08.md",
+ "verification": "official",
+ "preamble": [
+  "（1982年3月8日第五届全国人民代表大会常务委员会第二十二次会议通过 1982年3月8日全国人民代表大会常务委员会令第八号公布 自1982年10月1日起试行）"
  ],
  "articles": [
   {
@@ -1020,7 +1023,13 @@
   {
    "number": 167,
    "label": "第一百六十七条",
-   "text": "第一百六十七条 仲裁机构的裁决发生法律效力后，一方当事人不履行的，对方当事人可以向有管辖权的人民法院申请执行。 第一百六十八条 公证机关依法赋予强制执行效力的债权文书，一方当事人不履行的，对方当事人可以向有管辖权的基层人民法院申请执行。受申请的人民法院发现公证文书确有错误的，不予执行，并通知原公证机关。",
+   "text": "第一百六十七条 仲裁机构的裁决发生法律效力后，一方当事人不履行的，对方当事人可以向有管辖权的人民法院申请执行。",
+   "chapter": "第四编 执行程序 / 第十六章 执行的移送和申请"
+  },
+  {
+   "number": 168,
+   "label": "第一百六十八条",
+   "text": "第一百六十八条 公证机关依法赋予强制执行效力的债权文书，一方当事人不履行的，对方当事人可以向有管辖权的基层人民法院申请执行。受申请的人民法院发现公证文书确有错误的，不予执行，并通知原公证机关。",
    "chapter": "第四编 执行程序 / 第十六章 执行的移送和申请"
   },
   {

@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-afeab94d67fee5438bc46f9b",
+ "id": "cnlaw-e96410c42567e354fc1dfaf1",
  "title": "工业节能管理办法",
  "shortName": "工业节能管理办法",
  "citationTitle": "《工业节能管理办法》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国工业和信息化部令第33号",
  "publishedOn": "2016-04-27",
  "effectiveFrom": "2016-06-30",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722685.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/工业节能管理办法(2016-04-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E5%B7%A5%E4%B8%9A%E8%8A%82%E8%83%BD%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282016-04-27%29.md",
- "header": [
-  "2016年4月27日 ，中华人民共和国工业和信息化部令第33号公布",
-  "2016年6月30日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/工业节能管理办法/versions/2016-04-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E5%B7%A5%E4%B8%9A%E8%8A%82%E8%83%BD%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2016-04-27.md",
+ "verification": "official",
+ "preamble": [
+  "（2016年4月27日，中华人民共和国工业和信息化部令第33号公布。自2016年6月30日起施行。）"
  ],
  "articles": [
   {
@@ -191,7 +195,7 @@
   {
    "number": 29,
    "label": "第二十九条",
-   "text": "第二十九条 加强对重点用能工业企业的节能管理。重点用能工业企业包括：\n（一）年综合能源消费总量一万吨标准煤（分别折合8000万千瓦时用电、6800吨柴油或者760万立方米天然气）以上的工业企业；\n（二）省、自治区、直辖市工业和信息化主管部门确定的年综合能源消费总量五千吨标准煤（分别折合4000万千瓦时用电、3400吨柴油或者380万立方米天然气）以上不满一万吨标准煤的工业企业。",
+   "text": "第二十九条 加强对重点用能工业企业的节能管理。重点用能工业企业包括:\n（一）年综合能源消费总量一万吨标准煤（分别折合8000万千瓦时用电、6800吨柴油或者760万立方米天然气）以上的工业企业；\n（二）省、自治区、直辖市工业和信息化主管部门确定的年综合能源消费总量五千吨标准煤（分别折合4000万千瓦时用电、3400吨柴油或者380万立方米天然气）以上不满一万吨标准煤的工业企业。",
    "chapter": "第五章 重点用能工业企业节能"
   },
   {

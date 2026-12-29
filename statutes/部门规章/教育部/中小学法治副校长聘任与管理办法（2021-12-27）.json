@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-850f6010d3ea25eb8cf35c18",
+ "id": "cnlaw-680d92cc96972d9bb4fc29e6",
  "title": "中小学法治副校长聘任与管理办法",
  "shortName": "中小学法治副校长聘任与管理办法",
  "citationTitle": "《中小学法治副校长聘任与管理办法》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2021-12-27",
  "effectiveFrom": "2022-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5683843.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/中小学法治副校长聘任与管理办法(2021-12-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%B3%95%E6%B2%BB%E5%89%AF%E6%A0%A1%E9%95%BF%E8%81%98%E4%BB%BB%E4%B8%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282021-12-27%29.md",
- "header": [
-  "2021年12月27日 中华人民共和国教育部令第52号公布",
-  "2022年5月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/中小学法治副校长聘任与管理办法/versions/2021-12-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%B3%95%E6%B2%BB%E5%89%AF%E6%A0%A1%E9%95%BF%E8%81%98%E4%BB%BB%E4%B8%8E%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-12-27.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

@@ -1,25 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-380b81b47a27c814ac45c79d",
+ "id": "cnlaw-3ce38f3f185d6623c9b51455",
  "title": "国内水路运输管理规定",
  "shortName": "国内水路运输管理规定",
  "citationTitle": "《国内水路运输管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2020-02-24",
  "effectiveFrom": "2014-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2020-02/24/content_5711538.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/国内水路运输管理规定(2020-02-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%9B%BD%E5%86%85%E6%B0%B4%E8%B7%AF%E8%BF%90%E8%BE%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282020-02-24%29.md",
- "header": [
-  "2014年1月3日 交通运输部令第2号发布",
-  "2015年5月12日 交通运输部《关于修改〈国内水路运输管理规定〉的决定》第一次修正",
-  "2016年12月10日 交通运输部《关于修改〈国内水路运输管理规定〉的决定》第二次修正",
-  "2020年2月24日 交通运输部《关于修改〈国内水路运输管理规定〉的决定》第三次修正"
+ "sourcePath": "corpus/部门规章/交通运输部/国内水路运输管理规定/versions/2020-02-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E5%9B%BD%E5%86%85%E6%B0%B4%E8%B7%AF%E8%BF%90%E8%BE%93%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2020-02-24.md",
+ "verification": "official",
+ "preamble": [
+  "（2014年1月3日交通运输部令第2号发布 根据2015年5月12日交通运输部《关于修改〈国内水路运输管理规定〉的决定》第一次修正 根据2016年12月10日交通运输部《关于修改〈国内水路运输管理规定〉的决定》第二次修正 根据2020年2月24日交通运输部《关于修改〈国内水路运输管理规定〉的决定》第三次修正）"
  ],
  "articles": [
   {

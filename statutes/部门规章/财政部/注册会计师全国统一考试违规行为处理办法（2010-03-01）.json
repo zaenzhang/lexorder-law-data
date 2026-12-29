@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f306ddb2a88f795e904a5416",
+ "id": "cnlaw-a30556ef1f57e7beb82e93ac",
  "title": "注册会计师全国统一考试违规行为处理办法",
  "shortName": "注册会计师全国统一考试违规行为处理办法",
  "citationTitle": "《注册会计师全国统一考试违规行为处理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
+ "docNumber": "财政部中华人民共和国财政部令第57号",
  "publishedOn": "2010-03-01",
  "effectiveFrom": "2010-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2010-03/01/content_5717218.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/注册会计师全国统一考试违规行为处理办法(2010-03-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%B3%A8%E5%86%8C%E4%BC%9A%E8%AE%A1%E5%B8%88%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E8%80%83%E8%AF%95%E8%BF%9D%E8%A7%84%E8%A1%8C%E4%B8%BA%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95%282010-03-01%29.md",
- "header": [
-  "2010年3月1日 财政部中华人民共和国财政部令第57号公布",
-  "2010年3月1日 实施"
+ "sourcePath": "corpus/部门规章/财政部/注册会计师全国统一考试违规行为处理办法/versions/2010-03-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%B3%A8%E5%86%8C%E4%BC%9A%E8%AE%A1%E5%B8%88%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E8%80%83%E8%AF%95%E8%BF%9D%E8%A7%84%E8%A1%8C%E4%B8%BA%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95/versions/2010-03-01.md",
+ "verification": "official",
+ "preamble": [
+  "（2010年3月1日财政部中华人民共和国财政部令第57号公布　2010年3月1日实施）"
  ],
  "articles": [
   {

@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e9930133d2ebd6238921a60f",
+ "id": "cnlaw-f12c43e2661ca935be9fa413",
  "title": "铁路建设工程质量监督管理规定",
  "shortName": "铁路建设工程质量监督管理规定",
  "citationTitle": "《铁路建设工程质量监督管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-12-23",
  "effectiveFrom": "2015-05-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/23/content_5717865.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/铁路建设工程质量监督管理规定(2021-12-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%93%81%E8%B7%AF%E5%BB%BA%E8%AE%BE%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-12-23%29.md",
- "header": [
-  "2015年3月12日 交通运输部令第2号公布",
-  "2021年12月23日 交通运输部《关于修改〈铁路建设工程质量监督管理规定〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/铁路建设工程质量监督管理规定/versions/2021-12-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%93%81%E8%B7%AF%E5%BB%BA%E8%AE%BE%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-12-23.md",
+ "verification": "official",
+ "preamble": [
+  "（2015年3月12日交通运输部令第2号公布 根据2021年12月23日交通运输部《关于修改〈铁路建设工程质量监督管理规定〉的决定》修正）"
  ],
  "articles": [
   {

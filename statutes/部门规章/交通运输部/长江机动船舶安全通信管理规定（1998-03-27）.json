@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-311af5258ebbb38c8c7a166c",
+ "id": "cnlaw-5304e783fb03b75c8737052c",
  "title": "长江机动船舶安全通信管理规定",
  "shortName": "长江机动船舶安全通信管理规定",
  "citationTitle": "《长江机动船舶安全通信管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "1998-03-27",
  "effectiveFrom": "1998-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1998-03/27/content_5717913.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/长江机动船舶安全通信管理规定(1998-03-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%95%BF%E6%B1%9F%E6%9C%BA%E5%8A%A8%E8%88%B9%E8%88%B6%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%281998-03-27%29.md",
- "header": [
-  "1998年3月27日 交通部令1998年第5号公布",
-  "1998年5月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/长江机动船舶安全通信管理规定/versions/1998-03-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%95%BF%E6%B1%9F%E6%9C%BA%E5%8A%A8%E8%88%B9%E8%88%B6%E5%AE%89%E5%85%A8%E9%80%9A%E4%BF%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1998-03-27.md",
+ "verification": "official",
+ "preamble": [
+  "(1998年3月27日交通部令1998年第5号公布 自1998年5月1日起施行)"
  ],
  "articles": [
   {

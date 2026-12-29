@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY3M2UxNjA2NDU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf73e160645",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国军人保险法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%86%9B%E4%BA%BA%E4%BF%9D%E9%99%A9%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国军人保险法/versions/2012-04-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%86%9B%E4%BA%BA%E4%BF%9D%E9%99%A9%E6%B3%95/versions/2012-04-27.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国军人保险法",
   "（2012年4月27日第十一届全国人民代表大会常务委员会第二十六次会议通过）",
   "目　　录"
  ],
@@ -82,7 +82,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 军人因下列情形之一死亡或者致残的，不享受军人伤亡保险待遇:\n（一）故意犯罪的；\n（二）醉酒或者吸毒的；\n（三）自残或者自杀的；\n（四）法律、行政法规和军事法规规定的其他情形。",
+   "text": "第十条 军人因下列情形之一死亡或者致残的，不享受军人伤亡保险待遇：\n（一）故意犯罪的；\n（二）醉酒或者吸毒的；\n（三）自残或者自杀的；\n（四）法律、行政法规和军事法规规定的其他情形。",
    "chapter": "第二章 军人伤亡保险"
   },
   {
@@ -292,7 +292,7 @@
   {
    "number": 45,
    "label": "第四十五条",
-   "text": "第四十五条 军队后勤（联勤）机关财务部门、社会保险经办机构，有下列情形之一的，由军队后勤（联勤）机关或者社会保险行政部门责令改正；对直接负责的主管人员和其他直接责任人员依法给予处分；造成损失的，依法承担赔偿责任:\n（一）不按照规定建立、转移接续军人保险关系的；\n（二）不按照规定收缴、上缴个人缴纳的保险费的；\n（三）不按照规定给付军人保险金的；\n（四）篡改或者丢失个人缴费记录等军人保险档案资料的；\n（五）泄露军队单位和军人的信息的；\n（六）违反规定划拨、存储军人保险基金的；\n（七）有违反法律、法规损害军人保险权益的其他行为的。",
+   "text": "第四十五条 军队后勤（联勤）机关财务部门、社会保险经办机构，有下列情形之一的，由军队后勤（联勤）机关或者社会保险行政部门责令改正；对直接负责的主管人员和其他直接责任人员依法给予处分；造成损失的，依法承担赔偿责任：\n（一）不按照规定建立、转移接续军人保险关系的；\n（二）不按照规定收缴、上缴个人缴纳的保险费的；\n（三）不按照规定给付军人保险金的；\n（四）篡改或者丢失个人缴费记录等军人保险档案资料的；\n（五）泄露军队单位和军人的信息的；\n（六）违反规定划拨、存储军人保险基金的；\n（七）有违反法律、法规损害军人保险权益的其他行为的。",
    "chapter": "第八章 法律责任"
   },
   {

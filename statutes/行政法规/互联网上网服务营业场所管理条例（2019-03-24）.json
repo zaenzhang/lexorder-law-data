@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOTc4NDAxNmY0MjU2YjhhZTA1MjE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4256b8ae0521",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/互联网上网服务营业场所管理条例（2019）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BA%92%E8%81%94%E7%BD%91%E4%B8%8A%E7%BD%91%E6%9C%8D%E5%8A%A1%E8%90%A5%E4%B8%9A%E5%9C%BA%E6%89%80%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%EF%BC%882019%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/互联网上网服务营业场所管理条例/versions/2019-03-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BA%92%E8%81%94%E7%BD%91%E4%B8%8A%E7%BD%91%E6%9C%8D%E5%8A%A1%E8%90%A5%E4%B8%9A%E5%9C%BA%E6%89%80%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2019-03-24.md",
+ "verification": "official",
  "preamble": [
-  "互联网上网服务营业场所管理条例",
   "(2002年9月29日中华人民共和国国务院令第363号公布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第一次修订　根据2016年2月6日《国务院关于修改部分行政法规的决定》第二次修订　根据2019年3月24日《国务院关于修改部分行政法规的决定》第三次修订)"
  ],
  "articles": [

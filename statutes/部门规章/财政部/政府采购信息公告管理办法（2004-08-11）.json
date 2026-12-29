@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a298e97d350965c92e487728",
+ "id": "cnlaw-4c8338e3c44105fa95f986c2",
  "title": "政府采购信息公告管理办法",
  "shortName": "政府采购信息公告管理办法",
  "citationTitle": "《政府采购信息公告管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2004-08-11",
  "effectiveFrom": "2004-09-11",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202309/content_6901890.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/政府采购信息公告管理办法(2004-08-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E4%BF%A1%E6%81%AF%E5%85%AC%E5%91%8A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282004-08-11%29.md",
- "header": [
-  "2004年8月11日 财政部中华人民共和国财政部令第19号公布",
-  "2004年9月11日 施行"
+ "sourcePath": "corpus/部门规章/财政部/政府采购信息公告管理办法/versions/2004-08-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E6%94%BF%E5%BA%9C%E9%87%87%E8%B4%AD%E4%BF%A1%E6%81%AF%E5%85%AC%E5%91%8A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2004-08-11.md",
+ "verification": "official",
+ "preamble": [
+  "（2004-08-11财政部中华人民共和国财政部令第19号公布　2004-09-11实施）"
  ],
  "articles": [
   {

@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTIxMTRiNDE4ZmU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f412114b418fe",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/废旧金属收购业治安管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%BA%9F%E6%97%A7%E9%87%91%E5%B1%9E%E6%94%B6%E8%B4%AD%E4%B8%9A%E6%B2%BB%E5%AE%89%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/废旧金属收购业治安管理办法/versions/1994-01-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%BA%9F%E6%97%A7%E9%87%91%E5%B1%9E%E6%94%B6%E8%B4%AD%E4%B8%9A%E6%B2%BB%E5%AE%89%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1994-01-25.md",
+ "verification": "official",
  "preamble": [
-  "废旧金属收购业治安管理办法",
   "(1994年1月5日国务院批准　1994年1月25日公安部发布　自发布之日起施行)"
  ],
  "articles": [

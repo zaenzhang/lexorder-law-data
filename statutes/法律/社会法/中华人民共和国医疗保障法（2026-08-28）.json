@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "尚未生效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=5d298a33dc474da595bf956cec680163&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E6%B3%95",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=5d298a33dc474da595bf956cec680163",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国医疗保障法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国医疗保障法/versions/2026-08-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E6%B3%95/versions/2026-08-28.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国医疗保障法",
   "（2026年8月28日第十四届全国人民代表大会常务委员会第二十四次会议通过）",
   "目　　录"
  ],
@@ -29,43 +29,43 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了维护公民的医疗保障合法权益，规范医疗保障关系，优化医疗保障服务，健全多层次全民医疗保障体系，推动医疗保障工作高质量发展，落实健康优先发展战略、推进健康中国建设，根据宪法，制定本法。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 在中华人民共和国境内从事医疗保障相关的筹资运行、待遇支付、公共服务、基金使用、监督管理等活动，适用本法；本法未作规定的，适用《中华人民共和国社会保险法》等法律、行政法规的有关规定。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 医疗保障工作坚持中国共产党的领导，坚持以人民为中心，遵循覆盖全民、统筹城乡、公平统一、安全规范、多层次、可持续的原则。医疗保障水平应当与经济社会发展水平相适应。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 公民有依法参加基本医疗保险的权利和义务，按照规定享受相应的医疗保障待遇。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 县级以上人民政府加强对医疗保障工作的领导，强化医疗保障能力建设，促进医疗、医保、医药协同发展和治理，统筹协调、研究解决医疗保障工作中的重大问题。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国务院医疗保障行政部门在职责范围内负责全国的医疗保障管理工作。国务院其他有关部门在各自职责范围内负责有关的医疗保障工作。\n县级以上地方人民政府医疗保障行政部门在职责范围内负责本行政区域的医疗保障管理工作。县级以上地方人民政府其他有关部门在各自职责范围内负责有关的医疗保障工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
    "label": "第七条",
    "text": "第七条 国家加强医疗保障法律法规和医疗保障知识的宣传教育，引导公民树立和践行健康管理理念，提高健康素养、医疗保障法治意识和参保意识。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 8,
@@ -347,19 +347,19 @@
    "number": 54,
    "label": "第五十四条",
    "text": "第五十四条 商业健康保险、与医疗保障有关的慈善捐赠、医疗互助等依照有关法律、法规规定执行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 55,
    "label": "第五十五条",
    "text": "第五十五条 国家建立健全长期护理保险制度。长期护理保险的筹资运行、待遇保障、基金使用、监督管理等的具体办法，由国务院医疗保障行政部门会同国务院有关部门参照本法有关基本医疗保险的规定制定。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 56,
    "label": "第五十六条",
    "text": "第五十六条 本法自2027年1月1日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

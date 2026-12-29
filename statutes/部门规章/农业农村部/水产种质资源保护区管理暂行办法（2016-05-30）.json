@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-a100dc4f3f853086f2028683",
+ "id": "cnlaw-abef17fbbafa0eaa27015702",
  "title": "水产种质资源保护区管理暂行办法",
  "shortName": "水产种质资源保护区管理暂行办法",
  "citationTitle": "《水产种质资源保护区管理暂行办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2016-05-30",
  "effectiveFrom": "2011-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202311/content_6916161.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/水产种质资源保护区管理暂行办法(2016-05-30).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E4%BA%A7%E7%A7%8D%E8%B4%A8%E8%B5%84%E6%BA%90%E4%BF%9D%E6%8A%A4%E5%8C%BA%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95%282016-05-30%29.md",
- "header": [
-  "2011年1月5日 农业部令2011年第1号发布",
-  "2011年3月1日 施行",
-  "2016年5月30日 农业部令2016年第3号《农业部关于废止和修改部分规章、规范性文件的决定》修订"
+ "sourcePath": "corpus/部门规章/农业农村部/水产种质资源保护区管理暂行办法/versions/2016-05-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E4%BA%A7%E7%A7%8D%E8%B4%A8%E8%B5%84%E6%BA%90%E4%BF%9D%E6%8A%A4%E5%8C%BA%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/2016-05-30.md",
+ "verification": "official",
+ "preamble": [
+  "（2011年1月5日农业部令2011年第1号发布，自2011年3月1日起施行；根据2016年5月30日农业部令2016年第3号《农业部关于废止和修改部分规章、规范性文件的决定》修订）"
  ],
  "articles": [
   {

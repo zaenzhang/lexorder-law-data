@@ -12,16 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ1ZmZiYmU0MTAxNWZmYmY5ZDAyNTAzMjg%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=402881e45ffbbe41015ffbf9d0250328",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于适用《中华人民共和国合同法》若干问题的解释（一）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%90%88%E5%90%8C%E6%B3%95%E3%80%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E4%B8%80%EF%BC%89.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于适用《中华人民共和国合同法》若干问题的解释（一）/versions/1999-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E9%80%82%E7%94%A8%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%90%88%E5%90%8C%E6%B3%95%E3%80%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E4%B8%80%EF%BC%89/versions/1999-12-29.md",
+ "verification": "official",
  "preamble": [
-  "最高人民法院",
-  "关于适用《中华人民共和国合同法》",
-  "若干问题的解释（一）",
   "法释〔1999〕19号",
   "（1999年12月1日最高人民法院审判委员会第1090次会议通过　1999年12月29日最高人民法院公告公布　自1999年12月29日起施行）",
   "为了正确审理合同纠纷案件，根据《中华人民共和国合同法》（以下简称合同法）的规定，对人民法院适用合同法的有关问题作出如下解释："
@@ -72,7 +70,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 合同法第五十五条规定的\"1年\"、第七十五条和第一百零四条第二款规定的\"5年\"为不变期间，不适用诉讼时效中止、中断或者延长的规定。",
+   "text": "第八条 合同法第五十五条规定的“1年”、第七十五条和第一百零四条第二款规定的“5年”为不变期间，不适用诉讼时效中止、中断或者延长的规定。",
    "chapter": "二、诉讼时效"
   },
   {
@@ -102,7 +100,7 @@
   {
    "number": 13,
    "label": "第十三条",
-   "text": "第十三条 合同法第七十三条规定的\"债务人怠于行使其到期债权，对债权人造成损害的\"，是指债务人不履行其对债权人的到期债务，又不以诉讼方式或者仲裁方式向其债务人主张其享有的具有金钱给付内容的到期债权，致使债权人的到期债权未能实现。\n次债务人（即债务人的债务人）不认为债务人有怠于行使其到期债权情况的，应当承担举证责任。",
+   "text": "第十三条 合同法第七十三条规定的“债务人怠于行使其到期债权，对债权人造成损害的”，是指债务人不履行其对债权人的到期债务，又不以诉讼方式或者仲裁方式向其债务人主张其享有的具有金钱给付内容的到期债权，致使债权人的到期债权未能实现。\n次债务人（即债务人的债务人）不认为债务人有怠于行使其到期债权情况的，应当承担举证责任。",
    "chapter": "四、代位权"
   },
   {

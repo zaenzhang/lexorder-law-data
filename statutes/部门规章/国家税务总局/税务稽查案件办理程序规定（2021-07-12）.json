@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e2b7ed48275b2e6766081937",
+ "id": "cnlaw-efe66a548c95ee450c031560",
  "title": "税务稽查案件办理程序规定",
  "shortName": "税务稽查案件办理程序规定",
  "citationTitle": "《税务稽查案件办理程序规定》",
  "level": "部门规章",
  "issuer": "国家税务总局",
+ "office": "国家税务总局",
+ "docType": "部门规章",
  "publishedOn": "2021-07-12",
  "effectiveFrom": "2021-08-11",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5637950.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家税务总局/税务稽查案件办理程序规定(2021-07-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8A%A1%E6%80%BB%E5%B1%80/%E7%A8%8E%E5%8A%A1%E7%A8%BD%E6%9F%A5%E6%A1%88%E4%BB%B6%E5%8A%9E%E7%90%86%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A%282021-07-12%29.md",
- "header": [
-  "2021年7月12日 国家税务总局令第52号公布",
-  "2021年8月11日 施行"
- ],
+ "sourcePath": "corpus/部门规章/国家税务总局/税务稽查案件办理程序规定/versions/2021-07-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8A%A1%E6%80%BB%E5%B1%80/%E7%A8%8E%E5%8A%A1%E7%A8%BD%E6%9F%A5%E6%A1%88%E4%BB%B6%E5%8A%9E%E7%90%86%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A/versions/2021-07-12.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -377,7 +377,7 @@
   {
    "number": 60,
    "label": "第六十条",
-   "text": "第六十条 本规定所称签章，区分以下情况确定：\n（一）属于法人或者其他组织的，由相关人员签名，加盖单位印章并注明日期；\n（二）属于个人的，由个人签名并注明日期。\n本规定所称“以上”“日内”，均含本数。",
+   "text": "第六十条 本规定所称签章，区分以下情况确定：\n（一）属于法人或者其他组织的，由相关人员签名，加盖单位印章并注明日期；\n（二）属于个人的，由个人签名并注明日期。\n本规定所称“以上”、“日内”，均含本数。",
    "chapter": "第六章 附则"
   },
   {

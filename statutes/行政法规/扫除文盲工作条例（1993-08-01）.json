@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTU4NWFhYTIyYTE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41585aaa22a1",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/扫除文盲工作条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%89%AB%E9%99%A4%E6%96%87%E7%9B%B2%E5%B7%A5%E4%BD%9C%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/扫除文盲工作条例/versions/1993-08-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%89%AB%E9%99%A4%E6%96%87%E7%9B%B2%E5%B7%A5%E4%BD%9C%E6%9D%A1%E4%BE%8B/versions/1993-08-01.md",
+ "verification": "official",
  "preamble": [
-  "扫除文盲工作条例",
   "(1988年2月5日国务院发布　根据1993年8月1日《国务院关于修改〈扫除文盲工作条例〉的决定》修正)"
  ],
  "articles": [
@@ -61,7 +61,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 扫除文盲实行验收制度。扫除文盲的学员由所在乡(镇)人民政府、城市街道办事处或同级企业、事业单位组织考核，对达到脱盲标准的，发给\"脱盲证书\"。\n基本扫除文盲的市、县(区)，由省、自治区、直辖市人民政府验收；乡(镇)、城市的街道，由上一级人民政府验收；企业、事业单位，由所在地人民政府验收。对符合标准的，发给\"基本扫除文盲单位证书\"。"
+   "text": "第八条 扫除文盲实行验收制度。扫除文盲的学员由所在乡(镇)人民政府、城市街道办事处或同级企业、事业单位组织考核，对达到脱盲标准的，发给“脱盲证书”。\n基本扫除文盲的市、县(区)，由省、自治区、直辖市人民政府验收；乡(镇)、城市的街道，由上一级人民政府验收；企业、事业单位，由所在地人民政府验收。对符合标准的，发给“基本扫除文盲单位证书”。"
   },
   {
    "number": 9,
@@ -91,7 +91,7 @@
   {
    "number": 14,
    "label": "第十四条",
-   "text": "第十四条 国家教育委员会定期对在扫除文盲工作中做出突出贡献的单位或个人颁发\"扫盲奖\"。地方各级人民政府也应当对在扫除文盲工作中成绩显著的单位或个人予以表彰、奖励。\n对在规定期限内具备学习条件而不参加扫除文盲学习的适龄文盲、半文盲公民，当地人民政府应当进行批评教育，并采取切实有效的措施组织入学，使其达到脱盲标准。"
+   "text": "第十四条 国家教育委员会定期对在扫除文盲工作中做出突出贡献的单位或个人颁发“扫盲奖”。地方各级人民政府也应当对在扫除文盲工作中成绩显著的单位或个人予以表彰、奖励。\n对在规定期限内具备学习条件而不参加扫除文盲学习的适龄文盲、半文盲公民，当地人民政府应当进行批评教育，并采取切实有效的措施组织入学，使其达到脱盲标准。"
   },
   {
    "number": 15,

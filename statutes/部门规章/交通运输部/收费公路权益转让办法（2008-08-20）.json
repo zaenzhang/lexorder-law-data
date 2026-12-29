@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1b58afb5a3ce18f44bb3299a",
+ "id": "cnlaw-eef0b8b673f3a5ba039a7d4c",
  "title": "收费公路权益转让办法",
  "shortName": "收费公路权益转让办法",
  "citationTitle": "《收费公路权益转让办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部、国家发展改革委、财政部令第11号",
  "publishedOn": "2008-08-20",
  "effectiveFrom": "2008-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2008-08/20/content_5717941.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/收费公路权益转让办法(2008-08-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%94%B6%E8%B4%B9%E5%85%AC%E8%B7%AF%E6%9D%83%E7%9B%8A%E8%BD%AC%E8%AE%A9%E5%8A%9E%E6%B3%95%282008-08-20%29.md",
- "header": [
-  "2008年8月20日 交通运输部、国家发展改革委、财政部令第11号公布",
-  "2008年10月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/收费公路权益转让办法/versions/2008-08-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%94%B6%E8%B4%B9%E5%85%AC%E8%B7%AF%E6%9D%83%E7%9B%8A%E8%BD%AC%E8%AE%A9%E5%8A%9E%E6%B3%95/versions/2008-08-20.md",
+ "verification": "official",
+ "preamble": [
+  "(2008年8月20日交通运输部、国家发展改革委、财政部令第11号公布 自2008年10月1日起施行)"
  ],
  "articles": [
   {
@@ -77,7 +81,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 转让尚未偿清国际金融组织或者外国政府贷款的收费公路权益的，应当按照国家相关规定在申请转让审批前经原利用国外贷款审批部门同意。\n收费公路权益转让的受让方应当按照国家有关投资管理的相关规定，在申请转让审批前将投资项目申请报告报有相应管理权限的投资主管部门核准。申请核准时应当同时提交收费公路权益转让合同。",
+   "text": "第十条 转让尚未偿清国际金融组织或者外国政府贷款的收费公路权益的，应当按照国家相关规定在申请转让审批前经原利用国外贷款审批部门同意。\n收费公路权益转让的受让方应当按照国家有关投资管理的相关规定,在申请转让审批前将投资项目申请报告报有相应管理权限的投资主管部门核准。申请核准时应当同时提交收费公路权益转让合同。",
    "chapter": "第二章 收费公路权益转让条件"
   },
   {

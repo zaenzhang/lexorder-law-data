@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c949ed2c6bd133a1cc04d310",
+ "id": "cnlaw-e05cedc5fe1588a4c76b7385",
  "title": "普通高等学校辅导员队伍建设规定",
  "shortName": "普通高等学校辅导员队伍建设规定",
  "citationTitle": "《普通高等学校辅导员队伍建设规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2017-09-21",
  "effectiveFrom": "2017-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2017/content_5244874.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/普通高等学校辅导员队伍建设规定(2017-09-21).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%99%AE%E9%80%9A%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E8%BE%85%E5%AF%BC%E5%91%98%E9%98%9F%E4%BC%8D%E5%BB%BA%E8%AE%BE%E8%A7%84%E5%AE%9A%282017-09-21%29.md",
- "header": [
-  "2017年9月21日 中华人民共和国教育部令第43号公布",
-  "2017年10月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/普通高等学校辅导员队伍建设规定/versions/2017-09-21.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%99%AE%E9%80%9A%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E8%BE%85%E5%AF%BC%E5%91%98%E9%98%9F%E4%BC%8D%E5%BB%BA%E8%AE%BE%E8%A7%84%E5%AE%9A/versions/2017-09-21.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -53,7 +53,7 @@
   {
    "number": 6,
    "label": "第六条",
-   "text": "第六条 高等学校应当按总体上师生比不低于1:200的比例设置专职辅导员岗位，按照专兼结合、以专为主的原则，足额配备到位。\n专职辅导员是指在院（系）专职从事大学生日常思想政治教育工作的人员，包括院（系）党委（党总支）副书记、学工组长、团委（团总支）书记等专职工作人员，具有教师和管理人员双重身份。高等学校应参照专任教师聘任的待遇和保障，与专职辅导员建立人事聘用关系。\n高等学校可以从优秀专任教师、管理人员、研究生中选聘一定数量兼职辅导员。兼职辅导员工作量按专职辅导员工作量的三分之一核定。",
+   "text": "第六条 高等学校应当按总体上师生比不低于1∶200的比例设置专职辅导员岗位，按照专兼结合、以专为主的原则，足额配备到位。\n专职辅导员是指在院（系）专职从事大学生日常思想政治教育工作的人员，包括院（系）党委（党总支）副书记、学工组长、团委（团总支）书记等专职工作人员，具有教师和管理人员双重身份。高等学校应参照专任教师聘任的待遇和保障，与专职辅导员建立人事聘用关系。\n高等学校可以从优秀专任教师、管理人员、研究生中选聘一定数量兼职辅导员。兼职辅导员工作量按专职辅导员工作量的1/3核定。",
    "chapter": "第三章 配备与选聘"
   },
   {
@@ -71,7 +71,7 @@
   {
    "number": 9,
    "label": "第九条",
-   "text": "第九条 青年教师晋升高一级专业技术职务（职称），须有至少一年担任辅导员或班主任工作经历并考核合格。高等学校要鼓励新入职教师以多种形式参与辅导员或班主任工作。",
+   "text": "第九条 青年教师晋升高一级专业技术职务（职称），须有至少1年担任辅导员或班主任工作经历并考核合格。高等学校要鼓励新入职教师以多种形式参与辅导员或班主任工作。",
    "chapter": "第三章 配备与选聘"
   },
   {

@@ -15,7 +15,7 @@ Only the Python standard library is used.
 """
 from datetime import date
 import argparse, base64, gzip, hashlib, io, json, os, re, shutil, sqlite3, subprocess, sys, tarfile, urllib.parse
-import practice, packinfo, quality, versions
+import cn_law_files, practice, packinfo, quality, versions
 from cn_text import NUM, cn2int, effective, leaked_headings, name_key, split_articles
 
 ap = argparse.ArgumentParser()
@@ -70,6 +70,7 @@ for c in CITIES:
 PLACE_NAMES = sorted(PLACES, key=len, reverse=True)
 
 def detect_region(*texts):
+    if any("横琴粤澳深度合作区" in t for t in texts): return "广东"
     for t in texts:
         for short, code in REGION_CODES.items():
             if t.startswith(short): return short
@@ -81,10 +82,10 @@ def detect_region(*texts):
             if len(n) >= 3 and n in t[:40] and PLACES[n] in CODE_REGION: return CODE_REGION[PLACES[n]]
     return None
 
-NATIONAL_OFFICE = re.compile(r"^(全国人民代表大会|全国人大|国务院|最高人民|中央军事委员会|国家监察委员会|中华人民共和国|国家|中央|中共中央)")
+NATIONAL_OFFICE = re.compile(r"^(全国人民代表大会|全国人大|国务院|最高人民|中央军事委员会|国家监察委员会|中华人民共和国|国家|中央|中共中央|中国人民政治协商会议)")
 
 # ------------------------------------------------------------------ statutes
-statutes, by_key, titles, ids, dates = [], set(), set(), set(), {}
+statutes, by_key, titles, ids, dates, rows_by_name = [], set(), set(), set(), {}, {}
 stats = {"sources": {}, "unnumbered": 0}
 
 def add_statute(source_id, uid, title, level, published, stated_eff, lines, *, branch=None, issuer=None, region=None,
@@ -124,7 +125,7 @@ def add_statute(source_id, uid, title, level, published, stated_eff, lines, *, b
     else:
         doc["paragraphs"] = body
     statutes.append(doc); by_key.add((name_key(title), published)); titles.add(name_key(title))
-    dates.setdefault(name_key(title), []).append(published)
+    dates.setdefault(name_key(title), []).append(published); rows_by_name.setdefault(name_key(title), []).append(doc)
     stats["sources"][source_id] = stats["sources"].get(source_id, 0) + 1
     return doc
 
@@ -149,11 +150,76 @@ def law_branch(title):
     if "宪法" in title: return "宪法"
     return "未归类"
 
-# 1) whthomas/china-laws: the national database (flk.npc.gov.cn) plus NDRC / MOFCOM rules
-root = os.path.join(SRC, "china-laws", "markdown")
-VALID = {"有效": "有效", "已修改": "已修改", "已废止": "已废止", "尚未生效": "尚未生效"}
+# The same edition is often dated a few days apart, or by another event (通过, 公布, 落款), in two sources: a
+# supplementary source is skipped when an edition of that name has the same wording.
+def plain_words(text): return re.sub(r"[^\u4e00-\u9fff]", "", text)
+def wording(lines): return hashlib.sha256(plain_words("".join(lines)).encode()).digest()
+def wording_of(doc):
+    return wording([a["text"] for a in doc["articles"]] if doc.get("articles") else doc["paragraphs"])
+wordings = {}  # name key -> wordings of the editions already taken
+def same_wording(title, lines):
+    key = name_key(title)
+    if key not in wordings: return False
+    articles = split_articles(lines)[1]
+    return wording([a["text"] for a in articles] if articles else [re.sub(r"^[#>\s　]+", "", l) for l in lines]) in wordings[key]
+def days_apart(a, b): return abs((date.fromisoformat(a) - date.fromisoformat(b)).days)
+def same_edition(title, published, lines):
+    """Whether a supplementary source's document is an edition that is already in the data: the same name with a
+    date within a week, the same wording, or nearly the same wording (typing errors) within four months."""
+    key = name_key(title)
+    if (key, published) in by_key or any(days_apart(published, p) <= 7 for p in dates.get(key, ())): return True
+    if same_wording(title, lines): return True
+    near = [d for d in rows_by_name.get(key, ()) if days_apart(published, d["publishedOn"]) <= 120 and d.get("articles")]
+    if not near: return False
+    mine = {(a["number"], a.get("subNumber", 0)): plain_words(a["text"]) for a in split_articles(lines)[1]}
+    for d in near:
+        other = {(a["number"], a.get("subNumber", 0)): plain_words(a["text"]) for a in d["articles"]}
+        if mine.keys() == other.keys() and sum(mine[k] == other[k] for k in mine) >= 0.8 * len(mine): return True
+    return False
+
+def labels(lines): return {(a["number"], a.get("subNumber", 0)) for a in split_articles(lines)[1]}
+
+# LawRefBook/Laws: supplementary editions (step 2), and a second copy to check the primary source's text against.
+LAWS_LEVEL = {"行政法规": "行政法规", "司法解释": "司法解释", "部门规章": "部门规章", "法律解释": "法律解释", **{k: "法律" for k in LAW_BRANCHES},
+              "有关法律问题和重大问题的决定": "法律"}
+lawrefbook, lawrefbook_texts = [], {}  # name key -> [(date, path, lines)]
+for top, level in LAWS_LEVEL.items():
+    for dirpath, _, files in sorted(os.walk(os.path.join(laws_root, top))):
+        for fn in sorted(files):
+            d = re.search(r"\((\d{4}-\d{2}-\d{2})\)\.md$", fn)
+            if not d: continue
+            rel = "/".join(os.path.relpath(os.path.join(dirpath, fn), laws_root).split(os.sep))
+            head, _, body = open(os.path.join(dirpath, fn), encoding="utf-8").read().replace("\r\n", "\n").partition("<!-- INFO END -->")
+            head = [l.strip() for l in head.split("\n") if l.strip()]
+            title = next((l[2:].strip() for l in head if l.startswith("# ")), fn[:d.start()])
+            lawrefbook.append((top, level, rel, title, d.group(1), head, body.split("\n")))
+            lawrefbook_texts.setdefault(name_key(title), []).append((d.group(1), rel, body.split("\n")))
+
+def laws_data_lines(x):
+    """Text lines of a laws-data JSON document."""
+    lines = []
+    for ch in x.get("chapters", []):
+        if ch.get("title") and ch["title"] != "正文": lines.append(ch["title"])
+        for a in ch.get("articles", []): lines += a.get("content", "").split("\n")
+        for s in ch.get("sections", []):
+            if s.get("title"): lines.append(s["title"])
+            for a in s.get("articles", []): lines += a.get("content", "").split("\n")
+    return lines or [x.get("promulgation_info", "")]
+laws_data_texts = {}  # id in the packs -> (path, lines); cn-law-files names the documents it took from there
+ld = os.path.join(SRC, "laws-data")
+for cat in sorted(os.listdir(os.path.join(ld, "json"))):
+    for fn in sorted(os.listdir(os.path.join(ld, "json", cat))):
+        x = json.load(open(os.path.join(ld, "json", cat, fn), encoding="utf-8"))
+        laws_data_texts[f"lawsdata-{x.get('law_id')}"] = (f"json/{cat}/{fn}", laws_data_lines(x))
+
+# Metadata of the national database (flk.npc.gov.cn), as synchronised by whthomas/china-laws: status, commencement,
+# repeal. cn-law-files carries the text of the same documents under the same database id.
 DAY = re.compile(r"\d{4}-\d{2}-\d{2}$")
-source_titles, repealed_by = {}, []  # china-laws id -> title; (row, id of the repealing document)
+VALID = cn_law_files.VALIDITY
+DECISION = "修改、废止的决定"
+DECISIONS = (DECISION, "法规性决定", "有关法律问题和重大问题的决定", "未分类")
+database, by_flk_id, source_titles, repealed_by = [], {}, {}, []  # repealed_by: (row, id of the repealing document)
+root = os.path.join(SRC, "china-laws", "markdown")
 for dirpath, _, files in sorted(os.walk(root)):
     for fn in sorted(files):
         if not fn.endswith(".md"): continue
@@ -162,74 +228,149 @@ for dirpath, _, files in sorted(os.walk(root)):
         m = re.match(r"---\n(.*?)\n---\n", text, re.S)
         if not m: continue
         fm = dict(re.findall(r'^(\w+): "(.*)"$', m.group(1), re.M))
-        title, typ, office = fm.get("title", fn[:-3]), fm.get("type", ""), fm.get("office", "")
-        published = (fm.get("publish") or "")[:10]
-        if not re.match(r"\d{4}-\d{2}-\d{2}$", published): continue
-        lines = text[m.end():].split("\n")
-        lines = [l for l in lines if not (l.startswith("# ") and name_key(l[2:]) == name_key(title))]
-        try: uid = "flk-" + base64.b64decode(urllib.parse.unquote(fm["id"])).decode("ascii")[:32]
-        except Exception: uid = "chinalaws-" + hashlib.sha256(rel.encode()).hexdigest()[:24]
-        if not re.match(r"^flk-[0-9a-f]{8,}$", uid): uid = "chinalaws-" + hashlib.sha256(rel.encode()).hexdigest()[:24]
-        level, branch, issuer, region = typ, None, None, None
-        if typ in ("宪法", "法律"): level, branch = "法律", ("宪法" if typ == "宪法" else law_branch(title))
-        elif typ == "部门规章": issuer = office
-        elif typ == "地方性法规":
-            folder = rel.split("/")[2] if rel.count("/") >= 3 else ""
-            region = next((s for s in REGION_CODES if folder.startswith(s)), None) or detect_region(office, title) or "未识别"
-        elif typ in ("修改、废止的决定", "法规性决定", "有关法律问题和重大问题的决定", "未分类"):
-            if NATIONAL_OFFICE.match(office or "全国") and not detect_region(office):
-                level, branch = ("法律", typ) if "全国人" in (office or "全国人") else ("行政法规", None)
-            else:
-                level, region = "地方性法规", detect_region(office, title) or "未识别"
+        title = fm.get("title", fn[:-3])
+        try: flk = base64.b64decode(urllib.parse.unquote(fm["id"])).decode("ascii")[:32]
+        except Exception: flk = ""
+        if not re.match(r"^[0-9a-f]{8,}$", flk): flk = ""
         if fm.get("id"): source_titles[fm["id"]] = title
-        repealed_on = (fm.get("repealed_date") or "")[:10]
-        doc = add_statute("china-laws", uid, title, level, published, (fm.get("effective_date") or "")[:10] or None, lines,
-                          branch=branch, issuer=issuer, region=region, office=office, doc_type=typ,
-                          validity=VALID.get(fm.get("status", "")), official_url=fm.get("url") or None, source_path=rel,
-                          force_unnumbered=typ == "修改、废止的决定", repealed_on=repealed_on if DAY.match(repealed_on) else None)
-        if doc and doc.get("effectiveTo") and fm.get("repealed_by"): repealed_by.append((doc, fm["repealed_by"]))
+        row = {"flk": flk, "rel": rel, "title": title, "type": fm.get("type", ""), "office": fm.get("office", ""),
+               "published": (fm.get("publish") or "")[:10], "effective": (fm.get("effective_date") or "")[:10] or None,
+               "validity": VALID.get(fm.get("status", "")), "url": fm.get("url") or None, "repealedBy": fm.get("repealed_by"),
+               "repealedOn": next((d for d in [(fm.get("repealed_date") or "")[:10]] if DAY.match(d)), None),
+               "lines": [l for l in text[m.end():].split("\n") if not (l.startswith("# ") and name_key(l[2:]) == name_key(title))]}
+        database.append(row)
+        if flk: by_flk_id[flk] = row
+
+def classify(typ, title, office, folder):
+    """(level, branch, issuer, region) of a document from its type in the source."""
+    if typ in ("宪法", "法律"):
+        if re.match(r"(全国人民代表大会|全国人大)", title) and re.search(r"的解释$", title): return "法律解释", None, None, None
+        return "法律", ("宪法" if typ == "宪法" else law_branch(title)), None, None
+    if typ == "部门规章": return typ, None, office, None
+    if typ in ("地方性法规", "地方政府规章"):
+        region = next((s for s in REGION_CODES if folder.startswith(s)), None) or detect_region(office, title) or "未识别"
+        return typ, None, None, region
+    if typ == "规范性文件":
+        region = None if NATIONAL_OFFICE.match(office) else detect_region(office)
+        return typ, None, None, region
+    if typ in DECISIONS:
+        if NATIONAL_OFFICE.match(office or "全国") and not detect_region(office):
+            return ("法律", typ, None, None) if "全国人" in (office or "全国人") else ("行政法规", None, None, None)
+        return "地方性法规", None, None, detect_region(office, title) or "未识别"
+    return typ, None, None, None
+AMENDS = re.compile(r"关于(?:集中|打包)?(?:修改|修订|修正|废止|宣布失效).*的(?:决定|决议)$")
+
+# 1) lean-cn-law/cn-law-files: the primary source. Its text is used for every document it has; dates and status
+#    of documents from the national database come from the database. Lexorder's own editions (step 4) fill in only
+#    where no source has an official text; an edition that had our id keeps it.
+extra_dir = os.path.join(REPO, "extra", "statutes")
+own_editions = {}  # (name key, date) -> our edition
+for fn in sorted(os.listdir(extra_dir)):
+    x = json.load(open(os.path.join(extra_dir, fn), encoding="utf-8"))
+    own_editions[name_key(x["title"]), x["publishedOn"]] = x
+def chapters_of(articles):
+    """{(number, sub-number): chapter} when every article has one, else None."""
+    chapters = {(a["number"], a.get("subNumber", 0)): a.get("chapter") for a in articles}
+    return chapters if chapters and all(chapters.values()) else None
+text_stats = {"otherCopy": 0, "renumbered": 0, "headings": 0, "ownEdition": 0, "sameEdition": 0}
+taken = set()  # ids in the national database that are in the data
+for rel, fm, body in cn_law_files.documents(os.path.join(SRC, "cn-law-files")):
+    title, edition = fm["名称"], fm["版本"]
+    uid, flk = cn_law_files.identity(fm)
+    row = by_flk_id.get(flk) if flk else None
+    if flk in taken: uid, flk, row = cn_law_files.identity({"版本编号": fm["版本编号"]})[0], None, None
+    published = cn_law_files.day(fm.get("公布日期")) or (row and cn_law_files.day(row["published"])) or edition
+    own = own_editions.get((name_key(title), published)) or own_editions.get((name_key(title), edition))
+    if own:
+        if flk: taken.add(flk)
+        if fm["获取方式"] != cn_law_files.OFFICIAL: text_stats["ownEdition"] += 1; continue  # a copy of ours
+        if not flk: uid = "lexorder-" + own["id"]
+    lines = cn_law_files.body_lines(body, title)
+    typ = row["type"] if row and row["type"] else fm["类别"]
+    decision = typ == DECISION or bool(AMENDS.search(title))
+    extra, headings = {}, None  # headings: from another copy, for a page that has them only in its table of contents
+    if not decision:
+        mine = labels(lines)
+        fixed = cn_law_files.renumbered(lines, "\n".join(row["lines"])) if row and not mine else None
+        if fixed: lines = fixed; text_stats["renumbered"] += 1
+        else:  # some web pages lost article headings (第一百二十条之一): take the other copy of the edition when it has them all
+            copies = [("china-laws", row["rel"], row["lines"])] if row else []
+            copies += [("lawrefbook", path, other) for day, path, other in lawrefbook_texts.get(name_key(title), ()) if days_apart(day, published) <= 7]
+            if uid in laws_data_texts: copies.append(("laws-data", *laws_data_texts[uid]))
+            for source, path, other in copies:
+                theirs = labels(other)
+                if theirs > mine: lines, mine = other, theirs; extra["textFrom"] = blob_url(source, path)
+                elif theirs and theirs == mine and not headings: headings = chapters_of(split_articles(other)[1])
+            if "textFrom" in extra: text_stats["otherCopy"] += 1
+    # The database's own folder wins: cn-law-files files a few regulations under another province.
+    folder = row["rel"].split("/")[2] if row and row["rel"].startswith("markdown/地方性法规/") else rel.split("/")[2] if fm["类别"] in ("地方性法规", "地方政府规章") else ""
+    office = fm.get("制定机关") or (row and row["office"]) or ""
+    level, branch, issuer, region = classify(typ, title, office, folder)
+    if fm["类别"] in ("宪法", "法律") and level != "法律解释": level, branch, region = "法律", (typ if typ in DECISIONS else "宪法" if fm["类别"] == "宪法" else law_branch(title)), None
+    elif fm["类别"] in ("行政法规", "监察法规", "司法解释"): level, branch, region = fm["类别"], None, None
+    if any(d.get("region") == region and days_apart(published, d["publishedOn"]) <= 120 for d in rows_by_name.get(name_key(title), ())) and same_wording(title, lines):
+        text_stats["sameEdition"] += 1
+        if flk: taken.add(flk)
+        continue
+    extra["verification"] = "official" if fm["获取方式"] == cn_law_files.OFFICIAL else "unverified"
+    doc = add_statute("cn-law-files", uid, title, level, published, cn_law_files.day(fm.get("施行日期")) or (row and cn_law_files.day(row["effective"])),
+                      lines, branch=branch, issuer=issuer, region=region, office=office or None, doc_type=DECISION if decision else typ,
+                      doc_number=fm.get("文号") or None, validity=(row and row["validity"]) or cn_law_files.validity(fm),
+                      official_url=cn_law_files.official_url(fm) or (row and row["url"]), source_path=rel, force_unnumbered=decision,
+                      repealed_on=row["repealedOn"] if row else None, extra=extra)
+    if not doc: continue
+    if doc.get("articles") and not any(a.get("chapter") for a in doc["articles"]):
+        if own and chapters_of(own["articles"]):
+            headings = chapters_of(own["articles"])
+            if own.get("headingsSource"): doc["headingsSource"] = own["headingsSource"]
+        if headings and headings.keys() == {(a["number"], a.get("subNumber", 0)) for a in doc["articles"]}:
+            for a in doc["articles"]: a["chapter"] = headings[a["number"], a.get("subNumber", 0)]
+            text_stats["headings"] += 1
+    if fm.get("日期依据") in ("修正日期", "修订日期"): doc["_amended"] = True
+    if flk: taken.add(flk)
+    wordings.setdefault(name_key(title), set()).add(wording_of(doc))
+    if row and doc.get("effectiveTo") and row["repealedBy"]: repealed_by.append((doc, row["repealedBy"]))
+
+# 1b) documents of the national database that cn-law-files does not have
+for row in database:
+    title, typ = row["title"], row["type"]
+    if row["flk"] in taken or not DAY.match(row["published"]): continue
+    plain = re.sub(r"（[^）]*\d{4}[^）]*）$", "", title)  # 宪法（2018年修正文本）
+    if any(same_edition(t, row["published"], row["lines"]) for t in (title, plain)):
+        # the same edition without a shared id (rules of NDRC and MOFCOM): keep the status the database gives
+        doc = min((d for t in (title, plain) for d in rows_by_name.get(name_key(t), ())), key=lambda d: days_apart(d["publishedOn"], row["published"]), default=None)
+        if doc and days_apart(doc["publishedOn"], row["published"]) <= 120 and not doc.get("validity") and row["validity"]: doc["validity"] = row["validity"]
+        continue
+    folder = row["rel"].split("/")[2] if row["rel"].count("/") >= 3 else ""
+    level, branch, issuer, region = classify(typ, title, row["office"], folder)
+    uid = "flk-" + row["flk"] if row["flk"] else "chinalaws-" + hashlib.sha256(row["rel"].encode()).hexdigest()[:24]
+    doc = add_statute("china-laws", uid, title, level, row["published"], row["effective"], row["lines"], branch=branch, issuer=issuer,
+                      region=region, office=row["office"], doc_type=typ, validity=row["validity"], official_url=row["url"],
+                      source_path=row["rel"], force_unnumbered=typ == DECISION, repealed_on=row["repealedOn"])
+    if not doc: continue
+    wordings.setdefault(name_key(title), set()).add(wording_of(doc))
+    if doc.get("effectiveTo") and row["repealedBy"]: repealed_by.append((doc, row["repealedBy"]))
 for doc, by in repealed_by:
     doc["repealedBy"] = f"《{source_titles[by]}》" if by in source_titles else by
 
-# 2) LawRefBook/Laws: department rules and whatever the national database copy lacks
-LAWS_LEVEL = {"行政法规": "行政法规", "司法解释": "司法解释", "部门规章": "部门规章", "法律解释": "法律解释", **{k: "法律" for k in LAW_BRANCHES},
-              "有关法律问题和重大问题的决定": "法律"}
-for top, level in LAWS_LEVEL.items():
-    for dirpath, _, files in sorted(os.walk(os.path.join(laws_root, top))):
-        for fn in sorted(files):
-            d = re.search(r"\((\d{4}-\d{2}-\d{2})\)\.md$", fn)
-            if not d: continue
-            rel = "/".join(os.path.relpath(os.path.join(dirpath, fn), laws_root).split(os.sep))
-            text = open(os.path.join(dirpath, fn), encoding="utf-8").read().replace("\r\n", "\n")
-            head, _, body = text.partition("<!-- INFO END -->")
-            hl = [l.strip() for l in head.split("\n") if l.strip()]
-            title = next((l[2:].strip() for l in hl if l.startswith("# ")), fn[:d.start()])
-            key = name_key(title)
-            if (key, d.group(1)) in by_key: continue
-            day = date.fromisoformat(d.group(1))  # the same edition is sometimes dated a few days apart in the two sources
-            if any(abs((day - date.fromisoformat(p)).days) <= 7 for p in dates.get(key, ())): continue
-            parts = rel.split("/")
-            add_statute("lawrefbook", "lawrefbook-" + hashlib.sha256(rel.encode()).hexdigest()[:24], title, level, d.group(1), None,
-                        body.split("\n"), branch=(LAW_BRANCHES.get(top) or top) if level == "法律" else None,
-                        issuer=parts[1] if level == "部门规章" and len(parts) > 2 else None, source_path=rel,
-                        extra={"header": [l for l in hl if not l.startswith("# ")]} if len(hl) > 1 else None)
+# 2) LawRefBook/Laws: editions and department rules the primary source lacks
+for top, level, rel, title, published, head, lines in lawrefbook:
+    if same_edition(title, published, lines): continue
+    parts = rel.split("/")
+    doc = add_statute("lawrefbook", "lawrefbook-" + hashlib.sha256(rel.encode()).hexdigest()[:24], title, level, published, None, lines,
+                      branch=(LAW_BRANCHES.get(top) or top) if level == "法律" else None,
+                      issuer=parts[1] if level == "部门规章" and len(parts) > 2 else None, source_path=rel,
+                      extra={"header": [l for l in head if not l.startswith("# ")]} if len(head) > 1 else None)
+    if doc: wordings.setdefault(name_key(title), set()).add(wording_of(doc))
 
 # 3) 13098806890/laws-data: judicial interpretations and other documents still missing, then gazette judicial documents
-ld = os.path.join(SRC, "laws-data")
 for cat in sorted(os.listdir(os.path.join(ld, "json"))):
     for fn in sorted(os.listdir(os.path.join(ld, "json", cat))):
         x = json.load(open(os.path.join(ld, "json", cat, fn), encoding="utf-8"))
         title, published = x.get("title", ""), x.get("pub_date", "")
         if not title or not re.match(r"\d{4}-\d{2}-\d{2}$", published) or name_key(title) in titles: continue
         if name_key(re.sub(r"（[^）]*(修正|修订|文本)[^）]*）$", "", title)) in titles: continue
-        lines = []
-        for ch in x.get("chapters", []):
-            if ch.get("title") and ch["title"] != "正文": lines.append(ch["title"])
-            for a in ch.get("articles", []): lines += a.get("content", "").split("\n")
-            for s in ch.get("sections", []):
-                if s.get("title"): lines.append(s["title"])
-                for a in s.get("articles", []): lines += a.get("content", "").split("\n")
-        if not lines: lines = [x.get("promulgation_info", "")]
+        lines = laws_data_lines(x)
         level = {"修正案": "法律", "宪法": "法律", "有关法律问题和重大问题的决定（部分）": "法律"}.get(x["category"], x["category"])
         add_statute("laws-data", f"lawsdata-{x['law_id']}", title, level, published, x.get("effective_date") or None, lines,
                     branch=LAW_BRANCHES.get(x.get("legal_domain")) if level == "法律" else None, office=x.get("issuing_org") or None,
@@ -245,7 +386,6 @@ for fn in sorted(os.listdir(gz)):
                 extra={"gazetteIssue": x.get("issue")})
 
 # 4) Lexorder's own historical versions (extra/statutes in this repository)
-extra_dir = os.path.join(REPO, "extra", "statutes")
 for fn in sorted(os.listdir(extra_dir)):
     x = json.load(open(os.path.join(extra_dir, fn), encoding="utf-8"))
     if (name_key(x["title"]), x["publishedOn"]) in by_key: continue
@@ -258,6 +398,20 @@ for fn in sorted(os.listdir(extra_dir)):
     if x.get("headingsSource"): doc["headingsSource"] = x["headingsSource"]  # where chapter headings of an old text were taken from
     doc["articles"] = [{k: a[k] for k in ("number", "subNumber", "label", "text", "chapter") if a.get(k)} for a in x["articles"]]
     statutes.append(doc); stats["sources"]["lexorder"] = stats["sources"].get("lexorder", 0) + 1
+
+# One edition listed twice under two dates (通过 and 公布) with the same commencement: keep the official copy, else the first.
+drop = set()
+for docs in rows_by_name.values():
+    for i, a in enumerate(docs):
+        for b in docs[i + 1:]:
+            if id(a) in drop or id(b) in drop or a.get("region") != b.get("region") or a["structure"] != "articles" or b["structure"] != "articles": continue
+            if a["publishedOn"] == b["publishedOn"] or a["effectiveFrom"] != b["effectiveFrom"] or days_apart(a["publishedOn"], b["publishedOn"]) > 240: continue
+            if max(a["publishedOn"], b["publishedOn"]) > a["effectiveFrom"]: continue  # published after commencement: an amended text
+            x, y = ({(k["number"], k.get("subNumber", 0)): plain_words(k["text"]) for k in d["articles"]} for d in (a, b))
+            if x.keys() != y.keys() or sum(x[k] == y[k] for k in x) < 0.8 * len(x): continue
+            drop.add(id(a if b.get("verification") == "official" and a.get("verification") != "official" else b))
+statutes = [s for s in statutes if id(s) not in drop]
+text_stats["listedTwice"] = len(drop)
 
 # 5) version chains and validity dates: curated dates, consolidated texts, repeals, next versions (docs/schema.md)
 for s in statutes: s["_name"] = name_key(s["title"])
@@ -274,12 +428,23 @@ chains = versions.build_chains(statutes, lambda s: s["structure"] != "articles" 
 date_stats["consolidatedText"] = len(versions.fix_consolidated(chains))
 # A retroactive commencement date is plausible for judicial interpretations, judicial documents and rules.
 date_stats["inherited"] = len(versions.mark_inherited(chains, {"法律", "法律解释", "行政法规", "监察法规", "地方性法规"}))
+# An amended rule that still names the commencement of its first edition: the date is inherited too.
+for s in statutes:
+    if s.get("_amended") and s["effectiveFrom"] < s["publishedOn"] and s["effectiveFromBasis"] == "stated" and not s.get("_curated"):
+        s["effectiveFromBasis"] = "inherited"; date_stats["inherited"] += 1
 repeals = []
 for group in json.load(open(os.path.join(REPO, "extra", "repeals.json"), encoding="utf-8"))["repeals"]:
     for title in group["documents"]:
         repeals.append({"title": title, "_name": name_key(title), "region": group.get("region"), "effectiveTo": group["effectiveTo"], "repealedBy": group["repealedBy"]})
 date_stats["repeal"] = len(versions.apply_repeals(chains, repeals))
 date_stats["nextVersion"] = len(versions.assign_next_version(chains))
+# A version that has ended is not 有效: 已修改 when a later one replaced it, 已废止 when it was repealed. This fills
+# in where the source has no status or has not caught up.
+today = VERSION[:10].replace(".", "-")
+date_stats["supersededStatus"] = 0
+for s in statutes:
+    if (s.get("effectiveTo") or "9999") > today or s.get("validity") not in (None, "有效"): continue
+    s["validity"] = "已废止" if s.get("repealedBy") or s["effectiveToBasis"] in ("repeal", "source") else "已修改"; date_stats["supersededStatus"] += 1
 versions.check(statutes)
 DATE_FIELDS = ("originalEffectiveFrom", "effectiveTo", "effectiveToBasis", "repealedBy")
 for s in statutes:  # keep the date fields together, after effectiveFromBasis
@@ -289,9 +454,9 @@ for s in statutes:  # keep the date fields together, after effectiveFromBasis
         out[k] = v
         if k == "effectiveFromBasis": out.update((f, s[f]) for f in DATE_FIELDS if s.get(f))
     s.clear(); s.update(out)
-print("validity dates:", json.dumps(date_stats))
+print("validity dates:", json.dumps(date_stats)); print("primary source:", json.dumps(text_stats))
 
-def is_local(s): return s["level"] == "地方性法规"
+def is_local(s): return bool(s.get("region"))
 def statute_folder(s):
     second = s.get("branch") or s.get("issuer") or s.get("region")
     return "/".join(safe(x) for x in (s["level"], second) if x)
@@ -477,12 +642,12 @@ if not args.no_tree:
     for s in national: write_json(os.path.join(REPO, s["_file"]), {k: v for k, v in s.items() if not k.startswith("_")})
     metas = [statute_meta(s) for s in national]
     write_json(os.path.join(REPO, "statutes", "index.json"), {"schemaVersion": 2, "version": VERSION, "jurisdiction": "cn-mainland",
-               "note": "只列全国性文件；地方性法规按省份打包发布，见 statutes/地方性法规/README.md 和 catalog.json。", "statutes": metas})
+               "note": "只列全国性文件；地方性法规和地方政府规章按省份打包发布，见 statutes/地方性法规/README.md 和 catalog.json。", "statutes": metas})
     toc("statutes", metas, lambda r: len(r["file"].split("/")) - 2, lambda r: f"{r['title']}（{r['publishedOn']} 公布" + (f"，{r['validity']}" if r.get("validity") else "") + "）")
     counts = {}
     for s in local: counts[s["region"]] = counts.get(s["region"], 0) + 1
-    lines = ["# 地方性法规", "", f"共 {len(local)} 件，覆盖 {len(counts)} 个省级地区。体量较大，不逐个文件放进仓库，按省份打成数据包随版本发布，",
-             "客户端按办案地区选装。数据同步自国家法律法规数据库（经 whthomas/china-laws）。", "", "| 地区 | 件数 | 数据包 |", "|---|---:|---|"]
+    lines = ["# 地方性法规和地方政府规章", "", f"共 {len(local)} 件，覆盖 {len(counts)} 个省级地区。体量较大，不逐个文件放进仓库，按省份打成数据包随版本发布，",
+             "客户端按办案地区选装。正文来自 lean-cn-law/cn-law-files，时效和施行日期取自国家法律法规数据库（经 whthomas/china-laws）。", "", "| 地区 | 件数 | 数据包 |", "|---|---:|---|"]
     for region, n in sorted(counts.items(), key=lambda kv: REGION_CODES.get(kv[0], "99")):
         code = REGION_CODES.get(region, "00")
         lines.append(f"| {region} | {n} | [statutes-local-{code}.sqlite.gz](https://github.com/zaenzhang/lexorder-law-data/releases/latest/download/statutes-local-{code}.sqlite.gz) |")
@@ -530,7 +695,7 @@ def statute_pack(pid, title, docs, extra=None):
     db = sqlite3.connect(path); db.executescript(STATUTE_SCHEMA)
     rows = 0
     for s in docs:
-        more = {k: s[k] for k in ("preamble", "appendix", "header", "gazetteIssue", "sourcePath", "originalEffectiveFrom", "headingsSource") if s.get(k)}
+        more = {k: s[k] for k in ("preamble", "appendix", "header", "gazetteIssue", "sourcePath", "originalEffectiveFrom", "headingsSource", "verification", "textFrom") if s.get(k)}
         db.execute("insert into statutes values(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
             s["id"], s["title"], s.get("shortName"), name_key(s["title"]), s["level"], s.get("branch"), s.get("issuer"), s.get("region"),
             s.get("regionCode"), s.get("office"), s.get("docType"), s.get("docNumber"), s["publishedOn"], s.get("effectiveFrom"),
@@ -547,12 +712,12 @@ def statute_pack(pid, title, docs, extra=None):
     db.commit(); db.execute("vacuum"); db.close()
     finish_pack(pid, "statutes", title, path, {"statutes": len(docs), "articles": sum(len(s.get("articles", [])) for s in docs), "rows": rows}, extra)
 
-statute_pack("statutes-national", "全国性法律法规（法律、法律解释、行政法规、监察法规、司法解释、司法文件、部门规章）", national)
+statute_pack("statutes-national", "全国性法律法规（法律、法律解释、行政法规、监察法规、司法解释、司法文件、部门规章、规范性文件）", national)
 by_region = {}
 for s in local: by_region.setdefault(s["region"], []).append(s)
 for region, docs in sorted(by_region.items(), key=lambda kv: REGION_CODES.get(kv[0], "99")):
     code = REGION_CODES.get(region, "00")
-    statute_pack(f"statutes-local-{code}", f"地方性法规：{region}", docs, {"region": region, "regionCode": code})
+    statute_pack(f"statutes-local-{code}", f"地方性法规和政府规章：{region}", docs, {"region": region, "regionCode": code})
 
 path = os.path.join(DIST, "cases.sqlite")
 if os.path.exists(path): os.remove(path)

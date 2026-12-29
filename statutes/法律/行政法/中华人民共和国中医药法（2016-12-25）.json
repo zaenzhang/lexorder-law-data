@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?MmM5MDlmZGQ2NzhiZjE3OTAxNjc4YmY4MzgyODA5YWI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf8382809ab",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国中医药法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%B8%AD%E5%8C%BB%E8%8D%AF%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国中医药法/versions/2016-12-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%B8%AD%E5%8C%BB%E8%8D%AF%E6%B3%95/versions/2016-12-25.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国中医药法",
   "（2016年12月25日第十二届全国人民代表大会常务委员会第二十五次会议通过）",
   "目　　录"
  ],
@@ -142,7 +142,7 @@
   {
    "number": 20,
    "label": "第二十条",
-   "text": "第二十条 县级以上人民政府中医药主管部门应当加强对中医药服务的监督检查，并将下列事项作为监督检查的重点:\n（一）中医医疗机构、中医医师是否超出规定的范围开展医疗活动；\n（二）开展中医药服务是否符合国务院中医药主管部门制定的中医药服务基本要求；\n（三）中医医疗广告发布行为是否符合本法的规定。\n中医药主管部门依法开展监督检查，有关单位和个人应当予以配合，不得拒绝或者阻挠。",
+   "text": "第二十条 县级以上人民政府中医药主管部门应当加强对中医药服务的监督检查，并将下列事项作为监督检查的重点：\n（一）中医医疗机构、中医医师是否超出规定的范围开展医疗活动；\n（二）开展中医药服务是否符合国务院中医药主管部门制定的中医药服务基本要求；\n（三）中医医疗广告发布行为是否符合本法的规定。\n中医药主管部门依法开展监督检查，有关单位和个人应当予以配合，不得拒绝或者阻挠。",
    "chapter": "第二章 中医药服务"
   },
   {

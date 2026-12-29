@@ -12,15 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTUwOThkMDIxOWE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f415098d0219a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/开发建设晋陕蒙接壤地区水土保持规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%BC%80%E5%8F%91%E5%BB%BA%E8%AE%BE%E6%99%8B%E9%99%95%E8%92%99%E6%8E%A5%E5%A3%A4%E5%9C%B0%E5%8C%BA%E6%B0%B4%E5%9C%9F%E4%BF%9D%E6%8C%81%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/开发建设晋陕蒙接壤地区水土保持规定/versions/2011-01-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%BC%80%E5%8F%91%E5%BB%BA%E8%AE%BE%E6%99%8B%E9%99%95%E8%92%99%E6%8E%A5%E5%A3%A4%E5%9C%B0%E5%8C%BA%E6%B0%B4%E5%9C%9F%E4%BF%9D%E6%8C%81%E8%A7%84%E5%AE%9A/versions/2011-01-08.md",
+ "verification": "official",
  "preamble": [
-  "开发建设晋陕蒙接壤地区",
-  "水土保持规定",
   "(1988年9月1日国务院批准　1988年10月1日国家计划委员会、水利部令第1号发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》修订)"
  ],
  "articles": [
@@ -37,12 +36,12 @@
   {
    "number": 3,
    "label": "第三条",
-   "text": "第三条 资源开发和生产建设必须兼顾国土整治和水土保持，执行\"防治并重，治管结合，因地制宜，全面规划，综合治理，除害兴利\"的水土保持工作方针。"
+   "text": "第三条 资源开发和生产建设必须兼顾国土整治和水土保持，执行“防治并重，治管结合，因地制宜，全面规划，综合治理，除害兴利”的水土保持工作方针。"
   },
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 防治水土流失，实行\"谁开发谁保护\"、\"谁造成水土流失谁治理\"的原则。"
+   "text": "第四条 防治水土流失，实行“谁开发谁保护”、“谁造成水土流失谁治理”的原则。"
   },
   {
    "number": 5,
@@ -67,7 +66,7 @@
   {
    "number": 9,
    "label": "第九条",
-   "text": "第九条 为防治水土流失兴建各类工程，由开发建设的单位和个人按照\"谁开发谁保护\"、\"谁造成水土流失谁治理\"的原则承担防治费用。有条件的，有关各方可以集资联合兴建，并由联合的各方按照协议合理分担费用。上述工程建成后，投资者享有经营管理权和收益权。\n区域性的水土保持综合治理工作，应当与当地工矿企业的生产建设相结合，促进水土保持和生产建设事业共同发展。"
+   "text": "第九条 为防治水土流失兴建各类工程，由开发建设的单位和个人按照“谁开发谁保护”、“谁造成水土流失谁治理”的原则承担防治费用。有条件的，有关各方可以集资联合兴建，并由联合的各方按照协议合理分担费用。上述工程建成后，投资者享有经营管理权和收益权。\n区域性的水土保持综合治理工作，应当与当地工矿企业的生产建设相结合，促进水土保持和生产建设事业共同发展。"
   },
   {
    "number": 10,

@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1d9c1c5d29f6a38bac4b3278",
+ "id": "cnlaw-51682082feaf4f818efbf8ae",
  "title": "自然资源听证规定",
  "shortName": "自然资源听证规定",
  "citationTitle": "《自然资源听证规定》",
  "level": "部门规章",
  "issuer": "自然资源部",
+ "office": "自然资源部",
+ "docType": "部门规章",
  "publishedOn": "2020-03-20",
  "effectiveFrom": "2004-05-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2020-03/27/content_5711389.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/自然资源部/自然资源听证规定(2020-03-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E5%90%AC%E8%AF%81%E8%A7%84%E5%AE%9A%282020-03-20%29.md",
- "header": [
-  "2003年12月30日 国土资源部令第22号公布",
-  "2004年5月1日 施行",
-  "2020年3月20日 自然资源部第1次部务会《自然资源部关于第二批废止和修改的部门规章的决定》修正"
+ "sourcePath": "corpus/部门规章/自然资源部/自然资源听证规定/versions/2020-03-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8/%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E5%90%AC%E8%AF%81%E8%A7%84%E5%AE%9A/versions/2020-03-20.md",
+ "verification": "official",
+ "preamble": [
+  "（2003年12月30日国土资源部令第22号公布 自2004年5月1日起施行 根据2020年3月20日自然资源部第1次部务会《自然资源部关于第二批废止和修改的部门规章的决定》修正）"
  ],
  "articles": [
   {

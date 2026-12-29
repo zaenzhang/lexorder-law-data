@@ -5,16 +5,19 @@
  "shortName": "国家赔偿费用管理办法",
  "citationTitle": "《国家赔偿费用管理办法》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1995-01-25",
  "effectiveFrom": "1995-01-25",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/国家赔偿费用管理办法(1995-01-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%AE%B6%E8%B5%94%E5%81%BF%E8%B4%B9%E7%94%A8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%281995-01-25%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/国家赔偿费用管理办法/versions/1995-01-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%AE%B6%E8%B5%94%E5%81%BF%E8%B4%B9%E7%94%A8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1995-01-25.md",
+ "verification": "unverified",
+ "preamble": [
   "1995年1月25日 中华人民共和国国务院令第171号发布"
  ],
  "articles": [

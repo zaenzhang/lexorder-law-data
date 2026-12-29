@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-ba53cd75b99e052f579e9a49",
+ "id": "cnlaw-902d8412d79564e797dc31f3",
  "title": "道路旅客运输班线经营权招标投标办法",
  "shortName": "道路旅客运输班线经营权招标投标办法",
  "citationTitle": "《道路旅客运输班线经营权招标投标办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第8号",
  "publishedOn": "2008-07-22",
  "effectiveFrom": "2009-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2008-07/22/content_5718097.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/道路旅客运输班线经营权招标投标办法(2008-07-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%81%93%E8%B7%AF%E6%97%85%E5%AE%A2%E8%BF%90%E8%BE%93%E7%8F%AD%E7%BA%BF%E7%BB%8F%E8%90%A5%E6%9D%83%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%8A%9E%E6%B3%95%282008-07-22%29.md",
- "header": [
-  "2008年7月22日 交通运输部令第8号公布",
-  "2009年1月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/道路旅客运输班线经营权招标投标办法/versions/2008-07-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%81%93%E8%B7%AF%E6%97%85%E5%AE%A2%E8%BF%90%E8%BE%93%E7%8F%AD%E7%BA%BF%E7%BB%8F%E8%90%A5%E6%9D%83%E6%8B%9B%E6%A0%87%E6%8A%95%E6%A0%87%E5%8A%9E%E6%B3%95/versions/2008-07-22.md",
+ "verification": "official",
+ "preamble": [
+  "（2008年7月22日交通运输部令第8号公布 自2009年1月1日起施行）"
  ],
  "articles": [
   {
@@ -53,7 +57,7 @@
   {
    "number": 6,
    "label": "第六条",
-   "text": "第六条 县级以上道路运输管理机构根据《中华人民共和国道路运输条例》规定的许可权限，对下列客运班线经营权可以采取招标投标的方式进行许可，并作为招标人组织开展招标工作：\n（一）在确定被许可人之前，同一条客运班线有3个以上申请人申请的；\n（二）根据道路运输发展规划和市场需求，道路运输管理机构决定开通的干线公路客运班线，或者在原干线公路客运线路上投放新的运力；\n（三）根据双边或者多边政府协定开通的国际道路客运班线；\n（四）已有的客运班线经营期限到期，原经营者不具备延续经营资格条件，需要重新许可的。",
+   "text": "第六条 县级以上道路运输管理机构根据《中华人民共和国道路运输条例》规定的许可权限，对下列客运班线经营权可以采取招标投标的方式进行许可，并作为招标人组织开展招标工作：\n（一）在确定被许可人之前，同一条客运班线有3个以上申请人申请的;\n（二）根据道路运输发展规划和市场需求，道路运输管理机构决定开通的干线公路客运班线，或者在原干线公路客运线路上投放新的运力;\n（三）根据双边或者多边政府协定开通的国际道路客运班线;\n（四）已有的客运班线经营期限到期，原经营者不具备延续经营资格条件，需要重新许可的。",
    "chapter": "第二章 招标"
   },
   {

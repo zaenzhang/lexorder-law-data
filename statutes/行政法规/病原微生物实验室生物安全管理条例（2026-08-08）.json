@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff54a6401a0ae82b53a25a6&fileId=&type=&title=%E7%97%85%E5%8E%9F%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E5%AE%A4%E7%94%9F%E7%89%A9%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819ff54a6401a0ae82b53a25a6",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/病原微生物实验室生物安全管理条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%97%85%E5%8E%9F%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E5%AE%A4%E7%94%9F%E7%89%A9%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/病原微生物实验室生物安全管理条例/versions/2026-08-08.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%97%85%E5%8E%9F%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E5%AE%A4%E7%94%9F%E7%89%A9%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2026-08-08.md",
+ "verification": "official",
  "preamble": [
-  "病原微生物实验室生物安全管理条例",
   "（2004年11月12日中华人民共和国国务院令第424号公布　根据2016年2月6日《国务院关于修改部分行政法规的决定》第一次修订　根据2018年3月19日《国务院关于修改和废止部分行政法规的决定》第二次修订　根据2024年12月6日《国务院关于修改和废止部分行政法规的决定》第三次修订　根据2026年8月8日《国务院关于修改和废止部分行政法规的决定》第四次修订）"
  ],
  "articles": [
@@ -27,37 +27,37 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了加强病原微生物实验室（以下称实验室）生物安全管理，保护实验室工作人员和公众的健康，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 对中华人民共和国境内的实验室及其从事实验活动的生物安全管理，适用本条例。\n本条例所称病原微生物，是指能够使人或者动物致病的微生物。\n本条例所称实验活动，是指实验室从事与病原微生物菌（毒）种、样本有关的研究、教学、检测、诊断等活动。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 国务院卫生主管部门主管与人体健康有关的实验室及其实验活动的生物安全监督工作。\n国务院兽医主管部门主管与动物有关的实验室及其实验活动的生物安全监督工作。\n国务院其他有关部门在各自职责范围内负责实验室及其实验活动的生物安全管理工作。\n县级以上地方人民政府及其有关部门在各自职责范围内负责实验室及其实验活动的生物安全管理工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国家对病原微生物实行分类管理，对实验室实行分级管理。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国家实行统一的实验室生物安全标准。实验室应当符合国家标准和要求。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 实验室的设立单位及其主管部门负责实验室日常活动的管理，承担建立健全安全管理制度，检查、维护实验设施、设备，控制实验室感染的职责。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
@@ -441,19 +441,19 @@
    "number": 70,
    "label": "第七十条",
    "text": "第七十条 军队实验室由中国人民解放军卫生主管部门参照本条例负责监督管理。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 71,
    "label": "第七十一条",
    "text": "第七十一条 本条例施行前设立的实验室，应当自本条例施行之日起6个月内，依照本条例的规定，办理有关手续。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 72,
    "label": "第七十二条",
    "text": "第七十二条 本条例自公布之日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

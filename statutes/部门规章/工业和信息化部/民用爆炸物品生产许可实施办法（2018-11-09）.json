@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-543f36dceefebe4988141f17",
+ "id": "cnlaw-d2b35c81b3b163f18225d386",
  "title": "民用爆炸物品生产许可实施办法",
  "shortName": "民用爆炸物品生产许可实施办法",
  "citationTitle": "《民用爆炸物品生产许可实施办法》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国工业和信息化部令第49号",
  "publishedOn": "2018-11-09",
  "effectiveFrom": "2019-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722687.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/民用爆炸物品生产许可实施办法(2018-11-09).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E6%B0%91%E7%94%A8%E7%88%86%E7%82%B8%E7%89%A9%E5%93%81%E7%94%9F%E4%BA%A7%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282018-11-09%29.md",
- "header": [
-  "2018年11月9日 中华人民共和国工业和信息化部令第49号公布",
-  "2019年1月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/民用爆炸物品生产许可实施办法/versions/2018-11-09.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E6%B0%91%E7%94%A8%E7%88%86%E7%82%B8%E7%89%A9%E5%93%81%E7%94%9F%E4%BA%A7%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2018-11-09.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年11月9日中华人民共和国工业和信息化部令第49号公布。自2019年1月1日起施行。）"
  ],
  "articles": [
   {

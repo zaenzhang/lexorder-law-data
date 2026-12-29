@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-e6707edab4684ba92c265c72",
+ "id": "cnlaw-04e2f739e0fb1395495cb0bc",
  "title": "铁路旅客运输安全检查管理办法",
  "shortName": "铁路旅客运输安全检查管理办法",
  "citationTitle": "《铁路旅客运输安全检查管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2023-12-17",
  "effectiveFrom": "2024-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/2024/issue_11186/202402/content_6934463.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/铁路旅客运输安全检查管理办法(2023-12-17).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%93%81%E8%B7%AF%E6%97%85%E5%AE%A2%E8%BF%90%E8%BE%93%E5%AE%89%E5%85%A8%E6%A3%80%E6%9F%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282023-12-17%29.md",
- "header": [
-  "2023年12月17日 交通运输部令2023年第21号公布",
-  "2024年2月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/交通运输部/铁路旅客运输安全检查管理办法/versions/2023-12-17.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E9%93%81%E8%B7%AF%E6%97%85%E5%AE%A2%E8%BF%90%E8%BE%93%E5%AE%89%E5%85%A8%E6%A3%80%E6%9F%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2023-12-17.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了保障铁路旅客运输安全和人身财产安全，加强和规范铁路旅客运输安全检查工作，根据《中华人民共和国反恐怖主义法》《中华人民共和国铁路法》《铁路安全管理条例》等法律、行政法规，制定本办法。",
+   "text": "第一条 为了保障铁路旅客运输安全和人身财产安全，加强和规范铁路旅客运输安全检查工作，根据《中华人民共和国反恐怖主义法》、《中华人民共和国铁路法》、《铁路安全管理条例》等法律、行政法规，制定本办法。",
    "chapter": "第一章 总则"
   },
   {

@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b184d81e24eda2819c7dffa4",
+ "id": "cnlaw-128a1d02a9a63030cf4f2437",
  "title": "民用航空导航设备开放与运行管理规定",
  "shortName": "民用航空导航设备开放与运行管理规定",
  "citationTitle": "《民用航空导航设备开放与运行管理规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
+ "docNumber": "交通运输部令第2号",
  "publishedOn": "2021-03-01",
  "effectiveFrom": "2021-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-03/01/content_5711510.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/民用航空导航设备开放与运行管理规定(2021-03-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%AF%BC%E8%88%AA%E8%AE%BE%E5%A4%87%E5%BC%80%E6%94%BE%E4%B8%8E%E8%BF%90%E8%A1%8C%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-03-01%29.md",
- "header": [
-  "2021年3月1日 交通运输部令第2号公布",
-  "2021年7月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/民用航空导航设备开放与运行管理规定/versions/2021-03-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%AF%BC%E8%88%AA%E8%AE%BE%E5%A4%87%E5%BC%80%E6%94%BE%E4%B8%8E%E8%BF%90%E8%A1%8C%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-03-01.md",
+ "verification": "official",
+ "preamble": [
+  "(2021年3月1日交通运输部令第2号公布 自2021年7月1日起施行)"
  ],
  "articles": [
   {

@@ -14,16 +14,15 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3NzdkMDdjNTAxNzdiOGUyYmMzZjM5MWI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808081777d07c50177b8e2bc3f391b",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/广播电视管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/广播电视管理条例/versions/2020-11-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2020-11-29.md",
+ "verification": "official",
  "preamble": [
-  "广播电视管理条例",
-  "(1997年8月11日中华人民共和国国务院令第228号发布　根据2013年12月7日《国务院关于修改部分行政法规的决定》第一次修订　根据2017年3月1日《国务院关于修改和废止部分行政法规的决定》第二次修订",
-  "根据2020年11月29日《国务院关于修改和废止部分行政法规的决定》第三次修订)"
+  "(1997年8月11日中华人民共和国国务院令第228号发布　根据2013年12月7日《国务院关于修改部分行政法规的决定》第一次修订　根据2017年3月1日《国务院关于修改和废止部分行政法规的决定》第二次修订  根据2020年11月29日《国务院关于修改和废止部分行政法规的决定》第三次修订)"
  ],
  "articles": [
   {

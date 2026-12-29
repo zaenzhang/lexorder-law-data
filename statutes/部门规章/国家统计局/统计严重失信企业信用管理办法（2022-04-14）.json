@@ -1,24 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-120c332dcedb478a04932d99",
+ "id": "cnlaw-0a1d52d418922693e67c1307",
  "title": "统计严重失信企业信用管理办法",
  "shortName": "统计严重失信企业信用管理办法",
  "citationTitle": "《统计严重失信企业信用管理办法》",
  "level": "部门规章",
  "issuer": "国家统计局",
+ "office": "国家统计局",
+ "docType": "部门规章",
  "publishedOn": "2022-04-14",
  "effectiveFrom": "2022-04-14",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2026-12-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-11/15/content_5711909.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家统计局/统计严重失信企业信用管理办法(2022-04-14).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%BB%9F%E8%AE%A1%E5%B1%80/%E7%BB%9F%E8%AE%A1%E4%B8%A5%E9%87%8D%E5%A4%B1%E4%BF%A1%E4%BC%81%E4%B8%9A%E4%BF%A1%E7%94%A8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282022-04-14%29.md",
- "header": [
-  "2022年4月14日 国家统计局第1次局务会议讨论通过。现予公布，自公布之日施行"
+ "sourcePath": "corpus/部门规章/国家统计局/统计严重失信企业信用管理办法/versions/2022-04-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%BB%9F%E8%AE%A1%E5%B1%80/%E7%BB%9F%E8%AE%A1%E4%B8%A5%E9%87%8D%E5%A4%B1%E4%BF%A1%E4%BC%81%E4%B8%9A%E4%BF%A1%E7%94%A8%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2022-04-14.md",
+ "verification": "official",
+ "preamble": [
+  "（《统计严重失信企业信用管理办法》已经2022年4月14日国家统计局第1次局务会议讨论通过。现予公布，自公布之日起施行）"
  ],
  "articles": [
   {
@@ -171,5 +175,6 @@
    "text": "第二十五条 本办法自公布之日起实施。《企业统计信用管理办法》（国统字〔2019〕33号）、《统计从业人员统计信用档案管理办法》（国统字〔2019〕34号）同时废止。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

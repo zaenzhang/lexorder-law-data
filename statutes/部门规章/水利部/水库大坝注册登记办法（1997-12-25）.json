@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-755222870e1339535b1c0380",
+ "id": "cnlaw-e7a7e445166b85b0d2f1a3c1",
  "title": "水库大坝注册登记办法",
  "shortName": "水库大坝注册登记办法",
  "citationTitle": "《水库大坝注册登记办法》",
  "level": "部门规章",
  "issuer": "水利部",
+ "office": "水利部",
+ "docType": "部门规章",
  "publishedOn": "1997-12-25",
  "effectiveFrom": "1996-01-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1995-12/28/content_5712330.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/水利部/水库大坝注册登记办法(1997-12-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E5%BA%93%E5%A4%A7%E5%9D%9D%E6%B3%A8%E5%86%8C%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95%281997-12-25%29.md",
- "header": [
-  "1995年12月28日 水利部水管〔1995〕290号发布",
-  "1997年12月25日 《水利部关于修改并重新发布〈水库大坝注册登记办法〉的通知》修订",
-  "1996年1月1日 施行"
+ "sourcePath": "corpus/部门规章/水利部/水库大坝注册登记办法/versions/1997-12-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E5%BA%93%E5%A4%A7%E5%9D%9D%E6%B3%A8%E5%86%8C%E7%99%BB%E8%AE%B0%E5%8A%9E%E6%B3%95/versions/1997-12-25.md",
+ "verification": "official",
+ "preamble": [
+  "（1995年12月28日水利部水管〔1995〕290号发布 　根据1997年12月25日《水利部关于修改并重新发布〈水库大坝注册登记办法〉的通知》修订 　自1996年1月1日起施行）"
  ],
  "articles": [
   {

@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGRjY2ZjNDA3ZmI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40dccfc407fb",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国合伙企业登记管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%90%88%E4%BC%99%E4%BC%81%E4%B8%9A%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国合伙企业登记管理办法/versions/2019-03-02.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%90%88%E4%BC%99%E4%BC%81%E4%B8%9A%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-03-02.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国合伙企业登记管理办法",
   "(1997年11月19日中华人民共和国国务院令第236号发布　根据2007年5月9日《国务院关于修改〈中华人民共和国合伙企业登记管理办法〉的决定》第一次修订　根据2014年2月19日《国务院关于废止和修改部分行政法规的决定》第二次修订　根据2019年3月2日《国务院关于修改部分行政法规的决定》第三次修订)"
  ],
  "articles": [
@@ -62,7 +62,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 合伙企业名称中的组织形式后应当标明\"普通合伙\"、\"特殊普通合伙\"或者\"有限合伙\"字样，并符合国家有关企业名称登记管理的规定。",
+   "text": "第七条 合伙企业名称中的组织形式后应当标明“普通合伙”、“特殊普通合伙”或者“有限合伙”字样，并符合国家有关企业名称登记管理的规定。",
    "chapter": "第二章 设立登记"
   },
   {
@@ -260,7 +260,7 @@
   {
    "number": 40,
    "label": "第四十条",
-   "text": "第四十条 合伙企业未依照本办法规定在其名称中标明\"普通合伙\"、\"特殊普通合伙\"或者\"有限合伙\"字样的，由企业登记机关责令限期改正，处2000元以上1万元以下的罚款。",
+   "text": "第四十条 合伙企业未依照本办法规定在其名称中标明“普通合伙”、“特殊普通合伙”或者“有限合伙”字样的，由企业登记机关责令限期改正，处2000元以上1万元以下的罚款。",
    "chapter": "第七章 法律责任"
   },
   {

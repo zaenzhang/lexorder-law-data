@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181a22bc20001a23ade089e35f0&fileId=&type=&title=%E5%A4%AA%E6%B9%96%E6%B5%81%E5%9F%9F%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181a22bc20001a23ade089e35f0",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/太湖流域管理条例（2026）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%AA%E6%B9%96%E6%B5%81%E5%9F%9F%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%EF%BC%882026%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/太湖流域管理条例/versions/2026-10-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%A4%AA%E6%B9%96%E6%B5%81%E5%9F%9F%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2026-10-29.md",
+ "verification": "official",
  "preamble": [
-  "太湖流域管理条例",
   "（2011年9月7日中华人民共和国国务院令第604号公布　根据2026年10月29日《国务院关于修改和废止部分行政法规的决定》修订）"
  ],
  "articles": [
@@ -27,37 +27,37 @@
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了加强太湖流域水资源保护和水污染防治，保障防汛抗旱以及生活、生产和生态用水安全，改善太湖流域生态环境，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 本条例所称太湖流域，包括江苏省、浙江省、上海市（以下称两省一市）长江以南，钱塘江以北，天目山、茅山流域分水岭以东的区域。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 太湖流域管理应当遵循全面规划、统筹兼顾、保护优先、兴利除害、综合治理、科学发展的原则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 太湖流域实行流域管理与行政区域管理相结合的管理体制。\n国家建立健全太湖流域管理协调机制，统筹协调太湖流域管理中的重大事项。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国务院水行政、环境保护等部门依照法律、行政法规规定和国务院确定的职责分工，负责太湖流域管理的有关工作。\n国务院水行政主管部门设立的太湖流域管理机构（以下简称太湖流域管理机构）在管辖范围内，行使法律、行政法规规定的和国务院水行政主管部门授予的监督管理职责。\n太湖流域县级以上地方人民政府有关部门依照法律、法规规定，负责本行政区域内有关的太湖流域管理工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 国家对太湖流域水资源保护和水污染防治实行地方人民政府目标责任制与考核评价制度。\n太湖流域县级以上地方人民政府应当将水资源保护、水污染防治、防汛抗旱、水域和岸线保护以及生活、生产和生态用水安全等纳入国民经济和社会发展规划，调整经济结构，优化产业布局，严格限制高耗水和高污染的建设项目。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
@@ -429,19 +429,19 @@
    "number": 68,
    "label": "第六十八条",
    "text": "第六十八条 本条例所称主要入太湖河道控制断面，包括望虞河、大溪港、梁溪河、直湖港、武进港、太滆运河、漕桥河、殷村港、社渎港、官渎港、洪巷港、陈东港、大浦港、乌溪港、大港河、夹浦港、合溪新港、长兴港、杨家浦港、旄儿港、苕溪、大钱港的入太湖控制断面。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   },
   {
    "number": 69,
    "label": "第六十九条",
    "text": "第六十九条 两省一市可以根据水环境综合治理需要，制定严于国家规定的产业准入条件和水污染防治标准。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   },
   {
    "number": 70,
    "label": "第七十条",
    "text": "第七十条 本条例自2011年11月1日起施行。",
-   "chapter": "第九章 附 则"
+   "chapter": "第九章 附则"
   }
  ]
 }

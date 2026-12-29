@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-d43073025c2904c2ebce5afe",
+ "id": "cnlaw-8df2b01a74ad626f301f4112",
  "title": "反倾销调查抽样暂行规则",
  "shortName": "反倾销调查抽样暂行规则",
  "citationTitle": "《反倾销调查抽样暂行规则》",
@@ -12,46 +12,46 @@
  "effectiveFrom": "2002-04-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_26b4797c534647cdb8cae346e6ffaa0f.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/2002-03/13/content_5712423.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/反倾销调查抽样暂行规则.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%8F%8D%E5%80%BE%E9%94%80%E8%B0%83%E6%9F%A5%E6%8A%BD%E6%A0%B7%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99.md",
+ "sourcePath": "corpus/部门规章/对外贸易经济合作部/反倾销调查抽样暂行规则/versions/2002-03-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AF%B9%E5%A4%96%E8%B4%B8%E6%98%93%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E9%83%A8/%E5%8F%8D%E5%80%BE%E9%94%80%E8%B0%83%E6%9F%A5%E6%8A%BD%E6%A0%B7%E6%9A%82%E8%A1%8C%E8%A7%84%E5%88%99/versions/2002-03-13.md",
+ "verification": "official",
  "preamble": [
-  "(2002年3月13日对外贸易经济合作部令2002年第15号公布　自2002年4月15日起施行)"
+  "（2002年3月13日对外贸易经济合作部令2002年第15号公布　自2002年4月15日起施行）"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为保证反倾销调查的公平、公正、公开，根据《中华人民共和国反倾销条例》的规定，制定本规则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 对外贸易经济合作部（以下简称外经贸部）指定进出口公平贸易局负责实施本规则。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 外经贸部应在全面调查的基础上为每一应诉出口商或生产商确定单独的倾销幅度。但因出口商、生产商、产品型号或交易过多，为每一出口商、生产商单独确定倾销幅度或调查全部产品型号、交易会带来过重负担并妨碍倾销调查及时完成的，外经贸部可采用抽样方法进行调查。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 外经贸部基于抽样时可获得的信息，采用统计学的有效抽样方法或按照出口数量选择调查样本。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 外经贸部选择的调查样本应当具有代表性。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
@@ -62,7 +62,7 @@
   {
    "number": 7,
    "label": "第七条",
-   "text": "第七条 外经贸部初步决定选取及备选的出口商、生产商后，应及时通知各利害关系方。利害关系方在收到通知后7日内，可以就出口商、生产商的选择发表评论。",
+   "text": "第七条 外经贸部初步决定选取及备选的出口商、生产商后，应及时通知各利害关系方。\n利害关系方在收到通知后7日内，可以就出口商、生产商的选择发表评论。",
    "chapter": "第二章 出口商或生产商的抽样"
   },
   {
@@ -128,7 +128,7 @@
   {
    "number": 18,
    "label": "第十八条",
-   "text": "第十八条 外经贸部初步决定选取的产品型号后，应及时通知各利害关系方。利害关系方在收到通知后7日内，可以就产品型号的选取发表评论。",
+   "text": "第十八条 外经贸部初步决定选取的产品型号后，应及时通知各利害关系方。\n利害关系方在收到通知后7日内，可以就产品型号的选取发表评论。",
    "chapter": "第三章 产品型号的抽样"
   },
   {
@@ -171,19 +171,20 @@
    "number": 25,
    "label": "第二十五条",
    "text": "第二十五条 统计学的有效抽样方法包括等距抽样、随机抽样或其他适当的统计抽样方法。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   },
   {
    "number": 26,
    "label": "第二十六条",
    "text": "第二十六条 本规则由外经贸部负责解释。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   },
   {
    "number": 27,
    "label": "第二十七条",
    "text": "第二十七条 本规则自2002年4月15日起实施。",
-   "chapter": "第五章 附 则"
+   "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "有效"
 }

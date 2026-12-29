@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8be0a07f5832c219fa96ed05",
+ "id": "cnlaw-ab67ab6b748bf98792fd2e31",
  "title": "教育统计管理规定",
  "shortName": "教育统计管理规定",
  "citationTitle": "《教育统计管理规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2018-06-25",
  "effectiveFrom": "2018-08-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2018/content_5327458.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/教育统计管理规定(2018-06-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%95%99%E8%82%B2%E7%BB%9F%E8%AE%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282018-06-25%29.md",
- "header": [
-  "2018年6月25日 中华人民共和国教育部令第44号公布",
-  "2018年8月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/教育部/教育统计管理规定/versions/2018-06-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E6%95%99%E8%82%B2%E7%BB%9F%E8%AE%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2018-06-25.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了加强教育统计工作，保障统计资料的真实性、准确性、完整性和及时性，发挥统计在教育管理、科学决策和服务社会发展中的重要作用，根据《中华人民共和国统计法》《中华人民共和国教育法》《中华人民共和国统计法实施条例》等法律法规，制定本规定。",
+   "text": "第一条 为了加强教育统计工作，保障统计资料的真实性、准确性、完整性和及时性，发挥统计在教育管理、科学决策和服务社会发展中的重要作用，根据《中华人民共和国统计法》、《中华人民共和国教育法》、《中华人民共和国统计法实施条例》等法律法规，制定本规定。",
    "chapter": "第一章 总则"
   },
   {

@@ -12,51 +12,49 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181983198da01983f9ff1be5b2c&fileId=&type=&title=%E4%BD%8F%E6%88%BF%E7%A7%9F%E8%B5%81%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/2025/issue_12186/202507/content_7034094.html",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/住房租赁条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BD%8F%E6%88%BF%E7%A7%9F%E8%B5%81%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "住房租赁条例"
- ],
+ "sourcePath": "corpus/行政法规/住房租赁条例/versions/2025-07-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%BD%8F%E6%88%BF%E7%A7%9F%E8%B5%81%E6%9D%A1%E4%BE%8B/versions/2025-07-16.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
    "text": "第一条 为了规范住房租赁活动，维护住房租赁活动当事人合法权益，稳定住房租赁关系，促进住房租赁市场高质量发展，推动加快建立租购并举的住房制度，制定本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 2,
    "label": "第二条",
    "text": "第二条 城镇国有土地上住房租赁活动及其监督管理，适用本条例。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 3,
    "label": "第三条",
    "text": "第三条 住房租赁市场发展应当贯彻党和国家路线方针政策、决策部署，坚持市场主导与政府引导相结合。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 4,
    "label": "第四条",
    "text": "第四条 国务院住房城乡建设主管部门负责全国住房租赁活动的监督管理工作。\n县级以上地方人民政府房产管理部门负责本行政区域内住房租赁活动的监督管理工作。\n县级以上人民政府市场监督管理、公安等部门依照本条例和其他有关法律、法规的规定，在各自的职责范围内负责住房租赁活动的监督管理工作。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 5,
    "label": "第五条",
    "text": "第五条 国家鼓励居民家庭将自有房源用于租赁，支持企业盘活改造老旧厂房、商业办公用房、自持商品住房等用于租赁，多渠道增加租赁住房供给。\n国家鼓励出租人和承租人依法建立稳定的住房租赁关系，推动租购住房在享受公共服务上具有同等权利。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 6,
    "label": "第六条",
    "text": "第六条 从事住房租赁活动，应当遵守法律、法规，遵循平等、自愿、公平、诚信原则，不得危害国家安全、损害公共利益和他人合法权益，不得违背公序良俗。",
-   "chapter": "第一章 总 则"
+   "chapter": "第一章 总则"
   },
   {
    "number": 7,
@@ -314,13 +312,13 @@
    "number": 49,
    "label": "第四十九条",
    "text": "第四十九条 保障性住房的租赁活动及其监督管理，国家另有规定的，从其规定。\n集体土地上住房租赁活动，由省、自治区、直辖市人民政府根据实际情况，制定管理办法。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   },
   {
    "number": 50,
    "label": "第五十条",
    "text": "第五十条 本条例自2025年9月15日起施行。",
-   "chapter": "第七章 附 则"
+   "chapter": "第七章 附则"
   }
  ]
 }

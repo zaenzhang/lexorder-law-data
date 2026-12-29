@@ -6,18 +6,21 @@
  "citationTitle": "《中华人民共和国公民出境入境管理法》",
  "level": "法律",
  "branch": "行政法",
+ "office": "全国人民代表大会常务委员会",
+ "docType": "法律",
  "publishedOn": "1986-02-01",
  "effectiveFrom": "1986-02-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2009-08-27",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法/公民出境入境管理法(1986-02-01).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95/%E5%85%AC%E6%B0%91%E5%87%BA%E5%A2%83%E5%85%A5%E5%A2%83%E7%AE%A1%E7%90%86%E6%B3%95%281986-02-01%29.md",
- "header": [
+ "sourcePath": "corpus/法律/中华人民共和国公民出境入境管理法/versions/1986-02-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%AC%E6%B0%91%E5%87%BA%E5%A2%83%E5%85%A5%E5%A2%83%E7%AE%A1%E7%90%86%E6%B3%95/versions/1986-02-01.md",
+ "verification": "unverified",
+ "preamble": [
   "1985年11月22日 第六届全国人民代表大会常务委员会第十三次会议通过",
   "1985年11月22日 中华人民共和国主席令第三十二号公布",
   "1986年2月1日 施行"
@@ -143,5 +146,6 @@
    "text": "第二十条 本法自1986年2月1日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

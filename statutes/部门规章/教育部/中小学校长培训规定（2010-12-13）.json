@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-ca179bffaef4304f9c256815",
+ "id": "cnlaw-25d551fba253d498d0bf82af",
  "title": "中小学校长培训规定",
  "shortName": "中小学校长培训规定",
  "citationTitle": "《中小学校长培训规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
  "publishedOn": "2010-12-13",
  "effectiveFrom": "2010-12-13",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1999-12/30/content_5713366.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/中小学校长培训规定(2010-12-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%A0%A1%E9%95%BF%E5%9F%B9%E8%AE%AD%E8%A7%84%E5%AE%9A%282010-12-13%29.md",
- "header": [
-  "1999年12月30日 中华人民共和国教育部令第8号公布",
-  "2010年12月13日 《教育部关于修改和废止部分规章的决定》修正"
+ "sourcePath": "corpus/部门规章/教育部/中小学校长培训规定/versions/2010-12-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%A0%A1%E9%95%BF%E5%9F%B9%E8%AE%AD%E8%A7%84%E5%AE%9A/versions/2010-12-13.md",
+ "verification": "official",
+ "preamble": [
+  "（1999年12月30日中华人民共和国教育部令第8号公布　根据2010年12月13日《教育部关于修改和废止部分规章的决定》修正）"
  ],
  "articles": [
   {

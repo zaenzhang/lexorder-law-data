@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-cdd9db41b74f0c78c9c1efeb",
+ "id": "cnlaw-3d509a864e64934f636eb7d0",
  "title": "剧毒化学品购买和公路运输许可证件管理办法",
  "shortName": "剧毒化学品购买和公路运输许可证件管理办法",
  "citationTitle": "《剧毒化学品购买和公路运输许可证件管理办法》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第77号",
  "publishedOn": "2005-05-25",
- "effectiveFrom": "2005-05-25",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "2005-08-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712923.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/剧毒化学品购买和公路运输许可证件管理办法(2005-05-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%89%A7%E6%AF%92%E5%8C%96%E5%AD%A6%E5%93%81%E8%B4%AD%E4%B9%B0%E5%92%8C%E5%85%AC%E8%B7%AF%E8%BF%90%E8%BE%93%E8%AE%B8%E5%8F%AF%E8%AF%81%E4%BB%B6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282005-05-25%29.md",
- "header": [
-  "2005年5月25日 公安部令第77号发布",
-  "2005年8月1日 施行"
+ "sourcePath": "corpus/部门规章/公安部/剧毒化学品购买和公路运输许可证件管理办法/versions/2005-05-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%89%A7%E6%AF%92%E5%8C%96%E5%AD%A6%E5%93%81%E8%B4%AD%E4%B9%B0%E5%92%8C%E5%85%AC%E8%B7%AF%E8%BF%90%E8%BE%93%E8%AE%B8%E5%8F%AF%E8%AF%81%E4%BB%B6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2005-05-25.md",
+ "verification": "official",
+ "preamble": [
+  "(2005年5月25日公安部令第77号发布 自2005年8月1日起施行)"
  ],
  "articles": [
   {

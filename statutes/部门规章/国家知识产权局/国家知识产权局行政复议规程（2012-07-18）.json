@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d3035ca7fd5017dbae1a4626",
+ "id": "cnlaw-7b17bc531ba45e31a3b44f5f",
  "title": "国家知识产权局行政复议规程",
  "shortName": "国家知识产权局行政复议规程",
  "citationTitle": "《国家知识产权局行政复议规程》",
  "level": "部门规章",
  "issuer": "国家知识产权局",
+ "office": "国家知识产权局",
+ "docType": "部门规章",
  "publishedOn": "2012-07-18",
  "effectiveFrom": "2012-09-01",
  "effectiveFromBasis": "stated",
+ "effectiveTo": "2025-02-01",
+ "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2012/content_2266930.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家知识产权局/国家知识产权局行政复议规程(2012-07-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80%E8%A1%8C%E6%94%BF%E5%A4%8D%E8%AE%AE%E8%A7%84%E7%A8%8B%282012-07-18%29.md",
- "header": [
-  "2012年7月18日 国家知识产权局令第66号公布",
-  "2012年9月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/国家知识产权局/国家知识产权局行政复议规程/versions/2012-07-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80/%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80%E8%A1%8C%E6%94%BF%E5%A4%8D%E8%AE%AE%E8%A7%84%E7%A8%8B/versions/2012-07-18.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -227,8 +229,9 @@
   {
    "number": 35,
    "label": "第三十五条",
-   "text": "第三十五条 本规程自2012年9月1日起施行。2002年7月25日国家知识产权局令第二十四号发布的《国家知识产权局行政复议规程》同时废止。",
+   "text": "第三十五条 本规程自2012年9月1日起施行。2002年7月25日国家知识产权局令第24号发布的《国家知识产权局行政复议规程》同时废止。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

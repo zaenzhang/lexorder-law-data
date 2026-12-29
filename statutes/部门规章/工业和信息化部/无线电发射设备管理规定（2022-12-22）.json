@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-f8935e599f5f1ffd1831630c",
+ "id": "cnlaw-b7c38cc3c7a5fd5e5c956ba1",
  "title": "无线电发射设备管理规定",
  "shortName": "无线电发射设备管理规定",
  "citationTitle": "《无线电发射设备管理规定》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "工业和信息化部令第57号",
  "publishedOn": "2022-12-22",
  "effectiveFrom": "2023-07-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202310/content_6908877.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/无线电发射设备管理规定(2022-12-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E6%97%A0%E7%BA%BF%E7%94%B5%E5%8F%91%E5%B0%84%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282022-12-22%29.md",
- "header": [
-  "2022年12月22日 工业和信息化部令第57号公布",
-  "2023年7月1日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/无线电发射设备管理规定/versions/2022-12-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E6%97%A0%E7%BA%BF%E7%94%B5%E5%8F%91%E5%B0%84%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2022-12-22.md",
+ "verification": "official",
+ "preamble": [
+  "（2022年12月22日工业和信息化部令第57号公布，自2023年7月1日起施行。）"
  ],
  "articles": [
   {

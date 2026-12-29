@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-b1dbae4343bf0963d8c1ff44",
+ "id": "cnlaw-7bdf45fd05b6f29dd1432880",
  "title": "中华人民共和国海关计核违反海关监管规定案件货物、物品价值办法",
  "shortName": "海关计核违反海关监管规定案件货物、物品价值办法",
  "citationTitle": "《中华人民共和国海关计核违反海关监管规定案件货物、物品价值办法》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第182号",
  "publishedOn": "2009-01-22",
  "effectiveFrom": "2009-06-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2009-01/22/content_5723430.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关计核违反海关监管规定案件货物、物品价值办法(2009-01-22).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E8%AE%A1%E6%A0%B8%E8%BF%9D%E5%8F%8D%E6%B5%B7%E5%85%B3%E7%9B%91%E7%AE%A1%E8%A7%84%E5%AE%9A%E6%A1%88%E4%BB%B6%E8%B4%A7%E7%89%A9%E3%80%81%E7%89%A9%E5%93%81%E4%BB%B7%E5%80%BC%E5%8A%9E%E6%B3%95%282009-01-22%29.md",
- "header": [
-  "2009年1月22日 海关总署令第182号公布",
-  "2009年6月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关计核违反海关监管规定案件货物、物品价值办法/versions/2009-01-22.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E8%AE%A1%E6%A0%B8%E8%BF%9D%E5%8F%8D%E6%B5%B7%E5%85%B3%E7%9B%91%E7%AE%A1%E8%A7%84%E5%AE%9A%E6%A1%88%E4%BB%B6%E8%B4%A7%E7%89%A9%E3%80%81%E7%89%A9%E5%93%81%E4%BB%B7%E5%80%BC%E5%8A%9E%E6%B3%95/versions/2009-01-22.md",
+ "verification": "official",
+ "preamble": [
+  "（2009年1月22日海关总署令第182号公布 自2009年6月1日起施行）"
  ],
  "articles": [
   {
@@ -221,7 +225,7 @@
   {
    "number": 34,
    "label": "第三十四条",
-   "text": "第三十四条 本办法自2009年6月1日起施行。\n附件：税款计核证明书.doc",
+   "text": "第三十四条 本办法自2009年6月1日起施行。\n附件\n~~~text\n中华人民共和国海关办理违反海关监管规定案件货物、物品税款计核证明书\n××关计核字20××年第××号\n计核事项：××\n计核涉案货物、物品税款：××\n计核依据和计核方法：××\n计核结论：经核定，××一案，涉案货物、物品完税（计税）价格共计人民币××元；应纳税款共计人民币××元；漏缴税款共计人民币××元。\n计核人员签名：计核单位（部门）：\n（盖章）\n年   月   日\n备注：\n~~~",
    "chapter": "第五章 附则"
   }
  ]

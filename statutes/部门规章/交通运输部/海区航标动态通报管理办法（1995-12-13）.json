@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c0fbd5a1f978ab6b411dd58b",
+ "id": "cnlaw-4700a558da6728932dd65985",
  "title": "海区航标动态通报管理办法",
  "shortName": "海区航标动态通报管理办法",
  "citationTitle": "《海区航标动态通报管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "1995-12-13",
  "effectiveFrom": "1995-12-13",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1995-12/13/content_5718107.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/海区航标动态通报管理办法(1995-12-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B5%B7%E5%8C%BA%E8%88%AA%E6%A0%87%E5%8A%A8%E6%80%81%E9%80%9A%E6%8A%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%281995-12-13%29.md",
- "header": [
-  "1995年12月13日 交安监发〔1995〕1180号文公布",
-  "1995年12月13日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/海区航标动态通报管理办法/versions/1995-12-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B5%B7%E5%8C%BA%E8%88%AA%E6%A0%87%E5%8A%A8%E6%80%81%E9%80%9A%E6%8A%A5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1995-12-13.md",
+ "verification": "official",
+ "preamble": [
+  "(1995年12月13日交安监发〔1995〕1180号文公布 自1995年12月13日起施行)"
  ],
  "articles": [
   {

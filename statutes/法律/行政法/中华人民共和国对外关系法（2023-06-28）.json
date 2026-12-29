@@ -13,14 +13,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE4OGQ3NDMwYjAxODkwMTljMTVlZTA5NDM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff80818188d7430b0189019c15ee0943",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/法律/中华人民共和国对外关系法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AF%B9%E5%A4%96%E5%85%B3%E7%B3%BB%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国对外关系法/versions/2023-06-28.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AF%B9%E5%A4%96%E5%85%B3%E7%B3%BB%E6%B3%95/versions/2023-06-28.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国对外关系法",
   "（2023年6月28日第十四届全国人民代表大会常务委员会第三次会议通过）",
   "目　　录"
  ],
@@ -40,7 +40,7 @@
   {
    "number": 3,
    "label": "第三条",
-   "text": "第三条 中华人民共和国坚持以马克思列宁主义、毛泽东思想、邓小平理论、\"三个代表\"重要思想、科学发展观、习近平新时代中国特色社会主义思想为指导，发展对外关系，促进友好交往。",
+   "text": "第三条 中华人民共和国坚持以马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想为指导，发展对外关系，促进友好交往。",
    "chapter": "第一章 总则"
   },
   {
@@ -178,7 +178,7 @@
   {
    "number": 26,
    "label": "第二十六条",
-   "text": "第二十六条 中华人民共和国坚持推进高水平对外开放，发展对外贸易，积极促进和依法保护外商投资，鼓励开展对外投资等对外经济合作，推动共建\"一带一路\"高质量发展，维护多边贸易体制，反对单边主义和保护主义，推动建设开放型世界经济。",
+   "text": "第二十六条 中华人民共和国坚持推进高水平对外开放，发展对外贸易，积极促进和依法保护外商投资，鼓励开展对外投资等对外经济合作，推动共建“一带一路”高质量发展，维护多边贸易体制，反对单边主义和保护主义，推动建设开放型世界经济。",
    "chapter": "第三章 发展对外关系的目标任务"
   },
   {

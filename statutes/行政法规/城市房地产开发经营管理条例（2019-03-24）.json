@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGVlMDQwMTBiZTY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40ee04010be6",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/城市房地产开发经营管理条例（2019）.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9F%8E%E5%B8%82%E6%88%BF%E5%9C%B0%E4%BA%A7%E5%BC%80%E5%8F%91%E7%BB%8F%E8%90%A5%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%EF%BC%882019%EF%BC%89.md",
+ "sourcePath": "corpus/行政法规/城市房地产开发经营管理条例/versions/2019-03-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9F%8E%E5%B8%82%E6%88%BF%E5%9C%B0%E4%BA%A7%E5%BC%80%E5%8F%91%E7%BB%8F%E8%90%A5%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2019-03-24.md",
+ "verification": "official",
  "preamble": [
-  "城市房地产开发经营管理条例",
   "(1998年7月20日中华人民共和国国务院令第248号发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第一次修订　根据2018年3月19日《国务院关于修改和废止部分行政法规的决定》第二次修订　根据2019年3月24日《国务院关于修改部分行政法规的决定》第三次修订)"
  ],
  "articles": [

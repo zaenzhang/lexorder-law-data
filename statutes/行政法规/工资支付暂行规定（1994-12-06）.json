@@ -5,19 +5,22 @@
  "shortName": "工资支付暂行规定",
  "citationTitle": "《工资支付暂行规定》",
  "level": "行政法规",
+ "office": "劳动部",
+ "docType": "行政法规",
+ "docNumber": "劳部发〔1994〕489号",
  "publishedOn": "1994-12-06",
- "effectiveFrom": "1994-12-06",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "1995-01-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105606656151693.pdf",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/工资支付暂行规定(1994-12-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%B7%A5%E8%B5%84%E6%94%AF%E4%BB%98%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A%281994-12-06%29.md",
- "header": [
-  "1994年12月6日 劳动部印发",
-  "劳部发〔1994〕489号",
-  "1995年1月1日 执行"
+ "sourcePath": "corpus/行政法规/工资支付暂行规定/versions/1994-12-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%B7%A5%E8%B5%84%E6%94%AF%E4%BB%98%E6%9A%82%E8%A1%8C%E8%A7%84%E5%AE%9A/versions/1994-12-06.md",
+ "verification": "official",
+ "preamble": [
+  "(1994 年12 月6 日劳部发〔1994〕489 号公布自1995 年1 月1 日起施行)"
  ],
  "articles": [
   {

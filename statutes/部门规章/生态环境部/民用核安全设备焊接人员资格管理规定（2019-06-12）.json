@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-56035a111b9ab7d8ed545f2c",
+ "id": "cnlaw-b2cf74f143b9009e814e9715",
  "title": "民用核安全设备焊接人员资格管理规定",
  "shortName": "民用核安全设备焊接人员资格管理规定",
  "citationTitle": "《民用核安全设备焊接人员资格管理规定》",
  "level": "部门规章",
  "issuer": "生态环境部",
+ "office": "生态环境部",
+ "docType": "部门规章",
  "publishedOn": "2019-06-12",
  "effectiveFrom": "2020-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2020/content_5469725.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/生态环境部/民用核安全设备焊接人员资格管理规定(2019-06-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E6%B0%91%E7%94%A8%E6%A0%B8%E5%AE%89%E5%85%A8%E8%AE%BE%E5%A4%87%E7%84%8A%E6%8E%A5%E4%BA%BA%E5%91%98%E8%B5%84%E6%A0%BC%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282019-06-12%29.md",
- "header": [
-  "2019年6月12日 生态环境部令第5号公布",
-  "2020年1月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/生态环境部/民用核安全设备焊接人员资格管理规定/versions/2019-06-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E6%B0%91%E7%94%A8%E6%A0%B8%E5%AE%89%E5%85%A8%E8%AE%BE%E5%A4%87%E7%84%8A%E6%8E%A5%E4%BA%BA%E5%91%98%E8%B5%84%E6%A0%BC%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2019-06-12.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

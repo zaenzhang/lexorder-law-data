@@ -12,15 +12,16 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?NDAyODgxZTQ1ZmZiYmU0MTAxNWZmYzNkNGJmMjA3Yjc%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=402881e45ffbbe41015ffc3d4bf207b7",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于行政诉讼撤诉若干问题的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E8%A1%8C%E6%94%BF%E8%AF%89%E8%AE%BC%E6%92%A4%E8%AF%89%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于行政诉讼撤诉若干问题的规定/versions/2008-01-14.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E8%A1%8C%E6%94%BF%E8%AF%89%E8%AE%BC%E6%92%A4%E8%AF%89%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2008-01-14.md",
+ "verification": "unverified",
  "preamble": [
   "中华人民共和国最高人民法院",
-  "公 告",
+  "公    告",
   "《最高人民法院关于行政诉讼撤诉若干问题的规定》已于2007年12月17日由最高人民法院审判委员会第1441次会议通过，现予公布，自2008年2月1日起施行。",
   "2008年1月14日",
   "最高人民法院",
@@ -43,12 +44,12 @@
   {
    "number": 3,
    "label": "第三条",
-   "text": "第三条 有下列情形之一的，属于行政诉讼法第五十一条规定的\"被告改变其所作的具体行政行为\"：\n（一）改变被诉具体行政行为所认定的主要事实和证据；\n（二）改变被诉具体行政行为所适用的规范依据且对定性产生影响；\n（三）撤销、部分撤销或者变更被诉具体行政行为处理结果。"
+   "text": "第三条 有下列情形之一的，属于行政诉讼法第五十一条规定的“被告改变其所作的具体行政行为”：\n（一）改变被诉具体行政行为所认定的主要事实和证据；\n（二）改变被诉具体行政行为所适用的规范依据且对定性产生影响；\n（三）撤销、部分撤销或者变更被诉具体行政行为处理结果。"
   },
   {
    "number": 4,
    "label": "第四条",
-   "text": "第四条 有下列情形之一的，可以视为\"被告改变其所作的具体行政行为\"：\n（一）根据原告的请求依法履行法定职责；\n（二）采取相应的补救、补偿等措施；\n（三）在行政裁决案件中，书面认可原告与第三人达成的和解。"
+   "text": "第四条 有下列情形之一的，可以视为“被告改变其所作的具体行政行为”：\n（一）根据原告的请求依法履行法定职责；\n（二）采取相应的补救、补偿等措施；\n（三）在行政裁决案件中，书面认可原告与第三人达成的和解。"
   },
   {
    "number": 5,

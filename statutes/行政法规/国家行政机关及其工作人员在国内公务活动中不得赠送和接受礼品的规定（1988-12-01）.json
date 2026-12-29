@@ -12,15 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTUzNzUxMDIyMmY%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41537510222f",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/国家行政机关及其工作人员在国内公务活动中不得赠送和接受礼品的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%AE%B6%E8%A1%8C%E6%94%BF%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9C%A8%E5%9B%BD%E5%86%85%E5%85%AC%E5%8A%A1%E6%B4%BB%E5%8A%A8%E4%B8%AD%E4%B8%8D%E5%BE%97%E8%B5%A0%E9%80%81%E5%92%8C%E6%8E%A5%E5%8F%97%E7%A4%BC%E5%93%81%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/国家行政机关及其工作人员在国内公务活动中不得赠送和接受礼品的规定/versions/1988-12-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%AE%B6%E8%A1%8C%E6%94%BF%E6%9C%BA%E5%85%B3%E5%8F%8A%E5%85%B6%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9C%A8%E5%9B%BD%E5%86%85%E5%85%AC%E5%8A%A1%E6%B4%BB%E5%8A%A8%E4%B8%AD%E4%B8%8D%E5%BE%97%E8%B5%A0%E9%80%81%E5%92%8C%E6%8E%A5%E5%8F%97%E7%A4%BC%E5%93%81%E7%9A%84%E8%A7%84%E5%AE%9A/versions/1988-12-01.md",
+ "verification": "official",
  "preamble": [
-  "国家行政机关及其工作人员在国内",
-  "公务活动中不得赠送和接受礼品的规定",
   "(1988年11月22日国务院第26次常务会议通过　1988年12月1日中华人民共和国国务院令第20号发布　自发布之日起施行)"
  ],
  "articles": [

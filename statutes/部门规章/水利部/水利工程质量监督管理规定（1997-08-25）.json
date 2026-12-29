@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-d4595b516df3531e0697c2ce",
+ "id": "cnlaw-e3a743888797129505d78954",
  "title": "水利工程质量监督管理规定",
  "shortName": "水利工程质量监督管理规定",
  "citationTitle": "《水利工程质量监督管理规定》",
  "level": "部门规章",
  "issuer": "水利部",
+ "office": "水利部",
+ "docType": "部门规章",
  "publishedOn": "1997-08-25",
  "effectiveFrom": "1997-08-25",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1997-08/25/content_5712329.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/水利部/水利工程质量监督管理规定(1997-08-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E5%88%A9%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%281997-08-25%29.md",
- "header": [
-  "1997年8月25日 水利部水建〔1997〕339号发布 自发布之日施行"
+ "sourcePath": "corpus/部门规章/水利部/水利工程质量监督管理规定/versions/1997-08-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E5%88%A9%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/1997-08-25.md",
+ "verification": "official",
+ "preamble": [
+  "（1997年8月25日水利部水建〔1997〕339号发布 　自发布之日起施行）"
  ],
  "articles": [
   {

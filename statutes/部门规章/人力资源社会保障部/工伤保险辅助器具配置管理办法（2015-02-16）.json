@@ -1,24 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-43c6fa4da6204711488f753d",
+ "id": "cnlaw-7191bfbef0f52408c8122fe8",
  "title": "工伤保险辅助器具配置管理办法",
  "shortName": "工伤保险辅助器具配置管理办法",
  "citationTitle": "《工伤保险辅助器具配置管理办法》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
  "publishedOn": "2015-02-16",
- "effectiveFrom": "2015-02-16",
- "effectiveFromBasis": "publication",
- "effectiveTo": "2016-04-01",
+ "effectiveFrom": "2016-04-01",
+ "effectiveFromBasis": "stated",
+ "effectiveTo": "2018-12-14",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2015-02/16/content_5713164.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/工伤保险辅助器具配置管理办法(2015-02-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%B7%A5%E4%BC%A4%E4%BF%9D%E9%99%A9%E8%BE%85%E5%8A%A9%E5%99%A8%E5%85%B7%E9%85%8D%E7%BD%AE%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282015-02-16%29.md",
- "header": [
-  "2016年4月1日 施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/工伤保险辅助器具配置管理办法/versions/2015-02-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E5%B7%A5%E4%BC%A4%E4%BF%9D%E9%99%A9%E8%BE%85%E5%8A%A9%E5%99%A8%E5%85%B7%E9%85%8D%E7%BD%AE%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2015-02-16.md",
+ "verification": "official",
+ "preamble": [
+  "(2015年2月16日人力资源社会保障部、民政部、国家卫生计生委令第27号公布 自2016年4月1日起施行)"
  ],
  "articles": [
   {
@@ -207,5 +211,6 @@
    "text": "第三十一条 本办法自2016年4 月1 日起施行。",
    "chapter": "第五章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

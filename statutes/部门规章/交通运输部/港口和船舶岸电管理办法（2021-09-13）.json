@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-ce90729aca11db65d82a6227",
+ "id": "cnlaw-e6f61aa6bb24a008625040e0",
  "title": "港口和船舶岸电管理办法",
  "shortName": "港口和船舶岸电管理办法",
  "citationTitle": "《港口和船舶岸电管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2021-09-13",
  "effectiveFrom": "2020-02-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-09/13/content_5711540.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/港口和船舶岸电管理办法(2021-09-13).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B8%AF%E5%8F%A3%E5%92%8C%E8%88%B9%E8%88%B6%E5%B2%B8%E7%94%B5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282021-09-13%29.md",
- "header": [
-  "2019年12月9日 交通运输部令第45号发布",
-  "2021年9月13日 《交通运输部关于修改〈港口和船舶岸电管理办法〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/港口和船舶岸电管理办法/versions/2021-09-13.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B8%AF%E5%8F%A3%E5%92%8C%E8%88%B9%E8%88%B6%E5%B2%B8%E7%94%B5%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2021-09-13.md",
+ "verification": "official",
+ "preamble": [
+  "(2019年12月9日交通运输部令第45号发布 根据2021年9月13日《交通运输部关于修改〈港口和船舶岸电管理办法〉的决定》修正)"
  ],
  "articles": [
   {

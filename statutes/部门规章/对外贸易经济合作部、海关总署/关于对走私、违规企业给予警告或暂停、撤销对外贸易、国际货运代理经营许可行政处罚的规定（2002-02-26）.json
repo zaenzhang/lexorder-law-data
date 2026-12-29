@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-847c7a6e5904bcf658264d84",
+ "id": "cnlaw-5771447d1427dbb10d8efdf5",
  "title": "关于对走私、违规企业给予警告或暂停、撤销对外贸易、国际货运代理经营许可行政处罚的规定",
  "shortName": "关于对走私、违规企业给予警告或暂停、撤销对外贸易、国际货运代理经营许可行政处罚的规定",
  "citationTitle": "《关于对走私、违规企业给予警告或暂停、撤销对外贸易、国际货运代理经营许可行政处罚的规定》",
@@ -8,19 +8,20 @@
  "issuer": "对外贸易经济合作部、海关总署",
  "office": "对外贸易经济合作部、海关总署",
  "docType": "部门规章",
+ "docNumber": "对外贸易经济合作部、海关总署令第6号",
  "publishedOn": "2002-02-26",
  "effectiveFrom": "2002-04-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_9694fce8bdfe48c1839c4367b5801b56.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/2002-02/26/content_5712431.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/关于对走私、违规企业给予警告或暂停、撤销对外贸易、国际货运代理经营许可行政处罚的规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%B3%E4%BA%8E%E5%AF%B9%E8%B5%B0%E7%A7%81%E3%80%81%E8%BF%9D%E8%A7%84%E4%BC%81%E4%B8%9A%E7%BB%99%E4%BA%88%E8%AD%A6%E5%91%8A%E6%88%96%E6%9A%82%E5%81%9C%E3%80%81%E6%92%A4%E9%94%80%E5%AF%B9%E5%A4%96%E8%B4%B8%E6%98%93%E3%80%81%E5%9B%BD%E9%99%85%E8%B4%A7%E8%BF%90%E4%BB%A3%E7%90%86%E7%BB%8F%E8%90%A5%E8%AE%B8%E5%8F%AF%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E7%9A%84%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/部门规章/对外贸易经济合作部/关于对走私、违规企业给予警告或暂停、撤销对外贸易、国际货运代理经营许可行政处罚的规定/versions/2002-02-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AF%B9%E5%A4%96%E8%B4%B8%E6%98%93%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%AF%B9%E8%B5%B0%E7%A7%81%E3%80%81%E8%BF%9D%E8%A7%84%E4%BC%81%E4%B8%9A%E7%BB%99%E4%BA%88%E8%AD%A6%E5%91%8A%E6%88%96%E6%9A%82%E5%81%9C%E3%80%81%E6%92%A4%E9%94%80%E5%AF%B9%E5%A4%96%E8%B4%B8%E6%98%93%E3%80%81%E5%9B%BD%E9%99%85%E8%B4%A7%E8%BF%90%E4%BB%A3%E7%90%86%E7%BB%8F%E8%90%A5%E8%AE%B8%E5%8F%AF%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2002-02-26.md",
+ "verification": "official",
  "preamble": [
-  "(2002年2月26日对外贸易经济合作部、海关总署令第6号公布　自2002年4月15日起施行)"
+  "（2002年2月26日对外贸易经济合作部、海关总署令第6号公布　自2002年4月15日起施行）"
  ],
  "articles": [
   {
@@ -93,5 +94,6 @@
    "label": "第十四条",
    "text": "第十四条 本《规定》于2002年3月15日发布，自发布之日起30日后施行。对外贸易经济合作部和海关总署1998年12月1日联合发布的《对违规、走私企业给予警告、暂停或撤销对外贸易、国际货运代理经营许可行政处罚的暂行规定》（[1998]外经贸政发第929号）同时废止。"
   }
- ]
+ ],
+ "validity": "有效"
 }

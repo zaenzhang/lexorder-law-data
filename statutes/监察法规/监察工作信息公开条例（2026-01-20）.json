@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819c230fa1019c2c6a602c3ed7&fileId=&type=&title=%E7%9B%91%E5%AF%9F%E5%B7%A5%E4%BD%9C%E4%BF%A1%E6%81%AF%E5%85%AC%E5%BC%80%E6%9D%A1%E4%BE%8B",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8081819c230fa1019c2c6a602c3ed7",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/监察法规/监察工作信息公开条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E7%9B%91%E5%AF%9F%E6%B3%95%E8%A7%84/%E7%9B%91%E5%AF%9F%E5%B7%A5%E4%BD%9C%E4%BF%A1%E6%81%AF%E5%85%AC%E5%BC%80%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/监察法规/监察工作信息公开条例/versions/2026-01-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E7%9B%91%E5%AF%9F%E6%B3%95%E8%A7%84/%E7%9B%91%E5%AF%9F%E5%B7%A5%E4%BD%9C%E4%BF%A1%E6%81%AF%E5%85%AC%E5%BC%80%E6%9D%A1%E4%BE%8B/versions/2026-01-20.md",
+ "verification": "official",
  "preamble": [
-  "监察工作信息公开条例",
   "（2025年12月29日国家监察委员会全体会议决定　2026年1月20日国家监察委员会公告第3号公布）"
  ],
  "articles": [

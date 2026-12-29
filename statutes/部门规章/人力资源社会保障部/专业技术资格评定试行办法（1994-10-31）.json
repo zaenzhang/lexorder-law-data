@@ -1,22 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-6280d48d36f618fa6768e19f",
+ "id": "cnlaw-e020edfcfa9c6a19a4e93de2",
  "title": "专业技术资格评定试行办法",
  "shortName": "专业技术资格评定试行办法",
  "citationTitle": "《专业技术资格评定试行办法》",
  "level": "部门规章",
  "issuer": "人力资源社会保障部",
+ "office": "人力资源社会保障部",
+ "docType": "部门规章",
  "publishedOn": "1994-10-31",
  "effectiveFrom": "1994-10-31",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/31/content_5711276.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/人力资源社会保障部/专业技术资格评定试行办法(1994-10-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E4%B8%93%E4%B8%9A%E6%8A%80%E6%9C%AF%E8%B5%84%E6%A0%BC%E8%AF%84%E5%AE%9A%E8%AF%95%E8%A1%8C%E5%8A%9E%E6%B3%95%281994-10-31%29.md",
- "header": [
-  "1994年10月31日 人职发﹝1994﹞14号公布 自公布之日施行"
+ "sourcePath": "corpus/部门规章/人力资源社会保障部/专业技术资格评定试行办法/versions/1994-10-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8/%E4%B8%93%E4%B8%9A%E6%8A%80%E6%9C%AF%E8%B5%84%E6%A0%BC%E8%AF%84%E5%AE%9A%E8%AF%95%E8%A1%8C%E5%8A%9E%E6%B3%95/versions/1994-10-31.md",
+ "verification": "unverified",
+ "preamble": [
+  "（1994年10月31日人职发﹝1994﹞14号公布 自公布之日起施行）"
  ],
  "articles": [
   {

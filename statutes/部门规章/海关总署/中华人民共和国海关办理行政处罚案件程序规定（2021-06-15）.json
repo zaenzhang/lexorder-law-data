@@ -1,29 +1,32 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-9db2d0ecf69fd7a18f1700f9",
+ "id": "cnlaw-4257a5b572cf6be57239a49f",
  "title": "中华人民共和国海关办理行政处罚案件程序规定",
  "shortName": "海关办理行政处罚案件程序规定",
  "citationTitle": "《中华人民共和国海关办理行政处罚案件程序规定》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
  "publishedOn": "2021-06-15",
  "effectiveFrom": "2021-07-15",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5631818.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关办理行政处罚案件程序规定(2021-06-15).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E5%8A%9E%E7%90%86%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%A1%88%E4%BB%B6%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A%282021-06-15%29.md",
- "header": [
-  "2021年6月15日 海关总署令第250号公布",
-  "2021年7月15日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关办理行政处罚案件程序规定/versions/2021-06-15.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E5%8A%9E%E7%90%86%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%A1%88%E4%BB%B6%E7%A8%8B%E5%BA%8F%E8%A7%84%E5%AE%9A/versions/2021-06-15.md",
+ "verification": "official",
+ "preamble": [
+  "目　　录"
  ],
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了规范海关办理行政处罚案件程序，保障和监督海关有效实施行政管理，保护公民、法人或者其他组织的合法权益，根据《中华人民共和国行政处罚法》《中华人民共和国行政强制法》《中华人民共和国海关法》《中华人民共和国海关行政处罚实施条例》（以下简称《海关行政处罚实施条例》）及有关法律、行政法规的规定，制定本规定。",
+   "text": "第一条 为了规范海关办理行政处罚案件程序，保障和监督海关有效实施行政管理，保护公民、法人或者其他组织的合法权益，根据《中华人民共和国行政处罚法》、《中华人民共和国行政强制法》、《中华人民共和国海关法》、《中华人民共和国海关行政处罚实施条例》（以下简称《海关行政处罚实施条例》）及有关法律、行政法规的规定，制定本规定。",
    "chapter": "第一章 总则"
   },
   {
@@ -161,7 +164,7 @@
   {
    "number": 24,
    "label": "第二十四条",
-   "text": "第二十四条 海关法律文书的送达程序，《中华人民共和国行政处罚法》《中华人民共和国行政强制法》和本规定均未明确的，适用《中华人民共和国民事诉讼法》的相关规定。",
+   "text": "第二十四条 海关法律文书的送达程序，《中华人民共和国行政处罚法》、《中华人民共和国行政强制法》和本规定均未明确的，适用《中华人民共和国民事诉讼法》的相关规定。",
    "chapter": "第二章 一般规定"
   },
   {
@@ -749,7 +752,7 @@
   {
    "number": 122,
    "label": "第一百二十二条",
-   "text": "第一百二十二条 海关侦查走私犯罪公安机构办理治安管理处罚案件的程序依照《中华人民共和国治安管理处罚法》《公安机关办理行政案件程序规定》执行。",
+   "text": "第一百二十二条 海关侦查走私犯罪公安机构办理治安管理处罚案件的程序依照《中华人民共和国治安管理处罚法》、《公安机关办理行政案件程序规定》执行。",
    "chapter": "第八章 附则"
   },
   {

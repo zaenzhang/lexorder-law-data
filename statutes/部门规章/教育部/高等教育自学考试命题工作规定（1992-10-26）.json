@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-96e38356027bb5881204d4f7",
+ "id": "cnlaw-c7ba964d4d86b85fa981670d",
  "title": "高等教育自学考试命题工作规定",
  "shortName": "高等教育自学考试命题工作规定",
  "citationTitle": "《高等教育自学考试命题工作规定》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
+ "docNumber": "教育委员会令第22号",
  "publishedOn": "1992-10-26",
  "effectiveFrom": "1992-10-26",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1992-10/26/content_5713359.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/高等教育自学考试命题工作规定(1992-10-26).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E8%87%AA%E5%AD%A6%E8%80%83%E8%AF%95%E5%91%BD%E9%A2%98%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A%281992-10-26%29.md",
- "header": [
-  "1992年10月26日 教育委员会令第22号公布",
-  "1992年10月26日 施行"
+ "sourcePath": "corpus/部门规章/教育部/高等教育自学考试命题工作规定/versions/1992-10-26.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E8%87%AA%E5%AD%A6%E8%80%83%E8%AF%95%E5%91%BD%E9%A2%98%E5%B7%A5%E4%BD%9C%E8%A7%84%E5%AE%9A/versions/1992-10-26.md",
+ "verification": "official",
+ "preamble": [
+  "（1992年10月26日教育委员会令第22号公布　自1992年10月26日起施行）"
  ],
  "articles": [
   {

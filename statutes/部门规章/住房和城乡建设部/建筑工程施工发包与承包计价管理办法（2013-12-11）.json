@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-96662a132e20185e273741c2",
+ "id": "cnlaw-93e48f62884767b7a54a55d0",
  "title": "建筑工程施工发包与承包计价管理办法",
  "shortName": "建筑工程施工发包与承包计价管理办法",
  "citationTitle": "《建筑工程施工发包与承包计价管理办法》",
  "level": "部门规章",
  "issuer": "住房和城乡建设部",
+ "office": "住房和城乡建设部",
+ "docType": "部门规章",
  "publishedOn": "2013-12-11",
  "effectiveFrom": "2014-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2014/content_2600062.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/住房和城乡建设部/建筑工程施工发包与承包计价管理办法(2013-12-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E5%BB%BA%E7%AD%91%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%8F%91%E5%8C%85%E4%B8%8E%E6%89%BF%E5%8C%85%E8%AE%A1%E4%BB%B7%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282013-12-11%29.md",
- "header": [
-  "2013年12月11日 中华人民共和国住房和城乡建设部令第16号发布",
-  "2014年2月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/住房和城乡建设部/建筑工程施工发包与承包计价管理办法/versions/2013-12-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8/%E5%BB%BA%E7%AD%91%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%8F%91%E5%8C%85%E4%B8%8E%E6%89%BF%E5%8C%85%E8%AE%A1%E4%BB%B7%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2013-12-11.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

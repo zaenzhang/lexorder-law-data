@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-97ee7a76f7e6a07d76dbbf2f",
+ "id": "cnlaw-ff20f03928c362594eaa4af8",
  "title": "事业单位财务规则",
  "shortName": "事业单位财务规则",
  "citationTitle": "《事业单位财务规则》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2022-01-07",
  "effectiveFrom": "2022-03-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2022/content_5686032.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/事业单位财务规则(2022-01-07).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E8%B4%A2%E5%8A%A1%E8%A7%84%E5%88%99%282022-01-07%29.md",
- "header": [
-  "2022年1月7日 财政部中华人民共和国财政部令第108号公布",
-  "2022年3月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/财政部/事业单位财务规则/versions/2022-01-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E8%B4%A2%E5%8A%A1%E8%A7%84%E5%88%99/versions/2022-01-07.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

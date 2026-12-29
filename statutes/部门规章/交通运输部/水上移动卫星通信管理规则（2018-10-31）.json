@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-749cdb3ed036289da28fb8e8",
+ "id": "cnlaw-1b760aa15be8cd8482fd7902",
  "title": "水上移动卫星通信管理规则",
  "shortName": "水上移动卫星通信管理规则",
  "citationTitle": "《水上移动卫星通信管理规则》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2018-10-31",
  "effectiveFrom": "2018-10-31",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-10/31/content_5718101.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/水上移动卫星通信管理规则(2018-10-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%B4%E4%B8%8A%E7%A7%BB%E5%8A%A8%E5%8D%AB%E6%98%9F%E9%80%9A%E4%BF%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%88%99%282018-10-31%29.md",
- "header": [
-  "1997年6月14日 交通部令1997年第5号公布",
-  "2018年10月31日 《交通运输部关于修改〈水上移动卫星通信管理规则〉的决定》修正"
+ "sourcePath": "corpus/部门规章/交通运输部/水上移动卫星通信管理规则/versions/2018-10-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%B0%B4%E4%B8%8A%E7%A7%BB%E5%8A%A8%E5%8D%AB%E6%98%9F%E9%80%9A%E4%BF%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%88%99/versions/2018-10-31.md",
+ "verification": "official",
+ "preamble": [
+  "(1997年6月14日交通部令1997年第5号公布 根据2018年10月31日《交通运输部关于修改〈水上移动卫星通信管理规则〉的决定》修正)"
  ],
  "articles": [
   {

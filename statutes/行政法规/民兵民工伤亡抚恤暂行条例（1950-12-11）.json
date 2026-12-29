@@ -5,16 +5,19 @@
  "shortName": "民兵民工伤亡抚恤暂行条例",
  "citationTitle": "《民兵民工伤亡抚恤暂行条例》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1950-12-11",
  "effectiveFrom": "1950-12-11",
  "effectiveFromBasis": "publication",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/民兵民工伤亡抚恤暂行条例(1950-12-11).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%B0%91%E5%85%B5%E6%B0%91%E5%B7%A5%E4%BC%A4%E4%BA%A1%E6%8A%9A%E6%81%A4%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B%281950-12-11%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/民兵民工伤亡抚恤暂行条例/versions/1950-12-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%B0%91%E5%85%B5%E6%B0%91%E5%B7%A5%E4%BC%A4%E4%BA%A1%E6%8A%9A%E6%81%A4%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B/versions/1950-12-11.md",
+ "verification": "unverified",
+ "preamble": [
   "1950年12月11日 发布"
  ],
  "articles": [

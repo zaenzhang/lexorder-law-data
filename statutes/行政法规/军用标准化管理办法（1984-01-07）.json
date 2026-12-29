@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGY1MjljYTBlMWE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f529ca0e1a",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/军用标准化管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%86%9B%E7%94%A8%E6%A0%87%E5%87%86%E5%8C%96%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/军用标准化管理办法/versions/1984-01-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%86%9B%E7%94%A8%E6%A0%87%E5%87%86%E5%8C%96%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1984-01-07.md",
+ "verification": "official",
  "preamble": [
-  "军用标准化管理办法",
   "(1984年1月7日国务院、中央军委发布)"
  ],
  "articles": [
@@ -32,7 +32,7 @@
   {
    "number": 2,
    "label": "第二条",
-   "text": "第二条 军用标准化工作应当认真贯彻\"质量第一\"的方针，坚持科研、生产、使用相结合的原则。",
+   "text": "第二条 军用标准化工作应当认真贯彻“质量第一”的方针，坚持科研、生产、使用相结合的原则。",
    "chapter": "第一章 总则"
   },
   {
@@ -152,7 +152,7 @@
   {
    "number": 22,
    "label": "第二十二条",
-   "text": "第二十二条 各国防工业部、军兵种、总部有关部(局)和承担军品任务的有关部门的标准化管理机构，负责管理本部门的标准化工作。其主要任务是：\n(一)贯彻国家军用标准化的方针、政策，制订本部门的规章制度；\n(二)组织制订和实施本部门的标准化规划、计划；\n(三)组织制订、修订和审查国家军用标准，并负责必要的协调工作；\n(四)督促检查标准的贯彻执行；\n(五) 负责组织对本部门引进军事装备技术进行标准化审查；\n(六)承办上级机关交办的其他标准化任务。",
+   "text": "第二十二条 各国防工业部、军兵种、总部有关部(局)和承担军品任务的有关部门的标准化管理机构，负责管理本部门的标准化工作。其主要任务是：\n(一)贯彻国家军用标准化的方针、政策，制订本部门的规章制度；\n(二)组织制订和实施本部门的标准化规划、计划；\n(三)组织制订、修订和审查国家军用标准，并负责必要的协调工作；\n(四)督促检查标准的贯彻执行；\n(五)  负责组织对本部门引进军事装备技术进行标准化审查；\n(六)承办上级机关交办的其他标准化任务。",
    "chapter": "第四章 标准化机构和任务"
   },
   {

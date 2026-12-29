@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-4ba0ae2810621eda69d0caad",
+ "id": "cnlaw-c7044f209da68ebba46664f1",
  "title": "高等学校实验室工作规程",
  "shortName": "高等学校实验室工作规程",
  "citationTitle": "《高等学校实验室工作规程》",
  "level": "部门规章",
  "issuer": "教育部",
+ "office": "教育部",
+ "docType": "部门规章",
+ "docNumber": "教育委员会令第20号",
  "publishedOn": "1992-06-27",
  "effectiveFrom": "1992-06-27",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/1992-06/27/content_5713357.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/教育部/高等学校实验室工作规程(1992-06-27).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%B7%A5%E4%BD%9C%E8%A7%84%E7%A8%8B%281992-06-27%29.md",
- "header": [
-  "1992年6月27日 教育委员会令第20号公布",
-  "1992年6月27日 施行"
+ "sourcePath": "corpus/部门规章/教育部/高等学校实验室工作规程/versions/1992-06-27.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%95%99%E8%82%B2%E9%83%A8/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%B7%A5%E4%BD%9C%E8%A7%84%E7%A8%8B/versions/1992-06-27.md",
+ "verification": "official",
+ "preamble": [
+  "（1992年6月27日教育委员会令第20号公布　自1992年6月27日起施行）"
  ],
  "articles": [
   {
@@ -185,7 +189,7 @@
   {
    "number": 28,
    "label": "第二十八条",
-   "text": "第二十八条 实验室所需要的实验动物，要按照国家科委发布的《实验动物管理条例》，以及各地实验动物管理委员会的具体规定，进行饲育、管理、检疫和使用。",
+   "text": "第二十八条 实验室所需要的实验动物，要按照国家科委发布的《实验动物管理条例》，以及各地实验动物管理委员会的具体规定,进行饲育、管理、检疫和使用。",
    "chapter": "第五章 管理"
   },
   {
@@ -251,13 +255,13 @@
   {
    "number": 39,
    "label": "第三十九条",
-   "text": "第三十九条 实验室工作人员的岗位职责，由实验室主任根据学校的工作目标，按照国家对不同专业技术干部和工作职责的有关条例定及实施细则具体确定。",
+   "text": "第三十九条 实验室工作人员的岗位职责,由实验室主任根据学校的工作目标,按照国家对不同专业技术干部和工作职责的有关条例定及实施细则具体确定。",
    "chapter": "第六章 人员"
   },
   {
    "number": 40,
    "label": "第四十条",
-   "text": "第四十条 实验室各类人员的职务聘任、级别晋升工作。根据实验室的工作特点和本人的工作实绩，按照国家和学校的有关规定执行。",
+   "text": "第四十条 实验室各类人员的职务聘任、级别晋升工作。根据实验室的工作特点和本人的工作实绩,按照国家和学校的有关规定执行。",
    "chapter": "第六章 人员"
   },
   {

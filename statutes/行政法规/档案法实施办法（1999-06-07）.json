@@ -5,18 +5,21 @@
  "shortName": "档案法实施办法",
  "citationTitle": "《档案法实施办法》",
  "level": "行政法规",
+ "office": "待核验",
+ "docType": "行政法规",
  "publishedOn": "1999-06-07",
  "effectiveFrom": "1999-06-07",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2017-03-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/档案法实施办法(1999-06-07).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%A1%A3%E6%A1%88%E6%B3%95%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%281999-06-07%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/档案法实施办法/versions/1999-06-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%A1%A3%E6%A1%88%E6%B3%95%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/1999-06-07.md",
+ "verification": "unverified",
+ "preamble": [
   "1990年11月19日 国家档案局令第1号公布",
   "1999年5月5日 国务院批准修改",
   "1999年6月7日 国家档案局令第5号公布"
@@ -208,5 +211,6 @@
    "text": "第三十一条 本办法自发布之日起施行。",
    "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

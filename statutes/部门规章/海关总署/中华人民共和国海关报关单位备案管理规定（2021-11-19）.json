@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-3e6502adf247951f5cad1ead",
+ "id": "cnlaw-bc6ae0fc5d4829c81c93b132",
  "title": "中华人民共和国海关报关单位备案管理规定",
  "shortName": "海关报关单位备案管理规定",
  "citationTitle": "《中华人民共和国海关报关单位备案管理规定》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第253号",
  "publishedOn": "2021-11-19",
  "effectiveFrom": "2022-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-11/19/content_5723368.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关报关单位备案管理规定(2021-11-19).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E6%8A%A5%E5%85%B3%E5%8D%95%E4%BD%8D%E5%A4%87%E6%A1%88%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-11-19%29.md",
- "header": [
-  "2021年11月19日 海关总署令第253号公布",
-  "2022年1月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关报关单位备案管理规定/versions/2021-11-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E6%8A%A5%E5%85%B3%E5%8D%95%E4%BD%8D%E5%A4%87%E6%A1%88%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-11-19.md",
+ "verification": "official",
+ "preamble": [
+  "(2021年11月19日海关总署令第253号公布 自2022年1月1日起施行)"
  ],
  "articles": [
   {

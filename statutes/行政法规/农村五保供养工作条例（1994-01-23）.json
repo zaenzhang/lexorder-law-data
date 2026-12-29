@@ -5,18 +5,21 @@
  "shortName": "农村五保供养工作条例",
  "citationTitle": "《农村五保供养工作条例》",
  "level": "行政法规",
+ "office": "国务院",
+ "docType": "行政法规",
  "publishedOn": "1994-01-23",
  "effectiveFrom": "1994-01-23",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2006-03-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "行政法规/农村五保供养工作条例(1994-01-23).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%86%9C%E6%9D%91%E4%BA%94%E4%BF%9D%E4%BE%9B%E5%85%BB%E5%B7%A5%E4%BD%9C%E6%9D%A1%E4%BE%8B%281994-01-23%29.md",
- "header": [
+ "sourcePath": "corpus/行政法规/农村五保供养工作条例/versions/1994-01-23.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%86%9C%E6%9D%91%E4%BA%94%E4%BF%9D%E4%BE%9B%E5%85%BB%E5%B7%A5%E4%BD%9C%E6%9D%A1%E4%BE%8B/versions/1994-01-23.md",
+ "verification": "unverified",
+ "preamble": [
   "1994年1月23日 中华人民共和国国务院令第141号公布"
  ],
  "articles": [
@@ -170,5 +173,6 @@
    "text": "第二十五条 本条例自发布之日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

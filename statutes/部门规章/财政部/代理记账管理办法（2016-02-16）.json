@@ -1,25 +1,28 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1e3d9873f5fc16d880600e1a",
+ "id": "cnlaw-29382b3d8d7a5d3509bbfcb7",
  "title": "代理记账管理办法",
  "shortName": "代理记账管理办法",
  "citationTitle": "《代理记账管理办法》",
  "level": "部门规章",
  "issuer": "财政部",
+ "office": "财政部",
+ "docType": "部门规章",
  "publishedOn": "2016-02-16",
  "effectiveFrom": "2016-05-01",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2019-03-14",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2016-02/16/content_5727445.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/财政部/代理记账管理办法(2016-02-16).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BB%A3%E7%90%86%E8%AE%B0%E8%B4%A6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282016-02-16%29.md",
- "header": [
-  "2016年2月16日 财政部财政部令第80号公布",
-  "2016年5月1日 施行"
+ "sourcePath": "corpus/部门规章/财政部/代理记账管理办法/versions/2016-02-16.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E8%B4%A2%E6%94%BF%E9%83%A8/%E4%BB%A3%E7%90%86%E8%AE%B0%E8%B4%A6%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2016-02-16.md",
+ "verification": "official",
+ "preamble": [
+  "（2016-02-16财政部财政部令第80号公布　2016-05-01实施）"
  ],
  "articles": [
   {
@@ -172,5 +175,6 @@
    "label": "第三十条",
    "text": "第三十条 本办法自2016年5月1日起施行，财政部2005年1月22日发布的《代理记账管理办法》（财政部令第27号）同时废止。"
   }
- ]
+ ],
+ "validity": "已修改"
 }

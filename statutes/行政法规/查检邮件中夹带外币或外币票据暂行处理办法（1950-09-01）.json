@@ -5,23 +5,24 @@
  "shortName": "查检邮件中夹带外币或外币票据暂行处理办法",
  "citationTitle": "《查检邮件中夹带外币或外币票据暂行处理办法》",
  "level": "行政法规",
- "office": "国务院",
+ "office": "待核验",
  "docType": "行政法规",
  "publishedOn": "1950-09-01",
  "effectiveFrom": "1950-09-01",
  "effectiveFromBasis": "publication",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNlOTc4NDAxNmY0MWUwMGYyMDAxMDI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f41e00f200102",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/查检邮件中夹带外币或外币票据暂行处理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%9F%A5%E6%A3%80%E9%82%AE%E4%BB%B6%E4%B8%AD%E5%A4%B9%E5%B8%A6%E5%A4%96%E5%B8%81%E6%88%96%E5%A4%96%E5%B8%81%E7%A5%A8%E6%8D%AE%E6%9A%82%E8%A1%8C%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/行政法规/查检邮件中夹带外币或外币票据暂行处理办法/versions/1950-09-01.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%9F%A5%E6%A3%80%E9%82%AE%E4%BB%B6%E4%B8%AD%E5%A4%B9%E5%B8%A6%E5%A4%96%E5%B8%81%E6%88%96%E5%A4%96%E5%B8%81%E7%A5%A8%E6%8D%AE%E6%9A%82%E8%A1%8C%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95/versions/1950-09-01.md",
+ "verification": "unverified",
  "preamble": [
   "查检邮件中夹带外币或",
   "外币票据暂行处理办法",
-  "(政务院批准　1950年9月1日中国人民银行、邮电部发布 自发布之日起施行)"
+  "(政务院批准　1950年9月1日中国人民银行、邮电部发布  自发布之日起施行)"
  ],
  "articles": [
   {
@@ -62,7 +63,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 所有经主管检查机关查获应予没收外币或外币票据之相关邮件，应由各该邮局于邮件内加盖\"内装![](./media/image1.wmf)已被主管机关查扣\"戳记后，随时封发或投递，不得稽延积压，并由各该邮局通知寄件人。"
+   "text": "第八条 所有经主管检查机关查获应予没收外币或外币票据之相关邮件，应由各该邮局于邮件内加盖“内装已被主管机关查扣”戳记后，随时封发或投递，不得稽延积压，并由各该邮局通知寄件人。"
   },
   {
    "number": 9,

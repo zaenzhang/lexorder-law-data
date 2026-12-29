@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-0c015aaad2c3b0504d542d9f",
+ "id": "cnlaw-a14c7f9465fee6814a95baf1",
  "title": "金融机构营业场所和金库安全防范设施建设许可实施办法",
  "shortName": "金融机构营业场所和金库安全防范设施建设许可实施办法",
  "citationTitle": "《金融机构营业场所和金库安全防范设施建设许可实施办法》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
+ "docNumber": "公安部令第86号",
  "publishedOn": "2005-12-31",
  "effectiveFrom": "2006-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712916.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/金融机构营业场所和金库安全防范设施建设许可实施办法(2005-12-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E9%87%91%E8%9E%8D%E6%9C%BA%E6%9E%84%E8%90%A5%E4%B8%9A%E5%9C%BA%E6%89%80%E5%92%8C%E9%87%91%E5%BA%93%E5%AE%89%E5%85%A8%E9%98%B2%E8%8C%83%E8%AE%BE%E6%96%BD%E5%BB%BA%E8%AE%BE%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95%282005-12-31%29.md",
- "header": [
-  "2005年12月31日 公安部令第86号发布",
-  "2006年2月1日 施行"
+ "sourcePath": "corpus/部门规章/公安部/金融机构营业场所和金库安全防范设施建设许可实施办法/versions/2005-12-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E9%87%91%E8%9E%8D%E6%9C%BA%E6%9E%84%E8%90%A5%E4%B8%9A%E5%9C%BA%E6%89%80%E5%92%8C%E9%87%91%E5%BA%93%E5%AE%89%E5%85%A8%E9%98%B2%E8%8C%83%E8%AE%BE%E6%96%BD%E5%BB%BA%E8%AE%BE%E8%AE%B8%E5%8F%AF%E5%AE%9E%E6%96%BD%E5%8A%9E%E6%B3%95/versions/2005-12-31.md",
+ "verification": "official",
+ "preamble": [
+  "(2005年12月31日公安部令第86号发布 自2006年2月1日起施行)"
  ],
  "articles": [
   {

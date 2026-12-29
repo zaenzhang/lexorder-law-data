@@ -1,24 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c6f6f3dd6f0522094b64715c",
+ "id": "cnlaw-7d30ddc69298d5c50c271bef",
  "title": "吸毒成瘾认定办法",
  "shortName": "吸毒成瘾认定办法",
  "citationTitle": "《吸毒成瘾认定办法》",
  "level": "部门规章",
  "issuer": "公安部",
+ "office": "公安部",
+ "docType": "部门规章",
  "publishedOn": "2016-12-29",
  "effectiveFrom": "2016-12-29",
  "effectiveFromBasis": "publication",
  "originalEffectiveFrom": "2011-04-01",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-12/25/content_5712887.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/公安部/吸毒成瘾认定办法(2016-12-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%90%B8%E6%AF%92%E6%88%90%E7%98%BE%E8%AE%A4%E5%AE%9A%E5%8A%9E%E6%B3%95%282016-12-29%29.md",
- "header": [
-  "2011年1月30日 公安部令第115号发布",
-  "2016年12月29日 公安部、国家卫生和计划生育委员会令第142号修正"
+ "sourcePath": "corpus/部门规章/公安部/吸毒成瘾认定办法/versions/2016-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%85%AC%E5%AE%89%E9%83%A8/%E5%90%B8%E6%AF%92%E6%88%90%E7%98%BE%E8%AE%A4%E5%AE%9A%E5%8A%9E%E6%B3%95/versions/2016-12-29.md",
+ "verification": "official",
+ "preamble": [
+  "(2011年1月30日公安部令第115号发布 根据2016年12月29日公安部、国家卫生和计划生育委员会令第142号修正)"
  ],
  "articles": [
   {

@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTU4ZWE1MjIyYzQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4158ea5222c4",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/行政区域边界争议处理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%9F%9F%E8%BE%B9%E7%95%8C%E4%BA%89%E8%AE%AE%E5%A4%84%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/行政区域边界争议处理条例/versions/1989-02-03.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%9F%9F%E8%BE%B9%E7%95%8C%E4%BA%89%E8%AE%AE%E5%A4%84%E7%90%86%E6%9D%A1%E4%BE%8B/versions/1989-02-03.md",
+ "verification": "official",
  "preamble": [
-  "行政区域边界争议处理条例",
   "(1988年12月27日国务院第30次常务会议通过　1989年2月3日中华人民共和国国务院令第26号发布　自发布之日起施行)"
  ],
  "articles": [

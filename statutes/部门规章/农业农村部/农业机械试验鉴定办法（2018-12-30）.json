@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-1407ab03cb2cc0be429da2ec",
+ "id": "cnlaw-0a958621beef433ac80420c8",
  "title": "农业机械试验鉴定办法",
  "shortName": "农业机械试验鉴定办法",
  "citationTitle": "《农业机械试验鉴定办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2018-12-30",
  "effectiveFrom": "2019-04-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2019/content_5389325.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/农业机械试验鉴定办法(2018-12-30).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%9C%BA%E6%A2%B0%E8%AF%95%E9%AA%8C%E9%89%B4%E5%AE%9A%E5%8A%9E%E6%B3%95%282018-12-30%29.md",
- "header": [
-  "2018年12月30日 农业农村部令2018年第3号公布",
-  "2019年4月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/农业农村部/农业机械试验鉴定办法/versions/2018-12-30.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E5%86%9C%E4%B8%9A%E6%9C%BA%E6%A2%B0%E8%AF%95%E9%AA%8C%E9%89%B4%E5%AE%9A%E5%8A%9E%E6%B3%95/versions/2018-12-30.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -83,7 +83,7 @@
   {
    "number": 11,
    "label": "第十一条",
-   "text": "第十一条 申请农机鉴定的产品应当符合下列条件：\n（一）属合格产品；\n（二）有一定的生产批量；\n（三）列入农机鉴定产品种类指南；\n（四）实行强制性认证或者生产许可管理的产品，还应当取得相应的证书；\n（五）申请前五年内，未违反本办法第二十五条第一项、第五项、第六项、第七项和第三十条的规定。",
+   "text": "第十一条 申请农机鉴定的产品应当符合下列条件：\n（一）属合格产品；\n（二）有一定的生产批量；\n（三）列入农机鉴定产品种类指南；\n（四）实行强制性认证或者生产许可管理的产品，还应当取得相应的证书；\n（五）申请前5年内，未违反本办法第二十五条第一项、第五项、第六项、第七项和第三十条的规定。",
    "chapter": "第三章 申请和受理"
   },
   {
@@ -179,7 +179,7 @@
   {
    "number": 27,
    "label": "第二十七条",
-   "text": "第二十七条 县级以上地方人民政府农业（农业机械化）行政主管部门强制或者变相强制农业机械生产者、销售者对其生产、销售的农业机械产品进行鉴定的，由上级主管机关或者监察机关责令限期改正，并对直接负责的主管人员和其他直接责任人员给予行政处分。",
+   "text": "第二十七条 县级以上地方人民政府农业机械化行政主管部门强制或者变相强制农业机械生产者、销售者对其生产、销售的农业机械产品进行鉴定的，由上级主管机关或者监察机关责令限期改正，并对直接负责的主管人员和其他直接责任人员给予行政处分。",
    "chapter": "第七章 罚则"
   },
   {

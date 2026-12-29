@@ -1,24 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-fd61fae0d8f9e68501e15f77",
+ "id": "cnlaw-a344b4b32aacffc2ac03e8f0",
  "title": "国际货运代理企业备案（暂行）办法",
  "shortName": "国际货运代理企业备案（暂行）办法",
  "citationTitle": "《国际货运代理企业备案（暂行）办法》",
  "level": "部门规章",
  "issuer": "商务部",
+ "office": "商务部",
+ "docType": "部门规章",
  "publishedOn": "2016-08-18",
- "effectiveFrom": "2016-08-18",
- "effectiveFromBasis": "publication",
- "originalEffectiveFrom": "2005-04-01",
+ "effectiveFrom": "2005-04-01",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202403/content_6940382.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/商务部/国际货运代理企业备案（暂行）办法(2016-08-18).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%9B%BD%E9%99%85%E8%B4%A7%E8%BF%90%E4%BB%A3%E7%90%86%E4%BC%81%E4%B8%9A%E5%A4%87%E6%A1%88%EF%BC%88%E6%9A%82%E8%A1%8C%EF%BC%89%E5%8A%9E%E6%B3%95%282016-08-18%29.md",
- "header": [
-  "2005年3月2日 商务部令第9号公布",
-  "2016年8月18日 商务部第2号令修订"
+ "sourcePath": "corpus/部门规章/商务部/国际货运代理企业备案（暂行）办法/versions/2016-08-18.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%9B%BD%E9%99%85%E8%B4%A7%E8%BF%90%E4%BB%A3%E7%90%86%E4%BC%81%E4%B8%9A%E5%A4%87%E6%A1%88%EF%BC%88%E6%9A%82%E8%A1%8C%EF%BC%89%E5%8A%9E%E6%B3%95/versions/2016-08-18.md",
+ "verification": "unverified",
+ "preamble": [
+  "（2005年3月2日商务部令第9号公布　根据2016年8月18日商务部第2号令修订）"
  ],
  "articles": [
   {
@@ -64,7 +66,7 @@
   {
    "number": 9,
    "label": "第九条",
-   "text": "第九条 《备案表》上的任何信息发生变更时，国际货代企业应比照本办法第五条的有关规定，在30日内办理《备案表》的变更手续，逾期未办理变更手续的，其《备案表》自动失效。 备案机关收到国际货代企业提交的书面材料后，应当即时予以办理变更手续。"
+   "text": "第九条 《备案表》上的任何信息发生变更时，国际货代企业应比照本办法第五条的有关规定，在30日内办理《备案表》的变更手续，逾期未办理变更手续的，其《备案表》自动失效。\n备案机关收到国际货代企业提交的书面材料后，应当即时予以办理变更手续。"
   },
   {
    "number": 10,

@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-01eab61ce2e7f65ee8b1a588",
+ "id": "cnlaw-5117f2084e2c0d2fdd8cd3f9",
  "title": "关于在外交活动中奏唱中华人民共和国国歌的规定",
  "shortName": "关于在外交活动中奏唱中华人民共和国国歌的规定",
  "citationTitle": "《关于在外交活动中奏唱中华人民共和国国歌的规定》",
  "level": "部门规章",
  "issuer": "外交部",
+ "office": "外交部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国外交部令第3号",
  "publishedOn": "2019-09-29",
  "effectiveFrom": "2019-09-29",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2019-09/29/content_5713660.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/外交部/关于在外交活动中奏唱中华人民共和国国歌的规定(2019-09-29).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%A4%96%E4%BA%A4%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%9C%A8%E5%A4%96%E4%BA%A4%E6%B4%BB%E5%8A%A8%E4%B8%AD%E5%A5%8F%E5%94%B1%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E6%AD%8C%E7%9A%84%E8%A7%84%E5%AE%9A%282019-09-29%29.md",
- "header": [
-  "2019年9月29日 中华人民共和国外交部令第3号公布",
-  "2019年9月29日 施行"
+ "sourcePath": "corpus/部门规章/外交部/关于在外交活动中奏唱中华人民共和国国歌的规定/versions/2019-09-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%A4%96%E4%BA%A4%E9%83%A8/%E5%85%B3%E4%BA%8E%E5%9C%A8%E5%A4%96%E4%BA%A4%E6%B4%BB%E5%8A%A8%E4%B8%AD%E5%A5%8F%E5%94%B1%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E6%AD%8C%E7%9A%84%E8%A7%84%E5%AE%9A/versions/2019-09-29.md",
+ "verification": "official",
+ "preamble": [
+  "（2019年9月29日中华人民共和国外交部令第3号公布，自2019年9月29日起施行）"
  ],
  "articles": [
   {

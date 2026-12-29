@@ -1,0 +1,28 @@
+{
+ "schemaVersion": 2,
+ "id": "flk-ff808081774c72b301777095284d1b68",
+ "title": "全国人民代表大会关于设立中华人民共和国澳门特别行政区的决定",
+ "shortName": "全国人民代表大会关于设立中华人民共和国澳门特别行政区的决定",
+ "citationTitle": "《全国人民代表大会关于设立中华人民共和国澳门特别行政区的决定》",
+ "level": "法律",
+ "branch": "有关法律问题和重大问题的决定",
+ "office": "全国人民代表大会",
+ "docType": "有关法律问题和重大问题的决定",
+ "publishedOn": "1993-03-31",
+ "effectiveFrom": "1993-03-31",
+ "effectiveFromBasis": "stated",
+ "structure": "unnumbered",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808081774c72b301777095284d1b68",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
+ "status": "community",
+ "sourcePath": "corpus/法律/全国人民代表大会关于设立中华人民共和国澳门特别行政区的决定/versions/1993-03-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%85%B3%E4%BA%8E%E8%AE%BE%E7%AB%8B%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%BE%B3%E9%97%A8%E7%89%B9%E5%88%AB%E8%A1%8C%E6%94%BF%E5%8C%BA%E7%9A%84%E5%86%B3%E5%AE%9A/versions/1993-03-31.md",
+ "verification": "official",
+ "paragraphs": [
+  "（1993年3月31日第八届全国人民代表大会第一次会议通过）",
+  "第八届全国人民代表大会第一次会议根据《中华人民共和国宪法》第三十一条和第六十二条第十三项的规定，决定：",
+  "一、自1999年12月20日起设立澳门特别行政区。",
+  "二、澳门特别行政区的区域包括澳门半岛、氹仔岛和路环岛。澳门特别行政区的行政区域图由国务院另行公布。"
+ ]
+}

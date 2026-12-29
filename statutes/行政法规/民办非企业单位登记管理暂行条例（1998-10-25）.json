@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGYwM2RiZDBjOGM%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f03dbd0c8c",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/民办非企业单位登记管理暂行条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%B0%91%E5%8A%9E%E9%9D%9E%E4%BC%81%E4%B8%9A%E5%8D%95%E4%BD%8D%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/民办非企业单位登记管理暂行条例/versions/1998-10-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E6%B0%91%E5%8A%9E%E9%9D%9E%E4%BC%81%E4%B8%9A%E5%8D%95%E4%BD%8D%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B/versions/1998-10-25.md",
+ "verification": "official",
  "preamble": [
-  "民办非企业单位登记管理暂行条例",
   "(1998年9月25日国务院第8次常务会议通过　1998年10月25日中华人民共和国国务院令第251号发布　自发布之日起施行)"
  ],
  "articles": [
@@ -68,7 +68,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 申请登记民办非企业单位，应当具备下列条件：\n(一)经业务主管单位审查同意；\n(二)有规范的名称、必要的组织机构；\n(三)有与其业务活动相适应的从业人员；\n(四)有与其业务活动相适应的合法财产；\n(五)有必要的场所。\n民办非企业单位的名称应当符合国务院民政部门的规定，不得冠以\"中国\"、\"全国\"、\"中华\"等字样。",
+   "text": "第八条 申请登记民办非企业单位，应当具备下列条件：\n(一)经业务主管单位审查同意；\n(二)有规范的名称、必要的组织机构；\n(三)有与其业务活动相适应的从业人员；\n(四)有与其业务活动相适应的合法财产；\n(五)有必要的场所。\n民办非企业单位的名称应当符合国务院民政部门的规定，不得冠以“中国”、“全国”、“中华”等字样。",
    "chapter": "第三章 登记"
   },
   {

@@ -12,15 +12,14 @@
  "effectiveFrom": "2022-03-11",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3ZjQ4ZDhkZTAxN2Y3OGJiNDZlMjEwZWU%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.zlb.gov.cn/2022-03/12/c_1211605236.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/有关法律问题和重大问题的决定/中华人民共和国澳门特别行政区选举第十四届全国人民代表大会代表的办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E6%9C%89%E5%85%B3%E6%B3%95%E5%BE%8B%E9%97%AE%E9%A2%98%E5%92%8C%E9%87%8D%E5%A4%A7%E9%97%AE%E9%A2%98%E7%9A%84%E5%86%B3%E5%AE%9A/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%BE%B3%E9%97%A8%E7%89%B9%E5%88%AB%E8%A1%8C%E6%94%BF%E5%8C%BA%E9%80%89%E4%B8%BE%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E4%BB%A3%E8%A1%A8%E7%9A%84%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/法律/中华人民共和国澳门特别行政区选举第十四届全国人民代表大会代表的办法/versions/2022-03-11.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E6%B3%95%E5%BE%8B/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%BE%B3%E9%97%A8%E7%89%B9%E5%88%AB%E8%A1%8C%E6%94%BF%E5%8C%BA%E9%80%89%E4%B8%BE%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E4%BB%A3%E8%A1%A8%E7%9A%84%E5%8A%9E%E6%B3%95/versions/2022-03-11.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国澳门特别行政区选举第十四届",
-  "全国人民代表大会代表的办法",
   "（2022年3月11日第十三届全国人民代表大会第五次会议通过）"
  ],
  "articles": [
@@ -77,7 +76,7 @@
   {
    "number": 11,
    "label": "第十一条",
-   "text": "第十一条 年满十八周岁的澳门特别行政区居民中的中国公民，凡有意参选第十四届全国人民代表大会代表的，应领取和填写《中华人民共和国澳门特别行政区第十四届全国人民代表大会代表参选人登记表》。在提名截止日期以前，送交参选人登记表和15名以上选举会议成员分别填写的候选人提名信。\n选举会议成员本人参选的，需要由其他15名以上选举会议成员为其填写候选人提名信。\n参选人在登记表中应当作出声明：拥护中华人民共和国宪法和澳门特别行政区基本法，拥护\"一国两制\"方针政策，效忠中华人民共和国和澳门特别行政区；未直接或者间接接受外国机构、组织、个人提供的与选举有关的任何形式的资助。参选人须对所填事项的真实性负责。\n任何人因危害国家安全被法院判决有罪的，即丧失参加全国人民代表大会代表选举的资格。"
+   "text": "第十一条 年满十八周岁的澳门特别行政区居民中的中国公民，凡有意参选第十四届全国人民代表大会代表的，应领取和填写《中华人民共和国澳门特别行政区第十四届全国人民代表大会代表参选人登记表》。在提名截止日期以前，送交参选人登记表和15名以上选举会议成员分别填写的候选人提名信。\n选举会议成员本人参选的，需要由其他15名以上选举会议成员为其填写候选人提名信。\n参选人在登记表中应当作出声明：拥护中华人民共和国宪法和澳门特别行政区基本法，拥护“一国两制”方针政策，效忠中华人民共和国和澳门特别行政区；未直接或者间接接受外国机构、组织、个人提供的与选举有关的任何形式的资助。参选人须对所填事项的真实性负责。\n任何人因危害国家安全被法院判决有罪的，即丧失参加全国人民代表大会代表选举的资格。"
   },
   {
    "number": 12,

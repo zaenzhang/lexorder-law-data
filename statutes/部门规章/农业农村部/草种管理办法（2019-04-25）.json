@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-eedd31adb800541a0526ed84",
+ "id": "cnlaw-5ab45d5f2d965ce65e6f3881",
  "title": "草种管理办法",
  "shortName": "草种管理办法",
  "citationTitle": "《草种管理办法》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
  "publishedOn": "2019-04-25",
  "effectiveFrom": "2006-03-01",
- "effectiveFromBasis": "stated",
+ "effectiveFromBasis": "inherited",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202607/content_7074595.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/草种管理办法(2019-04-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E8%8D%89%E7%A7%8D%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282019-04-25%29.md",
- "header": [
-  "2007年12月25日 农业部令第11号公布",
-  "2019年4月25日 农业农村部令2019年第2号修订"
+ "sourcePath": "corpus/部门规章/农业农村部/草种管理办法/versions/2019-04-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E8%8D%89%E7%A7%8D%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-04-25.md",
+ "verification": "official",
+ "preamble": [
+  "（2007年12月25日农业部令第11号公布，2019年4月25日农业农村部令2019年第2号修订）"
  ],
  "articles": [
   {

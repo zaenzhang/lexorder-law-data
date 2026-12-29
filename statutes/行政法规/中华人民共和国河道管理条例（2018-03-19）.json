@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTRhYzNiYzIwNzg%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f414ac3bc2078",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国河道管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B2%B3%E9%81%93%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/中华人民共和国河道管理条例/versions/2018-03-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B2%B3%E9%81%93%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2018-03-19.md",
+ "verification": "official",
  "preamble": [
-  "中华人民共和国河道管理条例",
   "(1988年6月10日中华人民共和国国务院令第3号发布　根据2011年1月8日《国务院关于废止和修改部分行政法规的决定》第一次修订　根据2017年3月1日《国务院关于修改和废止部分行政法规的决定》第二次修订　根据2017年10月7日《国务院关于修改部分行政法规的决定》第三次修订　根据2018年3月19日《国务院关于修改和废止部分行政法规的决定》第四次修订)"
  ],
  "articles": [
@@ -238,7 +238,7 @@
   {
    "number": 36,
    "label": "第三十六条",
-   "text": "第三十六条 对河道管理范围内的阻水障碍物，按照\"谁设障，谁清除\"的原则，由河道主管机关提出清障计划和实施方案，由防汛指挥部责令设障者在规定的期限内清除。逾期不清除的，由防汛指挥部组织强行清除，并由设障者负担全部清障费用。",
+   "text": "第三十六条 对河道管理范围内的阻水障碍物，按照“谁设障，谁清除”的原则，由河道主管机关提出清障计划和实施方案，由防汛指挥部责令设障者在规定的期限内清除。逾期不清除的，由防汛指挥部组织强行清除，并由设障者负担全部清障费用。",
    "chapter": "第四章 河道清障"
   },
   {

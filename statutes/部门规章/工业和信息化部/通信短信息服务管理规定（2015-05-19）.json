@@ -1,25 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-473dfc4a4d780c687cd0dd89",
+ "id": "cnlaw-c5eaf07c72fb123b2b0b6f29",
  "title": "通信短信息服务管理规定",
  "shortName": "通信短信息服务管理规定",
  "citationTitle": "《通信短信息服务管理规定》",
  "level": "部门规章",
  "issuer": "工业和信息化部",
+ "office": "工业和信息化部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国工业和信息化部令第31号",
  "publishedOn": "2015-05-19",
  "effectiveFrom": "2015-06-30",
  "effectiveFromBasis": "stated",
  "effectiveTo": "2026-05-01",
  "effectiveToBasis": "next-version",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2022-08/23/content_5722712.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/工业和信息化部/通信短信息服务管理规定(2015-05-19).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E9%80%9A%E4%BF%A1%E7%9F%AD%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282015-05-19%29.md",
- "header": [
-  "2015年5月19日 中华人民共和国工业和信息化部令第31号公布",
-  "2015年6月30日 施行"
+ "sourcePath": "corpus/部门规章/工业和信息化部/通信短信息服务管理规定/versions/2015-05-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8/%E9%80%9A%E4%BF%A1%E7%9F%AD%E4%BF%A1%E6%81%AF%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2015-05-19.md",
+ "verification": "official",
+ "preamble": [
+  "（2015年5月19日中华人民共和国工业和信息化部令第31号公布。自2015年6月30日起施行。）"
  ],
  "articles": [
   {
@@ -256,5 +260,6 @@
    "text": "第三十九条 本规定自2015年6月30日起施行。",
    "chapter": "第七章 附则"
   }
- ]
+ ],
+ "validity": "已修改"
 }

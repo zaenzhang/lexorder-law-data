@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-03476caf62281d4a04b69ba9",
+ "id": "cnlaw-70d8e7a82944a92c0aee1cf3",
  "title": "中华人民共和国海关进出口货物商品归类管理规定",
  "shortName": "海关进出口货物商品归类管理规定",
  "citationTitle": "《中华人民共和国海关进出口货物商品归类管理规定》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第252号",
  "publishedOn": "2021-09-06",
  "effectiveFrom": "2021-11-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-09/06/content_5723370.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/海关进出口货物商品归类管理规定(2021-09-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E6%B5%B7%E5%85%B3%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%95%86%E5%93%81%E5%BD%92%E7%B1%BB%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-09-06%29.md",
- "header": [
-  "2021年9月6日 海关总署令第252号公布",
-  "2021年11月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国海关进出口货物商品归类管理规定/versions/2021-09-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B5%B7%E5%85%B3%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%A7%E7%89%A9%E5%95%86%E5%93%81%E5%BD%92%E7%B1%BB%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-09-06.md",
+ "verification": "official",
+ "preamble": [
+  "（2021年9月6日海关总署令第252号公布，自2021年11月1日起施行）"
  ],
  "articles": [
   {

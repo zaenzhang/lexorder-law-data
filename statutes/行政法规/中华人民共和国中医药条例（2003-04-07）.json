@@ -12,16 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "已废止",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGQ0OGJmNzA2MmI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2003/content_62083.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/中华人民共和国中医药条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%B8%AD%E5%8C%BB%E8%8D%AF%E6%9D%A1%E4%BE%8B.md",
- "preamble": [
-  "中华人民共和国中医药条例",
-  "(2003年4月2日国务院第3次常务会议通过　2003年4月7日中华人民共和国国务院令第374号公布　自2003年10月1日起施行)"
- ],
+ "sourcePath": "corpus/行政法规/中华人民共和国中医药条例/versions/2003-04-07.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%B8%AD%E5%8C%BB%E8%8D%AF%E6%9D%A1%E4%BE%8B/versions/2003-04-07.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
@@ -212,7 +209,7 @@
   {
    "number": 32,
    "label": "第三十二条",
-   "text": "第三十二条 中医医疗机构违反本条例的规定，有下列情形之一的，由县级以上地方人民政府负责中医药管理的部门责令限期改正；逾期不改正的，责令停业整顿，直至由原审批机关吊销其医疗机构执业许可证、取消其城镇职工基本医疗保险定点医疗机构资格，并对负有责任的主管人员和其他直接责任人员依法给予纪律处分：\n(一) 不符合中医医疗机构设置标准的；\n(二)\n获得城镇职工基本医疗保险定点医疗机构资格，未按照规定向参保人员提供基本医疗服务的。",
+   "text": "第三十二条 中医医疗机构违反本条例的规定，有下列情形之一的，由县级以上地方人民政府负责中医药管理的部门责令限期改正；逾期不改正的，责令停业整顿，直至由原审批机关吊销其医疗机构执业许可证、取消其城镇职工基本医疗保险定点医疗机构资格，并对负有责任的主管人员和其他直接责任人员依法给予纪律处分：\n(一)不符合中医医疗机构设置标准的；\n(二)获得城镇职工基本医疗保险定点医疗机构资格，未按照规定向参保人员提供基本医疗服务的。",
    "chapter": "第五章 法律责任"
   },
   {

@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-c0059f31b52f8afbad1f3965",
+ "id": "cnlaw-ea3c47821bff624c6ae7791c",
  "title": "碳排放权交易管理办法（试行）",
  "shortName": "碳排放权交易管理办法（试行）",
  "citationTitle": "《碳排放权交易管理办法（试行）》",
  "level": "部门规章",
  "issuer": "生态环境部",
+ "office": "生态环境部",
+ "docType": "部门规章",
  "publishedOn": "2020-12-31",
  "effectiveFrom": "2021-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5591410.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/生态环境部/碳排放权交易管理办法（试行）(2020-12-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E7%A2%B3%E6%8E%92%E6%94%BE%E6%9D%83%E4%BA%A4%E6%98%93%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89%282020-12-31%29.md",
- "header": [
-  "2020年12月31日 生态环境部令第19号公布",
-  "2021年2月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/生态环境部/碳排放权交易管理办法（试行）/versions/2020-12-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8/%E7%A2%B3%E6%8E%92%E6%94%BE%E6%9D%83%E4%BA%A4%E6%98%93%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/versions/2020-12-31.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

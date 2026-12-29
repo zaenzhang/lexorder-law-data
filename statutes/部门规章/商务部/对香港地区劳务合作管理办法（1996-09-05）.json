@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "id": "chinalaws-0472a9424cd0477fc066de73",
+ "id": "cnlaw-048fc9031fab9637c4efc5ac",
  "title": "对香港地区劳务合作管理办法",
  "shortName": "对香港地区劳务合作管理办法",
  "citationTitle": "《对香港地区劳务合作管理办法》",
@@ -12,15 +12,15 @@
  "effectiveFrom": "1996-09-05",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "validity": "有效",
- "officialUrl": "https://www.mofcom.gov.cn/zfxxgk/zc/gz/art/2021/art_a987fb8e76104cf6a048f935cf009118.html",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://www.gov.cn/zhengce/1996-09/05/content_5712471.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/部门规章/对香港地区劳务合作管理办法.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%AF%B9%E9%A6%99%E6%B8%AF%E5%9C%B0%E5%8C%BA%E5%8A%B3%E5%8A%A1%E5%90%88%E4%BD%9C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.md",
+ "sourcePath": "corpus/部门规章/商务部/对香港地区劳务合作管理办法/versions/1996-09-05.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%95%86%E5%8A%A1%E9%83%A8/%E5%AF%B9%E9%A6%99%E6%B8%AF%E5%9C%B0%E5%8C%BA%E5%8A%B3%E5%8A%A1%E5%90%88%E4%BD%9C%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/1996-09-05.md",
+ "verification": "official",
  "preamble": [
-  "(1996年9月5日对外贸易经济合作部〔1996〕外经贸合发第605号公布　自1996年9月5日起施行)"
+  "（1996年9月5日对外贸易经济合作部〔1996〕外经贸合发第605号公布　自1996年9月5日起施行）"
  ],
  "articles": [
   {
@@ -135,61 +135,62 @@
    "number": 19,
    "label": "第十九条",
    "text": "第十九条 经营公司须严格履行与雇主及劳务人员签订的合同，并督促雇主及劳务人员认真履约。",
-   "chapter": "第四章 履 约"
+   "chapter": "第四章 履约"
   },
   {
    "number": 20,
    "label": "第二十条",
    "text": "第二十条 派港劳务人员在香港须遵守当地的法律、法规，不得擅自改变雇主和合同规定的工种，合同期满后，须及时返回原居住地，不得无故滞留香港。",
-   "chapter": "第四章 履 约"
+   "chapter": "第四章 履约"
   },
   {
    "number": 21,
    "label": "第二十一条",
    "text": "第二十一条 经营公司要保护派港劳务人员的合法权益。在雇主不遵守合同或发生劳资纠纷时，经营公司必须代表劳务人员出面交涉。发生重大问题要及时处理并向上级主管部门报告。",
-   "chapter": "第四章 履 约"
+   "chapter": "第四章 履约"
   },
   {
    "number": 22,
    "label": "第二十二条",
    "text": "第二十二条 经营公司应及时了解劳务人员的工作、生活情况，配合雇主切实加强对劳务人员的管理。",
-   "chapter": "第四章 履 约"
+   "chapter": "第四章 履约"
   },
   {
    "number": 23,
    "label": "第二十三条",
    "text": "第二十三条 对违反本办法第二条和第八条的经营公司，给予撤销对香港劳务合作经营权的处罚，并通报批评。",
-   "chapter": "第五章 处 罚"
+   "chapter": "第五章 处罚"
   },
   {
    "number": 24,
    "label": "第二十四条",
    "text": "第二十四条 对违反本办法第十二条和第十六条的经营公司，除责令退出多收款项外，还可给予撤销对港劳务合作经营权的处罚，并通报批评。",
-   "chapter": "第五章 处 罚"
+   "chapter": "第五章 处罚"
   },
   {
    "number": 25,
    "label": "第二十五条",
    "text": "第二十五条 对违反本办法其他条款的经营公司视情节给予警告或严重警告处分。对两年内累计受两次警告处分的经营公司，给予撤销对香港劳务合作经营权的处罚，并通报批评。",
-   "chapter": "第五章 处 罚"
+   "chapter": "第五章 处罚"
   },
   {
    "number": 26,
    "label": "第二十六条",
    "text": "第二十六条 如劳务人员在港有违法行为，按当地法律和规定处理；如违反与经营公司所签订的合同，按内地有关规定处理。",
-   "chapter": "第五章 处 罚"
+   "chapter": "第五章 处罚"
   },
   {
    "number": 27,
    "label": "第二十七条",
    "text": "第二十七条 本办法由外经贸部负责解释。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   },
   {
    "number": 28,
    "label": "第二十八条",
    "text": "第二十八条 本办法自下发之日起执行。",
-   "chapter": "第六章 附 则"
+   "chapter": "第六章 附则"
   }
- ]
+ ],
+ "validity": "有效"
 }

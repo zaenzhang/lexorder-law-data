@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-befd63d13b758719f43cbb6d",
+ "id": "cnlaw-965e2e4908a185fdebf706ca",
  "title": "中华人民共和国进口食品境外生产企业注册管理规定",
  "shortName": "进口食品境外生产企业注册管理规定",
  "citationTitle": "《中华人民共和国进口食品境外生产企业注册管理规定》",
  "level": "部门规章",
  "issuer": "海关总署",
+ "office": "海关总署",
+ "docType": "部门规章",
+ "docNumber": "海关总署令第248号",
  "publishedOn": "2021-04-12",
  "effectiveFrom": "2022-01-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2021-03/12/content_5723374.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/海关总署/进口食品境外生产企业注册管理规定(2021-04-12).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E8%BF%9B%E5%8F%A3%E9%A3%9F%E5%93%81%E5%A2%83%E5%A4%96%E7%94%9F%E4%BA%A7%E4%BC%81%E4%B8%9A%E6%B3%A8%E5%86%8C%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282021-04-12%29.md",
- "header": [
-  "2021年4月12日 海关总署令第248号公布",
-  "2022年1月1日 施行"
+ "sourcePath": "corpus/部门规章/海关总署/中华人民共和国进口食品境外生产企业注册管理规定/versions/2021-04-12.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B5%B7%E5%85%B3%E6%80%BB%E7%BD%B2/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%BF%9B%E5%8F%A3%E9%A3%9F%E5%93%81%E5%A2%83%E5%A4%96%E7%94%9F%E4%BA%A7%E4%BC%81%E4%B8%9A%E6%B3%A8%E5%86%8C%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2021-04-12.md",
+ "verification": "official",
+ "preamble": [
+  "(2021年4月12日海关总署令第248号公布 自2022年1月1日起施行)"
  ],
  "articles": [
   {

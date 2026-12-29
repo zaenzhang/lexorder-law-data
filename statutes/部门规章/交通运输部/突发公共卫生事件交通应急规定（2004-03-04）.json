@@ -1,23 +1,26 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-705de946966b6ed1d398bfdf",
+ "id": "cnlaw-d26d2ddd3ba98a4e7cc7fb57",
  "title": "突发公共卫生事件交通应急规定",
  "shortName": "突发公共卫生事件交通应急规定",
  "citationTitle": "《突发公共卫生事件交通应急规定》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2004-03-04",
- "effectiveFrom": "2004-03-04",
- "effectiveFromBasis": "publication",
+ "effectiveFrom": "2004-05-01",
+ "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2003-11/25/content_5717904.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/突发公共卫生事件交通应急规定(2004-03-04).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E7%AA%81%E5%8F%91%E5%85%AC%E5%85%B1%E5%8D%AB%E7%94%9F%E4%BA%8B%E4%BB%B6%E4%BA%A4%E9%80%9A%E5%BA%94%E6%80%A5%E8%A7%84%E5%AE%9A%282004-03-04%29.md",
- "header": [
-  "2004年3月4日 卫生部、交通部令2004年第2号公布",
-  "2004年5月1日 施行"
+ "sourcePath": "corpus/部门规章/交通运输部/突发公共卫生事件交通应急规定/versions/2004-03-04.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E7%AA%81%E5%8F%91%E5%85%AC%E5%85%B1%E5%8D%AB%E7%94%9F%E4%BA%8B%E4%BB%B6%E4%BA%A4%E9%80%9A%E5%BA%94%E6%80%A5%E8%A7%84%E5%AE%9A/versions/2004-03-04.md",
+ "verification": "official",
+ "preamble": [
+  "（2004年3月4日卫生部、交通部令2004年第2号公布 自2004年5月1日起施行）"
  ],
  "articles": [
   {

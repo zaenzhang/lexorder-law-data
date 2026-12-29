@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-613bd76eeb56e3ecfc4b6dec",
+ "id": "cnlaw-ff864c2b1495957f8dc41c6c",
  "title": "点播影院、点播院线管理规定",
  "shortName": "点播影院、点播院线管理规定",
  "citationTitle": "《点播影院、点播院线管理规定》",
  "level": "部门规章",
  "issuer": "国家电影局",
+ "office": "国家电影局",
+ "docType": "部门规章",
+ "docNumber": "国家新闻出版广电总局令第14号",
  "publishedOn": "2018-03-06",
  "effectiveFrom": "2018-03-30",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2018-03/06/content_5725111.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家电影局/点播影院、点播院线管理规定(2018-03-06).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%94%B5%E5%BD%B1%E5%B1%80/%E7%82%B9%E6%92%AD%E5%BD%B1%E9%99%A2%E3%80%81%E7%82%B9%E6%92%AD%E9%99%A2%E7%BA%BF%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282018-03-06%29.md",
- "header": [
-  "2018年3月6日 国家新闻出版广电总局令第14号公布",
-  "2018年3月30日 施行"
+ "sourcePath": "corpus/部门规章/国家电影局/点播影院、点播院线管理规定/versions/2018-03-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E7%94%B5%E5%BD%B1%E5%B1%80/%E7%82%B9%E6%92%AD%E5%BD%B1%E9%99%A2%E3%80%81%E7%82%B9%E6%92%AD%E9%99%A2%E7%BA%BF%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2018-03-06.md",
+ "verification": "official",
+ "preamble": [
+  "（2018年3月6日国家新闻出版广电总局令第14号公布　自2018年3月30日起施行）"
  ],
  "articles": [
   {

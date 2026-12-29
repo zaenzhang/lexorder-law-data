@@ -14,14 +14,14 @@
  "effectiveToBasis": "next-version",
  "structure": "articles",
  "validity": "已修改",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MGVlZDI3ZjBjMTk%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40eed27f0c19",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/社会团体登记管理条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%A4%BE%E4%BC%9A%E5%9B%A2%E4%BD%93%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/社会团体登记管理条例/versions/2016-02-06.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E7%A4%BE%E4%BC%9A%E5%9B%A2%E4%BD%93%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/versions/2016-02-06.md",
+ "verification": "official",
  "preamble": [
-  "社会团体登记管理条例",
   "(1998年10月25日中华人民共和国国务院令第250号发布　根据2016年2月6日《国务院关于修改部分行政法规的决定》修订)"
  ],
  "articles": [
@@ -82,7 +82,7 @@
   {
    "number": 10,
    "label": "第十条",
-   "text": "第十条 成立社会团体，应当具备下列条件：\n(一)有50个以上的个人会员或者30个以上的单位会员；个人会员、单位会员混合组成的，会员总数不得少于50个；\n(二)有规范的名称和相应的组织机构；\n(三)有固定的住所；\n(四)有与其业务活动相适应的专职工作人员；\n(五)有合法的资产和经费来源，全国性的社会团体有10万元以上活动资金，地方性的社会团体和跨行政区域的社会团体有3万元以上活动资金；\n(六)有独立承担民事责任的能力。\n社会团体的名称应当符合法律、法规的规定，不得违背社会道德风尚。社会团体的名称应当与其业务范围、成员分布、活动地域相一致，准确反映其特征。全国性的社会团体的名称冠以\"中国\"、\"全国\"、\"中华\"等字样的，应当按照国家有关规定经过批准，地方性的社会团体的名称不得冠以\"中国\"、\"全国\"、\"中华\"等字样。",
+   "text": "第十条 成立社会团体，应当具备下列条件：\n(一)有50个以上的个人会员或者30个以上的单位会员；个人会员、单位会员混合组成的，会员总数不得少于50个；\n(二)有规范的名称和相应的组织机构；\n(三)有固定的住所；\n(四)有与其业务活动相适应的专职工作人员；\n(五)有合法的资产和经费来源，全国性的社会团体有10万元以上活动资金，地方性的社会团体和跨行政区域的社会团体有3万元以上活动资金；\n(六)有独立承担民事责任的能力。\n社会团体的名称应当符合法律、法规的规定，不得违背社会道德风尚。社会团体的名称应当与其业务范围、成员分布、活动地域相一致，准确反映其特征。全国性的社会团体的名称冠以“中国”、“全国”、“中华”等字样的，应当按照国家有关规定经过批准，地方性的社会团体的名称不得冠以“中国”、“全国”、“中华”等字样。",
    "chapter": "第三章 成立登记"
   },
   {

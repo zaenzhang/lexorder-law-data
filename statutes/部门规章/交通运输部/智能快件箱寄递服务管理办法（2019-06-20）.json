@@ -1,29 +1,29 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-12330145fb20e9ba576a8cb6",
+ "id": "cnlaw-7d301586d938c8ac73813e75",
  "title": "智能快件箱寄递服务管理办法",
  "shortName": "智能快件箱寄递服务管理办法",
  "citationTitle": "《智能快件箱寄递服务管理办法》",
  "level": "部门规章",
  "issuer": "交通运输部",
+ "office": "交通运输部",
+ "docType": "部门规章",
  "publishedOn": "2019-06-20",
  "effectiveFrom": "2019-10-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2019/content_5433726.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/交通运输部/智能快件箱寄递服务管理办法(2019-06-20).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%99%BA%E8%83%BD%E5%BF%AB%E4%BB%B6%E7%AE%B1%E5%AF%84%E9%80%92%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282019-06-20%29.md",
- "header": [
-  "2019年6月20日 交通运输部令第16号公布",
-  "2019年10月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/交通运输部/智能快件箱寄递服务管理办法/versions/2019-06-20.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8/%E6%99%BA%E8%83%BD%E5%BF%AB%E4%BB%B6%E7%AE%B1%E5%AF%84%E9%80%92%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2019-06-20.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,
    "label": "第一条",
-   "text": "第一条 为了维护快递市场秩序，保护用户合法权益，加强寄递安全管理，规范和便利智能快件箱寄递服务，根据《中华人民共和国邮政法》《快递暂行条例》等法律、行政法规，制定本办法。"
+   "text": "第一条 为了维护快递市场秩序，保护用户合法权益，加强寄递安全管理，规范和便利智能快件箱寄递服务，根据《中华人民共和国邮政法》、《快递暂行条例》等法律、行政法规，制定本办法。"
   },
   {
    "number": 2,

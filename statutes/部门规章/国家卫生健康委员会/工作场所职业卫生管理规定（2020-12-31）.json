@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-38d0d58d0af5cb81793059a5",
+ "id": "cnlaw-d17f7a0baa11cbfd02e7b3c4",
  "title": "工作场所职业卫生管理规定",
  "shortName": "工作场所职业卫生管理规定",
  "citationTitle": "《工作场所职业卫生管理规定》",
  "level": "部门规章",
  "issuer": "国家卫生健康委员会",
+ "office": "国家卫生健康委员会",
+ "docType": "部门规章",
  "publishedOn": "2020-12-31",
  "effectiveFrom": "2021-02-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/gongbao/content/2021/content_5595925.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/国家卫生健康委员会/工作场所职业卫生管理规定(2020-12-31).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A/%E5%B7%A5%E4%BD%9C%E5%9C%BA%E6%89%80%E8%81%8C%E4%B8%9A%E5%8D%AB%E7%94%9F%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282020-12-31%29.md",
- "header": [
-  "2020年12月31日 国家卫生健康委员会令第5号公布",
-  "2021年2月1日 施行"
- ],
+ "sourcePath": "corpus/部门规章/国家卫生健康委员会/工作场所职业卫生管理规定/versions/2020-12-31.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A/%E5%B7%A5%E4%BD%9C%E5%9C%BA%E6%89%80%E8%81%8C%E4%B8%9A%E5%8D%AB%E7%94%9F%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2020-12-31.md",
+ "verification": "official",
  "articles": [
   {
    "number": 1,

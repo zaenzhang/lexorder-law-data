@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-ee473652d9029b3c59bb66e9",
+ "id": "cnlaw-61d1ca93b1d0794cd04a9e3c",
  "title": "水库降等与报废管理办法",
  "shortName": "水库降等与报废管理办法",
  "citationTitle": "《水库降等与报废管理办法》",
  "level": "部门规章",
  "issuer": "水利部",
+ "office": "水利部",
+ "docType": "部门规章",
+ "docNumber": "水利部令第58号",
  "publishedOn": "2025-10-25",
  "effectiveFrom": "2025-12-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/202511/content_7049194.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/水利部/水库降等与报废管理办法(2025-10-25).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E5%BA%93%E9%99%8D%E7%AD%89%E4%B8%8E%E6%8A%A5%E5%BA%9F%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%282025-10-25%29.md",
- "header": [
-  "2025年10月25日 水利部令第58号发布",
-  "2025年12月1日 施行"
+ "sourcePath": "corpus/部门规章/水利部/水库降等与报废管理办法/versions/2025-10-25.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E6%B0%B4%E5%88%A9%E9%83%A8/%E6%B0%B4%E5%BA%93%E9%99%8D%E7%AD%89%E4%B8%8E%E6%8A%A5%E5%BA%9F%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/versions/2025-10-25.md",
+ "verification": "official",
+ "preamble": [
+  "（2025年10月25日水利部令第58号发布 　自2025年12月1日起施行）"
  ],
  "articles": [
   {

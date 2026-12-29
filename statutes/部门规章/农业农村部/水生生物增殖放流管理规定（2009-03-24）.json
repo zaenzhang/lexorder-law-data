@@ -1,23 +1,27 @@
 {
  "schemaVersion": 2,
- "id": "lawrefbook-8ec6113474e4e9636eb35f4e",
+ "id": "cnlaw-6e455eb004e9507a8feec3cc",
  "title": "水生生物增殖放流管理规定",
  "shortName": "水生生物增殖放流管理规定",
  "citationTitle": "《水生生物增殖放流管理规定》",
  "level": "部门规章",
  "issuer": "农业农村部",
+ "office": "农业农村部",
+ "docType": "部门规章",
+ "docNumber": "中华人民共和国农业部令第20号",
  "publishedOn": "2009-03-24",
  "effectiveFrom": "2009-05-01",
  "effectiveFromBasis": "stated",
  "structure": "articles",
- "sourceId": "lawrefbook",
- "sourceCommit": "8cb05f0dfd02c442b28e3fa1299014246aa7d3da",
+ "officialUrl": "https://www.gov.cn/zhengce/2009-03/24/content_5721420.htm",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "部门规章/农业农村部/水生生物增殖放流管理规定(2009-03-24).md",
- "sourceUrl": "https://github.com/LawRefBook/Laws/blob/8cb05f0dfd02c442b28e3fa1299014246aa7d3da/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E7%94%9F%E7%94%9F%E7%89%A9%E5%A2%9E%E6%AE%96%E6%94%BE%E6%B5%81%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A%282009-03-24%29.md",
- "header": [
-  "2009年3月24日 中华人民共和国农业部令第20号",
-  "2009年5月1日 施行"
+ "sourcePath": "corpus/部门规章/农业农村部/水生生物增殖放流管理规定/versions/2009-03-24.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E9%83%A8%E9%97%A8%E8%A7%84%E7%AB%A0/%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8/%E6%B0%B4%E7%94%9F%E7%94%9F%E7%89%A9%E5%A2%9E%E6%AE%96%E6%94%BE%E6%B5%81%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A/versions/2009-03-24.md",
+ "verification": "official",
+ "preamble": [
+  "（2009年3月24日中华人民共和国农业部令第20号 自2009年5月1日起施行）"
  ],
  "articles": [
   {

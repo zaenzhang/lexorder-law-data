@@ -12,12 +12,13 @@
  "effectiveFromBasis": "stated",
  "structure": "unnumbered",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgxODE3OTlkZjQwMDAxNzliMGEzOWRkOTE4NmQ%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff808181799df4000179b0a39dd9186d",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/司法解释/最高人民法院关于审理铁路运输损害赔偿案件若干问题的解释.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%93%81%E8%B7%AF%E8%BF%90%E8%BE%93%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A.md",
+ "sourcePath": "corpus/司法解释/最高人民法院关于审理铁路运输损害赔偿案件若干问题的解释/versions/2020-12-29.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A/%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%93%81%E8%B7%AF%E8%BF%90%E8%BE%93%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A/versions/2020-12-29.md",
+ "verification": "unverified",
  "paragraphs": [
   "最高人民法院",
   "关于审理铁路运输损害赔偿案件若干问题的解释",
@@ -51,8 +52,6 @@
   "十一、铁路旅客运送责任期间",
   "铁路运输企业对旅客运送的责任期间自旅客持有效车票进站时起到旅客出站或者应当出站时止。不包括旅客在候车室内的期间。",
   "十二、第三者责任造成旅客伤亡的赔偿",
-  "在铁路旅客运送期间因第三者责任造成旅客伤亡，旅客或者其继承人要求铁路运输企业先予赔偿的，应予支持。铁路运输企业赔付后，有权向有责任的第三者追偿。",
-  "PAGE",
-  "126"
+  "在铁路旅客运送期间因第三者责任造成旅客伤亡，旅客或者其继承人要求铁路运输企业先予赔偿的，应予支持。铁路运输企业赔付后，有权向有责任的第三者追偿。"
  ]
 }

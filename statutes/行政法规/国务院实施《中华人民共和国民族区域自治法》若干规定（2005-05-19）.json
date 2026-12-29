@@ -12,15 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTFjMmJkNTE3YWE%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f411c2bd517aa",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/国务院实施《中华人民共和国民族区域自治法》若干规定.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%9E%E6%96%BD%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%97%8F%E5%8C%BA%E5%9F%9F%E8%87%AA%E6%B2%BB%E6%B3%95%E3%80%8B%E8%8B%A5%E5%B9%B2%E8%A7%84%E5%AE%9A.md",
+ "sourcePath": "corpus/行政法规/国务院实施《中华人民共和国民族区域自治法》若干规定/versions/2005-05-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%9E%E6%96%BD%E3%80%8A%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%97%8F%E5%8C%BA%E5%9F%9F%E8%87%AA%E6%B2%BB%E6%B3%95%E3%80%8B%E8%8B%A5%E5%B9%B2%E8%A7%84%E5%AE%9A/versions/2005-05-19.md",
+ "verification": "official",
  "preamble": [
-  "国务院实施《中华人民共和国",
-  "民族区域自治法》若干规定",
   "(2005年5月11日国务院第89次常务会议通过　2005年5月19日中华人民共和国国务院令第435号公布　自2005年5月31日起施行)"
  ],
  "articles": [
@@ -132,7 +131,7 @@
   {
    "number": 22,
    "label": "第二十二条",
-   "text": "第二十二条 国家保障各民族使用和发展本民族语言文字的自由，扶持少数民族语言文字的规范化、标准化和信息处理工作；推广使用全国通用的普通话和规范汉字；鼓励民族自治地方各民族公民互相学习语言文字。\n国家鼓励民族自治地方逐步推行少数民族语文和汉语文授课的\"双语教学\"，扶持少数民族语文和汉语文教材的研究、开发、编译和出版，支持建立和健全少数民族教材的编译和审查机构，帮助培养通晓少数民族语文和汉语文的教师。"
+   "text": "第二十二条 国家保障各民族使用和发展本民族语言文字的自由，扶持少数民族语言文字的规范化、标准化和信息处理工作；推广使用全国通用的普通话和规范汉字；鼓励民族自治地方各民族公民互相学习语言文字。\n国家鼓励民族自治地方逐步推行少数民族语文和汉语文授课的“双语教学”，扶持少数民族语文和汉语文教材的研究、开发、编译和出版，支持建立和健全少数民族教材的编译和审查机构，帮助培养通晓少数民族语文和汉语文的教师。"
   },
   {
    "number": 23,

@@ -12,14 +12,14 @@
  "effectiveFromBasis": "stated",
  "structure": "articles",
  "validity": "有效",
- "officialUrl": "https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE2ZjNjYmIzYzAxNmY0MTU4NmExMDIyYWI%3D",
- "sourceId": "china-laws",
- "sourceCommit": "fc520b5a25098df3ca6e5982ae4dfd87229a6902",
+ "officialUrl": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41586a1022ab",
+ "sourceId": "cn-law-files",
+ "sourceCommit": "a96230bf1812d1315e7773fb936c0e3c53355490",
  "status": "community",
- "sourcePath": "markdown/行政法规/北京市新技术产业开发试验区暂行条例.md",
- "sourceUrl": "https://github.com/whthomas/china-laws/blob/fc520b5a25098df3ca6e5982ae4dfd87229a6902/markdown/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%8C%97%E4%BA%AC%E5%B8%82%E6%96%B0%E6%8A%80%E6%9C%AF%E4%BA%A7%E4%B8%9A%E5%BC%80%E5%8F%91%E8%AF%95%E9%AA%8C%E5%8C%BA%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B.md",
+ "sourcePath": "corpus/行政法规/北京市新技术产业开发试验区暂行条例/versions/1988-05-19.md",
+ "sourceUrl": "https://github.com/lean-cn-law/cn-law-files/blob/a96230bf1812d1315e7773fb936c0e3c53355490/corpus/%E8%A1%8C%E6%94%BF%E6%B3%95%E8%A7%84/%E5%8C%97%E4%BA%AC%E5%B8%82%E6%96%B0%E6%8A%80%E6%9C%AF%E4%BA%A7%E4%B8%9A%E5%BC%80%E5%8F%91%E8%AF%95%E9%AA%8C%E5%8C%BA%E6%9A%82%E8%A1%8C%E6%9D%A1%E4%BE%8B/versions/1988-05-19.md",
+ "verification": "unverified",
  "preamble": [
-  "北京市新技术产业开发试验区暂行条例",
   "(1988年5月10日国务院批准　1988年5月20日北京市人民政府发布)"
  ],
  "articles": [
@@ -61,7 +61,7 @@
   {
    "number": 8,
    "label": "第八条",
-   "text": "第八条 所有减免的税款，作为\"国家扶植基金\"，由企业专项用于新技术开发和生产的发展，不得用于集体福利和职工分配。"
+   "text": "第八条 所有减免的税款，作为“国家扶植基金”，由企业专项用于新技术开发和生产的发展，不得用于集体福利和职工分配。"
   },
   {
    "number": 9,
